@@ -958,6 +958,56 @@ def _artifact_covers(artifact: object, target: str) -> bool:
     return requested == declared
 
 
+def _build_entry_artifact_index(
+    entry: dict[str, Any],
+) -> list[tuple[int, dict[str, Any], dict[str, dict[str, Any]], list[tuple[str, dict[str, Any]]]]]:
+    indexed = []
+    origins = entry.get("origins", [])
+    if not isinstance(origins, list):
+        return indexed
+    for origin_index, origin in enumerate(origins):
+        if not isinstance(origin, dict):
+            continue
+        exact_map: dict[str, dict[str, Any]] = {}
+        dir_list: list[tuple[int, str, dict[str, Any]]] = []
+        artifacts = origin.get("artifacts", [])
+        if not isinstance(artifacts, list):
+            continue
+        for artifact in artifacts:
+            if not isinstance(artifact, dict):
+                continue
+            declared = artifact.get("target")
+            if not safe_relative_path(declared):
+                continue
+            declared_str = str(declared)
+            if artifact.get("type", "file") == "directory":
+                dir_list.append((len(PurePosixPath(declared_str).parts), declared_str, artifact))
+            else:
+                exact_map.setdefault(declared_str, artifact)
+        dir_list.sort(key=lambda item: -item[0])
+        indexed.append((origin_index, origin, exact_map, [(d, a) for _, d, a in dir_list]))
+    return indexed
+
+
+def _owners_from_index(
+    indexed: list[tuple[int, dict[str, Any], dict[str, dict[str, Any]], list[tuple[str, dict[str, Any]]]]],
+    target: str,
+) -> list[tuple[int, dict[str, Any], dict[str, Any]]]:
+    if not safe_relative_path(target):
+        return []
+    owners: list[tuple[int, dict[str, Any], dict[str, Any]]] = []
+    for origin_index, origin, exact_map, dir_list in indexed:
+        exact = exact_map.get(target)
+        if exact is not None:
+            owners.append((origin_index, origin, exact))
+            continue
+        for dir_prefix, artifact in dir_list:
+            if target == dir_prefix or target.startswith(dir_prefix + "/"):
+                owners.append((origin_index, origin, artifact))
+                break
+    return owners
+
+
 def _artifact_owners(
     entry: dict[str, Any],
     target: str,
@@ -1321,8 +1371,9 @@ def inspect_entry(
     unowned: list[dict[str, Any]] = []
     ownership_conflicts: list[dict[str, Any]] = []
 
+    artifact_index = _build_entry_artifact_index(entry)
     for target in actual:
-        owners = _artifact_owners(entry, target)
+        owners = _owners_from_index(artifact_index, target)
         if len(owners) > 1:
             ownership_conflicts.append(
                 {

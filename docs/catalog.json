@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-06-08",
-  "total_skills": 295,
+  "total_skills": 296,
   "total_categories": 16,
   "categories": [
     {
@@ -41,12 +41,12 @@
       "count": 14
     },
     {
-      "name": "office-white-collar",
+      "name": "engineering-workflow-automation",
       "count": 13
     },
     {
-      "name": "engineering-workflow-automation",
-      "count": 12
+      "name": "office-white-collar",
+      "count": 13
     },
     {
       "name": "multimodal-media",
@@ -2898,6 +2898,28 @@
       "updated_at": "2026-11-17",
       "line_count": 306,
       "path": "skills/devops-sre/triage/SKILL.md"
+    },
+    {
+      "name": "actions-speedup",
+      "category": "engineering-workflow-automation",
+      "description": "Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner minutes using run profiling, log analysis, and verified before/after speedups without reducing tests.",
+      "version": "1.0.0",
+      "author": "yuwen-cool",
+      "source": "github:yuwen-cool/actions-speedup",
+      "source_url": "https://github.com/yuwen-cool/actions-speedup",
+      "tags": [
+        "ci",
+        "github-actions",
+        "performance",
+        "profiling",
+        "speedup"
+      ],
+      "quality": 4,
+      "complexity": "advanced",
+      "created_at": "2026-11-29",
+      "updated_at": "2026-11-29",
+      "line_count": 202,
+      "path": "skills/engineering-workflow-automation/actions-speedup/SKILL.md"
     },
     {
       "name": "agent-browser",
