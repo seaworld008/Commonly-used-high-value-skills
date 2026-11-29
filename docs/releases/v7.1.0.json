@@ -1,0 +1,32 @@
+{
+  "tag": "v7.1.0",
+  "package_version": "7.1.0",
+  "title": "v7.1.0 · actions-speedup 接入与 CI 提速、浏览器基础能力升级及全仓技能同步",
+  "prerelease": false,
+  "generate_notes": false,
+  "changelog_range": "v7.0.1..v7.1.0",
+  "canonical_skills": 296,
+  "highlights": [
+    "收录并安全加固 actions-speedup 技能（Provenance v2 overlay，295 → 296 规范技能 / 16 分类），完成 4 轮 Codex 审阅打磨与 25 项单元测试，并基于该技能方法论落地 pytest-xdist、pip 缓存与热路径索引优化，使 GitHub Actions validate 作业从 6m02s 提速至 2m36s（WSL2 本地 203.40s → 41.99s–48.59s），3,836 测试用例集合 100% 一致",
+    "升级浏览器基础能力至最新基线（agent-browser v0.45.0，chrome-devtools-mcp 1.14.0 与 modern-web-guidance 1.0.2 推进监控基线，check_browser_foundations.py 7/7 current）",
+    "同步并策展活跃上游技能：hermes-agent v0.23.5、llm-wiki opt-in typed-graph 模式（references/typed-graph.md）、azure-diagnostics 1.2.16（Flex Networking 与 Resource Health REST 判读）、improve-codebase-architecture v1.3.2（fresh context window 说明）",
+    "修复 Jeffallan/claude-skills（kubernetes-specialist、terraform-engineer）迁至 plugin/skills/ 的路径变化并推进 14 个上游仓库 80+ 项零差异监控检查点（含 graphify v0.9.123），同时对齐 PR #167 双语 README 常青结构",
+    "经安全与许可严审后保留 answer-me-with-html 既有离线安全快照（拒绝引入 child_process/fetch/OFL 无字体二进制），并保留 21 个 openai/skills 与 open-gsd bundle 既审快照"
+  ],
+  "release_gates": [
+    "完整仓库流水线 validate_repository.py --refresh（3831 passed / 5 skipped [rustc unavailable] / 397 subtests passed，真实 PostgreSQL RLS 3 passed）与提交后生成器幂等性检查通过",
+    "check_browser_foundations.py 7/7 current、provenance_pipeline.py --mode all 与仓库健康评估 6/6 PASS",
+    "65 项 Node 安全单测、25 项 actions-speedup 单元测试、npm test 安装器与打包预演及 3,836 测试名精确集合比对通过",
+    "精确 PR head 与 merged-main 的 Repository Validation、Installer 矩阵、skills-provenance-ci、CodeQL 零开放告警门禁全部通过后由 Verified Release 自动校验 SHA256 与资产清单后发布"
+  ],
+  "validation_boundaries": {
+    "runtime": "WSL2 环境下完整 validate_repository.py --refresh、真实 PostgreSQL 非所有者 RLS 测试（3 passed）、Node 65 项安全单测、actions-speedup 25 项单测与 npm test 均已通过；5 项 Rust 示例因无 rustc 跳过，且静态与单测不等同于在线真实 LLM 模型评测或飞书/Azure/Xquik 实盘接口联调。",
+    "sources": "21 个 openai/skills 条目因上游 LICENSE.txt 附加微软版权声明及上游转向 openai/plugins 而在自动 SPDX 校验返回 unavailable，answer-me-with-html 因 v0.6.4 安全性与 OFL-1.1 无字体二进制冲突保持 5d5b86ddbe，open-gsd-core/open-gsd-pi 保留既有已验 bundle，均维持仓库内既审可用快照。"
+  },
+  "compatibility_notes": [
+    "向后兼容 v7.0.1（保留全部既有 295 个技能与公共路径，新增 1 个规范技能 actions-speedup 达到 296 个规范技能 / 16 个分类）。",
+    "开发测试依赖 requirements-dev.txt 新增 pytest-xdist，validate_repository.py 在存在 xdist 时自动并行运行测试并在缺失时回退串行；tests/conftest.py 新增 autouse 临时目录缓存清理以隔离并行 worker 状态。"
+  ],
+  "audit": "docs/maintenance-audit-2026-11-29.md",
+  "publication_status": "ready"
+}
