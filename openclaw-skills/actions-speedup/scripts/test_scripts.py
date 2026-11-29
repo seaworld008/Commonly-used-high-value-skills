@@ -223,6 +223,33 @@ class TestTimesTests(unittest.TestCase):
             [("j1", "test #1 @a/api", "api spec"), ("j1", "-", "tests/test_a.py::test_ok")],
         )
 
+    def test_preserves_pytest_parameterized_nodeids_containing_spaces(self):
+        mod = load("test_times")
+        log = (
+            "py\tRun pytest\t2026-01-01T00:00:00Z 2.00s call     tests/test_x.py::test_value[hello world]  \n"
+            "py\tRun pytest\t2026-01-01T00:00:03Z 5.00s call     tests/test_x.py::test_value[hello there]\n"
+        )
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "spaced.log"
+            p.write_text(log, encoding="utf-8")
+            rows = mod.parse(str(p))
+            self.assertEqual(
+                [(r[2], r[3]) for r in rows],
+                [("tests/test_x.py::test_value[hello world]", 2.0),
+                 ("tests/test_x.py::test_value[hello there]", 5.0)],
+            )
+            out = io.StringIO()
+            saved = sys.argv
+            sys.argv = ["test_times.py", str(p), "--top", "5"]
+            try:
+                with contextlib.redirect_stdout(out):
+                    mod.main()
+            finally:
+                sys.argv = saved
+        text = out.getvalue()
+        self.assertIn("2 distinct tests", text)
+        self.assertIn("Sum of medians 7s", text)
+
 
 class DiagnoseTests(unittest.TestCase):
     def test_pauses_and_signals(self):
@@ -569,7 +596,8 @@ class SecurityValidationTests(unittest.TestCase):
         adversarial_log = (
             "j\tStep\t2026-01-01T00:00:00Z ✓" + (" " * 4000) + "abc\n"
             "j\tStep\t2026-01-01T00:00:01Z ✔" + (" " * 4000) + " (1ms) abc\n"
-            "j\tStep\t2026-01-01T00:00:02Z ✓ ok (10 ms)\n"
+            "j\tStep\t2026-01-01T00:00:02Z 0.50s call" + (" " * 4000) + "\n"
+            "j\tStep\t2026-01-01T00:00:03Z ✓ ok (10 ms)\n"
         )
         t0 = time.monotonic()
         with tempfile.TemporaryDirectory() as d:

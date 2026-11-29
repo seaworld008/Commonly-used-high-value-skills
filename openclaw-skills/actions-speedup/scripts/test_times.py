@@ -20,7 +20,7 @@ LINE = re.compile(r"^(?P<job>[^\t]*)\t(?P<step>[^\t]*)\t(?P<ts>\S+Z) (?P<txt>.*)
 NUM_RE = re.compile(r"\d+(?:\.\d+)?")
 PATTERNS = [
     (re.compile(r"^\s*--- (?:PASS|FAIL): (\S+) \(([\d.]+)s\)"), 1.0),
-    (re.compile(r"^([\d.]+)s (?:call|setup|teardown)\s+(\S+)"), None),  # pytest: time first
+    (re.compile(r"^(\d+(?:\.\d+)?)s (?:call|setup|teardown)\s+(\S[^\r\n]*)$"), None),  # pytest: time first
 ]
 
 
@@ -102,7 +102,7 @@ def parse(path):
             if not t:
                 continue
             if scale is None:
-                name, d = t[2], float(t[1])
+                name, d = t[2].rstrip(), float(t[1])
             else:
                 name, d = t[1], float(t[2]) * scale
             group = f"{outer} #{seg} {label}".strip() if outer and seg else m["step"]
