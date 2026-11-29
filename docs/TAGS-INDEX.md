@@ -1,6 +1,6 @@
 # Tags Index
 
-> Auto-generated from 1155 skill-tag mappings across 532 tags.
+> Auto-generated from 1160 skill-tag mappings across 534 tags.
 > Last updated: see git log.
 
 ## Quick Navigation
@@ -25,10 +25,10 @@
 - [`product`](#product) (11)
 - [`productivity`](#productivity) (11)
 - [`deployment`](#deployment) (7)
+- [`performance`](#performance) (7)
 - [`api`](#api) (6)
 - [`designer`](#designer) (6)
 - [`mcp`](#mcp) (6)
-- [`performance`](#performance) (6)
 - [`accessibility`](#accessibility) (5)
 - [`code-review`](#code-review) (5)
 - [`expert`](#expert) (5)
@@ -38,6 +38,7 @@
 - [`architect`](#architect) (4)
 - [`best`](#best) (4)
 - [`builder`](#builder) (4)
+- [`ci`](#ci) (4)
 - [`cli`](#cli) (4)
 - [`cve`](#cve) (4)
 - [`database`](#database) (4)
@@ -58,7 +59,6 @@
 - [`vulnerability-scanning`](#vulnerability-scanning) (4)
 - [`appsec`](#appsec) (3)
 - [`architecture`](#architecture) (3)
-- [`ci`](#ci) (3)
 - [`cloudflare`](#cloudflare) (3)
 - [`creator`](#creator) (3)
 - [`generator`](#generator) (3)
@@ -125,6 +125,7 @@
 - [`practices`](#practices) (2)
 - [`presentation`](#presentation) (2)
 - [`prisma`](#prisma) (2)
+- [`profiling`](#profiling) (2)
 - [`project-management`](#project-management) (2)
 - [`quality-gate`](#quality-gate) (2)
 - [`refactoring`](#refactoring) (2)
@@ -282,6 +283,7 @@
 - [`gha`](#gha) (1)
 - [`gif`](#gif) (1)
 - [`git-workflow-and-versioning`](#git-workflow-and-versioning) (1)
+- [`github-actions`](#github-actions) (1)
 - [`governance`](#governance) (1)
 - [`gpt-image-2`](#gpt-image-2) (1)
 - [`grove`](#grove) (1)
@@ -400,7 +402,6 @@
 - [`product-engineering`](#product-engineering) (1)
 - [`profiler`](#profiler) (1)
 - [`profiles`](#profiles) (1)
-- [`profiling`](#profiling) (1)
 - [`prompt`](#prompt) (1)
 - [`prompt-caching`](#prompt-caching) (1)
 - [`prompt-engineering`](#prompt-engineering) (1)
@@ -479,6 +480,7 @@
 - [`spec-driven-development`](#spec-driven-development) (1)
 - [`specialist`](#specialist) (1)
 - [`speech`](#speech) (1)
+- [`speedup`](#speedup) (1)
 - [`spreadsheet`](#spreadsheet) (1)
 - [`stage`](#stage) (1)
 - [`standup`](#standup) (1)
@@ -1105,6 +1107,20 @@
 | [shard](skills/deployment-platforms/shard) | deployment-platforms | ★★★★★ | Designing multi-tenant architectures with tenant isolation strategies, RLS, rout |
 | [vercel-deploy](skills/deployment-platforms/vercel-deploy) | deployment-platforms | ★★★☆☆ | Use when creating Vercel preview or production deployments for projects explicit |
 
+## performance
+
+**7 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [performance-profiler](skills/developer-engineering/performance-profiler) | developer-engineering | ★★★★★ | Profile Node.js, Python, or Go CPU, memory, I/O, and query bottlenecks; use flam |
+| [react-native-engineering](skills/developer-engineering/react-native-engineering) | developer-engineering | ★★★★★ | Build, debug, upgrade, or ship React Native and Expo apps, including navigation, |
+| [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
+| [python-performance](skills/developer-engineering/python-performance) | developer-engineering | ★★★★☆ | Profile and optimize Python code using cProfile, memory profilers, and performan |
+| [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [golang-performance](skills/developer-engineering/golang-performance) | developer-engineering | ★★★☆☆ | Use when optimizing Go hot paths, reducing heap allocations and GC pressure, or  |
+
 ## api
 
 **6 skills**
@@ -1143,19 +1159,6 @@
 | [native-mcp](skills/ai-agent-platform/native-mcp) | ai-agent-platform | ★★★★☆ | Configure Hermes Agent''s built-in MCP client: server discovery, stdio/HTTP conn |
 | [cloudflare-agents-sdk](skills/deployment-platforms/cloudflare-agents-sdk) | deployment-platforms | ★★★★☆ | Use when building, debugging, or reviewing Cloudflare Agents SDK applications (` |
 | [linear](skills/knowledge-and-pm-integrations/linear) | knowledge-and-pm-integrations | ★★★★☆ | Use when creating, querying, or updating Linear issues, projects, teams, and wor |
-
-## performance
-
-**6 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [performance-profiler](skills/developer-engineering/performance-profiler) | developer-engineering | ★★★★★ | Profile Node.js, Python, or Go CPU, memory, I/O, and query bottlenecks; use flam |
-| [react-native-engineering](skills/developer-engineering/react-native-engineering) | developer-engineering | ★★★★★ | Build, debug, upgrade, or ship React Native and Expo apps, including navigation, |
-| [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
-| [python-performance](skills/developer-engineering/python-performance) | developer-engineering | ★★★★☆ | Profile and optimize Python code using cProfile, memory profilers, and performan |
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
-| [golang-performance](skills/developer-engineering/golang-performance) | developer-engineering | ★★★☆☆ | Use when optimizing Go hot paths, reducing heap allocations and GC pressure, or  |
 
 ## accessibility
 
@@ -1259,6 +1262,17 @@
 | [mcp-builder](skills/developer-engineering/mcp-builder) | developer-engineering | ★★★★★ | Use when building Model Context Protocol (MCP) servers in Python or TypeScript t |
 | [stock-screener-builder](skills/finance-investing/stock-screener-builder) | finance-investing | ★★★★☆ | Use when building a stock screen, filtering a universe by valuation, growth, qua |
 | [web-artifacts-builder](skills/developer-engineering/web-artifacts-builder) | developer-engineering | ★★★☆☆ | Build complex interactive HTML artifacts with React, Tailwind, and shadcn/ui whe |
+
+## ci
+
+**4 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [nlpm-audit](skills/ai-workflow/nlpm-audit) | ai-workflow | ★★★★☆ | Audit SKILL.md, AGENTS.md, prompts, hooks, and plugin manifests for instruction  |
+| [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
+| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
+| [semgrep-appsec-scanner](skills/security-and-reliability/semgrep-appsec-scanner) | security-and-reliability | ★★★★☆ | Use when running Semgrep SAST on source code: registry or custom rules, secrets  |
 
 ## cli
 
@@ -1477,16 +1491,6 @@
 | [andrej-karpathy-skills](skills/ai-workflow/andrej-karpathy-skills) | ai-workflow | ★★★★☆ | Karpathy-inspired coding discipline for AI agents: think before coding, keep cha |
 | [improve-codebase-architecture](skills/developer-engineering/improve-codebase-architecture) | developer-engineering | ★★★☆☆ | Use when reviewing module boundaries, interface depth, and high-leverage archite |
 | [live-panel](skills/multimodal-media/live-panel) | multimodal-media | ★★★☆☆ | Use when rendering animated system architecture diagrams or interactive status p |
-
-## ci
-
-**3 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [nlpm-audit](skills/ai-workflow/nlpm-audit) | ai-workflow | ★★★★☆ | Audit SKILL.md, AGENTS.md, prompts, hooks, and plugin manifests for instruction  |
-| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
-| [semgrep-appsec-scanner](skills/security-and-reliability/semgrep-appsec-scanner) | security-and-reliability | ★★★★☆ | Use when running Semgrep SAST on source code: registry or custom rules, secrets  |
 
 ## cloudflare
 
@@ -2103,6 +2107,15 @@
 |-------|----------|---------|-------------|
 | [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
 | [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
+
+## profiling
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
+| [golang-performance](skills/developer-engineering/golang-performance) | developer-engineering | ★★★☆☆ | Use when optimizing Go hot paths, reducing heap allocations and GC pressure, or  |
 
 ## project-management
 
@@ -3379,6 +3392,14 @@
 |-------|----------|---------|-------------|
 | [git-workflow-and-versioning](skills/ai-workflow/git-workflow-and-versioning) | ai-workflow | ★★★★★ | Manage branches, commits, conflicts, semantic versions, and changelogs when prep |
 
+## github-actions
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
+
 ## governance
 
 **1 skills**
@@ -4323,14 +4344,6 @@
 |-------|----------|---------|-------------|
 | [honcho](skills/openclaw-memory-and-safety/honcho) | openclaw-memory-and-safety | ★★★★☆ | Use when setting up, tuning, or troubleshooting Honcho cross-session memory for  |
 
-## profiling
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [golang-performance](skills/developer-engineering/golang-performance) | developer-engineering | ★★★☆☆ | Use when optimizing Go hot paths, reducing heap allocations and GC pressure, or  |
-
 ## prompt
 
 **1 skills**
@@ -4954,6 +4967,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [speech](skills/multimodal-media/speech) | multimodal-media | ★★★★☆ | Create text-to-speech narration, voiceovers, or batch audio with OpenAI''s Audio |
+
+## speedup
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
 
 ## spreadsheet
 

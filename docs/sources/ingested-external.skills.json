@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/ayghri/i-have-adhd",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-11-29",
     "note": "External skills registered by scripts/ingest_skill.py."
   },
   "official_references": [
@@ -19,6 +19,11 @@
     {
       "name": "prisma-upgrade-v7 upstream",
       "url": "https://github.com/prisma/skills/tree/1123817e60d15ca0f3af91878923241dee7e3b09/prisma-upgrade-v7",
+      "purpose": "Original external source registered during ingestion."
+    },
+    {
+      "name": "actions-speedup upstream",
+      "url": "https://github.com/yuwen-cool/actions-speedup/tree/58ff99879eb3644566889831caf056f016bb3888",
       "purpose": "Original external source registered during ingestion."
     }
   ],
@@ -1454,6 +1459,224 @@
           "mode": "100644"
         }
       ]
+    },
+    {
+      "video_name": "actions-speedup",
+      "normalized_slug": "actions-speedup",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/engineering-workflow-automation/actions-speedup/SKILL.md",
+      "source": "https://github.com/yuwen-cool/actions-speedup/tree/58ff99879eb3644566889831caf056f016bb3888",
+      "notes": "2026-11-29: curated from yuwen-cool/actions-speedup@58ff99879eb3644566889831caf056f016bb3888 (MIT). Local overlay keeps MIT LICENSE.txt and references/checklist.md identical while adapting SKILL.md, references/code-layer.md, and the 5 Python scripts for host/provenance alignment, CodeQL security-extended hardening, multi-stage wrapper log parsing, push concurrency checks, and expanded unit tests. Local versions are not upstream releases.",
+      "upstream": {
+        "repo": "yuwen-cool/actions-speedup",
+        "path": "SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "58ff99879eb3644566889831caf056f016bb3888",
+        "sync_mode": "monitor",
+        "path_commit": "58ff99879eb3644566889831caf056f016bb3888"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "yuwen-cool/actions-speedup",
+          "path": "SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "LICENSE",
+              "target": "skills/engineering-workflow-automation/actions-speedup/LICENSE.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+                "blob_sha": "bf59b37dfc09f62816867f29b13948812f259da3",
+                "content_sha256": "d54f420dec599ca256059f45a554703fcc739894fc09c3c64526657f33c95c09",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            },
+            {
+              "source": "SKILL.md",
+              "target": "skills/engineering-workflow-automation/actions-speedup/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+                "blob_sha": "88bf27f5b568031a8870337bb3bbd0fd4fe7a708",
+                "content_sha256": "5fa1913b40b9942d74cf1527bc14638dfee1ea7091b2124a4ac4a26e158db371",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Added repository frontmatter (<=240 char English description + zh_description + MIT metadata), removed unimported evals/results.md reference, aligned authorization/mode guidance with host policy, and documented multi-stage wrapper profiling, exact collected test-name invariants, and parallel worker state isolation."
+              }
+            },
+            {
+              "source": "references/checklist.md",
+              "target": "skills/engineering-workflow-automation/actions-speedup/references/checklist.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+                "blob_sha": "848c795f2024693435b63bb78fffcfc323816240",
+                "content_sha256": "95802e9562c8514d3dafd9b865f1183b0cc1a17d5a1282cc26da9200e7c65845",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            },
+            {
+              "source": "references/code-layer.md",
+              "target": "skills/engineering-workflow-automation/actions-speedup/references/code-layer.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+                "blob_sha": "caa89b7bb324fe782f758b443584e646110a34be",
+                "content_sha256": "a33b4e6483fb8ec682ac1f65d3d99d09c10686b25464128aeacc40809e1e91ca",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Added guidance for profiling multi-stage repository validation wrappers via subcommand timestamps and cProfile, verifying exact collected test-name lists before/after pytest-xdist, and guarding worker state leaks."
+              }
+            },
+            {
+              "source": "scripts/ci_diagnose.py",
+              "target": "skills/engineering-workflow-automation/actions-speedup/scripts/ci_diagnose.py",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+                "blob_sha": "1e56237c9fa1d0fd58c167fdbc0d9db99b792942",
+                "content_sha256": "1636925d1cc39a0d9769fcc3cd84f47754ab8ca56bc994169a1a9c4e4f2d9127",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "CodeQL security hardening (strict owner/repo and positive integer ID validation, symlink-free confined log destinations, explicit UTF-8 I/O and subprocess encoding) plus subcommand_timings() parsing for multi-stage wrapper logs."
+              }
+            },
+            {
+              "source": "scripts/ci_profile.py",
+              "target": "skills/engineering-workflow-automation/actions-speedup/scripts/ci_profile.py",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+                "blob_sha": "59c418ab255a33b0817b634a5499ebb1b2af709d",
+                "content_sha256": "658dc11843a3b3369a33305b32e84f4d4d2b86d7bcd6c1d26c7af6348f51c432",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "CodeQL security hardening (strict repo/workflow/int validators, thread-safe memo lock) plus O(N) non-backtracking is_setup_step() classification eliminating polynomial ReDoS."
+              }
+            },
+            {
+              "source": "scripts/workflow_scan.py",
+              "target": "skills/engineering-workflow-automation/actions-speedup/scripts/workflow_scan.py",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+                "blob_sha": "6ec4c022328463297dfd22cd7ad6b6f157fa0b20",
+                "content_sha256": "a2a5063c79b2a9cb46eb89246d1ee629242cd11b20983321ba62f2f252e59110",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "CodeQL security hardening (skip symlinked workflow directories/files and enforce workflow path confinement), push-concurrency-drop detection for push workflows grouping without github.run_id/github.sha, quoted pip cache detection, and runtime-only setup-python/setup-node false-positive reduction."
+              }
+            },
+            {
+              "source": "scripts/test_times.py",
+              "target": "skills/engineering-workflow-automation/actions-speedup/scripts/test_times.py",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+                "blob_sha": "90a991dedabdd2ebe867dc765d71608572578bc1",
+                "content_sha256": "4f5b44b7cb44278968a4e5c66ccab89d6268052b48a7e8d8cd5b7df316098d77",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "CodeQL security hardening: reject symlinked log inputs and replace backtracking Vitest/node:test regexes with O(N) linear _parse_checkmark_line() parsing."
+              }
+            },
+            {
+              "source": "scripts/test_scripts.py",
+              "target": "skills/engineering-workflow-automation/actions-speedup/scripts/test_scripts.py",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+                "blob_sha": "85b754743141e2b280754cce343cf97653e9ae2d",
+                "content_sha256": "9f7bb867f6762ae1c51f317848efdeffab40a6c54ade0b5cd84acf3cceaf8ef5",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Added security validation and ReDoS regression tests (repo validation, confined log destination, symlink rejection, linear adversarial parsing) plus dogfooding tests for push concurrency grouping, runtime-only cache checks, quoted pip cache, and wrapper subcommand timings."
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+            "path_commit": "58ff99879eb3644566889831caf056f016bb3888",
+            "content_sha256": "915741cba78ee73d70b982dc4c74a05245a9306f6e89f71154a7914aaebfb448",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "bf59b37dfc09f62816867f29b13948812f259da3",
+              "content_sha256": "d54f420dec599ca256059f45a554703fcc739894fc09c3c64526657f33c95c09",
+              "spdx": "MIT",
+              "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
+              "api_spdx": "MIT"
+            }
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/engineering-workflow-automation/actions-speedup/LICENSE.txt",
+          "owner": "actions-speedup",
+          "sha256": "d54f420dec599ca256059f45a554703fcc739894fc09c3c64526657f33c95c09",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/actions-speedup/SKILL.md",
+          "owner": "actions-speedup",
+          "sha256": "915741cba78ee73d70b982dc4c74a05245a9306f6e89f71154a7914aaebfb448",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/actions-speedup/references/checklist.md",
+          "owner": "actions-speedup",
+          "sha256": "95802e9562c8514d3dafd9b865f1183b0cc1a17d5a1282cc26da9200e7c65845",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/actions-speedup/references/code-layer.md",
+          "owner": "actions-speedup",
+          "sha256": "2b52e87d2f7b72052c5d214cfddf3a8a70ae63f30d4b42a9c27158352593235f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/actions-speedup/scripts/ci_diagnose.py",
+          "owner": "actions-speedup",
+          "sha256": "0cf63364153bd7aa1d8a4c20c92142749c678c4e44ace11fc631f4604c225793",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/actions-speedup/scripts/ci_profile.py",
+          "owner": "actions-speedup",
+          "sha256": "5b65a0126a30c71bd0db645780a534ed71b5351f79862bb10d345595a9d100e6",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/actions-speedup/scripts/workflow_scan.py",
+          "owner": "actions-speedup",
+          "sha256": "172f20bb786338d2588a0852c59c4464b9a418621a5b07e03cb91f2b008404de",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/actions-speedup/scripts/test_times.py",
+          "owner": "actions-speedup",
+          "sha256": "d480804d9936b68ee573aa595df2f571984059eae5da14671efbccbfb9782a76",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/actions-speedup/scripts/test_scripts.py",
+          "owner": "actions-speedup",
+          "sha256": "673b9fc7816063c0892bc37d81c18655b584aec1586caa1caff554b95cd97648",
+          "mode": "100644"
+        }
+      ]
     }
   ],
   "verification_attempts": [
@@ -1540,6 +1763,13 @@
       "target": "shadcn-ui/ui@968d8cb9dc42ae5d52e8fd356cf84596ec832a26",
       "result": "success",
       "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-11-29",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "yuwen-cool/actions-speedup@58ff99879eb3644566889831caf056f016bb3888",
+      "result": "success",
+      "evidence": "Ingested MIT skill at pinned commit, verified complete 9-file artifact set, applied CodeQL security-extended hardening and repository metadata/authorization alignment; static checks and script unit tests pass."
     }
   ]
 }
