@@ -1546,7 +1546,7 @@
                 "content_sha256": "1636925d1cc39a0d9769fcc3cd84f47754ab8ca56bc994169a1a9c4e4f2d9127",
                 "mode": "100644",
                 "relation": "licensed_local_adaptation",
-                "modifications": "CodeQL security hardening (strict owner/repo and positive integer ID validation, symlink-free confined log destinations, explicit UTF-8 I/O and subprocess encoding) plus subcommand_timings() parsing for multi-stage wrapper logs."
+                "modifications": "CodeQL security hardening (strict owner/repo and positive integer ID validation, symlink-free confined log destinations, explicit UTF-8 I/O and subprocess encoding), subcommand_timings() parsing for multi-stage wrapper logs, and continuing to static workflow hygiene scan when no clean runs exist in the window."
               }
             },
             {
@@ -1572,7 +1572,7 @@
                 "content_sha256": "a2a5063c79b2a9cb46eb89246d1ee629242cd11b20983321ba62f2f252e59110",
                 "mode": "100644",
                 "relation": "licensed_local_adaptation",
-                "modifications": "CodeQL security hardening (skip symlinked workflow directories/files and enforce workflow path confinement), push-concurrency-drop detection for push workflows grouping without github.run_id/github.sha, quoted pip cache detection, and runtime-only setup-python/setup-node false-positive reduction."
+                "modifications": "CodeQL security hardening (skip symlinked workflow directories/files and enforce workflow path confinement), push-concurrency-drop detection for push workflows grouping without github.run_id/github.sha, inline on: [pull_request] detection, quoted pip cache detection, and runtime-only setup-python/setup-node false-positive reduction."
               }
             },
             {
@@ -1585,7 +1585,7 @@
                 "content_sha256": "4f5b44b7cb44278968a4e5c66ccab89d6268052b48a7e8d8cd5b7df316098d77",
                 "mode": "100644",
                 "relation": "licensed_local_adaptation",
-                "modifications": "CodeQL security hardening: reject symlinked log inputs, replace backtracking Vitest/node:test regexes with O(N) linear _parse_checkmark_line() parsing, aggregate multi-phase pytest durations per log before median calculation, and guard zero-total summary division."
+                "modifications": "CodeQL security hardening: reject symlinked log inputs, replace backtracking Vitest/node:test regexes with O(N) linear _parse_checkmark_line() parsing, isolate npm workspace tracking per (job, step) and step group boundary, aggregate multi-phase pytest durations per log before median calculation, and guard zero-total summary division."
               }
             },
             {
@@ -1598,7 +1598,7 @@
                 "content_sha256": "9f7bb867f6762ae1c51f317848efdeffab40a6c54ade0b5cd84acf3cceaf8ef5",
                 "mode": "100644",
                 "relation": "licensed_local_adaptation",
-                "modifications": "Added security validation and ReDoS regression tests (repo validation, confined log destination, symlink rejection, linear adversarial parsing) plus dogfooding tests for push concurrency grouping, runtime-only cache checks, quoted pip cache, wrapper subcommand timings, zero-duration division safety, and per-log pytest phase aggregation."
+                "modifications": "Added security validation and ReDoS regression tests plus dogfooding tests for push concurrency grouping, runtime-only cache checks, quoted pip cache, wrapper subcommand timings, zero-duration division safety, per-log pytest phase aggregation, workspace step-boundary isolation, and empty-clean-run hygiene scanning."
               }
             }
           ],
@@ -1649,7 +1649,7 @@
         {
           "path": "skills/engineering-workflow-automation/actions-speedup/scripts/ci_diagnose.py",
           "owner": "actions-speedup",
-          "sha256": "0cf63364153bd7aa1d8a4c20c92142749c678c4e44ace11fc631f4604c225793",
+          "sha256": "9810f1c2a126469ae40be8b4d5e88ee8c6ce2ab5f17eac916fc5c0b7e08ad133",
           "mode": "100644"
         },
         {
@@ -1661,19 +1661,19 @@
         {
           "path": "skills/engineering-workflow-automation/actions-speedup/scripts/workflow_scan.py",
           "owner": "actions-speedup",
-          "sha256": "172f20bb786338d2588a0852c59c4464b9a418621a5b07e03cb91f2b008404de",
+          "sha256": "1d1d73766db606410d8039211266a4f397ecc87f16ae29566ac1566e334313b9",
           "mode": "100644"
         },
         {
           "path": "skills/engineering-workflow-automation/actions-speedup/scripts/test_times.py",
           "owner": "actions-speedup",
-          "sha256": "ebd880cb01b0a5a8fcbb083df78c05f2856de63ef0a3060ff7cd5e4d1ee286f8",
+          "sha256": "cdaa583162a28c1c7e40075b3968682233bb53b9cc95462b442d89a9eb58699c",
           "mode": "100644"
         },
         {
           "path": "skills/engineering-workflow-automation/actions-speedup/scripts/test_scripts.py",
           "owner": "actions-speedup",
-          "sha256": "de04643e4889478fea358d3e65102884b14d1fdb2cfb92f8304768e505a62551",
+          "sha256": "526492fd597f8103b52b183d4d13c58fc675ca6c46ee6c83d7b8855f23834683",
           "mode": "100644"
         }
       ]

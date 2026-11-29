@@ -149,6 +149,8 @@ class TestTimesTests(unittest.TestCase):
             groups = {(job, group) for job, group, _, _ in rows}
             self.assertIn(("test", "test #1 @a/api"), groups)
             self.assertTrue(any(g.startswith("test #2") for _, g in groups))
+            self.assertIn(("go", "Run go test"), groups)
+            self.assertIn(("py", "Run pytest"), groups)
             names = {name for _, _, name, _ in rows}
             self.assertEqual(names, {"api does a thing", "web renders", "TestSettle",
                                      "tests/test_x.py::test_wait"})
@@ -199,6 +201,27 @@ class TestTimesTests(unittest.TestCase):
         text = out.getvalue()
         self.assertIn("Sum of medians 22s; slowest 5 are 22s (100%)", text)
         self.assertNotIn(" steady ", text)
+
+    def test_workspace_state_resets_between_steps_with_same_job_and_dash_step(self):
+        mod = load("test_times")
+        same_job_log = (
+            "j1\t-\t2026-01-01T00:00:00Z ##[group]Run npm test\n"
+            "j1\t-\t2026-01-01T00:00:01Z > root@1.0.0 test\n"
+            "j1\t-\t2026-01-01T00:00:01Z > npm test --workspaces\n"
+            "j1\t-\t2026-01-01T00:00:02Z > @a/api@1.0.0 test\n"
+            "j1\t-\t2026-01-01T00:00:02Z > node --test\n"
+            "j1\t-\t2026-01-01T00:00:03Z ✔ api spec (100ms)\n"
+            "j1\t-\t2026-01-01T00:00:04Z ##[group]Run pytest\n"
+            "j1\t-\t2026-01-01T00:00:05Z 1.50s call tests/test_a.py::test_ok\n"
+        )
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "samejob.log"
+            p.write_text(same_job_log, encoding="utf-8")
+            rows = mod.parse(str(p))
+        self.assertEqual(
+            [(r[0], r[1], r[2]) for r in rows],
+            [("j1", "test #1 @a/api", "api spec"), ("j1", "-", "tests/test_a.py::test_ok")],
+        )
 
 
 class DiagnoseTests(unittest.TestCase):
@@ -375,6 +398,32 @@ class SubcommandDiagnoseTests(unittest.TestCase):
         self.assertAlmostEqual(by_cmd["python scripts/refresh_repo_views.py"], 24.0)
         self.assertAlmostEqual(by_cmd["python scripts/lint_skill_quality.py"], 1.0)
         self.assertAlmostEqual(by_cmd["python -m pytest -q tests"], 260.0)
+
+    def test_main_runs_workflow_scan_when_no_clean_runs_exist(self):
+        mod = load("ci_diagnose")
+        failed_run = run(10, [job("test", 0, 5, "failure")], conclusion="failure")
+        mod.ci_profile.gh = FakeGitHub([failed_run])
+        mod.ci_profile._CACHE.clear()
+        with tempfile.TemporaryDirectory() as d:
+            wf_dir = Path(d) / ".github" / "workflows"
+            wf_dir.mkdir(parents=True)
+            (wf_dir / "ci.yml").write_text(
+                "name: CI\non: [pull_request]\njobs:\n  a:\n    runs-on: ubuntu-latest\n    timeout-minutes: 5\n    steps:\n      - run: echo hi\n",
+                encoding="utf-8",
+            )
+            out = io.StringIO()
+            saved = sys.argv
+            sys.argv = ["ci_diagnose.py", "--repo", "o/r", "--root", d, "--out", os.path.join(d, "logs")]
+            try:
+                with contextlib.redirect_stdout(out):
+                    mod.main()
+            finally:
+                sys.argv = saved
+        text = out.getvalue()
+        self.assertIn("No successful runs to read logs from.", text)
+        self.assertIn("# Workflow hygiene scan", text)
+        self.assertIn("**no-cancel**", text)
+        self.assertIn("# Leads to confirm or dismiss", text)
 
 
 class SecurityValidationTests(unittest.TestCase):

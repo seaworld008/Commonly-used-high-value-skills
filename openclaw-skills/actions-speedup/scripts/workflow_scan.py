@@ -114,7 +114,7 @@ def scan(root):
         text = wf.read_text(encoding="utf-8", errors="replace")
         name = wf.name
         on_block = text.split("\njobs:")[0]
-        has_pr = re.search(r"^\s*pull_request\b(?!_target)", on_block, re.M)
+        has_pr = re.search(r"^\s*pull_request\b(?!_target)", on_block, re.M) or re.search(r"^on:\s*\[?[^\n]*\bpull_request\b(?!_target)", on_block, re.M)
         has_push = re.search(r"^\s*push\s*:", on_block, re.M) or re.search(r"^on:\s*\[?[^\n]*\bpush\b", on_block, re.M)
 
         if has_pr and "cancel-in-progress" not in text:

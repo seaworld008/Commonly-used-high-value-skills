@@ -249,13 +249,12 @@ def main():
             timed.append((statistics.median(walls), path, rs))
     timed.sort(key=lambda x: -x[0])
     chains = timed[:2]
-    if not chains:
-        print("No successful runs to read logs from.")
-        return
-
-    print("# Log reading\n")
-    print(f"Logs saved in `{out_dir}`.\n")
     leads = []
+    print("# Log reading\n")
+    if not chains:
+        print("No successful runs to read logs from.\n")
+    else:
+        print(f"Logs saved in `{out_dir}`.\n")
     for wall, path, rs in chains:
         name = rs[0]["name"]
         print(f"## {name} (`{path}`), median created to done {ci_profile.fmt(wall)}\n")

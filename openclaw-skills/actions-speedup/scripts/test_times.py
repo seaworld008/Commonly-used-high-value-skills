@@ -66,14 +66,18 @@ def parse(path):
     log_path = Path(path)
     if log_path.is_symlink() or not log_path.is_file():
         raise ValueError(f"invalid or symlinked log file: {path}")
-    rows, outer, seg, label, pending = [], None, 0, "", None
+    rows, outer, seg, label, pending, cur_ctx = [], None, 0, "", None, None
     with open(log_path, encoding="utf-8", errors="replace") as f:
         lines = f.read().splitlines()
     for raw in lines:
         m = LINE.match(raw)
         if not m:
             continue
+        ctx = (m["job"], m["step"])
         txt = m["txt"]
+        if ctx != cur_ctx or txt.startswith("##[group]Run "):
+            cur_ctx = ctx
+            outer, seg, label, pending = None, 0, "", None
         w = WORKSPACE.match(txt)
         if w:
             pending = (w[1] or "", w[2])
