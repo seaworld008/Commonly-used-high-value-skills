@@ -4544,7 +4544,10 @@ def main(argv: list[str] | None = None) -> int:
         flush=True,
     )
     
-    from check_browser_foundations import prioritize
+    try:
+        from check_browser_foundations import prioritize
+    except ModuleNotFoundError:  # pragma: no cover - import path used by tests
+        from scripts.check_browser_foundations import prioritize
     skills = prioritize(skills)
     checked_results: list[dict] = []
     for skill in skills:

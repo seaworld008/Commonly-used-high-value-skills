@@ -7,6 +7,7 @@ import json
 import os
 import re
 import shutil
+import stat
 from pathlib import Path
 from urllib.parse import quote, urlsplit, urlunsplit
 
@@ -319,16 +320,22 @@ def ignore_entries(_directory: str, names: list[str]) -> set[str]:
 
 def relocate_resource_links(
     text: str, source: Path, destination: Path, skill_dirs: list[Path], output_root: Path,
-    repository_root: Path,
+    repository_root: Path, skill_set: set[Path] | None = None,
 ) -> str:
     """Relocate real Markdown destinations using the canonical-to-flat mapping."""
+    if '[' not in text:
+        return text
+    if skill_set is None:
+        skill_set = set(skill_dirs)
     replacements = []
     for _, start, end, target in markdown_destinations(text):
         path = local_path(target)
         if path is None:
             continue
         resolved = (source.parent / path).resolve()
-        owner = next((skill for skill in skill_dirs if resolved.is_relative_to(skill)), None)
+        owner = resolved if resolved in skill_set else next(
+            (ancestor for ancestor in resolved.parents if ancestor in skill_set), None
+        )
         parsed = urlsplit(target)
         if owner is not None:
             mapped = output_root / owner.name / resolved.relative_to(owner)
@@ -354,6 +361,90 @@ def relocate_resource_links(
     return text
 
 
+def _sync_exported_skill(
+    skill_dir: Path,
+    destination: Path,
+    skill_dirs: list[Path],
+    skill_set: set[Path],
+    output_root: Path,
+    repository_root: Path,
+) -> None:
+    """Incrementally sync one skill directory, preserving exact bytes and modes."""
+    if destination.is_symlink() or (destination.exists() and not destination.is_dir()):
+        destination.unlink()
+    destination.mkdir(parents=True, exist_ok=True)
+
+    expected_files: dict[Path, tuple[Path, int]] = {}
+    expected_dirs: set[Path] = {Path(".")}
+    for parent, dirs, files in os.walk(skill_dir, followlinks=False):
+        dirs[:] = sorted(d for d in dirs if d not in IGNORED_NAMES and not (Path(parent) / d).is_symlink())
+        rel_parent = Path(parent).relative_to(skill_dir)
+        expected_dirs.add(rel_parent)
+        for d in dirs:
+            expected_dirs.add(rel_parent / d)
+        for fname in sorted(files):
+            if fname in IGNORED_NAMES:
+                continue
+            src_file = Path(parent) / fname
+            if src_file.is_symlink() or not src_file.is_file():
+                continue
+            expected_files[rel_parent / fname] = (src_file, stat.S_IMODE(src_file.stat().st_mode))
+
+    # Remove stale files, symlinks, and directories from destination.
+    for parent, dirs, files in os.walk(destination, topdown=False, followlinks=False):
+        rel_parent = Path(parent).relative_to(destination)
+        for fname in files:
+            dest_file = Path(parent) / fname
+            if dest_file.is_symlink() or (rel_parent / fname) not in expected_files:
+                dest_file.unlink()
+        for dname in dirs:
+            dest_sub = Path(parent) / dname
+            if dest_sub.is_symlink():
+                dest_sub.unlink()
+            elif (rel_parent / dname) not in expected_dirs:
+                shutil.rmtree(dest_sub)
+
+    for rel_path, (src_file, mode) in sorted(expected_files.items()):
+        dest_file = destination / rel_path
+        if src_file.suffix.lower() in {".md", ".markdown"}:
+            with src_file.open(encoding="utf-8", newline="") as stream:
+                original = stream.read()
+            text = relocate_resource_links(
+                original,
+                src_file,
+                dest_file,
+                skill_dirs,
+                output_root,
+                repository_root,
+                skill_set=skill_set,
+            )
+            if src_file.name == SKILL_FILENAME:
+                text = normalize_skill_markdown(dest_file.parent.name, text)
+            expected_bytes = text.encode("utf-8")
+        else:
+            expected_bytes = src_file.read_bytes()
+
+        if dest_file.is_symlink():
+            dest_file.unlink()
+        elif dest_file.is_dir():
+            shutil.rmtree(dest_file)
+
+        dest_file.parent.mkdir(parents=True, exist_ok=True)
+        write_needed = True
+        if dest_file.is_file():
+            try:
+                st = dest_file.lstat()
+                if st.st_size == len(expected_bytes) and dest_file.read_bytes() == expected_bytes:
+                    write_needed = False
+                    if stat.S_IMODE(st.st_mode) != mode:
+                        dest_file.chmod(mode)
+            except OSError:
+                write_needed = True
+        if write_needed:
+            dest_file.write_bytes(expected_bytes)
+            dest_file.chmod(mode)
+
+
 def export_openclaw_skills(source_root: Path | str, output_root: Path | str) -> list[Path]:
     source_root = Path(source_root).resolve()
     output_root = Path(output_root).resolve()
@@ -362,46 +453,42 @@ def export_openclaw_skills(source_root: Path | str, output_root: Path | str) -> 
         raise FileNotFoundError(f"Source root does not exist: {source_root}")
 
     skill_dirs = discover_source_skills(source_root)
-    if output_root.exists():
-        shutil.rmtree(output_root)
+    skill_set = set(skill_dirs)
+    if output_root.is_symlink() or (output_root.exists() and not output_root.is_dir()):
+        output_root.unlink()
     output_root.mkdir(parents=True, exist_ok=True)
-    (output_root / "README.md").write_text(
-        "\n".join(
-            [
-                "# OpenClaw Skills Export",
-                "",
-                "This directory is generated from the categorized `skills/` source tree.",
-                "",
-                "- Do not edit files here by hand.",
-                "- Refresh with: `python3 scripts/export_openclaw_skills.py`",
-                "- OpenClaw should point to this directory, not the categorized `skills/` root.",
-                "",
-            ]
-        ),
-        encoding="utf-8",
+
+    expected_names = {s.name for s in skill_dirs} | {"README.md"}
+    for child in list(output_root.iterdir()):
+        if child.name not in expected_names:
+            if child.is_symlink() or not child.is_dir():
+                child.unlink()
+            else:
+                shutil.rmtree(child)
+
+    readme_path = output_root / "README.md"
+    readme_text = "\n".join(
+        [
+            "# OpenClaw Skills Export",
+            "",
+            "This directory is generated from the categorized `skills/` source tree.",
+            "",
+            "- Do not edit files here by hand.",
+            "- Refresh with: `python3 scripts/export_openclaw_skills.py`",
+            "- OpenClaw should point to this directory, not the categorized `skills/` root.",
+            "",
+        ]
     )
+    if readme_path.is_symlink():
+        readme_path.unlink()
+    if not readme_path.is_file() or readme_path.read_text(encoding="utf-8") != readme_text:
+        readme_path.write_text(readme_text, encoding="utf-8")
 
     exported: list[Path] = []
+    repo_root = source_root.parent
     for skill_dir in skill_dirs:
         destination = output_root / skill_dir.name
-        shutil.copytree(skill_dir, destination, ignore=ignore_entries)
-
-        # References can themselves load further resources. Rewrite every copied
-        # Markdown file, while keeping frontmatter normalization limited to entries.
-        for markdown in sorted(destination.rglob('*')):
-            if not markdown.is_file() or markdown.suffix.lower() not in {'.md', '.markdown'}:
-                continue
-            with markdown.open(encoding="utf-8", newline="") as stream:
-                original = stream.read()
-            text = relocate_resource_links(
-                original,
-                skill_dir / markdown.relative_to(destination), markdown,
-                skill_dirs, output_root, source_root.parent,
-            )
-            if markdown.name == SKILL_FILENAME:
-                text = normalize_skill_markdown(markdown.parent.name, text)
-            if text != original:
-                markdown.write_text(text, encoding="utf-8", newline="")
+        _sync_exported_skill(skill_dir, destination, skill_dirs, skill_set, output_root, repo_root)
         exported.append(destination)
 
     return exported

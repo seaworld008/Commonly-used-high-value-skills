@@ -97,7 +97,9 @@ def main() -> None:
     }
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False), encoding="utf-8")
+    rendered = json.dumps(catalog, indent=2, ensure_ascii=False)
+    if output_path.is_symlink() or output_path.parent.is_symlink() or not output_path.is_file() or output_path.read_text(encoding="utf-8") != rendered:
+        output_path.write_text(rendered, encoding="utf-8")
     generate_banner_from_catalog(output_path, REPO_ROOT / ".github" / "assets" / "repo-banner.svg")
     print(f"Wrote catalog: {output_path}")
     print(f"Skills: {len(skills)}, Categories: {len(categories)}")

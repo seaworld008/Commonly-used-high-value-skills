@@ -1310,23 +1310,39 @@ def _validate_v2_entry(
                 f"{len(origin_owners)}"
             )
 
+    exact_origin_owners: dict[str, set[int]] = {}
+    dir_origin_owners: list[tuple[str, int]] = []
+    for origin_idx, origin in enumerate(origins, 1):
+        if not isinstance(origin, dict):
+            continue
+        artifacts = origin.get("artifacts", [])
+        if not isinstance(artifacts, list):
+            continue
+        for artifact in artifacts:
+            if not isinstance(artifact, dict):
+                continue
+            art_target = artifact.get("target")
+            if not safe_relative_path(art_target):
+                continue
+            art_target_str = str(art_target)
+            if artifact.get("type", "file") == "directory":
+                dir_origin_owners.append((art_target_str, origin_idx))
+            else:
+                exact_origin_owners.setdefault(art_target_str, set()).add(origin_idx)
+
     repo_skill = item.get("repo_skill")
-    if kind in EXTERNAL_KINDS and isinstance(repo_skill, str):
-        repo_skill_owners = [
-            (origin, artifact)
-            for origin in origins
-            if isinstance(origin, dict)
-            for artifact in origin.get("artifacts", [])
-            if isinstance(artifact, dict)
-            and _artifact_owns_repo_skill(artifact, repo_skill)
-        ]
-        if len(repo_skill_owners) == 1 and is_local_repo(
-            repo_skill_owners[0][0].get("repo")
-        ):
-            errors.append(
-                f"{mapping}: skills[{idx}] external repo_skill must be owned "
-                "by an external origin"
-            )
+    if kind in EXTERNAL_KINDS and isinstance(repo_skill, str) and safe_relative_path(repo_skill):
+        repo_skill_owners = set(exact_origin_owners.get(repo_skill, ()))
+        for dir_prefix, origin_idx in dir_origin_owners:
+            if repo_skill == dir_prefix or repo_skill.startswith(dir_prefix + "/"):
+                repo_skill_owners.add(origin_idx)
+        if len(repo_skill_owners) == 1:
+            sole_origin = origins[next(iter(repo_skill_owners)) - 1]
+            if isinstance(sole_origin, dict) and is_local_repo(sole_origin.get("repo")):
+                errors.append(
+                    f"{mapping}: skills[{idx}] external repo_skill must be owned "
+                    "by an external origin"
+                )
 
     managed_files = item.get("managed_files")
     if not isinstance(managed_files, list):
@@ -1417,14 +1433,10 @@ def _validate_v2_entry(
                 "must be listed in managed_files"
             )
         for target in sorted(managed_targets):
-            owners = {
-                origin_idx
-                for origin_idx, origin in enumerate(origins, 1)
-                if isinstance(origin, dict)
-                for artifact in origin.get("artifacts", [])
-                if isinstance(artifact, dict)
-                and _artifact_owns_repo_skill(artifact, target)
-            }
+            owners = set(exact_origin_owners.get(target, ()))
+            for dir_prefix, origin_idx in dir_origin_owners:
+                if target == dir_prefix or target.startswith(dir_prefix + "/"):
+                    owners.add(origin_idx)
             if not owners:
                 errors.append(
                     f"{mapping}: skills[{idx}] managed file {target!r} "
