@@ -223,7 +223,7 @@
       "name": "hermes-agent",
       "category": "ai-agent-platform",
       "description": "Use, configure, theme, extend, and orchestrate Hermes Agent.",
-      "version": "2.0.27",
+      "version": "2.0.28",
       "author": "Hermes Agent + Teknium",
       "source": "github:NousResearch/hermes-agent",
       "source_url": "https://github.com/NousResearch/hermes-agent/blob/main/skills/autonomous-ai-agents/hermes-agent/SKILL.md",
@@ -240,7 +240,7 @@
       "quality": 4,
       "complexity": "intermediate",
       "created_at": "2026-04-13",
-      "updated_at": "2026-11-23",
+      "updated_at": "2026-11-29",
       "line_count": 236,
       "path": "skills/ai-agent-platform/hermes-agent/SKILL.md"
     },
@@ -1946,10 +1946,10 @@
       "name": "improve-codebase-architecture",
       "category": "developer-engineering",
       "description": "Use when reviewing module boundaries, interface depth, and high-leverage architectural refactors backed by concrete codebase evidence.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": "mattpocock/skills",
       "source": "github:mattpocock/skills",
-      "source_url": "https://github.com/mattpocock/skills/tree/49dd158d1076134a641b33efb035946536778336/skills/engineering/improve-codebase-architecture",
+      "source_url": "https://github.com/mattpocock/skills/tree/d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/engineering/improve-codebase-architecture",
       "tags": [
         "architecture",
         "refactoring",
@@ -1958,7 +1958,7 @@
       "quality": 3,
       "complexity": "advanced",
       "created_at": "2026-10-12",
-      "updated_at": "2026-11-23",
+      "updated_at": "2026-11-29",
       "line_count": 113,
       "path": "skills/developer-engineering/improve-codebase-architecture/SKILL.md"
     },
@@ -2608,10 +2608,10 @@
       "name": "azure-diagnostics",
       "category": "devops-sre",
       "description": "Investigate AKS, VM, App Service, Functions and messaging incidents using scoped evidence.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "microsoft/azure-skills",
       "source": "github:microsoft/azure-skills",
-      "source_url": "https://github.com/microsoft/azure-skills/tree/0727d81638d64b6888f796287ee00baecfb08ced/skills/azure-diagnostics",
+      "source_url": "https://github.com/microsoft/azure-skills/tree/7847020998043c6231929b364c35393b7cdab270/skills/azure-diagnostics",
       "tags": [
         "azure",
         "aks",
@@ -2620,8 +2620,8 @@
       "quality": 3,
       "complexity": "advanced",
       "created_at": "2026-10-12",
-      "updated_at": "2026-10-12",
-      "line_count": 190,
+      "updated_at": "2026-11-29",
+      "line_count": 199,
       "path": "skills/devops-sre/azure-diagnostics/SKILL.md"
     },
     {
@@ -2925,10 +2925,10 @@
       "name": "agent-browser",
       "category": "engineering-workflow-automation",
       "description": "Automate authorized web workflows with the agent-browser CLI: task sessions, accessibility snapshots, element references, forms, extraction and browser verification. Load guidance matching the installed CLI version.",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "vercel-labs/agent-browser; local curators",
       "source": "github:vercel-labs/agent-browser",
-      "source_url": "https://github.com/vercel-labs/agent-browser/tree/0a923358ea989d7602f0d06507ad3447c62ffe9b/skill-data/core",
+      "source_url": "https://github.com/vercel-labs/agent-browser/tree/f0a98351ec920bd826b22c98dacf8414f04b9832/skill-data/core",
       "tags": [
         "browser",
         "cdp",
@@ -2937,8 +2937,8 @@
       "quality": 4,
       "complexity": "advanced",
       "created_at": "2026-10-12",
-      "updated_at": "2026-11-25",
-      "line_count": 125,
+      "updated_at": "2026-11-29",
+      "line_count": 152,
       "path": "skills/engineering-workflow-automation/agent-browser/SKILL.md"
     },
     {
@@ -4391,7 +4391,7 @@
       "name": "llm-wiki",
       "category": "knowledge-and-pm-integrations",
       "description": "Use when building, querying, ingesting sources into, or auditing an interlinked Markdown knowledge base with immutable raw sources and traceable synthesis.",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "author": "Hermes Agent",
       "source": "github:NousResearch/hermes-agent",
       "source_url": "https://github.com/NousResearch/hermes-agent/blob/main/optional-skills/research/llm-wiki/SKILL.md",
@@ -4406,8 +4406,8 @@
       "quality": 4,
       "complexity": "intermediate",
       "created_at": "2026-04-13",
-      "updated_at": "2026-11-23",
-      "line_count": 416,
+      "updated_at": "2026-11-29",
+      "line_count": 427,
       "path": "skills/knowledge-and-pm-integrations/llm-wiki/SKILL.md"
     },
     {

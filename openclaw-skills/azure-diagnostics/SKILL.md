@@ -2,14 +2,14 @@
 name: azure-diagnostics
 description: 'Investigate AKS, VM, App Service, Functions and messaging incidents using scoped evidence.'
 zh_description: "使用授权范围内的指标、日志和脚本定位 Azure AKS、虚拟机及应用故障。"
-version: "1.0.0"
+version: "1.0.1"
 author: "microsoft/azure-skills"
 source: "github:microsoft/azure-skills"
-source_url: "https://github.com/microsoft/azure-skills/tree/0727d81638d64b6888f796287ee00baecfb08ced/skills/azure-diagnostics"
+source_url: "https://github.com/microsoft/azure-skills/tree/7847020998043c6231929b364c35393b7cdab270/skills/azure-diagnostics"
 license: "MIT"
 tags: ["azure", "aks", "incident"]
 created_at: "2026-10-12"
-updated_at: "2026-10-12"
+updated_at: "2026-11-29"
 quality: 3
 complexity: "advanced"
 ---
@@ -105,6 +105,7 @@ Activate this skill when user wants to:
 - Route active AKS incidents, AKS-specific intake, evidence gathering, and remediation guidance to [AKS Troubleshooting](troubleshooting/aks/aks-troubleshooting.md).
 - Route Azure VM RDP/SSH connectivity, NSG/firewall, credential reset, and VM agent troubleshooting to [VM Connectivity Troubleshooting](troubleshooting/compute/vm-troubleshooting.md).
 - Route Azure Messaging SDK troubleshooting (Event Hubs, Service Bus) to [Messaging Troubleshooting](troubleshooting/messaging/README.md).
+- For Function App VNet, route-table, NSG, or private-endpoint failures, use the [Flex networking guidance](references/functions/triggers.md#flex-consumption-specifics) and report the observed topology, causal evidence, impact scope, smallest safe fix, and recovery verification.
 
 ---
 
@@ -113,7 +114,7 @@ Activate this skill when user wants to:
 ### Common Diagnostic Commands
 
 ```bash
-# Check resource health
+# Inspect resource configuration and provisioning metadata (not Resource Health)
 az resource show --ids RESOURCE_ID
 # View activity log
 az monitor activity-log list -g RG --max-events 20
@@ -171,12 +172,20 @@ mcp_azure_mcp_resourcehealth
 ### Using CLI
 
 ```bash
-# Check specific resource health
-az resource show --ids RESOURCE_ID
+# Query the current Azure Resource Health availability status
+RESOURCE_ID="/subscriptions/<subscription-id>/resourceGroups/<resource-group>/providers/<provider>/<resource-type>/<resource-name>"
+az rest --method get \
+  --url "${RESOURCE_ID}/providers/Microsoft.ResourceHealth/availabilityStatuses/current?api-version=2025-05-01"
 
 # Check recent activity
 az monitor activity-log list -g RG --max-events 20
 ```
+
+`az resource show` returns resource configuration and provisioning metadata; it does not query Azure Resource Health and cannot by itself establish that a resource is healthy or `Available`.
+
+The Resource Health request requires Azure authentication and the `Microsoft.ResourceHealth/AvailabilityStatuses/current/read` operation at the applicable scope. It applies only to resource types supported by Azure Resource Health. Interpret `availabilityState` as Azure platform availability evidence (`Available`, `Unavailable`, `Degraded`, or `Unknown`), not as application or workload health. `Available` does not prove the guest, application, dependencies, or user path are healthy, and `Unknown` must not be treated as healthy.
+
+If the resource type is unsupported, the status is unavailable, permission is denied, or the health query fails, report that limitation and leave Resource Health availability unestablished; do not substitute provisioning success or invent a healthy result.
 
 ---
 

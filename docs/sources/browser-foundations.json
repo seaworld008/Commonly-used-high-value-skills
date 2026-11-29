@@ -18,12 +18,12 @@
         "cli/src/commands.rs",
         "cli/src/mcp.rs"
       ],
-      "reviewed_commit": "f0a98351ec920bd826b22c98dacf8414f04b9832",
-      "reviewed_tree_digest": "7711f63c378a8685133a52ae80677bfe6d156f2b825002cc87133d59de72db54",
-      "reviewed_at": "2026-11-25",
+      "reviewed_commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+      "reviewed_tree_digest": "c415a828289f1c6de54918a59c0b9d45ca509472161820eae28b64fa18c5eddb",
+      "reviewed_at": "2026-11-29",
       "package": "agent-browser",
-      "reviewed_version": "0.44.0",
-      "reviewed_release": "v0.44.0"
+      "reviewed_version": "0.45.0",
+      "reviewed_release": "v0.45.0"
     },
     {
       "id": "chrome-devtools-mcp",
@@ -37,9 +37,9 @@
         "plugin.json",
         "mcp.json"
       ],
-      "reviewed_commit": "7fcebb2b0392bb623ee50383a8e1ef680975b4aa",
-      "reviewed_tree_digest": "f4048cd9f7560f64ddc2d7f9dfed0bf76e3c6706ec9c356098780d84c620905d",
-      "reviewed_at": "2026-11-25",
+      "reviewed_commit": "597b029dc9f1c1bbb48b71dc3d8abf25efec6f8c",
+      "reviewed_tree_digest": "431aafd6ae6d246a0c65f5cf2fe26d9242af6449a4730120c6de2b8c544b2b93",
+      "reviewed_at": "2026-11-29",
       "package": "chrome-devtools-mcp",
       "reviewed_version": "1.14.0",
       "reviewed_release": "chrome-devtools-mcp-v1.14.0"
@@ -112,9 +112,9 @@
         "LICENSE",
         "README.md"
       ],
-      "reviewed_commit": "92686ac7d6ebd6c794b575335a7ff4a3e7f66ecb",
-      "reviewed_tree_digest": "0635dabc05e209b4b65f28112cb10526870a6e33bcae0f71b42cc483cf1b868b",
-      "reviewed_at": "2026-11-25"
+      "reviewed_commit": "f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0",
+      "reviewed_tree_digest": "2f5e2bca7a8c613e5a13d48bbdcdd5152ad970f5a616069ad22c69220046726f",
+      "reviewed_at": "2026-11-29"
     }
   ],
   "host_managed": [

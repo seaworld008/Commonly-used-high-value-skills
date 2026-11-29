@@ -29,7 +29,8 @@ def test_canonical_files_ignore_bytecode_but_not_unmanaged_source(tmp_path):
 
 
 MAPPING_PATH = REPO_ROOT / "docs/sources/larksuite-cli-2026-05.skills.json"
-REVIEWED_COMMIT = "3d82c85419ad7560ad017db7a3972a596b5fbeb1"
+REVIEWED_COMMIT = "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2"
+NOVEMBER_17_REVIEWED_COMMIT = "3d82c85419ad7560ad017db7a3972a596b5fbeb1"
 SEPTEMBER_30_REVIEWED_COMMIT = "7beffb086d7fa3c5b843d8affa7c089f49cfc65e"
 SEPTEMBER_14_REVIEWED_COMMIT = "39aaf9fca0e08825b51f6d8c6c617bf781db761b"
 SEPTEMBER_6_REVIEWED_COMMIT = "7fd6ef3c07182257ce776cdc5a614e122d5bd4b3"
@@ -299,12 +300,14 @@ def test_lark_whitespace_adaptations_are_scoped_and_clean() -> None:
     assert attempts[6]["result"] == "success"
     assert attempts[7]["target"] == f"larksuite/cli@{SEPTEMBER_30_REVIEWED_COMMIT}"
     assert "complete declared artifact sets" in attempts[7]["evidence"]
+    assert attempts[9]["target"] == f"larksuite/cli@{NOVEMBER_17_REVIEWED_COMMIT}"
+    assert attempts[9]["result"] == "success"
 
 
 def test_lark_latest_review_has_explicit_evidence():
     mapping = json.loads(MAPPING_PATH.read_text(encoding="utf-8"))
     latest = mapping["verification_attempts"][-1]
     assert latest["target"] == f"larksuite/cli@{REVIEWED_COMMIT}"
-    assert latest["date"] == "2026-11-17"
+    assert latest["date"] == "2026-11-29"
     assert latest["result"] == "success"
     assert "Explicit reviewer checkpoint" in latest["evidence"]

@@ -6,7 +6,7 @@ This file summarizes the main changes in each release. Full notes for every rele
 
 ## Latest Release
 
-**v7.0.1 Tenant isolation patch, review fixes, and browser foundation upgrades (2026-11-25)**: restores `database-designer` PostgreSQL parent/child RLS membership checks, least-privilege non-owner grants, and controlled `soft_delete_task` RPC with live PostgreSQL regression coverage; fixes the remaining PR #164 review items and enforces LF checkout normalization in `.gitattributes`; upgrades `agent-browser 0.44.0`, `chrome-devtools-mcp 1.14.0`, `modern-web-guidance 1.0.2`, `hermes-agent v0.23.4`, and `graphify v0.9.119`. [Release notes](./releases/v7.0.1.md).
+**v7.1.0 actions-speedup ingestion, CI speedup, browser foundation upgrades, and upstream sync (2026-11-29)**: curates and hardens `actions-speedup` (**296 canonical skills / 16 categories**) and ships `pytest-xdist`, `pip` caching, and incremental view/index optimizations cutting GitHub Actions `validate` from `6m02s` to `2m36s` (WSL2 local `203.40s → 41.99s–48.59s`) with exact 3,836 test-name parity; upgrades `agent-browser v0.45.0` (`7/7 current`), `hermes-agent v0.23.5`, `llm-wiki` (`typed-graph.md`), `azure-diagnostics 1.2.16`, and `improve-codebase-architecture v1.3.2`, updates `Jeffallan/claude-skills` paths to `plugin/skills/`, and advances 80+ zero-diff monitoring checkpoints (including `graphify v0.9.123`). [Release notes](./releases/v7.1.0.md).
 
 When upgrading from an older version, use `--prune-retired` to clean up retired skills: it deletes only unchanged copies this installer owns and archives everything else.
 
@@ -15,6 +15,8 @@ npx github:seaworld008/Commonly-used-high-value-skills install --target codex --
 ```
 
 ## Recent Releases
+
+- [v7.0.1](./releases/v7.0.1.md) (2026-11-25): restores `database-designer` PostgreSQL parent/child RLS membership checks with live PostgreSQL regression coverage, fixes the remaining PR #164 items, enforces LF normalization in `.gitattributes`, and upgrades `agent-browser 0.44.0`, `chrome-devtools-mcp 1.14.0`, `modern-web-guidance 1.0.2`, and `hermes-agent v0.23.4`.
 
 - [v7.0.0](./releases/v7.0.0.md) (2026-11-23): merged and retired 4 overlapping skills, added 5 curated high-value skills, and upgraded 295 canonical skills.
 

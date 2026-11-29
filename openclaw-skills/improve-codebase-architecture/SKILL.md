@@ -2,14 +2,14 @@
 name: improve-codebase-architecture
 description: 'Use when reviewing module boundaries, interface depth, and high-leverage architectural refactors backed by concrete codebase evidence.'
 zh_description: "结合变更热点、接口深度与测试证据识别高价值架构重构。"
-version: "1.0.2"
+version: "1.0.3"
 author: "mattpocock/skills"
 source: "github:mattpocock/skills"
-source_url: "https://github.com/mattpocock/skills/tree/49dd158d1076134a641b33efb035946536778336/skills/engineering/improve-codebase-architecture"
+source_url: "https://github.com/mattpocock/skills/tree/d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/engineering/improve-codebase-architecture"
 license: "MIT"
 tags: ["architecture", "refactoring", "review"]
 created_at: "2026-10-12"
-updated_at: "2026-11-23"
+updated_at: "2026-11-29"
 quality: 3
 complexity: "advanced"
 ---
@@ -73,7 +73,7 @@ This command is _informed_ by the project's domain model and built on a shared d
 
 Read the project's domain glossary (`GLOSSARY.md`) and any ADRs in the area you're touching first.
 
-Explore the selected modules directly. Delegate an independent area only when useful, supported and authorized. Look for concrete friction:
+Explore the selected modules directly. Delegate an independent area (using a fresh context window rather than inheriting exploratory noise) only when useful, supported and authorized. Look for concrete friction:
 
 - Where does understanding one concept require bouncing between many small modules?
 - Where are modules **shallow**, with an interface nearly as complex as the implementation?

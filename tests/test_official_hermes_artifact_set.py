@@ -14,10 +14,10 @@ MAPPING = (
     / "nous-hermes-agent-2026-04.skills.json"
 )
 SKILL_ROOT = REPO_ROOT / "skills" / "ai-agent-platform" / "hermes-agent"
-RELEASE_COMMIT = "8fc0374447313e276f6b9a2764bfc750190c966a"
-PATH_COMMIT = "0aab6dcf8b7869acbab06507c34881b53036c09a"
+RELEASE_COMMIT = "a428f5344f777ccafe389c79d5b09384abef1437"
+PATH_COMMIT = "debab4af4e97c1aed124bc0725d84fad42a0bc0b"
 CANONICAL_SHA256 = (
-    "4c61fd7776fb6dfd24920c2b24320035276244a53410050ec271224ae2d8432a"
+    "d527159ac84d229f9af1c8888f97b33090e11cfb4c1b268b2ca743b585ef0112"
 )
 
 
@@ -44,7 +44,7 @@ def test_hermes_is_a_complete_pinned_stable_release_mirror() -> None:
     tracking = origin["tracking"]
     assert origin["sync_mode"] == "replace"
     assert tracking["channel"] == "latest_release"
-    assert tracking["ref"] == "v0.23.4"
+    assert tracking["ref"] == "v0.23.5"
     assert tracking["resolved_commit"] == RELEASE_COMMIT
     assert tracking["path_commit"] == PATH_COMMIT
     assert tracking["content_sha256"] == CANONICAL_SHA256

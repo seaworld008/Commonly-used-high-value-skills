@@ -1,15 +1,15 @@
 ---
 name: llm-wiki
 description: 'Use when building, querying, ingesting sources into, or auditing an interlinked Markdown knowledge base with immutable raw sources and traceable synthesis.'
-zh_description: "用于构建、查询和维护 Karpathy 风格的互联 Markdown LLM 知识库。"
-version: "2.0.8"
+zh_description: "用于构建、查询与审核 Karpathy 风格互联 Markdown LLM 知识库及可选 Typed Graph 模式。"
+version: "2.0.9"
 author: Hermes Agent
 source: "github:NousResearch/hermes-agent"
 source_url: "https://github.com/NousResearch/hermes-agent/blob/main/optional-skills/research/llm-wiki/SKILL.md"
 license: MIT
 tags: [wiki, knowledge-base, research, notes, markdown, rag-alternative]
 created_at: "2026-04-13"
-updated_at: "2026-11-23"
+updated_at: "2026-11-29"
 quality: 4
 complexity: "intermediate"
 platforms: '[linux, macos, windows]'
@@ -40,6 +40,8 @@ Use this skill when the user:
 - Asks a question about the configured wiki or its domain
 - Asks to lint, audit, or health-check their wiki
 - References their wiki, knowledge base, or "notes" in a research context
+- Asks for typed relations, multi-hop questions, or merging duplicate entities in their
+  wiki (opt-in graph mode, see Core Operations § 4)
 
 Query and lint are read-only unless persistence or repair is already authorized. Ingest and maintenance writes stay within the requested wiki scope.
 
@@ -273,6 +275,15 @@ wiki = "<WIKI_PATH>"
    severity (broken links > orphans > source drift > contested pages > stale content > style issues).
 
 ⑬ **Log only if authorized:** Append `## [YYYY-MM-DD] lint | N issues found` only when persistence is in scope; otherwise include findings in the response.
+
+### 4. Typed Graph (opt-in)
+
+Only when the user asks for graph-shaped work: typed relations ("who ACQUIRED whom"),
+multi-hop questions, merging duplicate entities, or event timelines. Read
+[references/typed-graph.md](references/typed-graph.md) first. It adds an optional `relations:` frontmatter field and
+a `## Relations` section in `SCHEMA.md` (written only after the user approves it); it never
+changes ordinary ingest, and every entity merge is proposed to the user before it is applied.
+Wikis without that schema section are not in graph mode.
 
 ## Working with the Wiki
 

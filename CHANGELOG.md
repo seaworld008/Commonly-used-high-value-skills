@@ -8,13 +8,40 @@ All notable changes to this repository are documented here.
 <!-- AUTO-CHANGELOG:START -->
 ### 自动更新 / Automated updates
 
-变更范围 / Revision range: `v7.0.0..HEAD`.
+变更范围 / Revision range: `v7.0.1..HEAD`.
+
+#### [2026-11-29]
+
+##### Added
+- `actions-speedup` (engineering-workflow-automation) — actions-speedup
+
+##### Changed
+- add actions-speedup skill with provenance and dogfooding refinements
+- upgrade hermes-agent v0.23.5, curate llm-wiki and fixed-ref skills, and refresh upstream checkpoints
+- upgrade agent-browser to v0.45.0 and advance browser foundation baselines
+
+##### Fixed
+- preserve spaced parameterized pytest nodeids in test_times
+- preserve and disambiguate step labels in gh_log
+- isolate workspace state per step and run hygiene scan without clean runs
+- aggregate pytest phase durations per log and guard zero total
+
+#### [2026-11-25]
+
+##### Changed
+- refine bilingual READMEs into evergreen structure and align view sync
+<!-- AUTO-CHANGELOG:END -->
+
+## [7.0.1] - 2026-11-25
+
+### 自动更新 / Automated updates
+
+变更范围 / Revision range: `v7.0.0..v7.0.1`.
 
 #### [2026-11-25]
 
 ##### Fixed
 - restore multi-tenant RLS membership checks, resolve PR #164 findings, and upgrade browser foundations
-<!-- AUTO-CHANGELOG:END -->
 
 ## [7.0.0] - 2026-11-23
 

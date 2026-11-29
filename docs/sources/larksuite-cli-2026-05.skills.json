@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/larksuite/cli",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-11-29",
     "note": "Official Lark/Feishu CLI AI Agent Skills complete-directory mirrors, manually reviewed through commit 56ad837c3d8f4c49d6b9725a3530c37408533ead. The upstream meeting consolidation is represented by canonical lark-meeting."
   },
   "official_references": [
@@ -29,9 +29,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-approval/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "0d5334a0cdfdf18b0313ba051befb2848493ecda"
       },
@@ -133,17 +133,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "0d5334a0cdfdf18b0313ba051befb2848493ecda",
             "content_sha256": "15d4f8e777cc0091664ce323d06543c6ae6e7a635fc0f5c102381120765d5130",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -293,9 +293,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-attendance",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "69ae326d01a9163ca22408c746e052003cf0af2c"
       },
@@ -322,17 +322,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "69ae326d01a9163ca22408c746e052003cf0af2c",
             "content_sha256": "14ebb46c90486e9983f4fbe15c14932011110b7152916235f4d1f18d9f3f56af",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -364,9 +364,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-base",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "9067ec079bfa0b1ae2266cd91d1c1ee4a1ce824d"
       },
@@ -393,17 +393,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "9067ec079bfa0b1ae2266cd91d1c1ee4a1ce824d",
             "content_sha256": "c23ff848a2f51f51b6317099c034a3e013e83d30d7acc8f6c0c9f2a56cbdf8e4",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -627,9 +627,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-calendar",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "7bd7708fae3eb8c637e9cc1221ca310a2ab77cb2"
       },
@@ -656,17 +656,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "7bd7708fae3eb8c637e9cc1221ca310a2ab77cb2",
             "content_sha256": "e8f0acbb4c13937b7b39d608d53a4fc6c32af33fff996273bd9c52f31172c58a",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -782,9 +782,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-contact",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "87be09ef5f227c7b63d5eba40649544b5bec0133"
       },
@@ -811,17 +811,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "87be09ef5f227c7b63d5eba40649544b5bec0133",
             "content_sha256": "45e1c003191071506564c557381be57a15fe5191a907dc6a21449924d0b9b0ac",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -871,9 +871,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-doc/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "97f0dabe7b046f45cfd820453b8305aeed47a601"
       },
@@ -905,17 +905,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "97f0dabe7b046f45cfd820453b8305aeed47a601",
             "content_sha256": "df46d9645c04037faab6e75fac48d5140f01f0401c4e028082da63e967d57052",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -1205,9 +1205,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-drive",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "a3e6b9ef362e689a0af0a8aeedf4d4381012a0ef"
       },
@@ -1234,17 +1234,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "a3e6b9ef362e689a0af0a8aeedf4d4381012a0ef",
             "content_sha256": "4e9e8c19d04c6284cef63cc5c2b7644d726a7161073d1f48c06c5f3c804f48d7",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -1636,9 +1636,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-event",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "ecfe7f3f5af7bf844af858e52c21386eb68fee46"
       },
@@ -1665,17 +1665,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "ecfe7f3f5af7bf844af858e52c21386eb68fee46",
             "content_sha256": "96a1c07a0974a4f4d76c4e6e846f11d9b7725cdd9aa48607088213b8b112d236",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -1755,9 +1755,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-im",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "341ee384fd668a963a68382cb48f73b8143879be"
       },
@@ -1784,17 +1784,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "341ee384fd668a963a68382cb48f73b8143879be",
             "content_sha256": "1a7f414ee6d0923eef1dd4528228c715b5ac6f4dcaeae967a34853d9ca06ddd6",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -2186,9 +2186,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-mail/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "d1ae4727324533f30b12c866f47f25a03f21f56d"
       },
@@ -2385,17 +2385,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "d1ae4727324533f30b12c866f47f25a03f21f56d",
             "content_sha256": "9e2ea28dbce2aa4b1aea3937903b22067507c63c1161e495ca09cd30c9e498a0",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -2659,9 +2659,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-markdown",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "d1ae4727324533f30b12c866f47f25a03f21f56d"
       },
@@ -2688,17 +2688,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "d1ae4727324533f30b12c866f47f25a03f21f56d",
             "content_sha256": "e43147c629ab812eec366da8cf400c3ad8d7099a529f05084e6d46923a5117bb",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -2761,9 +2761,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-okr/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1"
       },
@@ -2905,17 +2905,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
             "content_sha256": "f179f1108ef00dc9893a091b6ac4a0062f88e7bf6321d1f0e99711d2d0276d93",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -3135,9 +3135,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-openapi-explorer",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "83dfb068ad8bb4052787d80ca415118a20849b85"
       },
@@ -3164,17 +3164,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "83dfb068ad8bb4052787d80ca415118a20849b85",
             "content_sha256": "dbbdc926275e8049a7c149ac3612183f5d06f6c66c94b1587d58358aab6879c6",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -3206,9 +3206,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-shared",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "74991aa69d997506a196bb8fa514f435b4e9aa60"
       },
@@ -3235,17 +3235,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "74991aa69d997506a196bb8fa514f435b4e9aa60",
             "content_sha256": "f8fd9c32a49c4fb3dd16e1c42fc3c46ef3bebb34983aee2f966c5c53bb4d6f82",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -3313,9 +3313,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-sheets/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "d5a32489b93050c88a21e54784593dd3effd452b"
       },
@@ -3487,17 +3487,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "d5a32489b93050c88a21e54784593dd3effd452b",
             "content_sha256": "c71c2f68be10219aad217871faab22248cbc9ea2cc731327ef1e6d759458ae35",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -3750,9 +3750,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-skill-maker/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "83dfb068ad8bb4052787d80ca415118a20849b85"
       },
@@ -3779,17 +3779,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "83dfb068ad8bb4052787d80ca415118a20849b85",
             "content_sha256": "a90b617c519e65f1766f00e95e3d396e09fb72b67c246a819b459b1f524818f0",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -3821,9 +3821,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-slides/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "017b19a793ad71794a02887ede04757f3d82e10d"
       },
@@ -4090,17 +4090,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "017b19a793ad71794a02887ede04757f3d82e10d",
             "content_sha256": "2adc6775300f5acc81ed5a31423045c7cd7d08a4713a515e5ddfc8290f540e4d",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -4448,9 +4448,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-task",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "daeed8575c9393f7ed633f39e69a6b47c60fa658"
       },
@@ -4477,17 +4477,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "daeed8575c9393f7ed633f39e69a6b47c60fa658",
             "content_sha256": "e85e38851ec9ff8f7a2cbcf3fa228f416f7329157aa988f7a07b9e67304f8874",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -4627,9 +4627,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-whiteboard",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "27ab8fbea3e6f2b07e93a26bc635e0e52023d7a0"
       },
@@ -4656,17 +4656,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "27ab8fbea3e6f2b07e93a26bc635e0e52023d7a0",
             "content_sha256": "b883131e245b3c01a60342be59ab4689439195466605ab3676c36b7ec420a82f",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -4878,9 +4878,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-wiki",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "d1ae4727324533f30b12c866f47f25a03f21f56d"
       },
@@ -4907,17 +4907,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "d1ae4727324533f30b12c866f47f25a03f21f56d",
             "content_sha256": "fdcab8f6932221f9ab3c9aedc46feef58386d72fa3ba2a856bf2df75b2d455c2",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -5027,9 +5027,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-workflow-meeting-summary",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "e525beb8d6ddecbde68ea3b2df292f1d70a66fa5"
       },
@@ -5056,17 +5056,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "e525beb8d6ddecbde68ea3b2df292f1d70a66fa5",
             "content_sha256": "e7230f5fda41364165de61663cac4d4f8bb4574ec9d1abef5129a07d0c3d9898",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -5098,9 +5098,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-workflow-standup-report",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "049ddf771b435e86a4f5a71e616336ec44341160"
       },
@@ -5127,17 +5127,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "049ddf771b435e86a4f5a71e616336ec44341160",
             "content_sha256": "d51f388508d647a11111cd10d660ca1a112a439411224e8edfb6eb0eba4ebe22",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -5169,9 +5169,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-meeting/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
         "sync_mode": "monitor",
         "path_commit": "05e9c6ef74290f78601892ed9eb8a6389d8fc8ca"
       },
@@ -5338,17 +5338,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+            "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
             "path_commit": "05e9c6ef74290f78601892ed9eb8a6389d8fc8ca",
             "content_sha256": "3f2d7190ed19e00b9bd80caf90ce37928a29cf963126c6bdf0ab3df26c28f160",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+              "resolved_commit": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
               "api_spdx": "MIT"
             }
           }
@@ -5634,6 +5634,13 @@
       "date": "2026-11-17",
       "method": "commit-aware-manual-monitor-review",
       "target": "larksuite/cli@3d82c85419ad7560ad017db7a3972a596b5fbeb1",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-11-29",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "larksuite/cli@c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
       "result": "success",
       "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }

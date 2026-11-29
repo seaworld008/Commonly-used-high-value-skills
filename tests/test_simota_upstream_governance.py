@@ -12,8 +12,8 @@ MAPPING = (
     / "sources"
     / "simota-agent-skills-2026-04.skills.json"
 )
-CURRENT_COMMIT = "c1189c2111e47c1a38378e238ca027d3c231ec83"
-WEEKLY_REVIEW_COMMIT = "c1189c2111e47c1a38378e238ca027d3c231ec83"
+CURRENT_COMMIT = "b17017cb8d32e0334c57fc540bf372989643da39"
+WEEKLY_REVIEW_COMMIT = "b17017cb8d32e0334c57fc540bf372989643da39"
 # The complete retry succeeded for every active monitor entry; archived
 # snapshots below retain their immutable historical checkpoints.
 WEEKLY_REVIEWED = {
@@ -114,7 +114,7 @@ class SimotaUpstreamGovernanceTests(unittest.TestCase):
                 self.assertEqual("MIT", tracking["license_checkpoint"]["spdx"])
                 self.assertRegex(tracking["path_commit"], r"^[0-9a-f]{40}$")
                 if slug in WEEKLY_REVIEWED:
-                    self.assertEqual("2026-11-17", tracking["last_checked_at"])
+                    self.assertEqual("2026-11-29", tracking["last_checked_at"])
                     self.assertTrue(any(
                         attempt.get("method") == "commit-aware-manual-monitor-review"
                         and attempt.get("target") == (
