@@ -1546,7 +1546,7 @@
                 "content_sha256": "1636925d1cc39a0d9769fcc3cd84f47754ab8ca56bc994169a1a9c4e4f2d9127",
                 "mode": "100644",
                 "relation": "licensed_local_adaptation",
-                "modifications": "CodeQL security hardening (strict owner/repo and positive integer ID validation, symlink-free confined log destinations, explicit UTF-8 I/O and subprocess encoding), subcommand_timings() parsing for multi-stage wrapper logs, and continuing to static workflow hygiene scan when no clean runs exist in the window."
+                "modifications": "CodeQL security hardening (strict owner/repo and positive integer ID validation, symlink-free confined log destinations, explicit UTF-8 I/O and subprocess encoding), subcommand_timings() parsing for multi-stage wrapper logs, continuing to static workflow hygiene scan when no clean runs exist, and preserving/disambiguating step labels in gh_log()."
               }
             },
             {
@@ -1598,7 +1598,7 @@
                 "content_sha256": "9f7bb867f6762ae1c51f317848efdeffab40a6c54ade0b5cd84acf3cceaf8ef5",
                 "mode": "100644",
                 "relation": "licensed_local_adaptation",
-                "modifications": "Added security validation and ReDoS regression tests plus dogfooding tests for push concurrency grouping, runtime-only cache checks, quoted pip cache, wrapper subcommand timings, zero-duration division safety, per-log pytest phase aggregation, workspace step-boundary isolation, and empty-clean-run hygiene scanning."
+                "modifications": "Added security validation and ReDoS regression tests plus dogfooding tests for push concurrency grouping, runtime-only cache checks, quoted pip cache, wrapper subcommand timings, zero-duration division safety, per-log pytest phase aggregation, workspace step-boundary isolation, empty-clean-run hygiene scanning, and gh_log step-label attribution/disambiguation."
               }
             }
           ],
@@ -1649,7 +1649,7 @@
         {
           "path": "skills/engineering-workflow-automation/actions-speedup/scripts/ci_diagnose.py",
           "owner": "actions-speedup",
-          "sha256": "9810f1c2a126469ae40be8b4d5e88ee8c6ce2ab5f17eac916fc5c0b7e08ad133",
+          "sha256": "523500ffb6f1faf47e84c3f7a18691df7d4ea8a8edb4327fe701be3880522047",
           "mode": "100644"
         },
         {
@@ -1673,7 +1673,7 @@
         {
           "path": "skills/engineering-workflow-automation/actions-speedup/scripts/test_scripts.py",
           "owner": "actions-speedup",
-          "sha256": "526492fd597f8103b52b183d4d13c58fc675ca6c46ee6c83d7b8855f23834683",
+          "sha256": "823814e60ea613ffb34f608f098121cfe839b5ba177c5914ee7ced4a262d4daa",
           "mode": "100644"
         }
       ]

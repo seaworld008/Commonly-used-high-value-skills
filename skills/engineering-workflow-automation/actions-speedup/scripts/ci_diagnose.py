@@ -24,7 +24,7 @@ import subprocess
 import sys
 import tempfile
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -150,6 +150,69 @@ def safe_log_dest(out_dir, run_id):
     return raw_dest
 
 
+def _sanitize_step_label(raw):
+    cleaned = (raw or "").replace("\t", " ").replace("\r", " ").replace("\n", " ").strip()
+    return cleaned or "step"
+
+
+def _build_steps_meta(raw_steps):
+    """Build ordered, collision-free (label, start_sec, end_sec) tuples from API steps."""
+    if not isinstance(raw_steps, list):
+        return []
+    candidates = [
+        s for s in raw_steps
+        if isinstance(s, dict) and s.get("conclusion") != "skipped" and s.get("started_at")
+    ]
+    counts = defaultdict(int)
+    for s in candidates:
+        counts[_sanitize_step_label(s.get("name"))] += 1
+    seen = defaultdict(int)
+    meta = []
+    for s in candidates:
+        base = _sanitize_step_label(s.get("name"))
+        seen[base] += 1
+        label = f"{base} (#{seen[base]})" if counts[base] > 1 else base
+        start_sec = ts(s["started_at"]).replace(microsecond=0)
+        end_sec = ts(s["completed_at"]).replace(microsecond=0) if s.get("completed_at") else start_sec
+        if end_sec < start_sec:
+            end_sec = start_sec
+        meta.append((label, start_sec, end_sec))
+    return meta
+
+
+def _step_for_log_line(steps_meta, cur_idx, t_raw, txt):
+    """Map one raw job log line onto API step intervals + ##[group] step boundaries."""
+    t_sec = ts(t_raw).replace(microsecond=0)
+    one_sec = timedelta(seconds=1)
+    if cur_idx is None:
+        for idx, (_, start_s, end_s) in enumerate(steps_meta):
+            if start_s <= t_sec <= end_s:
+                return idx, steps_meta[idx][0]
+        for idx, (_, start_s, end_s) in enumerate(steps_meta):
+            if start_s - one_sec <= t_sec <= end_s + one_sec:
+                return idx, steps_meta[idx][0]
+        earlier = [idx for idx, (_, start_s, _) in enumerate(steps_meta) if start_s <= t_sec]
+        chosen = earlier[-1] if earlier else 0
+        return chosen, steps_meta[chosen][0]
+
+    is_hdr = txt.startswith("##[group]Run ") or txt.startswith("##[group]Post Run ")
+    if is_hdr:
+        for idx in range(cur_idx + 1, len(steps_meta)):
+            _, start_s, end_s = steps_meta[idx]
+            if start_s <= t_sec <= end_s:
+                return idx, steps_meta[idx][0]
+        for idx in range(cur_idx + 1, len(steps_meta)):
+            _, start_s, end_s = steps_meta[idx]
+            if start_s - one_sec <= t_sec <= end_s + one_sec:
+                return idx, steps_meta[idx][0]
+    elif t_sec > steps_meta[cur_idx][2] + one_sec:
+        for idx in range(cur_idx + 1, len(steps_meta)):
+            _, start_s, end_s = steps_meta[idx]
+            if start_s - one_sec <= t_sec <= end_s + one_sec:
+                return idx, steps_meta[idx][0]
+    return cur_idx, steps_meta[cur_idx][0]
+
+
 def gh_log(repo, run_id, dest, jobs_per_run=4):
     """Logs of the run's slowest jobs only, in `job<TAB>step<TAB>time text` form.
 
@@ -176,10 +239,22 @@ def gh_log(repo, run_id, dest, jobs_per_run=4):
             if len(text) > MAX_LOG_BYTES:  # keep the end, where slow steps finish
                 text = text[-MAX_LOG_BYTES:]
             name = j["name"].replace("\t", " ")
+            steps_meta = _build_steps_meta(j.get("steps"))
+            cur_idx, fb_idx, fb_label = None, 0, "-"
             for line in text.splitlines():
                 m = BARE.match(line)
-                if m:
-                    out.write(f"{name}\t-\t{m[1]} {m[2]}\n")
+                if not m:
+                    continue
+                t_raw, txt = m[1], m[2]
+                if steps_meta:
+                    cur_idx, step_label = _step_for_log_line(steps_meta, cur_idx, t_raw, txt)
+                else:
+                    if txt.startswith("##[group]Run ") or txt.startswith("##[group]Post Run "):
+                        fb_idx += 1
+                        title = txt.split("]", 1)[1].strip().replace("\t", " ")[:60]
+                        fb_label = f"step-{fb_idx}: {title}" if title else f"step-{fb_idx}"
+                    step_label = fb_label
+                out.write(f"{name}\t{step_label}\t{t_raw} {txt}\n")
             written += 1
     return written > 0
 

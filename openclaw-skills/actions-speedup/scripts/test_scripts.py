@@ -425,6 +425,89 @@ class SubcommandDiagnoseTests(unittest.TestCase):
         self.assertIn("**no-cancel**", text)
         self.assertIn("# Leads to confirm or dismiss", text)
 
+    def test_gh_log_preserves_distinct_steps_and_disambiguates_duplicate_step_names(self):
+        import types
+        cd = load("ci_diagnose")
+        tt = load("test_times")
+        steps = [
+            {"name": "Set up job", "number": 1, "conclusion": "success",
+             "started_at": "2026-01-01T00:00:00Z", "completed_at": "2026-01-01T00:00:01Z"},
+            {"name": "Run tests", "number": 2, "conclusion": "success",
+             "started_at": "2026-01-01T00:00:02Z", "completed_at": "2026-01-01T00:00:05Z"},
+            {"name": "Run tests", "number": 3, "conclusion": "success",
+             "started_at": "2026-01-01T00:00:05Z", "completed_at": "2026-01-01T00:00:08Z"},
+        ]
+        fake_job = {
+            "id": 99,
+            "name": "backend",
+            "conclusion": "success",
+            "started_at": "2026-01-01T00:00:00Z",
+            "completed_at": "2026-01-01T00:00:08Z",
+            "steps": steps,
+        }
+        raw_log = (
+            "2026-01-01T00:00:00.1000000Z ##[group]Runner Image Provisioner\n"
+            "2026-01-01T00:00:02.1000000Z ##[group]Run pytest --backend=sqlite\n"
+            "2026-01-01T00:00:04.5000000Z 2.00s call tests/test_db.py::test_query\n"
+            "2026-01-01T00:00:05.2000000Z ##[group]Run pytest --backend=postgres\n"
+            "2026-01-01T00:00:07.8000000Z 5.00s call tests/test_db.py::test_query\n"
+        )
+        cd.ci_profile.fetch_jobs = lambda _repo, _rid: ([fake_job], True)
+        orig_run = cd.subprocess.run
+        cd.subprocess.run = lambda *a, **kw: types.SimpleNamespace(returncode=0, stdout=raw_log)
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                dest = Path(d) / "101.log"
+                self.assertTrue(cd.gh_log("o/r", 101, dest))
+                rows = tt.parse(str(dest))
+                out = io.StringIO()
+                saved = sys.argv
+                sys.argv = ["test_times.py", str(dest), "--top", "5"]
+                try:
+                    with contextlib.redirect_stdout(out):
+                        tt.main()
+                finally:
+                    sys.argv = saved
+        finally:
+            cd.subprocess.run = orig_run
+        self.assertEqual(
+            [(r[0], r[1], r[2], r[3]) for r in rows],
+            [
+                ("backend", "Run tests (#1)", "tests/test_db.py::test_query", 2.0),
+                ("backend", "Run tests (#2)", "tests/test_db.py::test_query", 5.0),
+            ],
+        )
+        self.assertIn("Sum of medians 7s; slowest 5 are 7s (100%)", out.getvalue())
+
+    def test_gh_log_falls_back_to_group_counters_without_steps_metadata(self):
+        import types
+        cd = load("ci_diagnose")
+        fake_job = {
+            "id": 100,
+            "name": "worker",
+            "conclusion": "success",
+            "started_at": "2026-01-01T00:00:00Z",
+            "completed_at": "2026-01-01T00:00:05Z",
+        }
+        raw_log = (
+            "2026-01-01T00:00:01.0Z ##[group]Run pytest a\n"
+            "2026-01-01T00:00:02.0Z 1.00s call tests/test_x.py::test_same\n"
+            "2026-01-01T00:00:03.0Z ##[group]Run pytest b\n"
+            "2026-01-01T00:00:04.0Z 3.00s call tests/test_x.py::test_same\n"
+        )
+        cd.ci_profile.fetch_jobs = lambda _repo, _rid: ([fake_job], True)
+        orig_run = cd.subprocess.run
+        cd.subprocess.run = lambda *a, **kw: types.SimpleNamespace(returncode=0, stdout=raw_log)
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                dest = Path(d) / "102.log"
+                self.assertTrue(cd.gh_log("o/r", 102, dest))
+                rows = cd.read_log(dest)
+        finally:
+            cd.subprocess.run = orig_run
+        self.assertEqual(rows[0][1], "step-1: Run pytest a")
+        self.assertEqual(rows[2][1], "step-2: Run pytest b")
+
 
 class SecurityValidationTests(unittest.TestCase):
     def test_validate_repo_rejects_traversal_and_suffixes(self):
