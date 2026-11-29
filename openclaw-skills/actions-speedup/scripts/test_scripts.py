@@ -162,6 +162,44 @@ class TestTimesTests(unittest.TestCase):
                 sys.argv = argv
             self.assertIn("steady", out.getvalue())
 
+    def test_main_handles_zero_total_durations_without_zero_division(self):
+        mod = load("test_times")
+        zero_log = "go\tRun go test\t2026-01-01T00:00:00Z --- PASS: TestFast (0.00s)\n"
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "zero.log"
+            p.write_text(zero_log, encoding="utf-8")
+            out = io.StringIO()
+            argv = sys.argv
+            sys.argv = ["test_times.py", str(p), "--top", "5"]
+            try:
+                with contextlib.redirect_stdout(out):
+                    mod.main()
+            finally:
+                sys.argv = argv
+        self.assertIn("Sum of medians 0s; slowest 5 are 0s (0%)", out.getvalue())
+
+    def test_aggregates_pytest_phases_per_log_before_median(self):
+        mod = load("test_times")
+        multi_phase = (
+            "py\tRun pytest\t2026-01-01T00:00:00Z 20.00s setup    tests/test_x.py::test_slow_init\n"
+            "py\tRun pytest\t2026-01-01T00:00:21Z 1.00s call     tests/test_x.py::test_slow_init\n"
+            "py\tRun pytest\t2026-01-01T00:00:22Z 1.00s teardown tests/test_x.py::test_slow_init\n"
+        )
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "phases.log"
+            p.write_text(multi_phase, encoding="utf-8")
+            out = io.StringIO()
+            argv = sys.argv
+            sys.argv = ["test_times.py", str(p), "--top", "5"]
+            try:
+                with contextlib.redirect_stdout(out):
+                    mod.main()
+            finally:
+                sys.argv = argv
+        text = out.getvalue()
+        self.assertIn("Sum of medians 22s; slowest 5 are 22s (100%)", text)
+        self.assertNotIn(" steady ", text)
+
 
 class DiagnoseTests(unittest.TestCase):
     def test_pauses_and_signals(self):

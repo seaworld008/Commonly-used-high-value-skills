@@ -113,15 +113,16 @@ def main():
     ap.add_argument("--top", type=int, default=20)
     a = ap.parse_args()
 
-    per_test = defaultdict(list)       # (job, group, test) -> one duration per log
+    per_test_by_log = defaultdict(lambda: defaultdict(float))  # (job, group, test) -> one duration per log
     per_group = defaultdict(lambda: defaultdict(float))
     for i, path in enumerate(a.logs):
         for job, group, name, d in parse(path):
-            per_test[(job, group, name)].append(d)
+            per_test_by_log[(job, group, name)][i] += d
             per_group[(job, group)][i] += d
-    if not per_test:
+    if not per_test_by_log:
         raise SystemExit("no per-test timing lines recognised; the test runner may need a "
                          "verbose or durations flag in CI")
+    per_test = {k: list(by_log.values()) for k, by_log in per_test_by_log.items()}
 
     print(f"{len(a.logs)} log(s), {len(per_test)} distinct tests\n")
     print("| job | group | tests | sum of test time per run (median) | min | max |")
@@ -140,8 +141,9 @@ def main():
     buckets = defaultdict(int)
     for d in meds.values():
         buckets["<1s" if d < 1 else "1-5s" if d < 5 else "5-20s" if d < 20 else ">20s"] += 1
+    pct = f"{100 * top / total:.0f}%" if total > 0 else "0%"
     print(f"\nSum of medians {total:.0f}s; slowest {a.top} are {top:.0f}s "
-          f"({100 * top / total:.0f}%); distribution {dict(buckets)}\n")
+          f"({pct}); distribution {dict(buckets)}\n")
     print(f"Slowest {a.top} (median, [min-max] across logs):")
     for (job, group, name), d in ranked[:a.top]:
         v = per_test[(job, group, name)]

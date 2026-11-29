@@ -1585,7 +1585,7 @@
                 "content_sha256": "4f5b44b7cb44278968a4e5c66ccab89d6268052b48a7e8d8cd5b7df316098d77",
                 "mode": "100644",
                 "relation": "licensed_local_adaptation",
-                "modifications": "CodeQL security hardening: reject symlinked log inputs and replace backtracking Vitest/node:test regexes with O(N) linear _parse_checkmark_line() parsing."
+                "modifications": "CodeQL security hardening: reject symlinked log inputs, replace backtracking Vitest/node:test regexes with O(N) linear _parse_checkmark_line() parsing, aggregate multi-phase pytest durations per log before median calculation, and guard zero-total summary division."
               }
             },
             {
@@ -1598,7 +1598,7 @@
                 "content_sha256": "9f7bb867f6762ae1c51f317848efdeffab40a6c54ade0b5cd84acf3cceaf8ef5",
                 "mode": "100644",
                 "relation": "licensed_local_adaptation",
-                "modifications": "Added security validation and ReDoS regression tests (repo validation, confined log destination, symlink rejection, linear adversarial parsing) plus dogfooding tests for push concurrency grouping, runtime-only cache checks, quoted pip cache, and wrapper subcommand timings."
+                "modifications": "Added security validation and ReDoS regression tests (repo validation, confined log destination, symlink rejection, linear adversarial parsing) plus dogfooding tests for push concurrency grouping, runtime-only cache checks, quoted pip cache, wrapper subcommand timings, zero-duration division safety, and per-log pytest phase aggregation."
               }
             }
           ],
@@ -1667,13 +1667,13 @@
         {
           "path": "skills/engineering-workflow-automation/actions-speedup/scripts/test_times.py",
           "owner": "actions-speedup",
-          "sha256": "d480804d9936b68ee573aa595df2f571984059eae5da14671efbccbfb9782a76",
+          "sha256": "ebd880cb01b0a5a8fcbb083df78c05f2856de63ef0a3060ff7cd5e4d1ee286f8",
           "mode": "100644"
         },
         {
           "path": "skills/engineering-workflow-automation/actions-speedup/scripts/test_scripts.py",
           "owner": "actions-speedup",
-          "sha256": "673b9fc7816063c0892bc37d81c18655b584aec1586caa1caff554b95cd97648",
+          "sha256": "de04643e4889478fea358d3e65102884b14d1fdb2cfb92f8304768e505a62551",
           "mode": "100644"
         }
       ]
