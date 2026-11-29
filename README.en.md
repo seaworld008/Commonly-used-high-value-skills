@@ -5,10 +5,10 @@
 [![简体中文](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1677ff)](./README.md)
 [![English](https://img.shields.io/badge/README-English-111111)](./README.en.md)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Compatible-00b894)](./openclaw-skills/README.md)
-[![Skills](https://img.shields.io/badge/Skills-295-7c3aed)](./skills/)
+[![Skills](https://img.shields.io/badge/Skills-296-7c3aed)](./skills/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-A high-value skills repository for AI developers and agent workflow builders worldwide: ready-to-use skills (`SKILL.md` plus scripts and references) organized by real work scenarios across developer engineering, DevOps, product design, operations, office automation, finance, AI platforms, and security. One source tree works with `Codex`, `Claude Code`, `Cursor`, `Antigravity`, `Hermes Agent`, and `OpenClaw`, and every skill has provenance tracking, a license audit, and automated quality checks. This repository currently contains **16 categories / 295 skills**.
+A high-value skills repository for AI developers and agent workflow builders worldwide: ready-to-use skills (`SKILL.md` plus scripts and references) organized by real work scenarios across developer engineering, DevOps, product design, operations, office automation, finance, AI platforms, and security. One source tree works with `Codex`, `Claude Code`, `Cursor`, `Antigravity`, `Hermes Agent`, and `OpenClaw`, and every skill has provenance tracking, a license audit, and automated quality checks. This repository currently contains **16 categories / 296 skills**.
 
 [Quick Start](#quick-start) · [Categories](#categories) · [Instruction Design](#instruction-design) · [Skill Overview](#skill-overview) · [Contributing](#contributing) · [Releases](docs/RELEASES.en.md)
 
@@ -294,7 +294,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 ```
 
 <a id="skill-overview"></a>
-## Skill Overview (by category, 16 categories / 295 skills)
+## Skill Overview (by category, 16 categories / 296 skills)
 
 <a id="cat-developer-engineering"></a>
 ### 1. Developer Engineering (developer-engineering, 51)
@@ -422,8 +422,9 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`sigil`](./skills/ai-agent-platform/sigil/): Use when generating, validating, or updating project-specific agent skills that mirror the stack and conventions of a repository, including skill discovery and description tuning.
 
 <a id="cat-workflow-automation"></a>
-### 4. Engineering Workflow Automation (engineering-workflow-automation, 12)
+### 4. Engineering Workflow Automation (engineering-workflow-automation, 13)
 
+- [`actions-speedup`](./skills/engineering-workflow-automation/actions-speedup/): Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner minutes using run profiling, log analysis, and verified before/after speedups without reducing tests.
 - [`agent-browser`](./skills/engineering-workflow-automation/agent-browser/): Automate authorized web workflows with the agent-browser CLI: task sessions, accessibility snapshots, element references, forms, extraction and browser verification. Load guidance matching the installed CLI version.
 - [`billing-automation`](./skills/engineering-workflow-automation/billing-automation/): Build automated billing systems for recurring payments, invoicing, subscription lifecycle, and dunning management. Use when implementing subscription billing, automating invoicing, or managing recurring payment systems.
 - [`gh-address-comments`](./skills/engineering-workflow-automation/gh-address-comments/): Use when addressing GitHub PR review comments or issue comments on the current branch with gh CLI, including auth checks, comment triage, edits, verification, and replies.

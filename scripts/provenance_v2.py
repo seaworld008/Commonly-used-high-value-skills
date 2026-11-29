@@ -7,6 +7,7 @@ use ``kind`` and ``origins`` for complete artifact-set provenance.
 """
 from __future__ import annotations
 
+from functools import lru_cache
 import hashlib
 import json
 import os
@@ -184,11 +185,10 @@ def is_local_source(source: str | None) -> bool:
     return value in LOCAL_SOURCE_VALUES or value.startswith("local-")
 
 
-def safe_relative_path(value: object) -> bool:
-    """Whether a path is already in canonical relative POSIX form."""
+@lru_cache(maxsize=16384)
+def _safe_relative_path_str(value: str) -> bool:
     if (
-        not isinstance(value, str)
-        or not value
+        not value
         or value != value.strip()
         or "\\" in value
         or re.match(r"^[A-Za-z]:/", value)
@@ -200,6 +200,13 @@ def safe_relative_path(value: object) -> bool:
         return False
     path = PurePosixPath(value)
     return not path.is_absolute() and path.as_posix() == value
+
+
+def safe_relative_path(value: object) -> bool:
+    """Whether a path is already in canonical relative POSIX form."""
+    if not isinstance(value, str):
+        return False
+    return _safe_relative_path_str(value)
 
 
 def infer_channel(ref: str | None, repo: str | None) -> str:

@@ -28,3 +28,11 @@ def private_skill_test_workspace(tmp_path_factory):
             os.environ.pop("TMPDIR", None)
         else:
             os.environ["TMPDIR"] = original
+
+
+@pytest.fixture(autouse=True)
+def reset_cached_tempdir():
+    """Keep tempfile.gettempdir() aligned with TMPDIR across parallel workers."""
+    tempfile.tempdir = None
+    yield
+    tempfile.tempdir = None

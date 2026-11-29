@@ -8,7 +8,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
+import stat
 from copy import deepcopy
 from datetime import date
 from pathlib import Path
@@ -255,6 +257,33 @@ def build_in_house_mapping(
     return migrated
 
 
+def _read_regular_utf8_no_symlink(path: Path) -> str | None:
+    """Read regular UTF-8 file using O_NOFOLLOW so symlinks always hit atomic_write_json."""
+    if path.is_symlink() or path.parent.is_symlink():
+        return None
+    dir_flags = os.O_RDONLY | getattr(os, "O_DIRECTORY", 0) | getattr(os, "O_NOFOLLOW", 0)
+    file_flags = os.O_RDONLY | getattr(os, "O_NOFOLLOW", 0)
+    try:
+        dir_fd = os.open(path.parent, dir_flags)
+    except OSError:
+        return None
+    try:
+        fd = os.open(path.name, file_flags, dir_fd=dir_fd)
+    except OSError:
+        os.close(dir_fd)
+        return None
+    os.close(dir_fd)
+    try:
+        if not stat.S_ISREG(os.fstat(fd).st_mode):
+            return None
+        with os.fdopen(fd, "r", encoding="utf-8") as handle:
+            fd = -1
+            return handle.read()
+    finally:
+        if fd >= 0:
+            os.close(fd)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--record-check", action="store_true", help="Record a fresh local scan even when source facts are unchanged")
@@ -276,7 +305,10 @@ def main() -> int:
     )
 
     out.parent.mkdir(parents=True, exist_ok=True)
-    atomic_write_json(out, payload)
+    existing_text = _read_regular_utf8_no_symlink(out)
+    rendered_text = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+    if existing_text != rendered_text:
+        atomic_write_json(out, payload)
     print(f"Wrote in-house mapping: {out.relative_to(root)}")
     print(f"Skills mapped: {len(payload['skills'])}")
     return 0

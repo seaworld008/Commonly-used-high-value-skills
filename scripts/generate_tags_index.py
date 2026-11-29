@@ -105,7 +105,9 @@ def main() -> None:
         lines.append("")
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text("\n".join(lines), encoding="utf-8")
+    rendered = "\n".join(lines)
+    if output_path.is_symlink() or output_path.parent.is_symlink() or not output_path.is_file() or output_path.read_text(encoding="utf-8") != rendered:
+        output_path.write_text(rendered, encoding="utf-8")
     print(f"Wrote tags index: {output_path}")
     print(f"Tags: {len(tag_map)}, Skill-tag mappings: {sum(len(v) for v in tag_map.values())}")
 

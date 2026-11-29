@@ -9,6 +9,7 @@ from urllib.parse import unquote, urlsplit
 
 LINK_START = re.compile(r'!?\[(?:\\.|[^\]\\\n])*\]\(\s*')
 REFERENCE_START = re.compile(r'^\s{0,3}\[(?:\\.|[^\]\\\n])+\]:\s*')
+INLINE_CODE_RE = re.compile(r'(`+)(?!`).*?(?<!`)\1(?!`)')
 
 
 def markdown_destinations(text: str):
@@ -32,7 +33,10 @@ def markdown_destinations(text: str):
         if fence is not None:
             offset += len(line)
             continue
-        prose = re.sub(r'(`+)(?!`).*?(?<!`)\1(?!`)', lambda m: ' ' * len(m[0]), line)
+        if '[' not in line:
+            offset += len(line)
+            continue
+        prose = INLINE_CODE_RE.sub(lambda m: ' ' * len(m[0]), line)
         starts = [(m.end(), False) for m in LINK_START.finditer(prose)]
         definition = REFERENCE_START.match(prose)
         if definition:

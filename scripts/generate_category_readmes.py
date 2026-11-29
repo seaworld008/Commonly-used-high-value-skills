@@ -243,7 +243,9 @@ def generate_category_readmes(skills_root: Path | str) -> list[Path]:
         if not skills:
             continue
         output_path = category_dir / "README.md"
-        output_path.write_text(render_category_readme(category_dir.name, skills), encoding="utf-8")
+        rendered = render_category_readme(category_dir.name, skills)
+        if output_path.is_symlink() or output_path.parent.is_symlink() or not output_path.is_file() or output_path.read_text(encoding="utf-8") != rendered:
+            output_path.write_text(rendered, encoding="utf-8")
         generated.append(output_path)
     return generated
 

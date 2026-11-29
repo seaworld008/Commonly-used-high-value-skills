@@ -4,19 +4,20 @@
 
 聚焦 GitHub、浏览器自动化、CI 排障、Playwright 与工程协作自动化。
 
-当前分类共 **12** 个技能。
+当前分类共 **13** 个技能。
 
 ## 推荐先看
 
 - [jupyter-notebook](./jupyter-notebook/) - 创建和维护用于分析、实验及教学的 Jupyter 笔记本。
 - [playwright](./playwright/) - 需要在终端用 playwright-cli 自动化真实浏览器时使用：页面导航、表单填写、快照截图、数据提取和界面流程调试。
+- [actions-speedup](./actions-speedup/) - 诊断 GitHub Actions CI 耗时瓶颈，基于运行日志与代码层分析在不减测的前提下实施并验证提速。
 - [gh-address-comments](./gh-address-comments/) - 用于通过 gh CLI 处理当前分支的 GitHub PR Review 评论或 Issue 评论。
-- [gh-fix-ci](./gh-fix-ci/) - 读取 GitHub Actions 失败日志，修复 CI 并验证 PR 检查。
 
 ## 技能总览
 
 | 技能 | 简介 | 目录 | 详情 |
 |------|------|------|------|
+| `actions-speedup` | 诊断 GitHub Actions CI 耗时瓶颈，基于运行日志与代码层分析在不减测的前提下实施并验证提速。 | [目录](./actions-speedup/) | [SKILL.md](./actions-speedup/SKILL.md) |
 | `agent-browser` | 使用 agent-browser 的任务会话、可访问性快照和元素引用完成网页自动化，并按已安装版本加载操作指引。 | [目录](./agent-browser/) | [SKILL.md](./agent-browser/SKILL.md) |
 | `billing-automation` | 用于构建订阅计费、自动开票、续费生命周期和催收管理流程。 | [目录](./billing-automation/) | [SKILL.md](./billing-automation/SKILL.md) |
 | `gh-address-comments` | 用于通过 gh CLI 处理当前分支的 GitHub PR Review 评论或 Issue 评论。 | [目录](./gh-address-comments/) | [SKILL.md](./gh-address-comments/SKILL.md) |

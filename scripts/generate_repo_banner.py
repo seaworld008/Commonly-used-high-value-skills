@@ -230,7 +230,9 @@ def render_banner(catalog: dict) -> str:
 def generate_banner_from_catalog(catalog_path: Path, output_path: Path) -> None:
     catalog = load_catalog(catalog_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(render_banner(catalog), encoding="utf-8")
+    rendered = render_banner(catalog)
+    if output_path.is_symlink() or output_path.parent.is_symlink() or not output_path.is_file() or output_path.read_text(encoding="utf-8") != rendered:
+        output_path.write_text(rendered, encoding="utf-8")
 
 
 def main() -> int:

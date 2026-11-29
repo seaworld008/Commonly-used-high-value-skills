@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import argparse
+import importlib.util
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -30,10 +32,24 @@ CHECKS = (
 )
 
 
+def _effective_command(command: tuple[str, ...], *, run_fn) -> tuple[str, ...]:
+    """Use pytest-xdist automatically for the full suite without altering CHECKS."""
+    if (
+        run_fn is subprocess.run
+        and command == ("-m", "pytest", "-q", "tests")
+        and importlib.util.find_spec("xdist") is not None
+        and "PYTEST_XDIST_WORKER" not in os.environ
+        and "-n" not in os.environ.get("PYTEST_ADDOPTS", "")
+    ):
+        return ("-m", "pytest", "-q", "-n", "auto", "--dist=loadscope", "tests")
+    return command
+
+
 def run_pipeline(root: Path, *, refresh=False, run=subprocess.run) -> int:
     for command in (REFRESH if refresh else ()) + CHECKS:
-        print("Running: python " + " ".join(command), flush=True)
-        result = run([sys.executable, *command], cwd=root, check=False)
+        effective = _effective_command(command, run_fn=run)
+        print("Running: python " + " ".join(effective), flush=True)
+        result = run([sys.executable, *effective], cwd=root, check=False)
         if result.returncode:
             print(f"Stopped after failed gate (exit {result.returncode}).", file=sys.stderr)
             return result.returncode
