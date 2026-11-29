@@ -490,17 +490,17 @@
       "normalized_slug": "azure-diagnostics",
       "status": "verified_in_repo",
       "repo_skill": "skills/devops-sre/azure-diagnostics/SKILL.md",
-      "source": "https://github.com/microsoft/azure-skills/blob/0727d81638d64b6888f796287ee00baecfb08ced/skills/azure-diagnostics/SKILL.md",
-      "notes": "Pinned licensed upstream and reviewed authorization-limited local overlay; imported scripts not executed. 2026-11-17: commit-aware semantic review at 0727d81638d64b6888f796287ee00baecfb08ced; preserved local curation and executable assets; see docs/maintenance-audit-2026-11-17.md. Local versions are not upstream releases.",
+      "source": "https://github.com/microsoft/azure-skills/blob/7847020998043c6231929b364c35393b7cdab270/skills/azure-diagnostics/SKILL.md",
+      "notes": "Pinned licensed upstream and reviewed authorization-limited local overlay; imported scripts not executed. 2026-11-17: commit-aware semantic review at 0727d81638d64b6888f796287ee00baecfb08ced; preserved local curation and executable assets; see docs/maintenance-audit-2026-11-17.md. Local versions are not upstream releases. 2026-11-29: curated review against microsoft/azure-skills@7847020998043c6231929b364c35393b7cdab270 (upstream skill v1.2.16 / release v1.2.133); updated Resource Health REST guidance, added references/functions/{durable,triggers}.md, synced references/functions/README.md and 6 updated diagnostic scripts; retained local frontmatter, zh_description, and authorization boundaries.",
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-diagnostics/SKILL.md",
-        "ref": "0727d81638d64b6888f796287ee00baecfb08ced",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "0727d81638d64b6888f796287ee00baecfb08ced",
+        "ref": "7847020998043c6231929b364c35393b7cdab270",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "7847020998043c6231929b364c35393b7cdab270",
         "sync_mode": "monitor",
-        "path_commit": "0727d81638d64b6888f796287ee00baecfb08ced"
+        "path_commit": "7847020998043c6231929b364c35393b7cdab270"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -539,6 +539,16 @@
             {
               "source": "skills/azure-diagnostics/references/functions/README.md",
               "target": "skills/devops-sre/azure-diagnostics/references/functions/README.md",
+              "type": "file"
+            },
+            {
+              "source": "skills/azure-diagnostics/references/functions/durable.md",
+              "target": "skills/devops-sre/azure-diagnostics/references/functions/durable.md",
+              "type": "file"
+            },
+            {
+              "source": "skills/azure-diagnostics/references/functions/triggers.md",
+              "target": "skills/devops-sre/azure-diagnostics/references/functions/triggers.md",
               "type": "file"
             },
             {
@@ -779,20 +789,20 @@
           ],
           "tracking": {
             "channel": "fixed_ref",
-            "ref": "0727d81638d64b6888f796287ee00baecfb08ced",
-            "resolved_commit": "0727d81638d64b6888f796287ee00baecfb08ced",
-            "path_commit": "0727d81638d64b6888f796287ee00baecfb08ced",
-            "content_sha256": "323e3cbbedc86e4791b02816a0a289c58455780e61ff18433eacae9d5c4947cb",
+            "ref": "7847020998043c6231929b364c35393b7cdab270",
+            "resolved_commit": "7847020998043c6231929b364c35393b7cdab270",
+            "path_commit": "7847020998043c6231929b364c35393b7cdab270",
+            "content_sha256": "4bb5d806bd991d51532a450c4a9c0dfff38e2328c97d776b80b8a7cf1134d30f",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "0727d81638d64b6888f796287ee00baecfb08ced",
+              "resolved_commit": "7847020998043c6231929b364c35393b7cdab270",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17"
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29"
           }
         }
       ],
@@ -800,7 +810,7 @@
         {
           "path": "skills/devops-sre/azure-diagnostics/SKILL.md",
           "owner": "azure-diagnostics",
-          "sha256": "323e3cbbedc86e4791b02816a0a289c58455780e61ff18433eacae9d5c4947cb",
+          "sha256": "4bb5d806bd991d51532a450c4a9c0dfff38e2328c97d776b80b8a7cf1134d30f",
           "mode": "100644"
         },
         {
@@ -830,7 +840,19 @@
         {
           "path": "skills/devops-sre/azure-diagnostics/references/functions/README.md",
           "owner": "azure-diagnostics",
-          "sha256": "e223022494cd4167f17ebddde73a2fffcf99ec3b840227b46d8470f199df1f73",
+          "sha256": "68e9d73865fd465b5cfd7b9e86127675a92721779283d5539ea914fe032945de",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/devops-sre/azure-diagnostics/references/functions/durable.md",
+          "owner": "azure-diagnostics",
+          "sha256": "9d43d0b29c17cca92635ccd6cb5f29eca5fc95eda9cf4dffc42f7585a4925d8a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/devops-sre/azure-diagnostics/references/functions/triggers.md",
+          "owner": "azure-diagnostics",
+          "sha256": "ee57b25ff768792b20e7d490322b799e921264f85fe09ea087f328f7cc6b5ba9",
           "mode": "100644"
         },
         {
@@ -842,37 +864,37 @@
         {
           "path": "skills/devops-sre/azure-diagnostics/scripts/aks-baseline.ps1",
           "owner": "azure-diagnostics",
-          "sha256": "e221ecc4e2c2f331a9170d604279d9ece16c834d821032bac23699cf696d61cf",
+          "sha256": "f61e3158363103a2e5912f2cab4d27e93e830c89f7e5b2f27920f6b242673fb5",
           "mode": "100644"
         },
         {
           "path": "skills/devops-sre/azure-diagnostics/scripts/aks-baseline.sh",
           "owner": "azure-diagnostics",
-          "sha256": "2e0edf4dff2c44af72d3d7459eb7360839e704fb45aa3742bb49f53253595e14",
+          "sha256": "2772e90323cab531203726b5a9af6829930986bfd6248ac1aa27403ade70f228",
           "mode": "100755"
         },
         {
           "path": "skills/devops-sre/azure-diagnostics/scripts/appservice-diagnostics.ps1",
           "owner": "azure-diagnostics",
-          "sha256": "4ec92644f84231bbd1870ad0917884dbb32d4e19b4358423df486602f56558fe",
+          "sha256": "1fcc0d0b07ecace5d28a50213d76fab23c701933c05a07d1b97891c5bce2baa6",
           "mode": "100644"
         },
         {
           "path": "skills/devops-sre/azure-diagnostics/scripts/appservice-diagnostics.sh",
           "owner": "azure-diagnostics",
-          "sha256": "503a3a6d83a2b555ea404f467ff6aff7495c7d8e519bfbe70bd2a53e863de362",
+          "sha256": "210e25beeaf94116a7829654782206d5cea7e7f0dd97e5869c171851e71051fc",
           "mode": "100644"
         },
         {
           "path": "skills/devops-sre/azure-diagnostics/scripts/containerapp-diagnostics.ps1",
           "owner": "azure-diagnostics",
-          "sha256": "ba33255d6deb9051cbd0aebf1da5bccaf88e4bf82bcb557ced7221563d55c53b",
+          "sha256": "f01c4a47de3c01d2d616d7521a5e26df0cc95f155c93bbec465cd82d792fe910",
           "mode": "100644"
         },
         {
           "path": "skills/devops-sre/azure-diagnostics/scripts/containerapp-diagnostics.sh",
           "owner": "azure-diagnostics",
-          "sha256": "bb9bb8f2bbf92aa9c0ac5390966028e46e038b1eac74b6d92095c6cf40ad8d5c",
+          "sha256": "f393206b606e0d5d5eb4e6505393dd9e8c0463adf6b1693d47dd750ff7179e80",
           "mode": "100644"
         },
         {
@@ -1581,17 +1603,17 @@
       "normalized_slug": "improve-codebase-architecture",
       "status": "verified_in_repo",
       "repo_skill": "skills/developer-engineering/improve-codebase-architecture/SKILL.md",
-      "source": "https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/improve-codebase-architecture/SKILL.md",
-      "notes": "Pinned licensed upstream and reviewed authorization-limited local overlay; imported scripts not executed. 2026-11-17: commit-aware semantic review at 49dd158d1076134a641b33efb035946536778336; preserved local curation and executable assets; see docs/maintenance-audit-2026-11-17.md. Local versions are not upstream releases.",
+      "source": "https://github.com/mattpocock/skills/blob/d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/engineering/improve-codebase-architecture/SKILL.md",
+      "notes": "Pinned licensed upstream and reviewed authorization-limited local overlay; imported scripts not executed. 2026-11-17: commit-aware semantic review at 49dd158d1076134a641b33efb035946536778336; preserved local curation and executable assets; see docs/maintenance-audit-2026-11-17.md. Local versions are not upstream releases. 2026-11-29: curated review against mattpocock/skills v1.3.2 (d1478fcb140db0b93c0c8df17bcfd311844749d0; main HEAD bbadaa631c37af594e5a05c9cefacd9956136b18 has 0 skill-path diff); synced fresh-context-window guidance in SKILL.md and references/design-it-twice.md; retained local cross-agent boundaries and zh_description.",
       "upstream": {
         "repo": "mattpocock/skills",
         "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
-        "ref": "49dd158d1076134a641b33efb035946536778336",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "49dd158d1076134a641b33efb035946536778336",
+        "ref": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
         "sync_mode": "monitor",
-        "path_commit": "d80fa0f4ebe0c5714af0adf8670336065233ecc6"
+        "path_commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1635,20 +1657,20 @@
           ],
           "tracking": {
             "channel": "fixed_ref",
-            "ref": "49dd158d1076134a641b33efb035946536778336",
-            "resolved_commit": "49dd158d1076134a641b33efb035946536778336",
-            "path_commit": "d80fa0f4ebe0c5714af0adf8670336065233ecc6",
-            "content_sha256": "3d1f8738ea7922f2b35e018149246ae95655ebc3dfab9629f03ecdfbe1eb3ff3",
+            "ref": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+            "resolved_commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+            "path_commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+            "content_sha256": "b3286d7e40c0bf4bda0e9b328e0757bffbacecc4ec3647f132b3ddf246770ac0",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
               "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
               "spdx": "MIT",
-              "resolved_commit": "49dd158d1076134a641b33efb035946536778336",
+              "resolved_commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17"
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29"
           }
         }
       ],
@@ -1656,7 +1678,7 @@
         {
           "path": "skills/developer-engineering/improve-codebase-architecture/SKILL.md",
           "owner": "improve-codebase-architecture",
-          "sha256": "3d1f8738ea7922f2b35e018149246ae95655ebc3dfab9629f03ecdfbe1eb3ff3",
+          "sha256": "b3286d7e40c0bf4bda0e9b328e0757bffbacecc4ec3647f132b3ddf246770ac0",
           "mode": "100644"
         },
         {
@@ -1686,7 +1708,7 @@
         {
           "path": "skills/developer-engineering/improve-codebase-architecture/references/design-it-twice.md",
           "owner": "improve-codebase-architecture",
-          "sha256": "52b52e75655a27aea59c6966b410bac82448968ad46ef1ebb9f07c274e3ae010",
+          "sha256": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
           "mode": "100644"
         }
       ],

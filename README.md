@@ -540,7 +540,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`lark-workflow-meeting-summary`](./skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary/)：用于汇总指定时间范围内的飞书会议纪要，并生成结构化会议报告或周报。
 - [`lark-workflow-standup-report`](./skills/knowledge-and-pm-integrations/lark-workflow-standup-report/)：用于汇总指定日期的飞书日程与未完成任务，生成站会或日程待办摘要。
 - [`linear`](./skills/knowledge-and-pm-integrations/linear/)：需要通过 GraphQL API 创建、查询或更新 Linear issue、项目和状态流转时使用。
-- [`llm-wiki`](./skills/knowledge-and-pm-integrations/llm-wiki/)：用于构建、查询和维护 Karpathy 风格的互联 Markdown LLM 知识库。
+- [`llm-wiki`](./skills/knowledge-and-pm-integrations/llm-wiki/)：用于构建、查询与审核 Karpathy 风格互联 Markdown LLM 知识库及可选 Typed Graph 模式。
 - [`lore`](./skills/knowledge-and-pm-integrations/lore/)：跨智能体知识沉淀、模式提炼和最佳实践传播。
 - [`notion-knowledge-capture`](./skills/knowledge-and-pm-integrations/notion-knowledge-capture/)：需要把对话、决策或笔记整理成结构化 Notion 页面，或更新已有知识页时使用。
 - [`notion-meeting-intelligence`](./skills/knowledge-and-pm-integrations/notion-meeting-intelligence/)：会议前基于 Notion 上下文准备议程、预读材料和待决事项时使用。

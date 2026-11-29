@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/alirezarezvani/claude-skills",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-11-29",
     "note": "Curated from alirezarezvani/claude-skills with upstream tracking enabled."
   },
   "official_references": [
@@ -25,9 +25,9 @@
         "path": "engineering/agenthub/skills/agenthub/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
         "path_commit": "6278f7302d5e2e27943ed34fb4e9f7058dda9b1b"
       },
       "kind": "overlay",
@@ -102,17 +102,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+            "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
             "path_commit": "6278f7302d5e2e27943ed34fb4e9f7058dda9b1b",
             "content_sha256": "3a2f8848ae591c142293afa00b30af88e48db97c669d54955ecbe109e490727f",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639",
               "content_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
               "spdx": "MIT",
-              "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+              "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
               "api_spdx": "MIT"
             }
           }
@@ -255,9 +255,9 @@
         "repo": "alirezarezvani/claude-skills",
         "path": "engineering-team/skills/security-pen-testing/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
         "sync_mode": "monitor",
         "path_commit": "6278f7302d5e2e27943ed34fb4e9f7058dda9b1b"
       },
@@ -313,17 +313,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+            "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
             "path_commit": "6278f7302d5e2e27943ed34fb4e9f7058dda9b1b",
             "content_sha256": "02b52903320951428f0bc443d6d1c6539007c7e86f7fd37dd47398467001fccd",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639",
               "content_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
               "spdx": "MIT",
-              "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+              "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
               "api_spdx": "MIT"
             }
           }
@@ -392,9 +392,9 @@
         "repo": "alirezarezvani/claude-skills",
         "path": "ra-qm-team/skills/information-security-manager-iso27001/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
         "sync_mode": "monitor",
         "path_commit": "b078bb8996405fe980c384136f6ed9226cbf2489"
       },
@@ -445,17 +445,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+            "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
             "path_commit": "b078bb8996405fe980c384136f6ed9226cbf2489",
             "content_sha256": "387496de0f7493ccf052c3cd8cd5408c6b07d452a95c8a9c445970607ad4930c",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639",
               "content_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
               "spdx": "MIT",
-              "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+              "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
               "api_spdx": "MIT"
             }
           }
@@ -518,9 +518,9 @@
         "repo": "alirezarezvani/claude-skills",
         "path": "product-team/skills/landing-page-generator/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
         "sync_mode": "monitor",
         "path_commit": "91a20bafbdba2d03be133b7bf55571ceeeade638"
       },
@@ -571,17 +571,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+            "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
             "path_commit": "91a20bafbdba2d03be133b7bf55571ceeeade638",
             "content_sha256": "7d9905fe0ca09d842d3a242968fe82b2533bc0448b6c88b87c33795ff5b944e3",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639",
               "content_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
               "spdx": "MIT",
-              "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+              "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
               "api_spdx": "MIT"
             }
           }
@@ -644,9 +644,9 @@
         "repo": "alirezarezvani/claude-skills",
         "path": "finance/skills/saas-metrics-coach/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
         "sync_mode": "monitor",
         "path_commit": "b078bb8996405fe980c384136f6ed9226cbf2489"
       },
@@ -702,17 +702,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+            "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
             "path_commit": "b078bb8996405fe980c384136f6ed9226cbf2489",
             "content_sha256": "87795e7d76b452ea4070efb5b7b4a3ccb0e0613a8be73792c42aba142193bc43",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639",
               "content_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
               "spdx": "MIT",
-              "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+              "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
               "api_spdx": "MIT"
             }
           }
@@ -781,9 +781,9 @@
         "repo": "alirezarezvani/claude-skills",
         "path": "engineering-team/skills/senior-architect/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
         "sync_mode": "monitor",
         "path_commit": "5093bfdba71c319415e6ec7f01286c42aff183a8"
       },
@@ -839,17 +839,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+            "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
             "path_commit": "5093bfdba71c319415e6ec7f01286c42aff183a8",
             "content_sha256": "3789d2d26d076c5423ca80ee4582c83161e3ba7e5ceb7c5420ba9d2d09a244e7",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639",
               "content_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
               "spdx": "MIT",
-              "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+              "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
               "api_spdx": "MIT"
             }
           }
@@ -918,9 +918,9 @@
         "repo": "alirezarezvani/claude-skills",
         "path": "engineering/skills/skill-security-auditor/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
         "sync_mode": "monitor",
         "path_commit": "f11fccbb2bfada760b26b3c8d581dc7dc9984a9d"
       },
@@ -956,17 +956,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+            "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
             "path_commit": "f11fccbb2bfada760b26b3c8d581dc7dc9984a9d",
             "content_sha256": "e1a4b6d16446c0f342e4ecbce5145e5493ff4536686f628e5ad9abdcdaab8918",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639",
               "content_sha256": "a20126646f93d32a8989c3cf4772d59194f405034f7babe7daebeac22b8ab151",
               "spdx": "MIT",
-              "resolved_commit": "f8593c4941210a621a6629ce1da9e07897976d5f",
+              "resolved_commit": "d3cc4c620288c571a95efc898edc91f522acaa7f",
               "api_spdx": "MIT"
             }
           }
@@ -1062,6 +1062,13 @@
       "date": "2026-11-17",
       "method": "commit-aware-manual-monitor-review",
       "target": "alirezarezvani/claude-skills@f8593c4941210a621a6629ce1da9e07897976d5f",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-11-29",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "alirezarezvani/claude-skills@d3cc4c620288c571a95efc898edc91f522acaa7f",
       "result": "success",
       "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }

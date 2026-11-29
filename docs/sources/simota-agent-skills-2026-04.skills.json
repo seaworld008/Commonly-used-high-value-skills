@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/simota/agent-skills",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-11-29",
     "note": "Curated per-category import from simota/agent-skills; refresh with scripts/sync_simota_agent_skills.py."
   },
   "official_references": [
@@ -24,9 +24,9 @@
         "repo": "simota/agent-skills",
         "path": "builder/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83"
       },
@@ -168,17 +168,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
             "content_sha256": "f75e49a95ce53f41a0e8f19a39d41be5b1b05b2c0d7a24409740e1626b609eba",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -687,9 +687,9 @@
         "repo": "simota/agent-skills",
         "path": "gateway/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -816,17 +816,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "3fb30e72673cd27947f2278c75a3e7650b7c5d5b2de104a6134e1de09d6f0eda",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -1207,9 +1207,9 @@
         "repo": "simota/agent-skills",
         "path": "schema/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -1336,17 +1336,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "96a1493a9adc2de3d9a3b5c7f084ff6dd21c5ae72053fc15353c2862d8416a9a",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -1727,9 +1727,9 @@
         "repo": "simota/agent-skills",
         "path": "nexus/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "41329a67a9b1e737f2d3f0c817ae025b3a3a45f5"
       },
@@ -2171,17 +2171,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "41329a67a9b1e737f2d3f0c817ae025b3a3a45f5",
             "content_sha256": "11319f193f8ff7263930009fcf2c56f9ec21744cf9df2d762ec266960f3bb6a4",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -3260,9 +3260,9 @@
         "repo": "simota/agent-skills",
         "path": "sherpa/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -3359,17 +3359,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "f6d4a01127dfba217ec52b2d07f1de348e6938ba20b94ad348d64af108b84a12",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -3590,9 +3590,9 @@
         "repo": "simota/agent-skills",
         "path": "rally/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -3669,17 +3669,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "fbe6564043eae7ac99ab26d9832fa38b7bdc12274e82f34b7f73b02c4544dec5",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -3923,9 +3923,9 @@
         "repo": "simota/agent-skills",
         "path": "oracle/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -4027,17 +4027,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "2a72fb5fe47ea3e48841a6a313104eab2742a0a82db6d29137cec575dca6eb19",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -4496,9 +4496,9 @@
         "repo": "simota/agent-skills",
         "path": "sigil/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "41329a67a9b1e737f2d3f0c817ae025b3a3a45f5"
       },
@@ -4605,17 +4605,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "41329a67a9b1e737f2d3f0c817ae025b3a3a45f5",
             "content_sha256": "b57864783a336c7314f780c952457c5ceafff00dc18a66b79c955f25bb78d4cb",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -4893,9 +4893,9 @@
         "repo": "simota/agent-skills",
         "path": "guardian/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -5017,17 +5017,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "81c577c370af2f3f8908c9d21ac70508a44c7f1bd8231636291887cc49bf5766",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -6221,9 +6221,9 @@
         "repo": "simota/agent-skills",
         "path": "beacon/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "2fd01108f9011d59515a5c94109acce2f815c6bd"
       },
@@ -6320,17 +6320,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "2fd01108f9011d59515a5c94109acce2f815c6bd",
             "content_sha256": "0b9629b3f1880debbd1892301a415ee52c466f6fd496b6f835e6252518fda6fd",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -6551,9 +6551,9 @@
         "repo": "simota/agent-skills",
         "path": "triage/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83"
       },
@@ -6615,17 +6615,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
             "content_sha256": "56d95659d3ce8bc48cbe04743d0d1b069ad8683debd9e0ff9eff075079df1e7c",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -6829,9 +6829,9 @@
         "repo": "simota/agent-skills",
         "path": "gear/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634"
       },
@@ -6948,17 +6948,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
             "content_sha256": "b43be03a70e5a76f56132435aba4c785a30376e64c8d332d2655d1df35352d7e",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -7272,9 +7272,9 @@
         "repo": "simota/agent-skills",
         "path": "ledger/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634"
       },
@@ -7366,17 +7366,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
             "content_sha256": "eebfa6f6514871a6c0beddb28a7b05c31be73d1188d89933bb0b06398c0cc426",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -8285,9 +8285,9 @@
         "repo": "simota/agent-skills",
         "path": "growth/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634"
       },
@@ -8389,17 +8389,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
             "content_sha256": "4804a17a99507fb492d8eb3675210009d05e8450361a1008a39a8f8d665617b9",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -8673,9 +8673,9 @@
         "repo": "simota/agent-skills",
         "path": "compete/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -8842,17 +8842,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "cc5ba9441ebffe8ebef8948e4a6d5c044b57e2b1c9f4ef04bf20123f75bb89ae",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -9248,9 +9248,9 @@
         "repo": "simota/agent-skills",
         "path": "pulse/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "1e2138308d4398e861a0873835142b288ce36e9f"
       },
@@ -9347,17 +9347,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "1e2138308d4398e861a0873835142b288ce36e9f",
             "content_sha256": "6d97ca369fab22ebd2cb078cb2598f9b8b4ced792d3ee4e74df0bfb96473890e",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -10023,9 +10023,9 @@
         "repo": "simota/agent-skills",
         "path": "stage/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634"
       },
@@ -10082,17 +10082,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
             "content_sha256": "30ba563296937c74218f09f544d8eb0226fc83687317fda68be491b1520c217f",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -10421,9 +10421,9 @@
         "repo": "simota/agent-skills",
         "path": ".agents/skills/lore/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -10480,17 +10480,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "b93b7628d161b5bb1c628d2176610748d3558658aab351472d23155453879a5c",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -10630,9 +10630,9 @@
         "repo": "simota/agent-skills",
         "path": "tome/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634"
       },
@@ -10734,17 +10734,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
             "content_sha256": "5f5691a8ca85e2888d53e07791ef9b1c585d808dbe42c048adc83e78cf619660",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -11007,9 +11007,9 @@
         "repo": "simota/agent-skills",
         "path": "grove/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "27f6d8accb0a75376f660bb23b23117e1f264bca"
       },
@@ -11136,17 +11136,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "27f6d8accb0a75376f660bb23b23117e1f264bca",
             "content_sha256": "b1c62c87092031c29f58dad643ccfba6192b969ec3f445b0c9b15ef0ec773b74",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -12052,9 +12052,9 @@
         "repo": "simota/agent-skills",
         "path": "voice/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "41329a67a9b1e737f2d3f0c817ae025b3a3a45f5"
       },
@@ -12121,17 +12121,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "41329a67a9b1e737f2d3f0c817ae025b3a3a45f5",
             "content_sha256": "4cf79e0fd53be34301c90e2c877ef73d15140234e00a9aa0e4835f000c67d707",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -12341,9 +12341,9 @@
         "repo": "simota/agent-skills",
         "path": "trace/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "1e2138308d4398e861a0873835142b288ce36e9f"
       },
@@ -12410,17 +12410,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "1e2138308d4398e861a0873835142b288ce36e9f",
             "content_sha256": "7b6cd09a17b5445f0d55df431ca2466ee8436e0dfbde8431c79fa6b2f85d057f",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -12777,9 +12777,9 @@
         "repo": "simota/agent-skills",
         "path": "breach/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634"
       },
@@ -12846,17 +12846,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
             "content_sha256": "7f01b57d854cdb1ab9a2019d594d7935722b3cc3425e1ea6092505d4a717f5a1",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -13030,9 +13030,9 @@
         "repo": "simota/agent-skills",
         "path": "cloak/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634"
       },
@@ -13084,17 +13084,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
             "content_sha256": "be0f5435f6453c8f49855dba5ea65336ced5c23dc084f2a7adb6e7ae194137cc",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -13966,9 +13966,9 @@
         "repo": "simota/agent-skills",
         "path": "scaffold/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -14060,17 +14060,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "de87d6c972cace93aac3c4eaaec690d6f8bf49603bddea06ff233f4cff210663",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -14809,9 +14809,9 @@
         "repo": "simota/agent-skills",
         "path": "cast/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634"
       },
@@ -14898,17 +14898,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
             "content_sha256": "66a041a203bacbffb41eba3251e0770a32bde70b7bb07ef37bd3e9da814e8560",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -15117,9 +15117,9 @@
         "repo": "simota/agent-skills",
         "path": "omen/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05"
       },
@@ -15191,17 +15191,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "e7cdf4572c7ba74d462a1feecf65c30a36fefb05",
             "content_sha256": "ecb3dfc5620095b9195c85a12c4f4ca34321094eb62b9a5d55920dbdb2a3dbc9",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -15520,9 +15520,9 @@
         "repo": "simota/agent-skills",
         "path": "lens/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634"
       },
@@ -15604,17 +15604,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "350ad2b18cb8092a3c8c0ccc15e97622a78f2634",
             "content_sha256": "226cb0e83ad30bd07f80ae14eccd4f69d2a4230963da15bc7498d489b8503986",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -15787,9 +15787,9 @@
         "repo": "simota/agent-skills",
         "path": "scout/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "41329a67a9b1e737f2d3f0c817ae025b3a3a45f5"
       },
@@ -15906,17 +15906,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "41329a67a9b1e737f2d3f0c817ae025b3a3a45f5",
             "content_sha256": "590de4a5e99c6e1150d0b61d27b4f4ec990066206bca7859ac88724f132e129d",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -16252,9 +16252,9 @@
         "repo": "simota/agent-skills",
         "path": "ripple/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+        "last_checked_at": "2026-11-29",
+        "last_synced_at": "2026-11-29",
+        "last_synced_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
         "sync_mode": "monitor",
         "path_commit": "b77bfa4e843cea275afee9c7bbae83966ea8e30e"
       },
@@ -16321,17 +16321,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+            "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
             "path_commit": "b77bfa4e843cea275afee9c7bbae83966ea8e30e",
             "content_sha256": "d80df7f3c762dedee9f793675777b61ea9618401a4186a2887e81b73ebfcaa13",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-11-29",
+            "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
               "content_sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
               "spdx": "MIT",
-              "resolved_commit": "c1189c2111e47c1a38378e238ca027d3c231ec83",
+              "resolved_commit": "b17017cb8d32e0334c57fc540bf372989643da39",
               "api_spdx": "MIT"
             }
           }
@@ -16537,6 +16537,13 @@
       "date": "2026-11-17",
       "method": "commit-aware-manual-monitor-review",
       "target": "simota/agent-skills@c1189c2111e47c1a38378e238ca027d3c231ec83",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-11-29",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "simota/agent-skills@b17017cb8d32e0334c57fc540bf372989643da39",
       "result": "success",
       "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }
