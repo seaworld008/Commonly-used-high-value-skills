@@ -8,7 +8,16 @@ All notable changes to this repository are documented here.
 <!-- AUTO-CHANGELOG:START -->
 ### 自动更新 / Automated updates
 
-变更范围 / Revision range: `v7.0.1..HEAD`.
+变更范围 / Revision range: `v7.1.0..HEAD`.
+
+此范围内暂无可归类的变更。 / No categorized changes in this range.
+<!-- AUTO-CHANGELOG:END -->
+
+## [7.1.0] - 2026-11-29
+
+### 自动更新 / Automated updates
+
+变更范围 / Revision range: `v7.0.1..v7.1.0`.
 
 #### [2026-11-29]
 
@@ -30,7 +39,6 @@ All notable changes to this repository are documented here.
 
 ##### Changed
 - refine bilingual READMEs into evergreen structure and align view sync
-<!-- AUTO-CHANGELOG:END -->
 
 ## [7.0.1] - 2026-11-25
 
