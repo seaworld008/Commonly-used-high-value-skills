@@ -127,7 +127,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 67,
+      "line_count": 74,
       "path": "skills/ai-agent-platform/azure-ai/SKILL.md"
     },
     {
@@ -147,7 +147,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 64,
+      "line_count": 71,
       "path": "skills/ai-agent-platform/azure-aigateway/SKILL.md"
     },
     {
@@ -712,7 +712,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 66,
+      "line_count": 73,
       "path": "skills/ai-workflow/diagnosing-bugs/SKILL.md"
     },
     {
@@ -1474,7 +1474,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 66,
+      "line_count": 72,
       "path": "skills/deployment-platforms/azure-deploy/SKILL.md"
     },
     {
@@ -1576,7 +1576,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 68,
+      "line_count": 72,
       "path": "skills/deployment-platforms/python-appservice-deploy/SKILL.md"
     },
     {
@@ -1757,7 +1757,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 66,
+      "line_count": 73,
       "path": "skills/developer-engineering/azure-kusto/SKILL.md"
     },
     {
@@ -2139,7 +2139,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 66,
+      "line_count": 73,
       "path": "skills/developer-engineering/migrate-to-shoehorn/SKILL.md"
     },
     {
@@ -2324,7 +2324,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 71,
+      "line_count": 77,
       "path": "skills/developer-engineering/prisma-database-setup/SKILL.md"
     },
     {
@@ -2344,7 +2344,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 70,
+      "line_count": 78,
       "path": "skills/developer-engineering/prisma-driver-adapter-implementation/SKILL.md"
     },
     {
@@ -2364,7 +2364,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 69,
+      "line_count": 73,
       "path": "skills/developer-engineering/prisma-postgres-setup/SKILL.md"
     },
     {
@@ -2550,7 +2550,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 65,
+      "line_count": 71,
       "path": "skills/developer-engineering/setup-ts-deep-modules/SKILL.md"
     },
     {
@@ -2756,7 +2756,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 67,
+      "line_count": 74,
       "path": "skills/developer-engineering/vercel-composition-patterns/SKILL.md"
     },
     {
@@ -2861,7 +2861,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 64,
+      "line_count": 72,
       "path": "skills/devops-sre/azure-cloud-migrate/SKILL.md"
     },
     {
@@ -2901,7 +2901,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 67,
+      "line_count": 74,
       "path": "skills/devops-sre/azure-enterprise-infra-planner/SKILL.md"
     },
     {
@@ -2942,7 +2942,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 65,
+      "line_count": 71,
       "path": "skills/devops-sre/azure-messaging/SKILL.md"
     },
     {
@@ -2962,7 +2962,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 70,
+      "line_count": 80,
       "path": "skills/devops-sre/azure-prepare/SKILL.md"
     },
     {
@@ -2982,7 +2982,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 67,
+      "line_count": 71,
       "path": "skills/devops-sre/azure-storage/SKILL.md"
     },
     {
@@ -3002,7 +3002,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 66,
+      "line_count": 70,
       "path": "skills/devops-sre/azure-validate/SKILL.md"
     },
     {
@@ -3527,7 +3527,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 66,
+      "line_count": 72,
       "path": "skills/engineering-workflow-automation/setup-pre-commit/SKILL.md"
     },
     {
@@ -4145,7 +4145,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 69,
+      "line_count": 77,
       "path": "skills/growth-operations-xiaohongshu/reddit-automation/SKILL.md"
     },
     {
@@ -4319,7 +4319,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 72,
+      "line_count": 77,
       "path": "skills/knowledge-and-pm-integrations/lark-apps/SKILL.md"
     },
     {
@@ -5047,7 +5047,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 68,
+      "line_count": 73,
       "path": "skills/multimodal-media/hyperframes-animation/SKILL.md"
     },
     {
@@ -5067,7 +5067,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 67,
+      "line_count": 78,
       "path": "skills/multimodal-media/hyperframes-creative/SKILL.md"
     },
     {
@@ -5941,7 +5941,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 70,
+      "line_count": 74,
       "path": "skills/product-design/design-mobile-apps/SKILL.md"
     },
     {
@@ -5961,7 +5961,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 68,
+      "line_count": 74,
       "path": "skills/product-design/ios-design/SKILL.md"
     },
     {
@@ -6150,7 +6150,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 64,
+      "line_count": 70,
       "path": "skills/product-design/ui-taste/SKILL.md"
     },
     {
@@ -6236,7 +6236,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 66,
+      "line_count": 72,
       "path": "skills/product-design/web-design-guidelines/SKILL.md"
     },
     {
@@ -6256,7 +6256,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 68,
+      "line_count": 73,
       "path": "skills/security-and-reliability/azure-compliance/SKILL.md"
     },
     {
@@ -6358,7 +6358,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 68,
+      "line_count": 76,
       "path": "skills/security-and-reliability/entra-app-registration/SKILL.md"
     },
     {
@@ -6841,7 +6841,7 @@
       "complexity": "intermediate",
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08",
-      "line_count": 70,
+      "line_count": 79,
       "path": "skills/task-understanding-decomposition/research/SKILL.md"
     },
     {
