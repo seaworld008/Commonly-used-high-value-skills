@@ -1,6 +1,6 @@
 # Tags Index
 
-> Auto-generated from 1160 skill-tag mappings across 534 tags.
+> Auto-generated from 1165 skill-tag mappings across 536 tags.
 > Last updated: see git log.
 
 ## Quick Navigation
@@ -15,10 +15,10 @@
 - [`lark-cli`](#lark-cli) (22)
 - [`security`](#security) (21)
 - [`finance`](#finance) (16)
+- [`automation`](#automation) (15)
 - [`design`](#design) (15)
 - [`growth`](#growth) (15)
 - [`planning`](#planning) (15)
-- [`automation`](#automation) (14)
 - [`marketing`](#marketing) (13)
 - [`sre`](#sre) (13)
 - [`devops`](#devops) (12)
@@ -30,6 +30,7 @@
 - [`designer`](#designer) (6)
 - [`mcp`](#mcp) (6)
 - [`accessibility`](#accessibility) (5)
+- [`cli`](#cli) (5)
 - [`code-review`](#code-review) (5)
 - [`expert`](#expert) (5)
 - [`frontend`](#frontend) (5)
@@ -39,7 +40,6 @@
 - [`best`](#best) (4)
 - [`builder`](#builder) (4)
 - [`ci`](#ci) (4)
-- [`cli`](#cli) (4)
 - [`cve`](#cve) (4)
 - [`database`](#database) (4)
 - [`deploy`](#deploy) (4)
@@ -59,6 +59,7 @@
 - [`vulnerability-scanning`](#vulnerability-scanning) (4)
 - [`appsec`](#appsec) (3)
 - [`architecture`](#architecture) (3)
+- [`browser`](#browser) (3)
 - [`cloudflare`](#cloudflare) (3)
 - [`creator`](#creator) (3)
 - [`generator`](#generator) (3)
@@ -90,7 +91,6 @@
 - [`auditor`](#auditor) (2)
 - [`authorization`](#authorization) (2)
 - [`azure`](#azure) (2)
-- [`browser`](#browser) (2)
 - [`checker`](#checker) (2)
 - [`code-scanning`](#code-scanning) (2)
 - [`codebase`](#codebase) (2)
@@ -149,6 +149,7 @@
 - [`ab-testing`](#ab-testing) (1)
 - [`academic`](#academic) (1)
 - [`acquisition`](#acquisition) (1)
+- [`adapters`](#adapters) (1)
 - [`address`](#address) (1)
 - [`adhd`](#adhd) (1)
 - [`agent-audit`](#agent-audit) (1)
@@ -487,6 +488,7 @@
 - [`stock`](#stock) (1)
 - [`store`](#store) (1)
 - [`strategist`](#strategist) (1)
+- [`structured-output`](#structured-output) (1)
 - [`subagent`](#subagent) (1)
 - [`suite`](#suite) (1)
 - [`summary`](#summary) (1)
@@ -911,6 +913,28 @@
 | [sec-filing-reviewer](skills/finance-investing/sec-filing-reviewer) | finance-investing | ★★★★☆ | Use when reviewing SEC filings, extracting material risk disclosures, scanning 1 |
 | [stock-screener-builder](skills/finance-investing/stock-screener-builder) | finance-investing | ★★★★☆ | Use when building a stock screen, filtering a universe by valuation, growth, qua |
 
+## automation
+
+**15 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [guardian](skills/engineering-workflow-automation/guardian) | engineering-workflow-automation | ★★★★★ | Use when preparing or reviewing commits and pull requests: classify changes, sco |
+| [harvest](skills/engineering-workflow-automation/harvest) | engineering-workflow-automation | ★★★★★ | Collecting GitHub PR data and generating work reports. Retrieves PR info via gh  |
+| [latch](skills/engineering-workflow-automation/latch) | engineering-workflow-automation | ★★★★★ | Proposing, configuring, debugging, and maintaining Claude Code hooks (PreToolUse |
+| [linkedin-growth](skills/growth-operations-xiaohongshu/linkedin-growth) | growth-operations-xiaohongshu | ★★★★★ | Manage LinkedIn lead qualification and follow-up workflows through linkedin-cli  |
+| [linkedin](skills/operations-general/linkedin) | operations-general | ★★★★★ | General-purpose LinkedIn automation – fetch profiles, search people and companie |
+| [agent-browser](skills/engineering-workflow-automation/agent-browser) | engineering-workflow-automation | ★★★★☆ | Automate authorized web workflows with the agent-browser CLI: task sessions, acc |
+| [jupyter-notebook](skills/engineering-workflow-automation/jupyter-notebook) | engineering-workflow-automation | ★★★★☆ | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) |
+| [playwright](skills/engineering-workflow-automation/playwright) | engineering-workflow-automation | ★★★★☆ | Use when the task requires automating a real browser from the terminal (navigati |
+| [web-scraper](skills/engineering-workflow-automation/web-scraper) | engineering-workflow-automation | ★★★★☆ | Use when users need webpage scraping, structured data extraction, crawling strat |
+| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
+| [billing-automation](skills/engineering-workflow-automation/billing-automation) | engineering-workflow-automation | ★★★☆☆ | Build automated billing systems for recurring payments, invoicing, subscription  |
+| [gh-address-comments](skills/engineering-workflow-automation/gh-address-comments) | engineering-workflow-automation | ★★★☆☆ | Use when addressing GitHub PR review comments or issue comments on the current b |
+| [gh-fix-ci](skills/engineering-workflow-automation/gh-fix-ci) | engineering-workflow-automation | ★★★☆☆ | Use when inspecting and fixing failing GitHub Actions PR checks using gh CLI log |
+| [opencli-usage](skills/engineering-workflow-automation/opencli-usage) | engineering-workflow-automation | ★★★☆☆ | Use OpenCLI to discover and invoke website adapters, inspect command inputs, and |
+| [yeet](skills/engineering-workflow-automation/yeet) | engineering-workflow-automation | ★★★☆☆ | Use only when explicitly asked to stage, commit, push, and open a GitHub pull re |
+
 ## design
 
 **15 skills**
@@ -976,27 +1000,6 @@
 | [brainstorming](skills/ai-workflow/brainstorming) | ai-workflow | ★★★☆☆ | Use before creative product or engineering work when the user wants to design a  |
 | [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Use when executing implementation plans with independent tasks in the current se |
 | [grill-me](skills/task-understanding-decomposition/grill-me) | task-understanding-decomposition | ★★★☆☆ | Stress-test a plan, design, or decision when the user explicitly asks to be gril |
-
-## automation
-
-**14 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [guardian](skills/engineering-workflow-automation/guardian) | engineering-workflow-automation | ★★★★★ | Use when preparing or reviewing commits and pull requests: classify changes, sco |
-| [harvest](skills/engineering-workflow-automation/harvest) | engineering-workflow-automation | ★★★★★ | Collecting GitHub PR data and generating work reports. Retrieves PR info via gh  |
-| [latch](skills/engineering-workflow-automation/latch) | engineering-workflow-automation | ★★★★★ | Proposing, configuring, debugging, and maintaining Claude Code hooks (PreToolUse |
-| [linkedin-growth](skills/growth-operations-xiaohongshu/linkedin-growth) | growth-operations-xiaohongshu | ★★★★★ | Manage LinkedIn lead qualification and follow-up workflows through linkedin-cli  |
-| [linkedin](skills/operations-general/linkedin) | operations-general | ★★★★★ | General-purpose LinkedIn automation – fetch profiles, search people and companie |
-| [agent-browser](skills/engineering-workflow-automation/agent-browser) | engineering-workflow-automation | ★★★★☆ | Automate authorized web workflows with the agent-browser CLI: task sessions, acc |
-| [jupyter-notebook](skills/engineering-workflow-automation/jupyter-notebook) | engineering-workflow-automation | ★★★★☆ | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) |
-| [playwright](skills/engineering-workflow-automation/playwright) | engineering-workflow-automation | ★★★★☆ | Use when the task requires automating a real browser from the terminal (navigati |
-| [web-scraper](skills/engineering-workflow-automation/web-scraper) | engineering-workflow-automation | ★★★★☆ | Use when users need webpage scraping, structured data extraction, crawling strat |
-| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
-| [billing-automation](skills/engineering-workflow-automation/billing-automation) | engineering-workflow-automation | ★★★☆☆ | Build automated billing systems for recurring payments, invoicing, subscription  |
-| [gh-address-comments](skills/engineering-workflow-automation/gh-address-comments) | engineering-workflow-automation | ★★★☆☆ | Use when addressing GitHub PR review comments or issue comments on the current b |
-| [gh-fix-ci](skills/engineering-workflow-automation/gh-fix-ci) | engineering-workflow-automation | ★★★☆☆ | Use when inspecting and fixing failing GitHub Actions PR checks using gh CLI log |
-| [yeet](skills/engineering-workflow-automation/yeet) | engineering-workflow-automation | ★★★☆☆ | Use only when explicitly asked to stage, commit, push, and open a GitHub pull re |
 
 ## marketing
 
@@ -1172,6 +1175,18 @@
 | [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
 | [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
 
+## cli
+
+**5 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [cli-demo-generator](skills/developer-engineering/cli-demo-generator) | developer-engineering | ★★★★★ | Create terminal recordings and animated CLI demo GIFs from command workflows or  |
+| [linkedin](skills/operations-general/linkedin) | operations-general | ★★★★★ | General-purpose LinkedIn automation – fetch profiles, search people and companie |
+| [hermes-agent](skills/ai-agent-platform/hermes-agent) | ai-agent-platform | ★★★★☆ | Use, configure, theme, extend, and orchestrate Hermes Agent. |
+| [lark-meeting](skills/knowledge-and-pm-integrations/lark-meeting) | knowledge-and-pm-integrations | ★★★★☆ | Use Lark CLI to locate meetings, manage Minutes and AI notes, inspect transcript |
+| [opencli-usage](skills/engineering-workflow-automation/opencli-usage) | engineering-workflow-automation | ★★★☆☆ | Use OpenCLI to discover and invoke website adapters, inspect command inputs, and |
+
 ## code-review
 
 **5 skills**
@@ -1273,17 +1288,6 @@
 | [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
 | [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
 | [semgrep-appsec-scanner](skills/security-and-reliability/semgrep-appsec-scanner) | security-and-reliability | ★★★★☆ | Use when running Semgrep SAST on source code: registry or custom rules, secrets  |
-
-## cli
-
-**4 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [cli-demo-generator](skills/developer-engineering/cli-demo-generator) | developer-engineering | ★★★★★ | Create terminal recordings and animated CLI demo GIFs from command workflows or  |
-| [linkedin](skills/operations-general/linkedin) | operations-general | ★★★★★ | General-purpose LinkedIn automation – fetch profiles, search people and companie |
-| [hermes-agent](skills/ai-agent-platform/hermes-agent) | ai-agent-platform | ★★★★☆ | Use, configure, theme, extend, and orchestrate Hermes Agent. |
-| [lark-meeting](skills/knowledge-and-pm-integrations/lark-meeting) | knowledge-and-pm-integrations | ★★★★☆ | Use Lark CLI to locate meetings, manage Minutes and AI notes, inspect transcript |
 
 ## cve
 
@@ -1491,6 +1495,16 @@
 | [andrej-karpathy-skills](skills/ai-workflow/andrej-karpathy-skills) | ai-workflow | ★★★★☆ | Karpathy-inspired coding discipline for AI agents: think before coding, keep cha |
 | [improve-codebase-architecture](skills/developer-engineering/improve-codebase-architecture) | developer-engineering | ★★★☆☆ | Use when reviewing module boundaries, interface depth, and high-leverage archite |
 | [live-panel](skills/multimodal-media/live-panel) | multimodal-media | ★★★☆☆ | Use when rendering animated system architecture diagrams or interactive status p |
+
+## browser
+
+**3 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
+| [agent-browser](skills/engineering-workflow-automation/agent-browser) | engineering-workflow-automation | ★★★★☆ | Automate authorized web workflows with the agent-browser CLI: task sessions, acc |
+| [opencli-usage](skills/engineering-workflow-automation/opencli-usage) | engineering-workflow-automation | ★★★☆☆ | Use OpenCLI to discover and invoke website adapters, inspect command inputs, and |
 
 ## cloudflare
 
@@ -1792,15 +1806,6 @@
 |-------|----------|---------|-------------|
 | [azure-kubernetes](skills/devops-sre/azure-kubernetes) | devops-sre | ★★★★☆ | Plan and configure Azure Kubernetes Service clusters, including SKU, networking, |
 | [azure-diagnostics](skills/devops-sre/azure-diagnostics) | devops-sre | ★★★☆☆ | Investigate AKS, VM, App Service, Functions and messaging incidents using scoped |
-
-## browser
-
-**2 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
-| [agent-browser](skills/engineering-workflow-automation/agent-browser) | engineering-workflow-automation | ★★★★☆ | Automate authorized web workflows with the agent-browser CLI: task sessions, acc |
 
 ## checker
 
@@ -2319,6 +2324,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [marketing-demand-acquisition](skills/growth-operations-xiaohongshu/marketing-demand-acquisition) | growth-operations-xiaohongshu | ★★★★★ | Multi-channel demand generation, paid media optimization, SEO strategy, and part |
+
+## adapters
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [opencli-usage](skills/engineering-workflow-automation/opencli-usage) | engineering-workflow-automation | ★★★☆☆ | Use OpenCLI to discover and invoke website adapters, inspect command inputs, and |
 
 ## address
 
@@ -5023,6 +5036,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [product-strategist](skills/product-design/product-strategist) | product-design | ★★★★★ | Strategic product leadership toolkit for Head of Product including OKR cascade g |
+
+## structured-output
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [opencli-usage](skills/engineering-workflow-automation/opencli-usage) | engineering-workflow-automation | ★★★☆☆ | Use OpenCLI to discover and invoke website adapters, inspect command inputs, and |
 
 ## subagent
 

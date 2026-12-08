@@ -25,6 +25,11 @@
       "name": "actions-speedup upstream",
       "url": "https://github.com/yuwen-cool/actions-speedup/tree/58ff99879eb3644566889831caf056f016bb3888",
       "purpose": "Original external source registered during ingestion."
+    },
+    {
+      "name": "opencli-usage upstream",
+      "url": "https://github.com/jackwener/opencli/blob/v2.0.3/skills/opencli-usage/SKILL.md",
+      "purpose": "Original external source registered during ingestion."
     }
   ],
   "skills": [
@@ -1674,6 +1679,119 @@
           "path": "skills/engineering-workflow-automation/actions-speedup/scripts/test_scripts.py",
           "owner": "actions-speedup",
           "sha256": "11e3dce9a4ab83e7829a21ebc7456163f9661e6db159424eb063582d9f3239fd",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "opencli-usage",
+      "normalized_slug": "opencli-usage",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/engineering-workflow-automation/opencli-usage/SKILL.md",
+      "source": "https://github.com/jackwener/opencli/blob/v2.0.3/skills/opencli-usage/SKILL.md",
+      "notes": "Curated from OpenCLI v2.0.3. Preserve local account, profile, session and write-verification guidance when reviewing new stable versions.",
+      "upstream": {
+        "repo": "jackwener/opencli",
+        "path": "skills/opencli-usage/SKILL.md",
+        "ref": "v2.0.3",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "jackwener/opencli",
+          "path": "skills/opencli-usage/SKILL.md",
+          "license": "Apache-2.0",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "LICENSE",
+              "target": "skills/engineering-workflow-automation/opencli-usage/LICENSE.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8",
+                "blob_sha": "99c20d97d3f195ad184af2a1aa32048f3cc7db1a",
+                "content_sha256": "0210b8b66cf00358242cb921ba2be3a46dfe0190159b1b952388a3880ce1ff54",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            },
+            {
+              "source": "skills/opencli-usage/SKILL.md",
+              "target": "skills/engineering-workflow-automation/opencli-usage/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8",
+                "blob_sha": "52f14fdf4bf684ab2d75c960a82c491e988dcce1",
+                "content_sha256": "cb7d9baabcc85afabbd34038c77be6f2ec4365e30cc649f5923d67e033f06e88",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Reworked the usage entry around command discovery, validation and JSON outcomes. Added task-owned Chrome session and account boundaries, removed blanket Bash preauthorization and moved installation and authoring guidance to a local reference."
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v2.0.3",
+            "resolved_commit": "9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8",
+            "path_commit": "ca01782cee770586f4dddeb5cc35ab05c4d2bf24",
+            "content_sha256": "11c4351ea1e570de5e88f58002b986a80f0f41b11aa1e5fe9ac3f060f812d7be",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "99c20d97d3f195ad184af2a1aa32048f3cc7db1a",
+              "content_sha256": "0210b8b66cf00358242cb921ba2be3a46dfe0190159b1b952388a3880ce1ff54",
+              "spdx": "Apache-2.0",
+              "resolved_commit": "9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8",
+              "api_spdx": "Apache-2.0"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        },
+        {
+          "repo": "local-repo/curation",
+          "path": "skills/engineering-workflow-automation/opencli-usage",
+          "license": null,
+          "sync_mode": "local-only",
+          "artifacts": [
+            {
+              "source": "skills/engineering-workflow-automation/opencli-usage/references/upstream.md",
+              "target": "skills/engineering-workflow-automation/opencli-usage/references/upstream.md",
+              "type": "file"
+            }
+          ],
+          "tracking": {
+            "channel": "local",
+            "ref": "local",
+            "resolved_commit": null,
+            "path_commit": null,
+            "content_sha256": null,
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/engineering-workflow-automation/opencli-usage/LICENSE.txt",
+          "owner": "opencli-usage",
+          "sha256": "0210b8b66cf00358242cb921ba2be3a46dfe0190159b1b952388a3880ce1ff54",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/opencli-usage/SKILL.md",
+          "owner": "opencli-usage",
+          "sha256": "11c4351ea1e570de5e88f58002b986a80f0f41b11aa1e5fe9ac3f060f812d7be",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/opencli-usage/references/upstream.md",
+          "owner": "opencli-usage",
+          "sha256": "18d1945c823d287e5b21e082b1afa0e1b9c1caaeea89ef8ab73951afca2d9a11",
           "mode": "100644"
         }
       ]
