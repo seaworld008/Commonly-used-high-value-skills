@@ -8,7 +8,55 @@ All notable changes to this repository are documented here.
 <!-- AUTO-CHANGELOG:START -->
 ### 自动更新 / Automated updates
 
-变更范围 / Revision range: `v7.1.0..HEAD`.
+变更范围 / Revision range: `v7.2.0..HEAD`.
+
+#### [2026-12-08]
+
+##### Added
+- `azure-ai` (ai-agent-platform) — azure-ai
+- `azure-aigateway` (ai-agent-platform) — azure-aigateway
+- `diagnosing-bugs` (ai-workflow) — diagnosing-bugs
+- `azure-deploy` (deployment-platforms) — azure-deploy
+- `python-appservice-deploy` (deployment-platforms) — python-appservice-deploy
+- `azure-kusto` (developer-engineering) — azure-kusto
+- `migrate-to-shoehorn` (developer-engineering) — migrate-to-shoehorn
+- `prisma-database-setup` (developer-engineering) — prisma-database-setup
+- `prisma-driver-adapter-implementation` (developer-engineering) — prisma-driver-adapter-implementation
+- `prisma-postgres-setup` (developer-engineering) — prisma-postgres-setup
+- `setup-ts-deep-modules` (developer-engineering) — setup-ts-deep-modules
+- `vercel-composition-patterns` (developer-engineering) — vercel-composition-patterns
+- `azure-cloud-migrate` (devops-sre) — azure-cloud-migrate
+- `azure-enterprise-infra-planner` (devops-sre) — azure-enterprise-infra-planner
+- `azure-messaging` (devops-sre) — azure-messaging
+- `azure-prepare` (devops-sre) — azure-prepare
+- `azure-storage` (devops-sre) — azure-storage
+- `azure-validate` (devops-sre) — azure-validate
+- `setup-pre-commit` (engineering-workflow-automation) — setup-pre-commit
+- `reddit-automation` (growth-operations-xiaohongshu) — reddit-automation
+- `lark-apps` (knowledge-and-pm-integrations) — lark-apps
+- `hyperframes-animation` (multimodal-media) — hyperframes-animation
+- `hyperframes-creative` (multimodal-media) — hyperframes-creative
+- `design-mobile-apps` (product-design) — design-mobile-apps
+- `ios-design` (product-design) — ios-design
+- `ui-taste` (product-design) — ui-taste
+- `web-design-guidelines` (product-design) — web-design-guidelines
+- `azure-compliance` (security-and-reliability) — azure-compliance
+- `entra-app-registration` (security-and-reliability) — entra-app-registration
+- `research` (task-understanding-decomposition) — research
+
+##### Changed
+- prepare v7.3.0
+- curate all 30 candidates from issue 151
+
+##### Fixed
+- add HyperFrames modification notices
+<!-- AUTO-CHANGELOG:END -->
+
+## [7.2.0] - 2026-12-08
+
+### 自动更新 / Automated updates
+
+变更范围 / Revision range: `v7.1.0..v7.2.0`.
 
 #### [2026-12-08]
 
@@ -21,7 +69,6 @@ All notable changes to this repository are documented here.
 
 ##### Fixed
 - refresh browser, Hermes, Graphify and Claude API guidance
-<!-- AUTO-CHANGELOG:END -->
 
 ## [7.1.0] - 2026-11-29
 

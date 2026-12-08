@@ -6,7 +6,7 @@
 
 ## 最新版本
 
-**v7.2.0 OpenCLI 与技能库维护（2026-12-08）**。新增 `opencli-usage`，总计 **297 个规范技能 / 16 分类**。更新 DevTools MCP、Modern Web Guidance、Hermes Agent、Graphify 和 Claude API。[发布说明](./releases/v7.2.0.md)。
+**v7.3.0 Issue #151 精选技能（2026-12-08）**。新增 30 个精选技能，总计 **327 个规范技能 / 16 分类**，覆盖 Azure、Prisma、UI、HyperFrames、飞书妙搭和工程工作流。[发布说明](./releases/v7.3.0.md)。
 
 从旧版本升级时，可用 `--prune-retired` 清理已退役的技能：只删除由本安装器安装且未改动过的副本，其余一律归档保留。
 
@@ -15,6 +15,8 @@ npx github:seaworld008/Commonly-used-high-value-skills install --target codex --
 ```
 
 ## 近期版本
+
+- **v7.2.0 OpenCLI 与技能库维护（2026-12-08）**。新增 `opencli-usage`，总计 **297 个规范技能 / 16 分类**。更新 DevTools MCP、Modern Web Guidance、Hermes Agent、Graphify 和 Claude API。[发布说明](./releases/v7.2.0.md)。
 
 - **v7.1.0 actions-speedup 接入与 CI 提速、浏览器基础能力升级及全仓技能同步（2026-11-29）**：收录并安全加固 `actions-speedup`（规范技能增至 **296 个 / 16 分类**）且落地 `pytest-xdist`、`pip` 缓存与视图/索引热路径优化（`validate` 作业 `6m02s → 2m36s`、WSL2 本地 `203.40s → 41.99s–48.59s`，3,836 测试名 100% 一致）；升级 `agent-browser v0.45.0`（`7/7 current`）、`hermes-agent v0.23.5`、`llm-wiki`（`typed-graph.md`）、`azure-diagnostics 1.2.16`、`improve-codebase-architecture v1.3.2`，修复 `Jeffallan/claude-skills` 路径迁移并推进 80+ 项监控检查点（含 `graphify v0.9.123`）。[发布说明](./releases/v7.1.0.md)。
 

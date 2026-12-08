@@ -4,7 +4,7 @@
 
 覆盖 Sentry、安全最佳实践、威胁建模与安全所有权分析的技能集合。
 
-当前分类共 **22** 个技能。
+当前分类共 **24** 个技能。
 
 ## 推荐先看
 
@@ -17,10 +17,12 @@
 
 | 技能 | 简介 | 目录 | 详情 |
 |------|------|------|------|
+| `azure-compliance` | 核对 Azure 策略与配置合规状态，并审查 Key Vault 到期信息。 | [目录](./azure-compliance/) | [SKILL.md](./azure-compliance/SKILL.md) |
 | `breach` | 为授权红队和威胁建模工作设计桌面场景、检测覆盖与修复验收。 | [目录](./breach/) | [SKILL.md](./breach/SKILL.md) |
 | `cloak` | 用于识别个人信息、梳理隐私数据流、评估同意机制或开展隐私影响评估。 | [目录](./cloak/) | [SKILL.md](./cloak/SKILL.md) |
 | `codeql-security-scanner` | 用于通过 CodeQL 执行语义代码扫描、安全查询和自定义规则，并输出 SARIF 接入 GitHub Code Scanning。 | [目录](./codeql-security-scanner/) | [SKILL.md](./codeql-security-scanner/SKILL.md) |
 | `comply` | 核对法规与合规框架要求，整理控制证据和整改计划。 | [目录](./comply/) | [SKILL.md](./comply/SKILL.md) |
+| `entra-app-registration` | 配置 Microsoft Entra 应用注册、OAuth 流程、重定向 URI、同意与最小权限。 | [目录](./entra-app-registration/) | [SKILL.md](./entra-app-registration/SKILL.md) |
 | `firebase-security-rules-auditor` | 审计 Firestore 与 Cloud Storage 安全规则，检查授权、字段校验、权限提升、资源滥用和模拟器测试覆盖。 | [目录](./firebase-security-rules-auditor/) | [SKILL.md](./firebase-security-rules-auditor/SKILL.md) |
 | `gha-security-review` | 审查 GitHub Actions 触发器、注入、凭据和供应链风险。 | [目录](./gha-security-review/) | [SKILL.md](./gha-security-review/SKILL.md) |
 | `grype-syft-sbom-scanner` | 用于通过 Syft 生成 SBOM，并用 Grype 扫描容器镜像、文件系统、软件包、归档和 SBOM 漏洞。 | [目录](./grype-syft-sbom-scanner/) | [SKILL.md](./grype-syft-sbom-scanner/SKILL.md) |

@@ -4,7 +4,7 @@
 
 聚焦 brainstorming、research、计划编写、skills 检索与任务拆解。
 
-当前分类共 **5** 个技能。
+当前分类共 **6** 个技能。
 
 ## 推荐先看
 
@@ -20,6 +20,7 @@
 | `grill-me` | 对方案、设计和关键决策进行追问，检验假设、取舍与遗漏的需求。 | [目录](./grill-me/) | [SKILL.md](./grill-me/SKILL.md) |
 | `lens` | 需要理解陌生代码库时使用：确认功能是否存在、追踪执行与数据流、梳理模块边界。 | [目录](./lens/) | [SKILL.md](./lens/SKILL.md) |
 | `reflect-learn` | 分析用户纠正和任务结果，提出可复用的改进建议。 | [目录](./reflect-learn/) | [SKILL.md](./reflect-learn/SKILL.md) |
+| `research` | 围绕明确问题核对一手证据，生成带引用、可用于决策的 Markdown 笔记。 | [目录](./research/) | [SKILL.md](./research/SKILL.md) |
 | `ripple` | 实施高风险变更前使用：评估依赖链、破坏性影响和一致性风险，并给出是否推进的建议。 | [目录](./ripple/) | [SKILL.md](./ripple/SKILL.md) |
 | `scout` | 调查缺陷时使用：复现问题、逐一验证假设、定位根因并评估影响，在修复前完成。 | [目录](./scout/) | [SKILL.md](./scout/SKILL.md) |
 

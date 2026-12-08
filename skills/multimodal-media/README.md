@@ -4,7 +4,7 @@
 
 聚焦图像、音频、视频、截图、摘要与转写的多模态生产力技能集合。
 
-当前分类共 **11** 个技能。
+当前分类共 **13** 个技能。
 
 ## 推荐先看
 
@@ -19,6 +19,8 @@
 |------|------|------|------|
 | `clay` | 生成和优化面向目标引擎的三维模型及纹理资产。 | [目录](./clay/) | [SKILL.md](./clay/SKILL.md) |
 | `gpt-image2` | 让 Codex 通过本地配置的 gpt-image-2 兼容画图服务生成图片，支持提示词、参考图、比例、清晰度和本地保存。 | [目录](./gpt-image2/) | [SKILL.md](./gpt-image2/SKILL.md) |
+| `hyperframes-animation` | 为 HyperFrames 合成制作并验证可逐帧重现的动画、节奏和转场。 | [目录](./hyperframes-animation/) | [SKILL.md](./hyperframes-animation/SKILL.md) |
+| `hyperframes-creative` | 从需求出发制作 HyperFrames 原创视频，涵盖分镜、素材、字幕与渲染验收。 | [目录](./hyperframes-creative/) | [SKILL.md](./hyperframes-creative/SKILL.md) |
 | `imagegen` | 用于生成、编辑和迭代图像内容与视觉素材。 | [目录](./imagegen/) | [SKILL.md](./imagegen/SKILL.md) |
 | `live-panel` | 将系统架构和数据流 JSON 配置渲染为动态面板 HTML 或 MP4。 | [目录](./live-panel/) | [SKILL.md](./live-panel/SKILL.md) |
 | `remotion-video` | 制作和修复 Remotion 视频，以帧时间线、抽帧检查和媒体元数据验证交付结果。 | [目录](./remotion-video/) | [SKILL.md](./remotion-video/SKILL.md) |

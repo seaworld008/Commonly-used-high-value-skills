@@ -4,7 +4,7 @@
 
 面向发布、CI/CD、可观测性、故障响应和环境治理的技能集合。
 
-当前分类共 **14** 个技能。
+当前分类共 **20** 个技能。
 
 ## 推荐先看
 
@@ -17,8 +17,14 @@
 
 | 技能 | 简介 | 目录 | 详情 |
 |------|------|------|------|
+| `azure-cloud-migrate` | 规划从其他云或本地迁移至 Azure 的评估、服务映射、切换和回退。 | [目录](./azure-cloud-migrate/) | [SKILL.md](./azure-cloud-migrate/SKILL.md) |
 | `azure-diagnostics` | 使用授权范围内的指标、日志和脚本定位 Azure AKS、虚拟机及应用故障。 | [目录](./azure-diagnostics/) | [SKILL.md](./azure-diagnostics/SKILL.md) |
+| `azure-enterprise-infra-planner` | 规划 Azure 企业基础设施，包括登陆区、网络拓扑、身份、治理与灾备。 | [目录](./azure-enterprise-infra-planner/) | [SKILL.md](./azure-enterprise-infra-planner/SKILL.md) |
 | `azure-kubernetes` | 用于规划和配置 Azure Kubernetes Service 集群，包括 SKU、网络、身份、部署就绪度和运维约束。 | [目录](./azure-kubernetes/) | [SKILL.md](./azure-kubernetes/SKILL.md) |
+| `azure-messaging` | 排查 Azure Event Hubs 与 Service Bus 的连接、认证、消费和可靠性问题。 | [目录](./azure-messaging/) | [SKILL.md](./azure-messaging/SKILL.md) |
+| `azure-prepare` | 为 azd 项目准备 azure.yaml、基础设施、环境配置和部署计划。 | [目录](./azure-prepare/) | [SKILL.md](./azure-prepare/SKILL.md) |
+| `azure-storage` | 选型并排查 Azure Blob、Files、Queue、Table 和 Data Lake 存储。 | [目录](./azure-storage/) | [SKILL.md](./azure-storage/SKILL.md) |
+| `azure-validate` | 部署前检查 Azure 项目配置、基础设施计划、权限和运行依赖。 | [目录](./azure-validate/) | [SKILL.md](./azure-validate/SKILL.md) |
 | `beacon` | 为服务设计 SLO、错误预算、告警、链路追踪、仪表盘或容量规划时使用。 | [目录](./beacon/) | [SKILL.md](./beacon/SKILL.md) |
 | `cc-devops-skills` | 提供基础设施、持续交付、容器和运行维护的实践指导。 | [目录](./cc-devops-skills/) | [SKILL.md](./cc-devops-skills/SKILL.md) |
 | `cloudflare-troubleshooting` | 依据实际配置排查 Cloudflare DNS、TLS 和重定向问题。 | [目录](./cloudflare-troubleshooting/) | [SKILL.md](./cloudflare-troubleshooting/SKILL.md) |

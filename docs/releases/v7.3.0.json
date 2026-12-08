@@ -1,0 +1,28 @@
+{
+  "tag": "v7.3.0",
+  "package_version": "7.3.0",
+  "title": "v7.3.0 · Issue #151 精选技能",
+  "prerelease": false,
+  "generate_notes": false,
+  "changelog_range": "v7.2.0..v7.3.0",
+  "canonical_skills": 327,
+  "highlights": [
+    "Issue #151 的 30 个候选均已收录，包含 27 项有固定许可证据的改编和 3 项原创整理",
+    "新增 13 项 Azure 与 Entra 指引、三个 Prisma 工作流以及两个 HyperFrames 工作流",
+    "更新双语目录、OpenClaw 导出、来源记录、维护审计与发布说明"
+  ],
+  "release_gates": [
+    "完整仓库验证、来源和产物清单、生成幂等性、安装器及 CodeQL",
+    "合并后确认精确 main 提交并独立下载验证所有发布资产"
+  ],
+  "validation_boundaries": {
+    "runtime": "在本地临时目录和 CI 验证安装及仓库行为，真实云资源操作、登录账户和模型行为按服务单独验收。",
+    "sources": "仅改编通过许可与不可变来源核验的文件。官网分发等来源限制见维护审计。"
+  },
+  "compatibility_notes": [
+    "原有 297 个规范技能入口继续可用。",
+    "prisma-database-setup 按显式调用保留并使用版本匹配的 ORM 设置流程。"
+  ],
+  "audit": "docs/maintenance-audit-2026-12-08-issue-151.md",
+  "publication_status": "ready"
+}

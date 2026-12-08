@@ -1,6 +1,6 @@
 {
   "name": "common-high-value-skills",
-  "version": "7.2.0",
+  "version": "7.3.0",
   "description": "Cross-agent installer for the Commonly Used High-Value Skills repository.",
   "license": "MIT",
   "type": "commonjs",
@@ -46,7 +46,8 @@
     "docs/maintenance-audit-2026-11-23.md",
     "docs/maintenance-audit-2026-11-25.md",
     "docs/maintenance-audit-2026-11-29.md",
-    "docs/maintenance-audit-2026-12-08.md"
+    "docs/maintenance-audit-2026-12-08.md",
+    "docs/maintenance-audit-2026-12-08-issue-151.md"
   ],
   "scripts": {
     "test": "node --check bin/install-skills.js && node bin/install-skills.js --help && node bin/install-skills.js list-bundles && npm pack --dry-run --silent"
