@@ -18,10 +18,6 @@ CANONICAL_RLS = (
     REPO_ROOT
     / "skills/developer-engineering/database-designer/references/orm-and-rls-patterns.md"
 )
-OPENCLAW_SKILL = REPO_ROOT / "openclaw-skills/database-designer/SKILL.md"
-OPENCLAW_RLS = (
-    REPO_ROOT / "openclaw-skills/database-designer/references/orm-and-rls-patterns.md"
-)
 LARK_CONTACT_SKILL = (
     REPO_ROOT / "skills/knowledge-and-pm-integrations/lark-contact/SKILL.md"
 )
@@ -41,16 +37,12 @@ def _extract_sql_ddl_block(markdown_text: str) -> str:
     raise AssertionError("Missing executable multi-tenant RLS SQL block in orm-and-rls-patterns.md")
 
 
-def test_database_designer_rls_and_openclaw_mirror_include_project_membership() -> None:
+def test_database_designer_rls_includes_project_membership() -> None:
     canonical_skill = CANONICAL_SKILL.read_text(encoding="utf-8")
-    openclaw_skill = OPENCLAW_SKILL.read_text(encoding="utf-8")
     assert "organization_members" in canonical_skill
     assert "set_config('app.current_user_id'" in canonical_skill
-    assert canonical_skill == openclaw_skill
 
     canonical_rls = CANONICAL_RLS.read_text(encoding="utf-8")
-    openclaw_rls = OPENCLAW_RLS.read_text(encoding="utf-8")
-    assert canonical_rls == openclaw_rls
 
     sql_block = _extract_sql_ddl_block(canonical_rls)
     for required in (

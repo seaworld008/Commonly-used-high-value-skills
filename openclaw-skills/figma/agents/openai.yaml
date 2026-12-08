@@ -1,7 +1,0 @@
-interface:
-  display_name: "Figma 设计读取"
-  short_description: "定位设计节点，读取截图与变量，按宿主工具契约排查连接和素材缺口"
-  icon_small: "./assets/figma-small.svg"
-  icon_large: "./assets/figma.png"
-  brand_color: "#3568B0"
-  default_prompt: "使用 $figma 读取指定设计节点，整理截图、变量和素材证据，并标记无法验证的部分。"

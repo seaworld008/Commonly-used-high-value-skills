@@ -497,7 +497,7 @@ def export_openclaw_skills(source_root: Path | str, output_root: Path | str) -> 
 def build_parser() -> argparse.ArgumentParser:
     repo_root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(
-        description="Export categorized skills into a flat OpenClaw-compatible skill root."
+        description="Link categorized skills into a flat local OpenClaw view."
     )
     parser.add_argument(
         "--source-root",
@@ -512,10 +512,49 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def link_openclaw_skills(source_root: Path | str, output_root: Path | str) -> list[Path]:
+    """Create an optional checkout view without copying any skill files."""
+    source_root = Path(source_root).resolve(strict=True)
+    output_root = Path(output_root)
+    if output_root.is_symlink():
+        raise ValueError(f"Refusing symlinked view root: {output_root}")
+    output_root = output_root.resolve()
+    if (output_root == source_root or source_root in output_root.parents
+            or output_root in source_root.parents):
+        raise ValueError("Source and view directories overlap")
+    sources = discover_source_skills(source_root)
+    if len({skill.name for skill in sources}) != len(sources):
+        raise ValueError("Duplicate canonical skill names")
+    links = []
+    missing = []
+    for skill in sources:
+        if not skill.resolve().is_relative_to(source_root):
+            raise ValueError(f"Skill resolves outside the source tree: {skill}")
+        link = output_root / skill.name
+        if link.is_symlink() and link.resolve() == skill.resolve():
+            pass
+        elif os.path.lexists(link):
+            raise ValueError(f"Preserving existing OpenClaw view entry: {link}")
+        else:
+            missing.append((link, skill))
+        links.append(link)
+    output_root.mkdir(parents=True, exist_ok=True)
+    created = []
+    try:
+        for link, skill in missing:
+            link.symlink_to(os.path.relpath(skill, output_root), target_is_directory=True)
+            created.append(link)
+    except OSError:
+        for link in reversed(created):
+            link.unlink()
+        raise
+    return links
+
+
 def main() -> int:
     args = build_parser().parse_args()
-    exported = export_openclaw_skills(args.source_root, args.output_root)
-    print(f"Exported {len(exported)} skills to {args.output_root}")
+    linked = link_openclaw_skills(args.source_root, args.output_root)
+    print(f"Linked {len(linked)} skills in {args.output_root}")
     return 0
 
 

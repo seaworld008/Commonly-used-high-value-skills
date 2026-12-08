@@ -131,7 +131,8 @@ class RetiredHermesOpenGsdCompositeTests(unittest.TestCase):
             / "engineering-workflow-automation"
             / "README.md",
             REPO_ROOT
-            / "openclaw-skills"
+            / "skills"
+            / "ai-agent-platform"
             / ROUTER
             / "SKILL.md",
         ]

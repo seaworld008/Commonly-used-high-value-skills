@@ -4,7 +4,7 @@
 
 [![简体中文](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1677ff)](./README.md)
 [![English](https://img.shields.io/badge/README-English-111111)](./README.en.md)
-[![OpenClaw](https://img.shields.io/badge/OpenClaw-Compatible-00b894)](./openclaw-skills/README.md)
+[![OpenClaw](https://img.shields.io/badge/OpenClaw-Compatible-00b894)](./docs/client-install-guides.md#openclaw)
 [![Skills](https://img.shields.io/badge/Skills-327-7c3aed)](./skills/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
@@ -33,163 +33,32 @@
 <a id="quick-start"></a>
 ## 快速开始
 
-### 我应该用哪个目录
+### 默认只安装一份
 
-| 客户端 / 场景 | 使用目录 | 说明 |
-|---------------|----------|------|
-| 让 `Codex` / `Claude Code` / `Cursor` / `Antigravity` / `Hermes Agent` 直接浏览仓库源码 | `skills/` | 保留分类结构，便于检索、维护与编辑 |
-| 跨客户端项目级安装（npx 默认） | `./.agents/skills` | 遵循 Agent Skills 目录约定，按项目隔离技能上下文 |
-| `Codex` 本机安装 | `~/.codex/skills` | 用 npx 安装器或同步脚本平铺安装，便于客户端发现 |
-| `Claude Code` 本机安装 | `~/.claude/skills` 或项目内 `.claude/skills` | 同上 |
-| `Cursor` / `Antigravity` 本机安装 | `~/.cursor/skills` 或 `~/.gemini/antigravity/skills` | 使用 npx 安装器 `--target cursor` / `--target antigravity` 安装 |
-| `OpenClaw` | `openclaw-skills/` | OpenClaw 只识别一层扁平目录，不要指向仓库根目录或 `skills/` |
-
-### 方式一：npx 一键安装（推荐给命令行用户）
-
-不想手动 clone 和复制目录时，可以直接用 GitHub 源运行安装器：
+仓库只分发 `skills/`。本机安装器把技能同步到 `~/.agents/skills`，Codex 直接读取该目录，Claude Code、Cursor、Antigravity 和 OpenClaw 的客户端目录按需建立目录链接。编辑共享目录中的技能后，各链接读取同一份内容。
 
 ```bash
+npx github:seaworld008/Commonly-used-high-value-skills install --dry-run
 npx github:seaworld008/Commonly-used-high-value-skills install
 ```
 
-默认安装到当前项目的 `.agents/skills`，适合支持 Agent Skills 约定的多种工具读取。也可以一次安装到多个客户端目录：
+已有旧安装时，安装器会迁移此仓库的可验证副本，保留本地定制。不同的同名定制会留在原位置，并在计划中列出。现有私有技能和客户端配置由用户继续维护。
 
-```bash
-# 先预览：列出将写入的目录和技能，不做任何改动
-npx github:seaworld008/Commonly-used-high-value-skills install --target codex,claude --dry-run
+| 场景 | 命令参数 |
+| --- | --- |
+| 同步指定用户客户端 | `--target codex,claude` 或 `--target openclaw` |
+| 连接全部支持的用户客户端 | `--all` |
+| 精确选择内容 | `--skill docx,xlsx,pdf` 或 `--category developer-engineering` |
+| 项目隔离 | `--target agents-project` 写到当前项目 `./.agents/skills` |
+| 自定义单一副本 | `--target custom --dir ./vendor/agent-skills` |
+| 查看目标与受管可选包 | `list-targets` 和 `list-bundles` |
 
-# 安装到 Codex 和 Claude Code 的用户级 skills 目录
-npx github:seaworld008/Commonly-used-high-value-skills install --target codex,claude
+更新时把命令固定到想安装的 GitHub Release 标签，再运行同一安装命令。共享模式的 `--prune-retired` 清理能验证且未经修改的退役技能及其链接。Open GSD 等包使用显式 `--bundle` 安装。
 
-# 只安装指定分类，减少默认上下文和维护面
-npx github:seaworld008/Commonly-used-high-value-skills install --target codex --category developer-engineering,security-and-reliability
-
-# 只安装明确需要的技能；可与 --category 组合取交集
-npx github:seaworld008/Commonly-used-high-value-skills install --target codex --skill docx,xlsx,pdf,pptx
-
-# 安装到自定义目录，适配其他 AI Agent 客户端
-npx github:seaworld008/Commonly-used-high-value-skills install --target custom --dir ./vendor/agent-skills
-
-# 固定到指定发布标签（将 <release-tag> 替换为 Releases 中的版本标签，便于团队复现）
-npx github:seaworld008/Commonly-used-high-value-skills#<release-tag> install --target codex
-
-# 浏览可选技能、安装目标和受管可选包（bundles）
-npx github:seaworld008/Commonly-used-high-value-skills list-skills
-npx github:seaworld008/Commonly-used-high-value-skills list-targets
-npx github:seaworld008/Commonly-used-high-value-skills list-bundles
-```
-
-可用目标：
-
-| 目标 | 安装目录 |
-|------|----------|
-| `agents-project` | `./.agents/skills`（默认） |
-| `codex` | `~/.codex/skills` |
-| `claude` | `~/.claude/skills` |
-| `claude-project` | `./.claude/skills` |
-| `cursor` | `~/.cursor/skills` |
-| `antigravity` | `~/.gemini/antigravity/skills` |
-| `openclaw` | `~/.openclaw/skills`，本地仓库优先使用 `openclaw-skills/`，npx 包会从 `skills/` 平铺安装 |
-| `custom` | 通过 `--dir` 指定 |
-
-安装器的安全约定：
-
-- `--dry-run` 只计算并打印安装计划，不写入任何文件。
-- `--all` 表示写入所有标准客户端目标，并不是推荐的默认选项；按需选择 `--target`、`--category`、`--skill` 即可。
-- 从旧版本升级时，可用 `--prune-retired` 清理已退役的技能：只删除由本安装器安装且未改动过的副本，其余一律归档保留。
-- 每个目标目录都会写入 `.high-value-skills-manifest.json`，记录来源与文件摘要；替换前先暂存并校验，被修改过或非本安装器管理的副本会归档到目标旁的 `.high-value-skills-backups/`。
-- 受管可选包（如 Open GSD，可通过 `list-bundles` 查看）仅在显式传入 `--bundle` 时按需安装，普通安装默认绝不混入。
-- 这不是跨所有目标的原子事务：遇到报错时先检查输出和备份目录，不要手动删除旧副本。
-
-如果你已经在使用 `skills.sh` 生态，也可以尝试标准安装入口：
-
-```bash
-npx skills add seaworld008/Commonly-used-high-value-skills --all -a codex -a claude-code --copy
-```
-
-本仓库自带的 `high-value-skills` 安装器更适合需要明确选择 Codex / Claude / Cursor / OpenClaw / 自定义目录的场景。
-
-### 方式二：直接发给 AI 工具的安装提示词
-
-如果你希望让 AI 工具直接帮你安装，优先发这段短提示词：
-
-```text
-你现在是我的本地安装助手，请把这个仓库 https://github.com/seaworld008/Commonly-used-high-value-skills 里的 Skills 安装到当前 AI 工具中。
-```
-
-如果 AI 工具没有自动识别出来，再补一句即可：
-
-```text
-当前工具是 `<Codex / Claude Code / Cursor / Antigravity / Hermes Agent / OpenClaw>`，本地仓库路径是 `<你的本地仓库路径>`。
-```
-
-之所以可以这样简化，是因为仓库里已经包含给 AI 工具读取的安装规则与目录约定（[AGENTS.md](./AGENTS.md)），通常不需要你把安装逻辑全部写进提示词。
-
-### 方式三：手动安装步骤
-
-1. 克隆本仓库到本地并进入目录：
-
-```bash
-git clone https://github.com/seaworld008/Commonly-used-high-value-skills.git
-cd Commonly-used-high-value-skills
-```
-
-2. 如果你使用 `Codex`，同步到本机 Codex skills 目录：
-
-```bash
-python3 scripts/sync_codex_skills.py --source-root ./skills --codex-root ~/.codex/skills
-```
-
-Windows PowerShell 示例：
-
-```powershell
-python scripts/sync_codex_skills.py --source-root ".\skills" --codex-root "$env:USERPROFILE\.codex\skills"
-```
-
-3. 如果你使用 `Claude Code`，同步到个人或项目级 skills 目录：
-
-```bash
-# 个人级，所有项目可用
-python3 scripts/sync_codex_skills.py --source-root ./skills --codex-root ~/.claude/skills
-
-# 项目级，只在当前项目可用
-python3 scripts/sync_codex_skills.py --source-root ./skills --codex-root ./.claude/skills
-```
-
-Windows PowerShell 示例：
-
-```powershell
-python scripts/sync_codex_skills.py --source-root ".\skills" --codex-root "$env:USERPROFILE\.claude\skills"
-```
-
-这里的 `--codex-root` 是同步脚本沿用的参数名，实际含义是“目标技能目录”，也可以指向 `Claude Code` 等其他客户端的 skills 目录。
-
-4. 如果你使用 `Hermes Agent`、`Cursor` 或其他能浏览源码目录的 AI coding assistant，优先把工具指向仓库内的 `skills/`；如果目标工具要求一层扁平技能目录，可以复用上面的同步命令，把 `--codex-root` 改成该工具自己的 skills 目录。
-
-5. 如果你使用 `OpenClaw`，先生成扁平导出目录：
-
-```bash
-python3 scripts/export_openclaw_skills.py
-```
-
-然后在 OpenClaw 配置里把 `openclaw-skills/` 加到 `skills.load.extraDirs`（不要指向仓库根目录或 `skills/`），并确认已识别：
-
-```bash
-openclaw skills list
-openclaw skills check
-```
-
-6. 任选几个技能目录检查是否能正常读取，例如：
-   - `skills/developer-engineering/codebase-onboarding`
-   - `skills/security-and-reliability/skill-security-auditor`
-   - `openclaw-skills/codebase-onboarding`
-
-更多按客户端的安装示例：
-
-- [按客户端安装示例](./docs/client-install-guides.md)
-- [nlpm-audit 使用指南](./docs/nlpm-audit-usage.md)：安装到 `Codex` / `Claude Code` / `OpenClaw` 后如何自动触发、显式调用、生成 Markdown 审计报告和配置持续升级。
+需要按客户端确认目录、迁移行为或检查结果时，参见[客户端安装指南](./docs/client-install-guides.md)。使用 nlpm-audit 时可另查[技能使用说明](./docs/nlpm-audit-usage.md)。
 
 <a id="categories"></a>
+/a>
 ## 分类快速跳转
 
 | 分类 | 说明 | 文档跳转 | 目录 |
@@ -272,7 +141,6 @@ skills/
   deployment-platforms/                 # 部署平台（Vercel/Netlify/Render/Cloudflare）
   openclaw-memory-and-safety/           # 记忆与安全
   task-understanding-decomposition/     # 任务理解与拆解（调研/定位/影响评估）
-openclaw-skills/                        # 为 OpenClaw 生成的扁平兼容导出目录（不要手工编辑）
 docs/                                   # 维护文档、发布说明、来源记录与生成的目录
 scripts/                                # 安装、同步、生成与校验脚本
 ```
@@ -719,7 +587,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 
 ### 维护约定
 
-- `skills/<分类>/<skill-name>/SKILL.md` 是唯一的规范源；`openclaw-skills/`、`skills/*/README.md`、`docs/catalog.json`、`docs/TAGS-INDEX.md` 和首页技能总览由脚本生成，不要手工编辑。
+- `skills/<分类>/<skill-name>/SKILL.md` 是唯一的规范源；`skills/*/README.md`、`docs/catalog.json`、`docs/TAGS-INDEX.md` 和首页技能总览由脚本生成，不要手工编辑。
 - 每个技能应提供清晰的触发条件、步骤、边界和验证方式，优先复用 `scripts/` 与 `references/`，减少重复实现。
 - 上游复核与客户端安装是独立步骤。翻译、扩写或上游消失都不能抹去原始许可证与来源；组合技能的依赖锁和 monitor-only 契约未完成复核时，维护 PR 应保持草稿，不得合并。
 - 给 AI 工具的安装与协作规则写在 [AGENTS.md](./AGENTS.md)，完整维护流程见[维护工作流](./docs/maintenance-workflow.md)。
@@ -742,8 +610,8 @@ python3 scripts/build_catalog_json.py
 python3 scripts/check_browser_foundations.py
 python3 scripts/sync_upstream.py --check-only
 
-# 把仓库里的最新技能同步到本地 Codex 目录
-python3 scripts/sync_codex_skills.py --source-root ./skills --codex-root ~/.codex/skills
+# 把仓库里的最新技能同步到本机共享技能目录
+node bin/install-skills.js install
 ```
 
 如果在本地 Codex skills 目录里看到 `invalid SKILL.md`、`missing YAML frontmatter`、`metadata` 类型错误等警告，可以运行：

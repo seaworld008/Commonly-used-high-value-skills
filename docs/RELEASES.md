@@ -6,7 +6,7 @@
 
 ## 最新版本
 
-**v7.3.0 Issue #151 精选技能（2026-12-08）**。新增 30 个精选技能，总计 **327 个规范技能 / 16 分类**，覆盖 Azure、Prisma、UI、HyperFrames、飞书妙搭和工程工作流。[发布说明](./releases/v7.3.0.md)。
+**v8.0.0 一次安装，多客户端共享（2026-12-08）**。默认同步到用户共享目录，各客户端读取同一份技能；仓库收敛为单一规范技能树。[发布说明](./releases/v8.0.0.md)。
 
 从旧版本升级时，可用 `--prune-retired` 清理已退役的技能：只删除由本安装器安装且未改动过的副本，其余一律归档保留。
 
@@ -15,6 +15,8 @@ npx github:seaworld008/Commonly-used-high-value-skills install --target codex --
 ```
 
 ## 近期版本
+
+- **v7.3.0 Issue #151 精选技能（2026-12-08）**。新增 30 个精选技能，总计 **327 个规范技能 / 16 分类**，覆盖 Azure、Prisma、UI、HyperFrames、飞书妙搭和工程工作流。[发布说明](./releases/v7.3.0.md)。
 
 - **v7.2.0 OpenCLI 与技能库维护（2026-12-08）**。新增 `opencli-usage`，总计 **297 个规范技能 / 16 分类**。更新 DevTools MCP、Modern Web Guidance、Hermes Agent、Graphify 和 Claude API。[发布说明](./releases/v7.2.0.md)。
 

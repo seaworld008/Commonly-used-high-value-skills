@@ -191,15 +191,6 @@ def count_category_readmes(skills_root: Path) -> int:
     return total
 
 
-def count_exported_skills(output_root: Path) -> int:
-    total = 0
-    if not output_root.exists():
-        return 0
-    for skill_dir in output_root.iterdir():
-        if skill_dir.is_dir() and (skill_dir / "SKILL.md").exists():
-            total += 1
-    return total
-
 
 def update_root_readmes(repo_root: Path, category_count: int, skill_count: int) -> None:
     """Update top-level README counters (CN + EN) and badge numbers."""
@@ -284,14 +275,10 @@ def update_root_readmes(repo_root: Path, category_count: int, skill_count: int) 
 def refresh_repo_views(repo_root: Path | str, scripts_root: Path | str | None = None) -> dict:
     repo_root = Path(repo_root)
     skills_root = repo_root / "skills"
-    output_root = repo_root / "openclaw-skills"
     scripts_root = Path(scripts_root) if scripts_root is not None else repo_root / "scripts"
 
     category_module = load_module(
         "generate_category_readmes", scripts_root / "generate_category_readmes.py"
-    )
-    export_module = load_module(
-        "export_openclaw_skills", scripts_root / "export_openclaw_skills.py"
     )
     normalize_module = load_module(
         "normalize_codex_skills", scripts_root / "normalize_codex_skills.py"
@@ -302,34 +289,22 @@ def refresh_repo_views(repo_root: Path | str, scripts_root: Path | str | None = 
     )
 
     category_outputs = category_module.generate_category_readmes(skills_root)
-    export_outputs = export_module.export_openclaw_skills(skills_root, output_root)
-    normalize_module.normalize_codex_skill_tree(
-        output_root, repo_root=repo_root, scripts_root=scripts_root
-    )
 
     update_root_readmes(repo_root, count_category_readmes(skills_root), count_source_skills(skills_root))
 
     summary = {
         "source_skill_count": count_source_skills(skills_root),
         "category_readme_count": count_category_readmes(skills_root),
-        "exported_skill_count": count_exported_skills(output_root),
         "generated_category_readmes": len(category_outputs),
-        "generated_openclaw_skills": len(export_outputs),
         "normalized_source_skills": normalization_summary["normalized_count"],
     }
-
-    if summary["source_skill_count"] != summary["exported_skill_count"]:
-        raise RuntimeError(
-            "Mismatch between source skill count and exported OpenClaw skill count: "
-            f"{summary['source_skill_count']} vs {summary['exported_skill_count']}"
-        )
 
     return summary
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Refresh generated repository views for category READMEs and OpenClaw export."
+        description="Refresh generated repository views for canonical skills."
     )
     parser.add_argument(
         "--repo-root",
@@ -342,8 +317,7 @@ def main() -> int:
     print(
         "Refreshed repository views: "
         f"{summary['source_skill_count']} source skills, "
-        f"{summary['category_readme_count']} category READMEs, "
-        f"{summary['exported_skill_count']} exported OpenClaw skills."
+        f"{summary['category_readme_count']} category READMEs."
     )
     return 0
 

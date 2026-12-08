@@ -24,6 +24,8 @@ def write(root, relative, text):
 
 
 def run(repo, dest, target="custom", *options):
+    if target == "openclaw":
+        options = (*options, "--shared-root", str(dest.parent / "shared"))
     result = subprocess.run(
         [NODE, str(repo / "bin/install-skills.js"), "install", "--target", target,
          "--dir", str(dest), *options],
@@ -96,26 +98,27 @@ def test_npm_fallback_and_canonical_installs_relocate_real_compete_link(npm_pack
     # Canonical frontmatter is copied, not subjected to OpenClaw normalization.
     assert text.split("---", 2)[1] == source.read_text().split("---", 2)[1]
     assert source.read_bytes() == before
-    assert_inventory(dest)
+    store = dest.parent / "shared" if target == "openclaw" else dest
+    if target == "openclaw":
+        assert (dest / "compete").resolve() == (store / "compete").resolve()
+    assert_inventory(store)
     installed = snapshot(tmp_path)
     for _ in range(2):
         dry = run(npm_package, dest, target, "--skill", "landing-page-generator,compete", "--dry-run")
-        assert "Added: 0, Updated: 0, Unchanged: 2" in dry
+        expected = "Shared copies to write: 0." if target == "openclaw" else "Added: 0, Updated: 0, Unchanged: 2"
+        assert expected in dry
         assert snapshot(tmp_path) == installed
 
 
-def test_checkout_openclaw_uses_repaired_export_without_second_transform(tmp_path):
+def test_checkout_openclaw_links_to_shared_canonical_package(tmp_path):
     dest = tmp_path / "installed"
+    store = tmp_path / "shared"
     run(ROOT, dest, "openclaw", "--skill", "landing-page-generator,compete")
+    for name in ("landing-page-generator", "compete"):
+        assert (dest / name).resolve() == (store / name).resolve()
     entry = dest / "landing-page-generator/SKILL.md"
     assert "[Compete](../compete/SKILL.md)" in entry.read_text()
-    assert (entry.parent / "../compete/SKILL.md").resolve().is_file()
-    for name in ("landing-page-generator", "compete"):
-        for installed in (dest / name).rglob("*"):
-            if installed.is_file():
-                assert installed.read_bytes() == (ROOT / "openclaw-skills" / name /
-                                                   installed.relative_to(dest / name)).read_bytes()
-    assert_inventory(dest)
+    assert_inventory(store)
 
 
 @pytest.fixture

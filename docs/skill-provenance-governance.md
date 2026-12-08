@@ -16,7 +16,7 @@
 ## 2) 推荐目录约定
 
 - `skills/<category>/<skill>/`：唯一事实来源（canonical skill source）
-- `openclaw-skills/`：自动导出（禁止手改）
+- OpenClaw 从共享技能目录或安装器建立的链接读取同一套规范内容。
 - `docs/sources/*.skills.json`：来源映射（一个来源一份）
 - `docs/sources/*.bundle.json`：由官方安装器管理、不可平铺为普通技能的 bundle
 - `docs/sources/templates/skills-source.template.json`：来源模板

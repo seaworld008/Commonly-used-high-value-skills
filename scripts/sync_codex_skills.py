@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import importlib.util
 import shutil
+import subprocess
 from pathlib import Path
 
 
@@ -105,7 +106,7 @@ def sync_codex_skills(
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Sync categorized repository skills into a flat Codex skills directory."
+        description="Install categorized repository skills once and connect local clients."
     )
     parser.add_argument(
         "--source-root",
@@ -114,23 +115,17 @@ def main() -> int:
     )
     parser.add_argument(
         "--codex-root",
-        default=str(Path.home() / ".codex" / "skills"),
-        help="Flat Codex skills root (default: ~/.codex/skills)",
+        type=Path,
+        help="Optional directory for links. Default: use the shared installer and detect clients.",
     )
     args = parser.parse_args()
-
-    summary = sync_codex_skills(
-        source_root=Path(args.source_root),
-        codex_root=Path(args.codex_root),
-        repo_root=REPO_ROOT,
-    )
-
-    print(
-        "Synced {source_skill_count} repo skills into {codex_root}. "
-        "Added: {added_count}, Updated: {updated_count}, Unchanged: {unchanged_count}, "
-        "Preserved Codex-only skills: {preserved_extra_count}.".format(**summary)
-    )
-    return 0
+    command = [
+        "node", str(REPO_ROOT / "bin" / "install-skills.js"), "install",
+        "--source-root", str(args.source_root), "--shared",
+    ]
+    if args.codex_root is not None:
+        command.extend(["--target", "codex", "--dir", str(args.codex_root)])
+    return subprocess.run(command, check=False).returncode
 
 
 if __name__ == "__main__":
