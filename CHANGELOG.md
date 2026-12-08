@@ -8,7 +8,20 @@ All notable changes to this repository are documented here.
 <!-- AUTO-CHANGELOG:START -->
 ### 自动更新 / Automated updates
 
-变更范围 / Revision range: `v7.2.0..HEAD`.
+变更范围 / Revision range: `v7.3.0..HEAD`.
+
+#### [2026-12-08]
+
+##### Changed
+- prepare v8.0.0
+- feat(installer)!: share one user skill store across clients
+<!-- AUTO-CHANGELOG:END -->
+
+## [7.3.0] - 2026-12-08
+
+### 自动更新 / Automated updates
+
+变更范围 / Revision range: `v7.2.0..v7.3.0`.
 
 #### [2026-12-08]
 
@@ -50,7 +63,6 @@ All notable changes to this repository are documented here.
 
 ##### Fixed
 - add HyperFrames modification notices
-<!-- AUTO-CHANGELOG:END -->
 
 ## [7.2.0] - 2026-12-08
 

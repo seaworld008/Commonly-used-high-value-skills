@@ -1,0 +1,26 @@
+{
+  "tag": "v8.0.0",
+  "package_version": "8.0.0",
+  "title": "v8.0.0 · 一次安装，多客户端共享",
+  "prerelease": false,
+  "generate_notes": false,
+  "changelog_range": "v7.3.0..v8.0.0",
+  "canonical_skills": 327,
+  "highlights": [
+    "共享用户技能目录成为默认安装目标，保留本地定制并链接已发现的客户端",
+    "移除跟踪的 OpenClaw 镜像，仓库和发布包只分发规范技能树",
+    "Windows 使用目录联接，Codex 在默认位置直接发现技能"
+  ],
+  "release_gates": [
+    "一份技能、多客户端连接、旧副本迁移、冲突保留和失败恢复回归",
+    "本机识别检查及合并后的仓库验证、来源校验、CodeQL 和制品校验"
+  ],
+  "validation_boundaries": {
+    "runtime": "安装器的迁移和链接检查使用本地客户端与临时目录。外部账号、技能实际执行和模型行为按客户端单独验收。"
+  },
+  "compatibility_notes": [
+    "不带目标的命令改用用户级共享目录。项目级安装需显式选择 agents-project。",
+    "旧 openclaw-skills 镜像路径已移除，使用 openclaw 安装目标或不纳入 Git 的本地链接视图。"
+  ],
+  "publication_status": "ready"
+}

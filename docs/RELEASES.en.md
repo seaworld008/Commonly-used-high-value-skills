@@ -6,7 +6,7 @@ This file summarizes the main changes in each release. Full notes for every rele
 
 ## Latest Release
 
-**v7.3.0 Issue #151 skill curation (2026-12-08)**. Adds 30 reviewed skills for a total of **327 canonical skills across 16 categories**. [Release notes](./releases/v7.3.0.md).
+**v8.0.0 Shared installation (2026-12-08)**. One user-level skill store backs the supported clients, and the repository ships only its canonical skill tree. [Release notes](./releases/v8.0.0.md).
 
 When upgrading from an older version, use `--prune-retired` to clean up retired skills: it deletes only unchanged copies this installer owns and archives everything else.
 
@@ -15,6 +15,8 @@ npx github:seaworld008/Commonly-used-high-value-skills install --target codex --
 ```
 
 ## Recent Releases
+
+- **v7.3.0 Issue #151 skill curation (2026-12-08)**. Adds 30 reviewed skills for a total of **327 canonical skills across 16 categories**. [Release notes](./releases/v7.3.0.md).
 
 - **v7.2.0 OpenCLI and portfolio maintenance (2026-12-08)**. Adds `opencli-usage` for a total of **297 canonical skills across 16 categories**. Updates DevTools MCP, Modern Web Guidance, Hermes Agent, Graphify, and Claude API. [Release notes](./releases/v7.2.0.md).
 
