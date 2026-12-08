@@ -27,10 +27,11 @@ skills/**/scripts/logs/
 # Canonical managed artifact bundle; this is source data, not a local install.
 !skills/ai-workflow/using-agent-skills/upstream-bundle/.claude/
 !skills/ai-workflow/using-agent-skills/upstream-bundle/.claude/**
-!openclaw-skills/using-agent-skills/upstream-bundle/.claude/
-!openclaw-skills/using-agent-skills/upstream-bundle/.claude/**
 
 # Generated provenance artifacts (reproducible via scripts/provenance_pipeline.py)
 docs/sources/index.json
 docs/sources/reports/*.json
 docs/sources/reports/*.md
+
+# Optional local OpenClaw link view; skills/ is the published source.
+/openclaw-skills/

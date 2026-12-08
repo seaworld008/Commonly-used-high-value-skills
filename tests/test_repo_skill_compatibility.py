@@ -42,14 +42,6 @@ class RepoSkillCompatibilityTests(unittest.TestCase):
                 errors.append(f"{path}: {issue}")
         self.assertEqual([], errors)
 
-    def test_openclaw_export_tree_is_codex_compatible(self):
-        errors = []
-        for path in find_skill_files(REPO_ROOT / "openclaw-skills"):
-            issue = validate_skill_file(path)
-            if issue:
-                errors.append(f"{path}: {issue}")
-        self.assertEqual([], errors)
-
 
 if __name__ == "__main__":
     unittest.main()

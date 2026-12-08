@@ -203,12 +203,10 @@ class RefreshRepoViewsTests(unittest.TestCase):
             summary = module.refresh_repo_views(repo_root=repo, scripts_root=REPO_ROOT / "scripts")
 
             self.assertEqual(2, summary["source_skill_count"])
-            self.assertEqual(2, summary["exported_skill_count"])
             self.assertEqual(2, summary["category_readme_count"])
             self.assertTrue((skills_root / "developer-engineering" / "README.md").exists())
             self.assertTrue((skills_root / "finance-investing" / "README.md").exists())
-            self.assertTrue((output_root / "demo-skill" / "SKILL.md").exists())
-            self.assertTrue((output_root / "finance-skill" / "SKILL.md").exists())
+            self.assertFalse(output_root.exists())
 
 
     def test_update_root_readmes_supports_evergreen_evolution_heading(self):

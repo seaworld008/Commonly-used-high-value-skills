@@ -102,13 +102,13 @@ can also call it explicitly:
 Generate the flat export:
 
 ```bash
-python3 scripts/export_openclaw_skills.py
+node bin/install-skills.js install --target openclaw --skill nlpm-audit
 ```
 
 Use:
 
 ```text
-openclaw-skills/nlpm-audit/
+~/.openclaw/skills/nlpm-audit/
 ```
 
 The OpenClaw export includes:

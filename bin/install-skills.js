@@ -63,7 +63,7 @@ const TARGETS = {
   openclaw: {
     label: "OpenClaw flat skills",
     dest: () => path.join(os.homedir(), ".openclaw", "skills"),
-    source: "openclaw",
+    source: "skills",
   },
 };
 
@@ -78,19 +78,22 @@ Usage:
   high-value-skills audit-conflicts [--roots <paths>] [--json]
 
 Examples:
-  high-value-skills install --target codex
-  high-value-skills install --target codex --dry-run
+  high-value-skills install
+  high-value-skills install --shared --target codex,claude --dry-run
+  high-value-skills install --target agents-project
   high-value-skills install --target codex --prune-retired
   high-value-skills install --bundle gsd-core --target codex --dry-run
   high-value-skills audit-conflicts --roots ~/.codex/skills,~/.agents/skills
 
 Options:
-  --target <names>       Comma-separated targets: agents-project, codex, claude, cursor,
-                         antigravity, claude-project, openclaw, custom. Default: ${DEFAULT_TARGET}
-  --all                  Install normal skills to all standard skill targets.
+  --target <names>       Select targets: agents-project, codex, claude, cursor,
+                         antigravity, claude-project, openclaw, custom.
+  --shared               Use ~/.agents/skills and connect supported user targets.
+                         This is the default when --target and --all are omitted.
+  --shared-root <path>  Override the user-level shared store (default ~/.agents/skills).
+  --all                  Connect every supported user target, including undetected clients.
   --dir <path>           Destination directory for one target; required for custom.
   --source-root <path>   Override categorized source skills root.
-  --openclaw-root <path> Override flat OpenClaw source skills root.
   --category <names>     Install only matching categories.
   --skill <names>        Install only matching skill names.
   --bundle <name>        Explicitly install a governed bundle. Currently enabled: gsd-core.
@@ -103,8 +106,9 @@ Options:
 
 Safety:
   - Normal installation never includes installer-only bundles.
-  - Each destination receives ${MANIFEST_NAME} with owner, source digest, file digest, and mode.
-  - Modified or unowned replacements are archived; copies are staged and verified first.
+  - The shared store keeps one copy. Codex reads it directly; other supported clients use directory links.
+  - Shared migration preserves local variants and reports different same-named customizations.
+  - Explicit copy mode archives modified or unowned replacements before replacing them.
   - Source/destination overlap and duplicate selected skill names are rejected before writes.
   - Dry-run performs no writes and never invokes an upstream installer.
   - Retired files are deleted only when this installer owns them and their digests are unchanged.
@@ -115,10 +119,13 @@ function parseArgs(argv) {
   const args = {
     command: "install",
     targets: [DEFAULT_TARGET],
+    explicitTargets: false,
+    shared: false,
     all: false,
     destDir: null,
     sourceRoot: path.join(REPO_ROOT, "skills"),
-    openclawRoot: path.join(REPO_ROOT, "openclaw-skills"),
+    sharedRoot: path.join(os.homedir(), ".agents", "skills"),
+    explicitSharedRoot: false,
     categories: [],
     skillNames: [],
     bundle: null,
@@ -134,7 +141,7 @@ function parseArgs(argv) {
     ["--target", "targets"],
     ["--dir", "destDir"],
     ["--source-root", "sourceRoot"],
-    ["--openclaw-root", "openclawRoot"],
+    ["--shared-root", "sharedRoot"],
     ["--category", "categories"],
     ["--skill", "skillNames"],
     ["--bundle", "bundle"],
@@ -147,6 +154,8 @@ function parseArgs(argv) {
       args.command = "help";
     } else if (flag === "--all") {
       args.all = true;
+    } else if (flag === "--shared") {
+      args.shared = true;
     } else if (flag === "--dry-run") {
       args.dryRun = true;
     } else if (flag === "--prune-retired") {
@@ -167,23 +176,14 @@ function parseArgs(argv) {
       }
       if (["targets", "categories", "skillNames", "roots"].includes(key)) {
         args[key] = parseList(value, key === "roots");
-      } else if (["destDir", "sourceRoot", "openclawRoot", "portfolioPolicy"].includes(key)) {
+        if (key === "targets") args.explicitTargets = true;
+      } else if (["destDir", "sourceRoot", "sharedRoot", "portfolioPolicy"].includes(key)) {
         args[key] = expandPath(value);
+        if (key === "sharedRoot") args.explicitSharedRoot = true;
       } else {
         args[key] = value;
       }
     }
-  }
-  if (args.all) {
-    args.targets = [
-      "agents-project",
-      "codex",
-      "claude",
-      "cursor",
-      "antigravity",
-      "claude-project",
-      "openclaw",
-    ];
   }
   return args;
 }
@@ -228,17 +228,6 @@ function discoverCategorizedSkills(sourceRoot) {
   return skills.sort((a, b) => a.name.localeCompare(b.name));
 }
 
-function discoverFlatSkills(sourceRoot) {
-  return safeReaddir(sourceRoot)
-    .map((name) => ({ name, sourceDir: path.join(sourceRoot, name) }))
-    .filter(
-      (skill) =>
-        fs.statSync(skill.sourceDir).isDirectory() &&
-        fs.existsSync(path.join(skill.sourceDir, "SKILL.md"))
-    )
-    .sort((a, b) => a.name.localeCompare(b.name));
-}
-
 function filterSkills(skills, args) {
   const categoryFilter = new Set(args.categories);
   const nameFilter = new Set(args.skillNames);
@@ -266,6 +255,7 @@ function filterSkills(skills, args) {
 
 function listTargets() {
   console.log("Available targets:");
+  console.log(`  shared          default user store -> ${path.join(os.homedir(), ".agents", "skills")}`);
   for (const [name, config] of Object.entries(TARGETS)) {
     console.log(`  ${name.padEnd(15)} ${config.label} -> ${config.dest()}`);
   }
@@ -458,20 +448,63 @@ function resolveInstallPlan(args, target) {
   if (args.destDir && args.targets.length > 1) {
     throw new Error("--dir can only override a single target at a time");
   }
-  const hasOpenClawExport =
-    config.source === "openclaw" && fs.existsSync(args.openclawRoot);
-  const sourceRoot = hasOpenClawExport ? args.openclawRoot : args.sourceRoot;
-  const availableSkills = hasOpenClawExport
-    ? discoverFlatSkills(sourceRoot)
-    : discoverCategorizedSkills(sourceRoot);
+  const sourceRoot = args.sourceRoot;
+  const availableSkills = discoverCategorizedSkills(sourceRoot);
   return {
     target,
     label: config.label,
     destRoot: args.destDir || config.dest(),
     sourceRoot,
-    availableSkills: hasOpenClawExport ? null : availableSkills,
+    availableSkills,
     skills: filterSkills(availableSkills, args),
   };
+}
+
+const SHARED_TARGETS = ["codex", "claude", "cursor", "antigravity", "openclaw"];
+
+function sharedClientTargets(args) {
+  const standardRoot = path.join(os.homedir(), ".agents", "skills");
+  if (args.all && args.explicitTargets) throw new Error("--all cannot be combined with --target");
+  const selected = args.explicitTargets ? [...new Set(args.targets)] : SHARED_TARGETS;
+  if (selected.some((name) => !SHARED_TARGETS.includes(name))) {
+    throw new Error("Shared installation accepts Codex, Claude Code, Cursor, Antigravity, and OpenClaw user targets.");
+  }
+  if (args.destDir && (!args.explicitTargets || selected.length !== 1)) {
+    throw new Error("--dir requires a single explicit shared target");
+  }
+  return selected.flatMap((name) => {
+    const config = TARGETS[name];
+    const root = args.destDir ?? (name === "antigravity" && !process.env.ANTIGRAVITY_CONFIG_DIR &&
+      fs.existsSync(path.join(os.homedir(), ".gemini", "config", "skills"))
+      ? path.join(os.homedir(), ".gemini", "config", "skills")
+      : config.dest());
+    const native = name === "codex" && !args.destDir &&
+      canonicalPath(args.sharedRoot) === canonicalPath(standardRoot);
+    if (native && !lstatExists(root)) return [];
+    if (!args.explicitTargets && !args.all && !fs.existsSync(path.dirname(root))) return [];
+    return [{ root, label: config.label, native }];
+  });
+}
+
+function runShared(args) {
+  const clients = sharedClientTargets(args);
+  const [canonical] = prepareInstallPlans([resolveInstallPlan({ ...args, destDir: args.sharedRoot }, "custom")]);
+  if (lstatExists(canonical.destRoot) && !fs.lstatSync(canonical.destRoot).isDirectory()) {
+    throw new Error(`The shared skill store must be a real directory: ${canonical.destRoot}`);
+  }
+  return require("./shared-skills").installShared(args, canonical, clients, {
+    canonicalPath,
+    copySkill,
+    inventoryMatches,
+    inventorySkill,
+    loadJson,
+    lstatExists,
+    manifestName: MANIFEST_NAME,
+    pathsOverlap,
+    readInstallManifest,
+    version: PACKAGE.version,
+    writeJsonAtomic,
+  });
 }
 
 // Match destinations only; labels, wrappers, optional titles and code examples
@@ -593,6 +626,7 @@ function relativeFiles(root) {
       }
       if (stat.isDirectory()) walk(absolute, relative);
       else if (stat.isFile()) result.push({ absolute, relative, stat });
+      else throw new Error(`Unsupported file type in managed skill: ${absolute}`);
     }
   }
   walk(root, "");
@@ -631,6 +665,9 @@ function inventorySkill(root, owner, transform = null) {
 
 function readInstallManifest(destRoot) {
   const manifestPath = path.join(destRoot, MANIFEST_NAME);
+  if (lstatExists(manifestPath) && fs.lstatSync(manifestPath).isSymbolicLink()) {
+    throw new Error(`Refusing symlinked install manifest: ${manifestPath}`);
+  }
   if (!fs.existsSync(manifestPath)) {
     return {
       schema_version: 1,
@@ -970,7 +1007,7 @@ function runBundle(args) {
     loadBundle(args.bundle);
   }
   if (
-    args.all ||
+    args.all || args.shared || args.explicitSharedRoot ||
     args.destDir ||
     args.categories.length ||
     args.skillNames.length ||
@@ -1137,6 +1174,11 @@ function main() {
   if (args.command === "audit-conflicts") return auditConflicts(args);
   if (args.command !== "install") throw new Error(`Unknown command: ${args.command}`);
   if (args.bundle) return runBundle(args);
+  const userTargets = args.targets.every((target) => SHARED_TARGETS.includes(target));
+  if (args.shared || args.all || args.explicitSharedRoot || args.targets.includes("openclaw") ||
+      (!args.explicitTargets && !args.destDir) || (userTargets && !args.destDir)) {
+    return runShared(args);
+  }
 
   const timestamp = new Date().toISOString().replace(/[:.]/g, "-");
   const plans = prepareInstallPlans(args.targets.map((target) => resolveInstallPlan(args, target)));

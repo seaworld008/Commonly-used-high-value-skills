@@ -15,8 +15,8 @@
 
 - 开始时检查 `git status --short --branch`、远端和 worktree。联网维护前运行 `git fetch origin --prune` 与 `gh auth status`；干净工作区用 `git pull --ff-only` 更新，变更使用 `codex/` 分支。
 - 已有未提交改动归用户所有：先理解，必要时隔离 worktree；不覆盖、清理、stash 或混入提交。
-- `skills/<category>/<skill>/SKILL.md` 是规范源；Codex/Claude/Cursor 使用 `skills/`，OpenClaw 使用生成的 `openclaw-skills/`。
-- 不手工编辑 `openclaw-skills/`、`skills/*/README.md`、`docs/catalog.json`、`docs/TAGS-INDEX.md`、`.github/assets/repo-banner.svg`。双语 README 同步更新，数量由技能树生成。
+- `skills/<category>/<skill>/SKILL.md` 是规范源；本机版由安装器同步到共享目录，Codex 直接读取，Claude/Cursor/Antigravity/OpenClaw 按需链接。
+- 不签入 OpenClaw 扁平预览或其他技能镜像。不要手工编辑 `skills/*/README.md`、`docs/catalog.json`、`docs/TAGS-INDEX.md`、`.github/assets/repo-banner.svg`。双语 README 同步更新，数量由技能树生成。
 - 每个技能保留完整 frontmatter：`name`、`description`、`zh_description`、`version`、`tags`、`quality`、`source`。中文展示字段用简明中文；触发描述把主要任务放在前面。
 - 外部复制内容须有审计允许的宽松许可证及来源；无许可时只能原创重写。保留来源和版权，不把本地编辑声称为上游发布。
 - 来源使用 provenance v2：`kind`、`origins[]`、`artifacts[]`、`managed_files[]` 和 composite 依赖锁。仅审阅过的稳定版或固定引用允许自动替换；默认分支和 canary 仅监控，按差异策展。

@@ -124,11 +124,12 @@ def test_canonical_resources_are_checked_recursively_with_cycles(tmp_path):
     assert any('absent.md' in message for message in references.check(tmp_path))
 
 
-def test_ci_pipeline_executes_export_reference_gate(tmp_path):
+def test_ci_pipeline_checks_the_single_skill_source(tmp_path):
     run = Mock(return_value=Mock(returncode=0))
     assert validation.run_pipeline(tmp_path, run=run) == 0
     commands = [call.args[0] for call in run.call_args_list]
-    assert any('scripts/check_skill_references.py' in command and '--include-exports' in command for command in commands)
+    assert any('scripts/check_skill_references.py' in command for command in commands)
+    assert all('--include-exports' not in command for command in commands)
 
 
 def test_reported_cross_category_regression_rejects_stale_export(tmp_path):
@@ -153,15 +154,17 @@ def test_missing_repository_files_are_not_disguised_as_remote_urls(tmp_path):
     assert any('docs/absent.md' in failure for failure in references.check(tmp_path, include_exports=True))
 
 
-def test_direct_cli_export_and_reference_check_from_other_directory(tmp_path):
+def test_direct_cli_links_to_canonical_source_from_other_directory(tmp_path):
     source, output = fixture(tmp_path)
     before = snapshot(source)
     exported = subprocess.run([sys.executable, str(REPO / 'scripts/export_openclaw_skills.py'),
                                '--source-root', str(source), '--output-root', str(output)],
                               cwd=tmp_path, capture_output=True, text=True)
     assert exported.returncode == 0, exported.stderr
+    assert (output / "landing").is_symlink()
+    assert (output / "landing/SKILL.md").resolve() == (source / "design/landing/SKILL.md").resolve()
     checked = subprocess.run([sys.executable, str(REPO / 'scripts/check_skill_references.py'),
-                              '--root', str(tmp_path), '--include-exports'],
+                              '--root', str(tmp_path)],
                              cwd=tmp_path, capture_output=True, text=True)
     assert checked.returncode == 0, checked.stdout + checked.stderr
     assert '0 missing resource(s)' in checked.stdout

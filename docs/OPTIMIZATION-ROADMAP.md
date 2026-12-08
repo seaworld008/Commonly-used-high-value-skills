@@ -283,12 +283,9 @@ skills/developer-engineering/
 
 ⚠️ 这需要同步更新 `in-house.skills.json` 中的路径映射、`export_openclaw_skills.py` 的 glob 模式和所有 CI 测试。建议在 P0-P2 完成后再做。
 
-#### 2.12 openclaw-skills 去冗余
+#### 2.12 OpenClaw 仓库去冗余
 
-当前 `openclaw-skills/` 是 `skills/` 的完整镜像（163 个文件），占据双倍存储。考虑：
-- **方案 A**：改为 CI 中动态生成，不提交到 Git（通过 GitHub Releases 或 GitHub Pages 分发）
-- **方案 B**：保留但使用 `.gitattributes` 标记为 `linguist-generated`，不计入代码统计
-- **推荐方案 B**，因为 OpenClaw 用户需要直接克隆使用
+v8.0.0 起 Git 和发布包只分发 `skills/`。OpenClaw 使用共享技能目录或目录链接，检出内可以选择生成未跟踪的链接视图。
 
 #### 2.13 License 审计
 

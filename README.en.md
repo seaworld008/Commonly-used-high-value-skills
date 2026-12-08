@@ -4,7 +4,7 @@
 
 [![简体中文](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1677ff)](./README.md)
 [![English](https://img.shields.io/badge/README-English-111111)](./README.en.md)
-[![OpenClaw](https://img.shields.io/badge/OpenClaw-Compatible-00b894)](./openclaw-skills/README.md)
+[![OpenClaw](https://img.shields.io/badge/OpenClaw-Compatible-00b894)](./docs/client-install-guides.md#openclaw)
 [![Skills](https://img.shields.io/badge/Skills-327-7c3aed)](./skills/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
@@ -33,163 +33,32 @@ A high-value skills repository for AI developers and agent workflow builders wor
 <a id="quick-start"></a>
 ## Quick Start
 
-### Which Directory Should You Use
+### Install once, connect the clients
 
-| Client / scenario | Directory | Notes |
-|-------------------|-----------|-------|
-| Let `Codex` / `Claude Code` / `Cursor` / `Antigravity` / `Hermes Agent` browse the repository source | `skills/` | Keeps the category structure for search, maintenance, and editing |
-| Project-level multi-client install (`npx` default) | `./.agents/skills` | Follows the Agent Skills convention and scopes skills to the current project |
-| Local `Codex` install | `~/.codex/skills` | Flat install via the npx installer or the sync script, so the client can discover skills |
-| Local `Claude Code` install | `~/.claude/skills` or project `.claude/skills` | Same as above |
-| Local `Cursor` / `Antigravity` install | `~/.cursor/skills` or `~/.gemini/antigravity/skills` | Install with `--target cursor` / `--target antigravity` via the npx installer |
-| `OpenClaw` | `openclaw-skills/` | OpenClaw only reads a flat, one-level directory; do not point it at the repository root or `skills/` |
-
-### Option 1: Install With npx (recommended for command-line users)
-
-If you don't want to clone and copy directories by hand, run the installer straight from GitHub:
+The repository distributes `skills/` as the canonical source. The local installer writes to `~/.agents/skills`. Codex reads that directory directly. Claude Code, Cursor, Antigravity, and OpenClaw use per-skill directory links as needed. Edits in the shared directory are visible through every link.
 
 ```bash
+npx github:seaworld008/Commonly-used-high-value-skills install --dry-run
 npx github:seaworld008/Commonly-used-high-value-skills install
 ```
 
-By default this installs into the current project's `.agents/skills`, which many tools that follow the Agent Skills convention can read. You can also install into several client directories at once:
+The installer migrates verifiable copies from this repository and preserves customizations. Distinct local forks with the same name stay in place and are listed in the plan. Client configuration and private skills remain under the user's control.
 
-```bash
-# Preview first: list the directories and skills that would be written, without changing anything
-npx github:seaworld008/Commonly-used-high-value-skills install --target codex,claude --dry-run
+| Scenario | Options |
+| --- | --- |
+| Connect selected user clients | `--target codex,claude` or `--target openclaw` |
+| Connect every supported user client | `--all` |
+| Select content | `--skill docx,xlsx,pdf` or `--category developer-engineering` |
+| Isolate skills to a project | `--target agents-project` writes to the current project's `./.agents/skills` |
+| Keep one standalone directory | `--target custom --dir ./vendor/agent-skills` |
+| Inspect targets and governed bundles | `list-targets` and `list-bundles` |
 
-# Install into the Codex and Claude Code user-level skills directories
-npx github:seaworld008/Commonly-used-high-value-skills install --target codex,claude
+To update, point the same command at the GitHub release tag you want. Shared-mode `--prune-retired` removes verified, unmodified retired entries and their links. Governed bundles such as Open GSD use explicit `--bundle` selection.
 
-# Install only selected categories to reduce default context and maintenance surface
-npx github:seaworld008/Commonly-used-high-value-skills install --target codex --category developer-engineering,security-and-reliability
-
-# Install only the skills you need; combine with --category to take the intersection
-npx github:seaworld008/Commonly-used-high-value-skills install --target codex --skill docx,xlsx,pdf,pptx
-
-# Install into a custom directory for another AI agent client
-npx github:seaworld008/Commonly-used-high-value-skills install --target custom --dir ./vendor/agent-skills
-
-# Pin a release tag (replace <release-tag> with a tag from Releases) for reproducible installs
-npx github:seaworld008/Commonly-used-high-value-skills#<release-tag> install --target codex
-
-# Browse available skills, install targets, and governed opt-in bundles
-npx github:seaworld008/Commonly-used-high-value-skills list-skills
-npx github:seaworld008/Commonly-used-high-value-skills list-targets
-npx github:seaworld008/Commonly-used-high-value-skills list-bundles
-```
-
-Available targets:
-
-| Target | Install directory |
-|--------|-------------------|
-| `agents-project` | `./.agents/skills` (default) |
-| `codex` | `~/.codex/skills` |
-| `claude` | `~/.claude/skills` |
-| `claude-project` | `./.claude/skills` |
-| `cursor` | `~/.cursor/skills` |
-| `antigravity` | `~/.gemini/antigravity/skills` |
-| `openclaw` | `~/.openclaw/skills`; a local clone prefers `openclaw-skills/`, while the npx package installs flat from `skills/` |
-| `custom` | Set with `--dir` |
-
-Installer safety guarantees:
-
-- `--dry-run` only computes and prints the install plan; it writes nothing.
-- `--all` means every standard client target and is not a recommended default; pick `--target`, `--category`, and `--skill` as needed.
-- When upgrading from an older version, use `--prune-retired` to clean up retired skills: it deletes only unchanged copies this installer owns and archives everything else.
-- Each target directory gets a `.high-value-skills-manifest.json` with source and file digests. Replacements are staged and verified first, and modified or unowned copies are archived in `.high-value-skills-backups/` next to the destination.
-- Governed bundles (such as Open GSD, listed via `list-bundles`) are explicit opt-in with `--bundle` and are never included in normal installs.
-- This is not one atomic transaction across all targets: if something fails, check the output and the backup directory rather than deleting old copies by hand.
-
-If you already use the `skills.sh` ecosystem, you can also try the standard entry point:
-
-```bash
-npx skills add seaworld008/Commonly-used-high-value-skills --all -a codex -a claude-code --copy
-```
-
-The repository's own `high-value-skills` installer is the better fit when you need explicit Codex / Claude / Cursor / OpenClaw / custom directory selection.
-
-### Option 2: Give This Prompt to Your AI Tool
-
-If you want your AI tool to install the skills for you, start with this short prompt:
-
-```text
-You are my local installation assistant. Install the skills from https://github.com/seaworld008/Commonly-used-high-value-skills into this AI tool.
-```
-
-If the tool doesn't figure out the details on its own, add one more line:
-
-```text
-The current tool is `<Codex / Claude Code / Cursor / Antigravity / Hermes Agent / OpenClaw>`, and the local repository path is `<your local repository path>`.
-```
-
-This short prompt is enough because the repository already contains installation rules and directory conventions written for AI tools ([AGENTS.md](./AGENTS.md)), so you rarely need to spell out the installation logic yourself.
-
-### Option 3: Manual Setup
-
-1. Clone the repository and enter it:
-
-```bash
-git clone https://github.com/seaworld008/Commonly-used-high-value-skills.git
-cd Commonly-used-high-value-skills
-```
-
-2. If you use `Codex`, sync into the local Codex skills directory:
-
-```bash
-python3 scripts/sync_codex_skills.py --source-root ./skills --codex-root ~/.codex/skills
-```
-
-Windows PowerShell example:
-
-```powershell
-python scripts/sync_codex_skills.py --source-root ".\skills" --codex-root "$env:USERPROFILE\.codex\skills"
-```
-
-3. If you use `Claude Code`, sync into a personal or project-level skills directory:
-
-```bash
-# Personal: available in every project
-python3 scripts/sync_codex_skills.py --source-root ./skills --codex-root ~/.claude/skills
-
-# Project: available only in the current project
-python3 scripts/sync_codex_skills.py --source-root ./skills --codex-root ./.claude/skills
-```
-
-Windows PowerShell example:
-
-```powershell
-python scripts/sync_codex_skills.py --source-root ".\skills" --codex-root "$env:USERPROFILE\.claude\skills"
-```
-
-`--codex-root` is a legacy parameter name; it simply means "target skills directory" and can point at `Claude Code` or any other client's skills directory.
-
-4. If you use `Hermes Agent`, `Cursor`, or another AI coding assistant that can browse source directories, point it at the repository's `skills/` first. If the tool needs a flat, one-level skills directory, reuse the sync command above and set `--codex-root` to that tool's skills directory.
-
-5. If you use `OpenClaw`, generate the flat export first:
-
-```bash
-python3 scripts/export_openclaw_skills.py
-```
-
-Then add `openclaw-skills/` to `skills.load.extraDirs` in your OpenClaw configuration (do not point it at the repository root or `skills/`), and confirm the skills are detected:
-
-```bash
-openclaw skills list
-openclaw skills check
-```
-
-6. Spot-check a few skill directories, for example:
-   - `skills/developer-engineering/codebase-onboarding`
-   - `skills/security-and-reliability/skill-security-auditor`
-   - `openclaw-skills/codebase-onboarding`
-
-More client-specific installation examples:
-
-- [Client installation guides](./docs/client-install-guides.md)
-- [nlpm-audit usage guide](./docs/nlpm-audit-usage.md): how it triggers automatically after installing into `Codex` / `Claude Code` / `OpenClaw`, how to invoke it explicitly, generate Markdown audit reports, and keep it updated.
+See the [client installation guide](./docs/client-install-guides.md) for paths, migration rules, and verification. See the [nlpm-audit usage guide](./docs/nlpm-audit-usage.md) for that skill's workflow.
 
 <a id="categories"></a>
+/a>
 ## Quick Category Jump Table
 
 | Category | Description | Jump | Directory |
@@ -229,7 +98,7 @@ If this is your first visit, start with the Developer Engineering, AI Workflow, 
 
 `Hermes Agent` is one of this repository's officially supported clients, not just a client that happens to have a few related skills:
 
-- Browse the source through `skills/`; for local `Codex` / `Claude Code` installs, sync into each client's skills directory.
+- Browse the source through `skills/`; for local `Codex` / `Claude Code` installs, use the shared installer.
 - [`hermes-agent`](./skills/ai-agent-platform/hermes-agent/): synced with official upstream releases; covers the CLI, gateway, profiles, memory, skills, MCP, and contributor guidance.
 - [`native-mcp`](./skills/ai-agent-platform/native-mcp/): helps Hermes connect to external MCP servers.
 - [`hermes-open-gsd-workflow`](./skills/ai-agent-platform/hermes-open-gsd-workflow/): a thin router that picks Hermes, Graphify, Open GSD Core, or the explicitly optional GSD Pi per request.
@@ -272,7 +141,6 @@ skills/
   deployment-platforms/                 # Deployment platforms (Vercel/Netlify/Render/Cloudflare)
   openclaw-memory-and-safety/           # Memory and safety
   task-understanding-decomposition/     # Task understanding and decomposition (lens/scout/ripple)
-openclaw-skills/                        # Generated flat export for OpenClaw (do not edit by hand)
 docs/                                   # Maintenance docs, release notes, provenance records, generated catalog
 scripts/                                # Install, sync, generation, and validation scripts
 ```
@@ -719,7 +587,7 @@ As an actively maintained skills library, this repository expands, upgrades, and
 
 ### Maintenance Conventions
 
-- `skills/<category>/<skill-name>/SKILL.md` is the single canonical source. `openclaw-skills/`, `skills/*/README.md`, `docs/catalog.json`, `docs/TAGS-INDEX.md`, and the README skill overviews are generated by scripts; do not edit them by hand.
+- `skills/<category>/<skill-name>/SKILL.md` is the single canonical source. `skills/*/README.md`, `docs/catalog.json`, `docs/TAGS-INDEX.md`, and the README skill overviews are generated by scripts; do not edit them by hand.
 - Every skill should state clear triggers, steps, boundaries, and verification, and reuse `scripts/` and `references/` instead of duplicating implementations.
 - Upstream review and client installation are separate steps. Translation, expansion, or an upstream disappearing never erases the original license and source. Until a composite skill's dependency lock and monitor-only contracts have been reviewed, the maintenance PR stays a draft and must not be merged.
 - Installation and collaboration rules for AI tools live in [AGENTS.md](./AGENTS.md); the full maintenance process is in the [maintenance workflow](./docs/maintenance-workflow.md).
@@ -743,7 +611,7 @@ python3 scripts/check_browser_foundations.py
 python3 scripts/sync_upstream.py --check-only
 
 # Sync the latest repository skills into your local Codex directory
-python3 scripts/sync_codex_skills.py --source-root ./skills --codex-root ~/.codex/skills
+node bin/install-skills.js install
 ```
 
 If your local Codex skills directory shows warnings such as `invalid SKILL.md`, `missing YAML frontmatter`, or `metadata` type errors, run:

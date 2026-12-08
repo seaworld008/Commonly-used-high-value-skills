@@ -128,36 +128,8 @@ class ExportOpenClawSkillsTests(unittest.TestCase):
             exported_skill = output_root / "demo-skill" / "SKILL.md"
             self.assertEqual(0o755, stat.S_IMODE(exported_skill.stat().st_mode))
 
-    def test_tracked_openclaw_export_modes_match_canonical_index(self):
-        module = load_export_module()
-        canonical_modes = self.git_index_modes("skills")
-        exported_modes = self.git_index_modes("openclaw-skills")
-        mismatches: list[str] = []
-
-        for canonical, mode in sorted(canonical_modes.items()):
-            parts = Path(canonical).parts
-            if len(parts) < 4:
-                continue
-            skill_root = Path(*parts[:3])
-            if f"{skill_root.as_posix()}/SKILL.md" not in canonical_modes:
-                continue
-            relative = Path(*parts[3:])
-            if any(part in module.IGNORED_NAMES for part in relative.parts):
-                continue
-            exported = (
-                Path("openclaw-skills") / parts[2] / relative
-            ).as_posix()
-            exported_mode = exported_modes.get(exported)
-            if exported_mode != mode:
-                mismatches.append(
-                    f"{canonical} -> {exported}: {mode} != {exported_mode}"
-                )
-
-        self.assertEqual(
-            [],
-            mismatches,
-            "Tracked OpenClaw artifacts must preserve canonical Git modes.",
-        )
+    def test_checkout_tracks_no_openclaw_copy(self):
+        self.assertFalse(self.git_index_modes("openclaw-skills"))
 
     def test_index_mode_gate_consumes_trusted_snapshot_without_git_metadata(self):
         with tempfile.TemporaryDirectory() as tmpdir:
