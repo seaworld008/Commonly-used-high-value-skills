@@ -14,7 +14,10 @@ quality: 2
 complexity: "intermediate"
 ---
 
-# Hyperframes Creative
+# HyperFrames Creative
+
+**Modification notice.** This repository adapted the upstream HyperFrames
+material and rewrote its structure, examples, and verification steps.
 
 ## When to use
 

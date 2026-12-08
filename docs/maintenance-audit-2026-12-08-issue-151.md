@@ -6,7 +6,7 @@
 
 - 对 27 个外部改编逐项核对 Git 提交、源文件 blob 和完整许可证。使用原始许可证副本及来源 v2 清单。Azure 与 HyperFrames 核对的是稳定版，其余外部来源按提交固定证据并继续监控。
 - `ui-taste` 和 `ios-design` 由 Uizze 官网分发。本仓为这两个入口编写了独立 UI 审查与 iOS 指南，依据公开标准和苹果设计文档。 `vercel-composition-patterns` 使用 React 官方文档编写本地版，因为本次未在 Vercel 候选的固定来源核验到完整的许可文本。Vercel 的网页审查技能使用独立指南库的 MIT 证据。
-- HyperFrames 采用整合后的上游运动设计与分镜文档，保留两个受请求的入口。Prisma 的旧数据库设置名称仅在显式调用时触发，随后转到与项目版本匹配的设置流程。 `setup-ts-deep-modules` 也按显式调用处理。
+- HyperFrames 采用整合后的上游运动设计与分镜文档，保留两个受请求的入口，并在文件中标注本地改编。Prisma 的旧数据库设置名称仅在显式调用时触发，随后转到与项目版本匹配的设置流程。 `setup-ts-deep-modules` 也按显式调用处理。
 - Reddit 工作流交付带关联披露的回复草稿，由人工审核。飞书、Sleek、Azure 和 Prisma 涉及真实账户及外部写入的动作在各自指南中说明前提。
 
 ## 候选清单

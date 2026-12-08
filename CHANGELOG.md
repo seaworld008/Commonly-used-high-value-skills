@@ -47,6 +47,9 @@ All notable changes to this repository are documented here.
 ##### Changed
 - prepare v7.3.0
 - curate all 30 candidates from issue 151
+
+##### Fixed
+- add HyperFrames modification notices
 <!-- AUTO-CHANGELOG:END -->
 
 ## [7.2.0] - 2026-12-08

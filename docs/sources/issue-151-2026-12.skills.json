@@ -1404,7 +1404,7 @@
             "ref": "v0.10.23",
             "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
             "path_commit": "ea2acd0ebbb2502b5de4f08c77934d29c8472299",
-            "content_sha256": "7363d7de89ac51fb62373f0ee3676f18e4ddb0bb9fa42b1bf9bdf034cfb58183",
+            "content_sha256": "8b5c61eec0c1a961371cd449ca3e8d615076471032bf73b0e5f90e59ef84e2cd",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
@@ -1422,7 +1422,7 @@
         {
           "path": "skills/multimodal-media/hyperframes-animation/SKILL.md",
           "owner": "hyperframes-animation",
-          "sha256": "7363d7de89ac51fb62373f0ee3676f18e4ddb0bb9fa42b1bf9bdf034cfb58183",
+          "sha256": "8b5c61eec0c1a961371cd449ca3e8d615076471032bf73b0e5f90e59ef84e2cd",
           "mode": "100644"
         },
         {
@@ -1490,7 +1490,7 @@
             "ref": "v0.10.23",
             "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
             "path_commit": "688229314fb219c4317351c25483ecc3c56a519b",
-            "content_sha256": "27ee47e0075fe04a58aeb60d2a3b923b4290e3b9a5374c401c9ff317f818a501",
+            "content_sha256": "b8b284e28acce4076236d81778899b70ae5cf4f0c3db61feef5e9da4a0f2db1e",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
@@ -1508,7 +1508,7 @@
         {
           "path": "skills/multimodal-media/hyperframes-creative/SKILL.md",
           "owner": "hyperframes-creative",
-          "sha256": "27ee47e0075fe04a58aeb60d2a3b923b4290e3b9a5374c401c9ff317f818a501",
+          "sha256": "b8b284e28acce4076236d81778899b70ae5cf4f0c3db61feef5e9da4a0f2db1e",
           "mode": "100644"
         },
         {
