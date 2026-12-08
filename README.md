@@ -5,10 +5,10 @@
 [![简体中文](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1677ff)](./README.md)
 [![English](https://img.shields.io/badge/README-English-111111)](./README.en.md)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Compatible-00b894)](./openclaw-skills/README.md)
-[![Skills](https://img.shields.io/badge/Skills-296-7c3aed)](./skills/)
+[![Skills](https://img.shields.io/badge/Skills-297-7c3aed)](./skills/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-面向全球 AI 开发者与 Agent 工作流构建者的高价值 Skills 仓库：按真实工作场景整理可直接复用的技能（`SKILL.md` + 脚本 + 参考资料），覆盖开发工程、DevOps、产品设计、运营、办公自动化、金融投资、AI 平台与安全治理。同一份源码适配 `Codex`、`Claude Code`、`Cursor`、`Antigravity`、`Hermes Agent` 和 `OpenClaw`，每个技能都有来源追踪、许可证审计和自动化质量校验。当前共 **16 个分类 / 296 个技能**。
+面向全球 AI 开发者与 Agent 工作流构建者的高价值 Skills 仓库：按真实工作场景整理可直接复用的技能（`SKILL.md` + 脚本 + 参考资料），覆盖开发工程、DevOps、产品设计、运营、办公自动化、金融投资、AI 平台与安全治理。同一份源码适配 `Codex`、`Claude Code`、`Cursor`、`Antigravity`、`Hermes Agent` 和 `OpenClaw`，每个技能都有来源追踪、许可证审计和自动化质量校验。当前共 **16 个分类 / 297 个技能**。
 
 [快速开始](#quick-start) · [分类导航](#categories) · [指令与兼容设计](#instruction-design) · [技能总览](#skill-overview) · [参与共建](#contributing) · [版本动态](docs/RELEASES.md)
 
@@ -294,7 +294,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 ```
 
 <a id="skill-overview"></a>
-## 技能总览（按分类，16 类 / 296 技能）
+## 技能总览（按分类，16 类 / 297 技能）
 
 <a id="cat-developer-engineering"></a>
 ### 1. 开发工程（developer-engineering，51）
@@ -422,7 +422,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`sigil`](./skills/ai-agent-platform/sigil/)：需要根据仓库技术栈与约定生成、校验或更新项目专属技能时使用。
 
 <a id="cat-workflow-automation"></a>
-### 4. 工程工作流自动化（engineering-workflow-automation，13）
+### 4. 工程工作流自动化（engineering-workflow-automation，14）
 
 - [`actions-speedup`](./skills/engineering-workflow-automation/actions-speedup/)：诊断 GitHub Actions CI 耗时瓶颈，基于运行日志与代码层分析在不减测的前提下实施并验证提速。
 - [`agent-browser`](./skills/engineering-workflow-automation/agent-browser/)：使用 agent-browser 的任务会话、可访问性快照和元素引用完成网页自动化，并按已安装版本加载操作指引。
@@ -433,6 +433,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`harvest`](./skills/engineering-workflow-automation/harvest/)：采集合并请求信息并生成工作报告和发布材料。
 - [`jupyter-notebook`](./skills/engineering-workflow-automation/jupyter-notebook/)：创建和维护用于分析、实验及教学的 Jupyter 笔记本。
 - [`latch`](./skills/engineering-workflow-automation/latch/)：配置和维护生命周期钩子、质量门禁和自动化守卫。
+- [`opencli-usage`](./skills/engineering-workflow-automation/opencli-usage/)：使用 OpenCLI 查找网站适配器、核对命令参数，并从公开页面或已授权的 Chrome 会话获取结构化结果。
 - [`playwright`](./skills/engineering-workflow-automation/playwright/)：需要在终端用 playwright-cli 自动化真实浏览器时使用：页面导航、表单填写、快照截图、数据提取和界面流程调试。
 - [`playwright-pro`](./skills/engineering-workflow-automation/playwright-pro/)：用于高级 Playwright 测试、诊断、稳定性和浏览器自动化。
 - [`web-scraper`](./skills/engineering-workflow-automation/web-scraper/)：用于网页抓取、结构化数据提取、爬取策略、选择器设计和增量更新。

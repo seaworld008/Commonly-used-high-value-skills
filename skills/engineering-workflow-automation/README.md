@@ -4,7 +4,7 @@
 
 聚焦 GitHub、浏览器自动化、CI 排障、Playwright 与工程协作自动化。
 
-当前分类共 **13** 个技能。
+当前分类共 **14** 个技能。
 
 ## 推荐先看
 
@@ -26,6 +26,7 @@
 | `harvest` | 采集合并请求信息并生成工作报告和发布材料。 | [目录](./harvest/) | [SKILL.md](./harvest/SKILL.md) |
 | `jupyter-notebook` | 创建和维护用于分析、实验及教学的 Jupyter 笔记本。 | [目录](./jupyter-notebook/) | [SKILL.md](./jupyter-notebook/SKILL.md) |
 | `latch` | 配置和维护生命周期钩子、质量门禁和自动化守卫。 | [目录](./latch/) | [SKILL.md](./latch/SKILL.md) |
+| `opencli-usage` | 使用 OpenCLI 查找网站适配器、核对命令参数，并从公开页面或已授权的 Chrome 会话获取结构化结果。 | [目录](./opencli-usage/) | [SKILL.md](./opencli-usage/SKILL.md) |
 | `playwright` | 需要在终端用 playwright-cli 自动化真实浏览器时使用：页面导航、表单填写、快照截图、数据提取和界面流程调试。 | [目录](./playwright/) | [SKILL.md](./playwright/SKILL.md) |
 | `playwright-pro` | 用于高级 Playwright 测试、诊断、稳定性和浏览器自动化。 | [目录](./playwright-pro/) | [SKILL.md](./playwright-pro/SKILL.md) |
 | `web-scraper` | 用于网页抓取、结构化数据提取、爬取策略、选择器设计和增量更新。 | [目录](./web-scraper/) | [SKILL.md](./web-scraper/SKILL.md) |

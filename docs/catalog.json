@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-06-08",
-  "total_skills": 296,
+  "total_skills": 297,
   "total_categories": 16,
   "categories": [
     {
@@ -37,12 +37,12 @@
       "count": 14
     },
     {
-      "name": "product-design",
+      "name": "engineering-workflow-automation",
       "count": 14
     },
     {
-      "name": "engineering-workflow-automation",
-      "count": 13
+      "name": "product-design",
+      "count": 14
     },
     {
       "name": "office-white-collar",
@@ -3082,6 +3082,28 @@
       "updated_at": "2026-11-17",
       "line_count": 344,
       "path": "skills/engineering-workflow-automation/latch/SKILL.md"
+    },
+    {
+      "name": "opencli-usage",
+      "category": "engineering-workflow-automation",
+      "description": "Use OpenCLI to discover and invoke website adapters, inspect command inputs, and read structured results from public or authorized Chrome sessions.",
+      "version": "1.0.0",
+      "author": "jackwener",
+      "source": "github:jackwener/opencli",
+      "source_url": "https://github.com/jackwener/opencli/blob/v2.0.3/skills/opencli-usage/SKILL.md",
+      "tags": [
+        "browser",
+        "automation",
+        "cli",
+        "adapters",
+        "structured-output"
+      ],
+      "quality": 3,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 91,
+      "path": "skills/engineering-workflow-automation/opencli-usage/SKILL.md"
     },
     {
       "name": "playwright",
