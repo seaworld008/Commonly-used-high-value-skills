@@ -4,7 +4,7 @@
 
 聚焦 AI 编程 Agent 的规格、计划、实现、测试、审查、发布与持续同步工作流。
 
-当前分类共 **48** 个技能。
+当前分类共 **49** 个技能。
 
 ## 推荐先看
 
@@ -30,6 +30,7 @@
 | `debugging-and-error-recovery` | 复现故障、定位根因并验证修复与恢复结果。 | [目录](./debugging-and-error-recovery/) | [SKILL.md](./debugging-and-error-recovery/SKILL.md) |
 | `deep-research` | 用于执行深度研究、资料收集、来源核验和综合分析。 | [目录](./deep-research/) | [SKILL.md](./deep-research/SKILL.md) |
 | `deprecation-and-migration` | 规划旧系统、接口和功能的弃用及迁移。 | [目录](./deprecation-and-migration/) | [SKILL.md](./deprecation-and-migration/SKILL.md) |
+| `diagnosing-bugs` | 用稳定复现、可证伪假设与回归验证排查复杂缺陷和性能退化。 | [目录](./diagnosing-bugs/) | [SKILL.md](./diagnosing-bugs/SKILL.md) |
 | `dispatching-parallel-agents` | 用于拆分任务并调度多个 Agent 并行协作。 | [目录](./dispatching-parallel-agents/) | [SKILL.md](./dispatching-parallel-agents/SKILL.md) |
 | `documentation-and-adrs` | 记录架构决策、接口变化和工程交接信息。 | [目录](./documentation-and-adrs/) | [SKILL.md](./documentation-and-adrs/SKILL.md) |
 | `doubt-driven-development` | 用新上下文的对抗性审查质疑关键决策，适用于高风险或正确性优先的开发任务。 | [目录](./doubt-driven-development/) | [SKILL.md](./doubt-driven-development/SKILL.md) |

@@ -1,24 +1,36 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-06-08",
-  "total_skills": 297,
+  "total_skills": 327,
   "total_categories": 16,
   "categories": [
     {
       "name": "developer-engineering",
-      "count": 51
+      "count": 58
     },
     {
       "name": "ai-workflow",
-      "count": 48
+      "count": 49
     },
     {
       "name": "knowledge-and-pm-integrations",
-      "count": 34
+      "count": 35
     },
     {
       "name": "security-and-reliability",
-      "count": 22
+      "count": 24
+    },
+    {
+      "name": "devops-sre",
+      "count": 20
+    },
+    {
+      "name": "product-design",
+      "count": 18
+    },
+    {
+      "name": "ai-agent-platform",
+      "count": 16
     },
     {
       "name": "finance-investing",
@@ -26,31 +38,19 @@
     },
     {
       "name": "growth-operations-xiaohongshu",
-      "count": 15
-    },
-    {
-      "name": "ai-agent-platform",
-      "count": 14
-    },
-    {
-      "name": "devops-sre",
-      "count": 14
+      "count": 16
     },
     {
       "name": "engineering-workflow-automation",
-      "count": 14
+      "count": 15
     },
     {
-      "name": "product-design",
-      "count": 14
+      "name": "multimodal-media",
+      "count": 13
     },
     {
       "name": "office-white-collar",
       "count": 13
-    },
-    {
-      "name": "multimodal-media",
-      "count": 11
     },
     {
       "name": "operations-general",
@@ -58,7 +58,7 @@
     },
     {
       "name": "deployment-platforms",
-      "count": 8
+      "count": 10
     },
     {
       "name": "openclaw-memory-and-safety",
@@ -66,7 +66,7 @@
     },
     {
       "name": "task-understanding-decomposition",
-      "count": 5
+      "count": 6
     }
   ],
   "skills": [
@@ -109,6 +109,46 @@
       "updated_at": "2026-11-17",
       "line_count": 331,
       "path": "skills/ai-agent-platform/arena/SKILL.md"
+    },
+    {
+      "name": "azure-ai",
+      "category": "ai-agent-platform",
+      "description": "Integrate or diagnose Azure AI services including Search, Speech, Document Intelligence, Translator, and Vision.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-ai/SKILL.md",
+      "tags": [
+        "azure",
+        "ai",
+        "sdk"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 67,
+      "path": "skills/ai-agent-platform/azure-ai/SKILL.md"
+    },
+    {
+      "name": "azure-aigateway",
+      "category": "ai-agent-platform",
+      "description": "Configure and verify Azure API Management as an AI gateway for model routing, token budgets, identity, and observability.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-aigateway/SKILL.md",
+      "tags": [
+        "azure",
+        "api-management",
+        "ai-gateway"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 64,
+      "path": "skills/ai-agent-platform/azure-aigateway/SKILL.md"
     },
     {
       "name": "chatgpt-apps",
@@ -654,6 +694,26 @@
       "updated_at": "2026-11-17",
       "line_count": 264,
       "path": "skills/ai-workflow/deprecation-and-migration/SKILL.md"
+    },
+    {
+      "name": "diagnosing-bugs",
+      "category": "ai-workflow",
+      "description": "Diagnose hard bugs and performance regressions with a tight reproduction, falsifiable hypotheses, and measured verification.",
+      "version": "1.0.0",
+      "author": "Matt Pocock",
+      "source": "github:mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/diagnosing-bugs/SKILL.md",
+      "tags": [
+        "debugging",
+        "diagnosis",
+        "performance"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 66,
+      "path": "skills/ai-workflow/diagnosing-bugs/SKILL.md"
     },
     {
       "name": "dispatching-parallel-agents",
@@ -1398,6 +1458,26 @@
       "path": "skills/ai-workflow/writing-skills/SKILL.md"
     },
     {
+      "name": "azure-deploy",
+      "category": "deployment-platforms",
+      "description": "Deploy an already-prepared Azure application using its verified azd, Bicep, or Terraform workflow.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-deploy/SKILL.md",
+      "tags": [
+        "azure",
+        "deployment",
+        "iac"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 66,
+      "path": "skills/deployment-platforms/azure-deploy/SKILL.md"
+    },
+    {
       "name": "cloudflare-agents-sdk",
       "category": "deployment-platforms",
       "description": "Use when building, debugging, or reviewing Cloudflare Agents SDK applications (`agents` / `AIChatAgent` / `@cloudflare/ai-chat`) with Durable Object SQLite state, `@callable` RPC, workflows, MCP integration, and Wrangler setup.",
@@ -1478,6 +1558,26 @@
       "updated_at": "2026-11-17",
       "line_count": 285,
       "path": "skills/deployment-platforms/pipe/SKILL.md"
+    },
+    {
+      "name": "python-appservice-deploy",
+      "category": "deployment-platforms",
+      "description": "Deploy Python application code to Azure App Service with the correct build, dependencies, startup, and smoke checks.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/python-appservice-deploy/SKILL.md",
+      "tags": [
+        "azure",
+        "app-service",
+        "python"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 68,
+      "path": "skills/deployment-platforms/python-appservice-deploy/SKILL.md"
     },
     {
       "name": "render-deploy",
@@ -1639,6 +1739,26 @@
       "updated_at": "2026-11-17",
       "line_count": 369,
       "path": "skills/developer-engineering/aws-solution-architect/SKILL.md"
+    },
+    {
+      "name": "azure-kusto",
+      "category": "developer-engineering",
+      "description": "Build scoped KQL investigations in Azure Data Explorer for schema discovery, telemetry, aggregation, and joins.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-kusto/SKILL.md",
+      "tags": [
+        "azure",
+        "kql",
+        "telemetry"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 66,
+      "path": "skills/developer-engineering/azure-kusto/SKILL.md"
     },
     {
       "name": "builder",
@@ -2003,6 +2123,26 @@
       "path": "skills/developer-engineering/mcp-builder/SKILL.md"
     },
     {
+      "name": "migrate-to-shoehorn",
+      "category": "developer-engineering",
+      "description": "Migrate TypeScript test fixtures from broad casts to Shoehorn''s checked partial values or explicit invalid inputs.",
+      "version": "1.0.0",
+      "author": "Matt Pocock",
+      "source": "github:mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/migrate-to-shoehorn/SKILL.md",
+      "tags": [
+        "typescript",
+        "tests",
+        "shoehorn"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 66,
+      "path": "skills/developer-engineering/migrate-to-shoehorn/SKILL.md"
+    },
+    {
       "name": "migration-architect",
       "category": "developer-engineering",
       "description": "Purpose: Zero-downtime migration planning, compatibility validation, and rollback strategy generation.",
@@ -2166,6 +2306,66 @@
       "updated_at": "2026-09-22",
       "line_count": 237,
       "path": "skills/developer-engineering/prisma-client-api/SKILL.md"
+    },
+    {
+      "name": "prisma-database-setup",
+      "category": "developer-engineering",
+      "description": "Handle the Prisma database setup compatibility request and route ORM configuration or connection repair to version-matched docs.",
+      "version": "1.0.0",
+      "author": "Prisma",
+      "source": "github:prisma/skills",
+      "source_url": "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-database-setup/SKILL.md",
+      "tags": [
+        "prisma",
+        "database",
+        "orm"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 71,
+      "path": "skills/developer-engineering/prisma-database-setup/SKILL.md"
+    },
+    {
+      "name": "prisma-driver-adapter-implementation",
+      "category": "developer-engineering",
+      "description": "Implement or repair Prisma SQL driver adapters with correct query mapping, connection ownership, transaction lifecycle, and error handling.",
+      "version": "1.0.0",
+      "author": "Prisma",
+      "source": "github:prisma/skills",
+      "source_url": "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-driver-adapter-implementation/SKILL.md",
+      "tags": [
+        "prisma",
+        "driver-adapter",
+        "transactions"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 70,
+      "path": "skills/developer-engineering/prisma-driver-adapter-implementation/SKILL.md"
+    },
+    {
+      "name": "prisma-postgres-setup",
+      "category": "developer-engineering",
+      "description": "Provision or reuse Prisma Postgres and verify the application connection without changing the selected ORM or driver.",
+      "version": "1.0.0",
+      "author": "Prisma",
+      "source": "github:prisma/skills",
+      "source_url": "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-postgres-setup/SKILL.md",
+      "tags": [
+        "prisma",
+        "postgres",
+        "connectivity"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 69,
+      "path": "skills/developer-engineering/prisma-postgres-setup/SKILL.md"
     },
     {
       "name": "prisma-upgrade-v7",
@@ -2332,6 +2532,26 @@
       "updated_at": "2026-11-04",
       "line_count": 308,
       "path": "skills/developer-engineering/schema/SKILL.md"
+    },
+    {
+      "name": "setup-ts-deep-modules",
+      "category": "developer-engineering",
+      "description": "Enforce TypeScript module boundaries with public entry points and dependency-cruiser checks.",
+      "version": "1.0.0",
+      "author": "Matt Pocock",
+      "source": "github:mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "tags": [
+        "typescript",
+        "architecture",
+        "dependency-cruiser"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 65,
+      "path": "skills/developer-engineering/setup-ts-deep-modules/SKILL.md"
     },
     {
       "name": "shadcn",
@@ -2520,6 +2740,26 @@
       "path": "skills/developer-engineering/typescript-best-practices/SKILL.md"
     },
     {
+      "name": "vercel-composition-patterns",
+      "category": "developer-engineering",
+      "description": "Refactor React component APIs with composition, scoped providers, and explicit variants when prop combinations become hard to maintain.",
+      "version": "1.0.0",
+      "author": "seaworld008",
+      "source": "in-house",
+      "source_url": "",
+      "tags": [
+        "react",
+        "composition",
+        "components"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 67,
+      "path": "skills/developer-engineering/vercel-composition-patterns/SKILL.md"
+    },
+    {
       "name": "vercel-react-best-practices",
       "category": "developer-engineering",
       "description": "Use when optimizing React and Next.js rendering, data fetching, bundle size, and runtime performance using Vercel engineering rules.",
@@ -2605,6 +2845,26 @@
       "path": "skills/developer-engineering/webapp-testing/SKILL.md"
     },
     {
+      "name": "azure-cloud-migrate",
+      "category": "devops-sre",
+      "description": "Assess and plan migration from another cloud or on-premises to Azure, including mapping, cutover, and rollback.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-cloud-migrate/SKILL.md",
+      "tags": [
+        "azure",
+        "migration",
+        "architecture"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 64,
+      "path": "skills/devops-sre/azure-cloud-migrate/SKILL.md"
+    },
+    {
       "name": "azure-diagnostics",
       "category": "devops-sre",
       "description": "Investigate AKS, VM, App Service, Functions and messaging incidents using scoped evidence.",
@@ -2623,6 +2883,26 @@
       "updated_at": "2026-11-29",
       "line_count": 199,
       "path": "skills/devops-sre/azure-diagnostics/SKILL.md"
+    },
+    {
+      "name": "azure-enterprise-infra-planner",
+      "category": "devops-sre",
+      "description": "Plan enterprise Azure infrastructure with landing zones, network topology, identity, governance, and disaster recovery.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-enterprise-infra-planner/SKILL.md",
+      "tags": [
+        "azure",
+        "landing-zone",
+        "architecture"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 67,
+      "path": "skills/devops-sre/azure-enterprise-infra-planner/SKILL.md"
     },
     {
       "name": "azure-kubernetes",
@@ -2644,6 +2924,86 @@
       "updated_at": "2026-11-17",
       "line_count": 226,
       "path": "skills/devops-sre/azure-kubernetes/SKILL.md"
+    },
+    {
+      "name": "azure-messaging",
+      "category": "devops-sre",
+      "description": "Diagnose Azure Event Hubs and Service Bus SDK connectivity, authentication, processing, and reliability.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-messaging/SKILL.md",
+      "tags": [
+        "azure",
+        "messaging",
+        "service-bus"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 65,
+      "path": "skills/devops-sre/azure-messaging/SKILL.md"
+    },
+    {
+      "name": "azure-prepare",
+      "category": "devops-sre",
+      "description": "Prepare an Azure Developer CLI project with azure.yaml, infrastructure, environment wiring, and a deployment plan.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-prepare/SKILL.md",
+      "tags": [
+        "azure",
+        "azd",
+        "infrastructure"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 70,
+      "path": "skills/devops-sre/azure-prepare/SKILL.md"
+    },
+    {
+      "name": "azure-storage",
+      "category": "devops-sre",
+      "description": "Choose, access, and troubleshoot Azure Blob, Files, Queue, Table, and Data Lake Storage.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-storage/SKILL.md",
+      "tags": [
+        "azure",
+        "storage",
+        "rbac"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 67,
+      "path": "skills/devops-sre/azure-storage/SKILL.md"
+    },
+    {
+      "name": "azure-validate",
+      "category": "devops-sre",
+      "description": "Validate Azure deployment readiness across project configuration, infrastructure plans, RBAC, and dependencies.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-validate/SKILL.md",
+      "tags": [
+        "azure",
+        "validation",
+        "deployment"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 66,
+      "path": "skills/devops-sre/azure-validate/SKILL.md"
     },
     {
       "name": "beacon",
@@ -3149,6 +3509,26 @@
       "updated_at": "2026-06-03",
       "line_count": 247,
       "path": "skills/engineering-workflow-automation/playwright-pro/SKILL.md"
+    },
+    {
+      "name": "setup-pre-commit",
+      "category": "engineering-workflow-automation",
+      "description": "Set up or revise Husky and lint-staged pre-commit checks in JavaScript and TypeScript repositories.",
+      "version": "1.0.0",
+      "author": "Matt Pocock",
+      "source": "github:mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/setup-pre-commit/SKILL.md",
+      "tags": [
+        "git-hooks",
+        "husky",
+        "lint-staged"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 66,
+      "path": "skills/engineering-workflow-automation/setup-pre-commit/SKILL.md"
     },
     {
       "name": "web-scraper",
@@ -3749,6 +4129,26 @@
       "path": "skills/growth-operations-xiaohongshu/pulse/SKILL.md"
     },
     {
+      "name": "reddit-automation",
+      "category": "growth-operations-xiaohongshu",
+      "description": "Find relevant Reddit discussions and draft useful, affiliation-disclosed replies for human review.",
+      "version": "1.0.0",
+      "author": "doany.ai",
+      "source": "github:flowkit-labs/skills",
+      "source_url": "https://github.com/flowkit-labs/skills/blob/90c852bee7aaf90a914b0ac066264a12690ed8ac/reddit-automation/SKILL.md",
+      "tags": [
+        "reddit",
+        "community",
+        "drafting"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 69,
+      "path": "skills/growth-operations-xiaohongshu/reddit-automation/SKILL.md"
+    },
+    {
       "name": "social-media-analyzer",
       "category": "growth-operations-xiaohongshu",
       "description": "Analyze social campaign engagement, ROI, audience behavior, and platform comparisons from supplied or retrieved performance data.",
@@ -3901,6 +4301,26 @@
       "updated_at": "2026-11-23",
       "line_count": 110,
       "path": "skills/knowledge-and-pm-integrations/lark-approval/SKILL.md"
+    },
+    {
+      "name": "lark-apps",
+      "category": "knowledge-and-pm-integrations",
+      "description": "Develop, inspect, and release Feishu Miaoda apps using version-aware lark-cli apps commands and verified app scope.",
+      "version": "1.0.0",
+      "author": "Lark Technologies",
+      "source": "github:larksuite/cli",
+      "source_url": "https://github.com/larksuite/cli/blob/71f8b946f483575999994023b31453eddf8110e8/skills/lark-apps/SKILL.md",
+      "tags": [
+        "lark",
+        "miaoda",
+        "workflow"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 72,
+      "path": "skills/knowledge-and-pm-integrations/lark-apps/SKILL.md"
     },
     {
       "name": "lark-attendance",
@@ -4609,6 +5029,46 @@
       "updated_at": "2026-11-17",
       "line_count": 261,
       "path": "skills/multimodal-media/gpt-image2/SKILL.md"
+    },
+    {
+      "name": "hyperframes-animation",
+      "category": "multimodal-media",
+      "description": "Implement and verify deterministic motion, timing, and transitions in existing HyperFrames compositions.",
+      "version": "1.0.0",
+      "author": "HeyGen",
+      "source": "github:heygen-com/hyperframes",
+      "source_url": "https://github.com/heygen-com/hyperframes/blob/06dfdbda34a8132b4062b17ec05f5689b6abd5b4/skills/hyperframes/references/motion.md",
+      "tags": [
+        "hyperframes",
+        "motion",
+        "video"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 68,
+      "path": "skills/multimodal-media/hyperframes-animation/SKILL.md"
+    },
+    {
+      "name": "hyperframes-creative",
+      "category": "multimodal-media",
+      "description": "Plan and produce an original HyperFrames video from a brief, with a storyboard, shot assets, captions, and render review.",
+      "version": "1.0.0",
+      "author": "HeyGen",
+      "source": "github:heygen-com/hyperframes",
+      "source_url": "https://github.com/heygen-com/hyperframes/blob/06dfdbda34a8132b4062b17ec05f5689b6abd5b4/skills/hyperframes/references/storyboard-format.md",
+      "tags": [
+        "hyperframes",
+        "storyboard",
+        "video"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 67,
+      "path": "skills/multimodal-media/hyperframes-creative/SKILL.md"
     },
     {
       "name": "imagegen",
@@ -5465,6 +5925,46 @@
       "path": "skills/product-design/canvas-design/SKILL.md"
     },
     {
+      "name": "design-mobile-apps",
+      "category": "product-design",
+      "description": "Design or revise mobile app screens with Sleek and translate approved designs into React Native or HTML.",
+      "version": "1.0.0",
+      "author": "Sleek",
+      "source": "github:designed-by-ai/skills",
+      "source_url": "https://github.com/designed-by-ai/skills/blob/f47b51b1bccec1eb6394709edd0230db0c32863f/skills/design-mobile-apps/SKILL.md",
+      "tags": [
+        "mobile",
+        "design",
+        "sleek"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 70,
+      "path": "skills/product-design/design-mobile-apps/SKILL.md"
+    },
+    {
+      "name": "ios-design",
+      "category": "product-design",
+      "description": "Design and review iPhone interfaces for native navigation, safe areas, Dynamic Type, VoiceOver, and input behavior.",
+      "version": "1.0.0",
+      "author": "seaworld008",
+      "source": "in-house",
+      "source_url": "",
+      "tags": [
+        "ios",
+        "swiftui",
+        "accessibility"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 68,
+      "path": "skills/product-design/ios-design/SKILL.md"
+    },
+    {
       "name": "landing-page-generator",
       "category": "product-design",
       "description": "Build React/Next.js landing pages with Tailwind, focused copy, accessible sections, calls to action, metadata, and performance validation.",
@@ -5634,6 +6134,26 @@
       "path": "skills/product-design/ui-design-system/SKILL.md"
     },
     {
+      "name": "ui-taste",
+      "category": "product-design",
+      "description": "Critique and refine UI hierarchy, visual consistency, and interaction states with focused visual evidence.",
+      "version": "1.0.0",
+      "author": "seaworld008",
+      "source": "in-house",
+      "source_url": "",
+      "tags": [
+        "ui",
+        "design-review",
+        "visual"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 64,
+      "path": "skills/product-design/ui-taste/SKILL.md"
+    },
+    {
       "name": "ui-ux-pro-max",
       "category": "product-design",
       "description": "Front-end UI/UX design intelligence for creating, reviewing, and hardening polished product interfaces across web, mobile, dashboards, SaaS, ecommerce, and content-heavy apps.",
@@ -5698,6 +6218,46 @@
       "updated_at": "2026-11-17",
       "line_count": 271,
       "path": "skills/product-design/voice/SKILL.md"
+    },
+    {
+      "name": "web-design-guidelines",
+      "category": "product-design",
+      "description": "Audit web interfaces for interaction quality, accessibility, forms, responsive states, and concrete file-level findings.",
+      "version": "1.0.0",
+      "author": "Vercel",
+      "source": "github:vercel-labs/web-interface-guidelines",
+      "source_url": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
+      "tags": [
+        "web",
+        "accessibility",
+        "ux-review"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 66,
+      "path": "skills/product-design/web-design-guidelines/SKILL.md"
+    },
+    {
+      "name": "azure-compliance",
+      "category": "security-and-reliability",
+      "description": "Assess Azure configuration and policy posture, including scoped inventory and Key Vault expiration review.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-compliance/SKILL.md",
+      "tags": [
+        "azure",
+        "compliance",
+        "security"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 68,
+      "path": "skills/security-and-reliability/azure-compliance/SKILL.md"
     },
     {
       "name": "breach",
@@ -5780,6 +6340,26 @@
       "updated_at": "2026-11-17",
       "line_count": 333,
       "path": "skills/security-and-reliability/comply/SKILL.md"
+    },
+    {
+      "name": "entra-app-registration",
+      "category": "security-and-reliability",
+      "description": "Configure Microsoft Entra app registrations, OAuth flows, redirect URIs, consent, and least-privilege API access.",
+      "version": "1.0.0",
+      "author": "Microsoft",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/entra-app-registration/SKILL.md",
+      "tags": [
+        "entra",
+        "oauth",
+        "identity"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 68,
+      "path": "skills/security-and-reliability/entra-app-registration/SKILL.md"
     },
     {
       "name": "firebase-security-rules-auditor",
@@ -6243,6 +6823,26 @@
       "updated_at": "2026-11-18",
       "line_count": 375,
       "path": "skills/task-understanding-decomposition/reflect-learn/SKILL.md"
+    },
+    {
+      "name": "research",
+      "category": "task-understanding-decomposition",
+      "description": "Research a bounded question using primary sources and produce a cited, actionable Markdown note.",
+      "version": "1.0.0",
+      "author": "Matt Pocock",
+      "source": "github:mattpocock/skills",
+      "source_url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/research/SKILL.md",
+      "tags": [
+        "research",
+        "evidence",
+        "documentation"
+      ],
+      "quality": 2,
+      "complexity": "intermediate",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08",
+      "line_count": 70,
+      "path": "skills/task-understanding-decomposition/research/SKILL.md"
     },
     {
       "name": "ripple",

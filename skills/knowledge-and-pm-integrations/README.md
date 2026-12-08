@@ -4,7 +4,7 @@
 
 连接 Notion、Linear 和规格到实施流程的知识与项目管理技能集合。
 
-当前分类共 **34** 个技能。
+当前分类共 **35** 个技能。
 
 ## 推荐先看
 
@@ -20,6 +20,7 @@
 | `arxiv` | 用于按关键词、作者、分类或编号检索 arXiv 论文。 | [目录](./arxiv/) | [SKILL.md](./arxiv/SKILL.md) |
 | `grove` | 设计或审计仓库结构时使用：目录布局、文档与测试组织、结构反模式和渐进迁移。 | [目录](./grove/) | [SKILL.md](./grove/SKILL.md) |
 | `lark-approval` | 用于查询、处理和发起飞书原生审批，区分审批待办与普通飞书任务。 | [目录](./lark-approval/) | [SKILL.md](./lark-approval/SKILL.md) |
+| `lark-apps` | 用 lark-cli 开发、检查和发布飞书妙搭应用，区分本地开发、云端会话与线上环境。 | [目录](./lark-apps/) | [SKILL.md](./lark-apps/SKILL.md) |
 | `lark-attendance` | 用于查询飞书考勤记录、核对打卡缺失、整理异常考勤并生成可追溯说明。 | [目录](./lark-attendance/) | [SKILL.md](./lark-attendance/SKILL.md) |
 | `lark-base` | 用于操作飞书 Base 数据表、记录、字段和自动化数据流程。 | [目录](./lark-base/) | [SKILL.md](./lark-base/SKILL.md) |
 | `lark-calendar` | 用于查询、创建和管理飞书日历事件与日程安排。 | [目录](./lark-calendar/) | [SKILL.md](./lark-calendar/SKILL.md) |

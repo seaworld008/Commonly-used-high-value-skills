@@ -5,10 +5,10 @@
 [![简体中文](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1677ff)](./README.md)
 [![English](https://img.shields.io/badge/README-English-111111)](./README.en.md)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Compatible-00b894)](./openclaw-skills/README.md)
-[![Skills](https://img.shields.io/badge/Skills-297-7c3aed)](./skills/)
+[![Skills](https://img.shields.io/badge/Skills-327-7c3aed)](./skills/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-面向全球 AI 开发者与 Agent 工作流构建者的高价值 Skills 仓库：按真实工作场景整理可直接复用的技能（`SKILL.md` + 脚本 + 参考资料），覆盖开发工程、DevOps、产品设计、运营、办公自动化、金融投资、AI 平台与安全治理。同一份源码适配 `Codex`、`Claude Code`、`Cursor`、`Antigravity`、`Hermes Agent` 和 `OpenClaw`，每个技能都有来源追踪、许可证审计和自动化质量校验。当前共 **16 个分类 / 297 个技能**。
+面向全球 AI 开发者与 Agent 工作流构建者的高价值 Skills 仓库：按真实工作场景整理可直接复用的技能（`SKILL.md` + 脚本 + 参考资料），覆盖开发工程、DevOps、产品设计、运营、办公自动化、金融投资、AI 平台与安全治理。同一份源码适配 `Codex`、`Claude Code`、`Cursor`、`Antigravity`、`Hermes Agent` 和 `OpenClaw`，每个技能都有来源追踪、许可证审计和自动化质量校验。当前共 **16 个分类 / 327 个技能**。
 
 [快速开始](#quick-start) · [分类导航](#categories) · [指令与兼容设计](#instruction-design) · [技能总览](#skill-overview) · [参与共建](#contributing) · [版本动态](docs/RELEASES.md)
 
@@ -294,15 +294,16 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 ```
 
 <a id="skill-overview"></a>
-## 技能总览（按分类，16 类 / 297 技能）
+## 技能总览（按分类，16 类 / 327 技能）
 
 <a id="cat-developer-engineering"></a>
-### 1. 开发工程（developer-engineering，51）
+### 1. 开发工程（developer-engineering，58）
 
 - [`agent-designer`](./skills/developer-engineering/agent-designer/)：设计智能体的职责、工具、记忆、协作架构和评测方法。
 - [`api-design-reviewer`](./skills/developer-engineering/api-design-reviewer/)：用于评审 API 设计的一致性、可用性、版本策略、错误语义、安全性和开发者体验。
 - [`api-test-suite-builder`](./skills/developer-engineering/api-test-suite-builder/)：根据接口契约生成认证、输入校验、错误和边界测试。
 - [`aws-solution-architect`](./skills/developer-engineering/aws-solution-architect/)：用于 AWS 云架构设计、服务选型、成本优化与 Well-Architected Framework 评估。
+- [`azure-kusto`](./skills/developer-engineering/azure-kusto/)：在 Azure Data Explorer 中编写可验证的 KQL，分析遥测、聚合和关联数据。
 - [`builder`](./skills/developer-engineering/builder/)：实现生产级业务逻辑时使用：类型安全领域模型、边界校验、健壮的接口集成与 CQRS/事件溯源。
 - [`cli-demo-generator`](./skills/developer-engineering/cli-demo-generator/)：把命令行操作制作成终端录屏和动态演示 GIF。
 - [`codebase-inspection`](./skills/developer-engineering/codebase-inspection/)：用于用 pygount 检查代码行数、语言构成、仓库规模和代码/注释比例。
@@ -321,6 +322,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`improve-codebase-architecture`](./skills/developer-engineering/improve-codebase-architecture/)：结合变更热点、接口深度与测试证据识别高价值架构重构。
 - [`kubernetes-specialist`](./skills/developer-engineering/kubernetes-specialist/)：用于 Kubernetes 集群管理、Pod 调试、Helm Chart 设计、清单评审和部署优化。
 - [`mcp-builder`](./skills/developer-engineering/mcp-builder/)：开发连接外部服务的 MCP 工具服务器。
+- [`migrate-to-shoehorn`](./skills/developer-engineering/migrate-to-shoehorn/)：将 TypeScript 测试夹具从宽泛断言迁移到 Shoehorn 的受检部分值或显式无效输入。
 - [`migration-architect`](./skills/developer-engineering/migration-architect/)：规划可回滚、低停机的数据和系统迁移。
 - [`modern-web-guidance`](./skills/developer-engineering/modern-web-guidance/)：所有 HTML/CSS 与客户端 JavaScript 实现或修改任务必须先检索 Google 现代 Web 指南，再编写代码；覆盖框架中的原生 Web 能力。
 - [`monorepo-navigator`](./skills/developer-engineering/monorepo-navigator/)：分析多包仓库的依赖、构建、缓存和变更影响。
@@ -329,6 +331,9 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`performance-profiler`](./skills/developer-engineering/performance-profiler/)：分析 CPU、内存、I/O 和查询瓶颈并验证优化效果。
 - [`pr-review-expert`](./skills/developer-engineering/pr-review-expert/)：审查 PR 的正确性、安全、兼容性和测试覆盖变化。
 - [`prisma-client-api`](./skills/developer-engineering/prisma-client-api/)：用于 Prisma Client 查询、关联写入、事务、分页与原生 SQL 审查。
+- [`prisma-database-setup`](./skills/developer-engineering/prisma-database-setup/)：兼容既有 Prisma 数据库设置入口，将 ORM 配置和连接修复转到匹配版本的流程。
+- [`prisma-driver-adapter-implementation`](./skills/developer-engineering/prisma-driver-adapter-implementation/)：实现或修复 Prisma SQL 驱动适配器，验证映射、连接所有权、事务和错误处理。
+- [`prisma-postgres-setup`](./skills/developer-engineering/prisma-postgres-setup/)：复用或开通 Prisma Postgres，保留项目选定的 ORM 或驱动并验证应用连接。
 - [`prisma-upgrade-v7`](./skills/developer-engineering/prisma-upgrade-v7/)：用于 Prisma ORM 6 到 7 的 SQL 项目迁移、驱动适配器、客户端导入与配置升级。
 - [`promptfoo-evaluation`](./skills/developer-engineering/promptfoo-evaluation/)：配置和运行 Promptfoo 提示词、模型及输出质量评测。
 - [`python-performance`](./skills/developer-engineering/python-performance/)：用于 Python 性能分析、内存优化、热点路径调优和并发模式评审。
@@ -337,6 +342,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`repomix-safe-mixer`](./skills/developer-engineering/repomix-safe-mixer/)：打包代码前扫描凭据、输出脱敏报告，并在发现风险时阻止打包。
 - [`rust-engineer`](./skills/developer-engineering/rust-engineer/)：用于 Rust 实现与审查：分析所有权和错误类型、设计 trait 与异步取消、核对 unsafe/FFI 不变量、兼容性和性能证据。
 - [`schema`](./skills/developer-engineering/schema/)：设计或评审数据库模式时使用：数据建模、零停机迁移、索引策略、多租户隔离和向量表。
+- [`setup-ts-deep-modules`](./skills/developer-engineering/setup-ts-deep-modules/)：用公共入口和 dependency-cruiser 检查约束 TypeScript 模块边界。
 - [`shadcn`](./skills/developer-engineering/shadcn/)：维护 shadcn 组件、注册源和主题，核对项目真实 API，并验证预览差异与交互结果。
 - [`skill-tester`](./skills/developer-engineering/skill-tester/)：用于对照目标仓库和宿主要求，验证技能目录结构、附带脚本和预期输出。
 - [`supabase`](./skills/developer-engineering/supabase/)：开发和排查 Supabase 数据库、认证、存储及应用集成。
@@ -346,13 +352,14 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`tech-debt-tracker`](./skills/developer-engineering/tech-debt-tracker/)：识别和量化技术债，确定修复优先级并跟踪治理进度。
 - [`terraform-engineer`](./skills/developer-engineering/terraform-engineer/)：用于 Terraform IaC 设计、模块评审、状态管理、Provider 升级和基础设施部署优化。
 - [`typescript-best-practices`](./skills/developer-engineering/typescript-best-practices/)：用于 TypeScript 类型安全设计、高级类型、API 边界、strict 迁移和反模式规避。
+- [`vercel-composition-patterns`](./skills/developer-engineering/vercel-composition-patterns/)：用 React 组合、局部 Provider 和明确变体改善复杂组件接口。
 - [`vercel-react-best-practices`](./skills/developer-engineering/vercel-react-best-practices/)：用于按 Vercel 工程规则优化 React 与 Next.js 的渲染、数据获取、打包体积和运行时性能。
 - [`vercel-react-view-transitions`](./skills/developer-engineering/vercel-react-view-transitions/)：用于在 React/Vercel 项目中实现和优化 View Transitions。
 - [`web-artifacts-builder`](./skills/developer-engineering/web-artifacts-builder/)：用于构建复杂多组件 HTML/React 网页 artifacts，尤其适合需要状态、路由或 shadcn/ui 的场景。
 - [`webapp-testing`](./skills/developer-engineering/webapp-testing/)：用于使用 Playwright 测试本地 Web 应用、验证前端行为、截图和查看浏览器日志。
 
 <a id="cat-ai-workflow"></a>
-### 2. AI 工作流（ai-workflow，48）
+### 2. AI 工作流（ai-workflow，49）
 
 - [`accessibility-engineering`](./skills/ai-workflow/accessibility-engineering/)：对现有界面执行 WCAG 2.2 AA 无障碍审计，结合 axe-core/pa11y 自动检查与键盘、读屏和对比度人工验证并修复违规项。
 - [`agent-workflow-designer`](./skills/ai-workflow/agent-workflow-designer/)：设计多智能体协作流程、任务交接、状态管理和故障恢复。
@@ -367,6 +374,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`debugging-and-error-recovery`](./skills/ai-workflow/debugging-and-error-recovery/)：复现故障、定位根因并验证修复与恢复结果。
 - [`deep-research`](./skills/ai-workflow/deep-research/)：用于执行深度研究、资料收集、来源核验和综合分析。
 - [`deprecation-and-migration`](./skills/ai-workflow/deprecation-and-migration/)：规划旧系统、接口和功能的弃用及迁移。
+- [`diagnosing-bugs`](./skills/ai-workflow/diagnosing-bugs/)：用稳定复现、可证伪假设与回归验证排查复杂缺陷和性能退化。
 - [`dispatching-parallel-agents`](./skills/ai-workflow/dispatching-parallel-agents/)：用于拆分任务并调度多个 Agent 并行协作。
 - [`documentation-and-adrs`](./skills/ai-workflow/documentation-and-adrs/)：记录架构决策、接口变化和工程交接信息。
 - [`doubt-driven-development`](./skills/ai-workflow/doubt-driven-development/)：用新上下文的对抗性审查质疑关键决策，适用于高风险或正确性优先的开发任务。
@@ -404,10 +412,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`writing-skills`](./skills/ai-workflow/writing-skills/)：编写可复用的技能指导并验证实际触发和执行行为。
 
 <a id="cat-ai-agent-platform"></a>
-### 3. AI 平台与 Agent 开发（ai-agent-platform，14）
+### 3. AI 平台与 Agent 开发（ai-agent-platform，16）
 
 - [`agent-hub`](./skills/ai-agent-platform/agent-hub/)：需要多个智能体并行竞争同一任务时使用：在隔离的 Git worktree 中产出方案、评估结果并合并胜出版本。
 - [`arena`](./skills/ai-agent-platform/arena/)：用于通过 codex exec 或 Antigravity CLI 编排多引擎竞争（多方案择优）或协作（拆分任务后集成），支持 Solo/Team/Quick 模式。
+- [`azure-ai`](./skills/ai-agent-platform/azure-ai/)：对接或排查 Azure AI Search、Speech、文档智能、翻译及视觉服务。
+- [`azure-aigateway`](./skills/ai-agent-platform/azure-aigateway/)：配置 Azure API Management 的模型路由、令牌限额、身份和监控。
 - [`chatgpt-apps`](./skills/ai-agent-platform/chatgpt-apps/)：用于设计、构建和调试 ChatGPT Apps 与相关集成能力。
 - [`claude-api`](./skills/ai-agent-platform/claude-api/)：使用 Anthropic Claude API 与官方多语言 SDK 构建、迁移、调试与优化模型应用、工具调用及 Managed Agents。
 - [`develop-web-game`](./skills/ai-agent-platform/develop-web-game/)：用于开发网页游戏原型、玩法循环、交互逻辑和前端实现。
@@ -422,7 +432,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`sigil`](./skills/ai-agent-platform/sigil/)：需要根据仓库技术栈与约定生成、校验或更新项目专属技能时使用。
 
 <a id="cat-workflow-automation"></a>
-### 4. 工程工作流自动化（engineering-workflow-automation，14）
+### 4. 工程工作流自动化（engineering-workflow-automation，15）
 
 - [`actions-speedup`](./skills/engineering-workflow-automation/actions-speedup/)：诊断 GitHub Actions CI 耗时瓶颈，基于运行日志与代码层分析在不减测的前提下实施并验证提速。
 - [`agent-browser`](./skills/engineering-workflow-automation/agent-browser/)：使用 agent-browser 的任务会话、可访问性快照和元素引用完成网页自动化，并按已安装版本加载操作指引。
@@ -436,14 +446,21 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`opencli-usage`](./skills/engineering-workflow-automation/opencli-usage/)：使用 OpenCLI 查找网站适配器、核对命令参数，并从公开页面或已授权的 Chrome 会话获取结构化结果。
 - [`playwright`](./skills/engineering-workflow-automation/playwright/)：需要在终端用 playwright-cli 自动化真实浏览器时使用：页面导航、表单填写、快照截图、数据提取和界面流程调试。
 - [`playwright-pro`](./skills/engineering-workflow-automation/playwright-pro/)：用于高级 Playwright 测试、诊断、稳定性和浏览器自动化。
+- [`setup-pre-commit`](./skills/engineering-workflow-automation/setup-pre-commit/)：为 JavaScript 或 TypeScript 仓库配置 Husky 和 lint-staged 提交前检查。
 - [`web-scraper`](./skills/engineering-workflow-automation/web-scraper/)：用于网页抓取、结构化数据提取、爬取策略、选择器设计和增量更新。
 - [`yeet`](./skills/engineering-workflow-automation/yeet/)：按用户要求暂存、提交、推送改动并创建 GitHub PR。
 
 <a id="cat-devops-sre"></a>
-### 5. DevOps / SRE（devops-sre，14）
+### 5. DevOps / SRE（devops-sre，20）
 
+- [`azure-cloud-migrate`](./skills/devops-sre/azure-cloud-migrate/)：规划从其他云或本地迁移至 Azure 的评估、服务映射、切换和回退。
 - [`azure-diagnostics`](./skills/devops-sre/azure-diagnostics/)：使用授权范围内的指标、日志和脚本定位 Azure AKS、虚拟机及应用故障。
+- [`azure-enterprise-infra-planner`](./skills/devops-sre/azure-enterprise-infra-planner/)：规划 Azure 企业基础设施，包括登陆区、网络拓扑、身份、治理与灾备。
 - [`azure-kubernetes`](./skills/devops-sre/azure-kubernetes/)：用于规划和配置 Azure Kubernetes Service 集群，包括 SKU、网络、身份、部署就绪度和运维约束。
+- [`azure-messaging`](./skills/devops-sre/azure-messaging/)：排查 Azure Event Hubs 与 Service Bus 的连接、认证、消费和可靠性问题。
+- [`azure-prepare`](./skills/devops-sre/azure-prepare/)：为 azd 项目准备 azure.yaml、基础设施、环境配置和部署计划。
+- [`azure-storage`](./skills/devops-sre/azure-storage/)：选型并排查 Azure Blob、Files、Queue、Table 和 Data Lake 存储。
+- [`azure-validate`](./skills/devops-sre/azure-validate/)：部署前检查 Azure 项目配置、基础设施计划、权限和运行依赖。
 - [`beacon`](./skills/devops-sre/beacon/)：为服务设计 SLO、错误预算、告警、链路追踪、仪表盘或容量规划时使用。
 - [`cc-devops-skills`](./skills/devops-sre/cc-devops-skills/)：提供基础设施、持续交付、容器和运行维护的实践指导。
 - [`cloudflare-troubleshooting`](./skills/devops-sre/cloudflare-troubleshooting/)：依据实际配置排查 Cloudflare DNS、TLS 和重定向问题。
@@ -478,7 +495,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`stock-screener-builder`](./skills/finance-investing/stock-screener-builder/)：建立有明确指标、数据来源和筛选规则的股票筛选器。
 
 <a id="cat-growth-operations"></a>
-### 7. 增长运营（growth-operations-xiaohongshu，15）
+### 7. 增长运营（growth-operations-xiaohongshu，16）
 
 - [`algorithmic-art`](./skills/growth-operations-xiaohongshu/algorithmic-art/)：用代码、随机种子和交互参数创作原创生成艺术。
 - [`app-store-optimization`](./skills/growth-operations-xiaohongshu/app-store-optimization/)：优化应用商店关键词、页面素材和转化实验。
@@ -491,6 +508,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`marketing-demand-acquisition`](./skills/growth-operations-xiaohongshu/marketing-demand-acquisition/)：规划付费投放、自然渠道和获客转化流程。
 - [`marketing-strategy-pmm`](./skills/growth-operations-xiaohongshu/marketing-strategy-pmm/)：制定产品定位、市场进入、竞争分析和销售支持策略。
 - [`pulse`](./skills/growth-operations-xiaohongshu/pulse/)：定义产品指标与埋点时使用：北极星指标、事件规范、漏斗、留存分析和仪表盘规格。
+- [`reddit-automation`](./skills/growth-operations-xiaohongshu/reddit-automation/)：查找相关 Reddit 讨论，起草有帮助且披露关联关系的回复供人工审核。
 - [`social-media-analyzer`](./skills/growth-operations-xiaohongshu/social-media-analyzer/)：分析社交媒体互动、受众、活动收益和跨平台表现。
 - [`tweetclaw-source-research`](./skills/growth-operations-xiaohongshu/tweetclaw-source-research/)：通过 TweetClaw 收集和核实 X 平台研究资料。
 - [`twitter-reader`](./skills/growth-operations-xiaohongshu/twitter-reader/)：用于通过 URL 抓取 Twitter/X 帖子内容、作者、时间、图片和线程回复。
@@ -514,11 +532,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`xlsx`](./skills/office-white-collar/xlsx/)：创建、编辑和检查电子表格、公式、样式与重算结果。
 
 <a id="cat-knowledge-pm"></a>
-### 9. 项目管理与知识库集成（knowledge-and-pm-integrations，34）
+### 9. 项目管理与知识库集成（knowledge-and-pm-integrations，35）
 
 - [`arxiv`](./skills/knowledge-and-pm-integrations/arxiv/)：用于按关键词、作者、分类或编号检索 arXiv 论文。
 - [`grove`](./skills/knowledge-and-pm-integrations/grove/)：设计或审计仓库结构时使用：目录布局、文档与测试组织、结构反模式和渐进迁移。
 - [`lark-approval`](./skills/knowledge-and-pm-integrations/lark-approval/)：用于查询、处理和发起飞书原生审批，区分审批待办与普通飞书任务。
+- [`lark-apps`](./skills/knowledge-and-pm-integrations/lark-apps/)：用 lark-cli 开发、检查和发布飞书妙搭应用，区分本地开发、云端会话与线上环境。
 - [`lark-attendance`](./skills/knowledge-and-pm-integrations/lark-attendance/)：用于查询飞书考勤记录、核对打卡缺失、整理异常考勤并生成可追溯说明。
 - [`lark-base`](./skills/knowledge-and-pm-integrations/lark-base/)：用于操作飞书 Base 数据表、记录、字段和自动化数据流程。
 - [`lark-calendar`](./skills/knowledge-and-pm-integrations/lark-calendar/)：用于查询、创建和管理飞书日历事件与日程安排。
@@ -567,11 +586,13 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`theme-factory`](./skills/operations-general/theme-factory/)：用于为幻灯片、文档、报告和网页应用预设主题或生成新的颜色字体系统。
 
 <a id="cat-product-design"></a>
-### 11. 产品与设计（product-design，14）
+### 11. 产品与设计（product-design，18）
 
 - [`ab-test-design`](./skills/product-design/ab-test-design/)：用于设计严谨的 A/B 实验方案，明确假设、单一主指标、护栏指标、随机化单元、使用脚本测算样本量与周期及无闪烁特性开关落地。
 - [`agile-product-owner`](./skills/product-design/agile-product-owner/)：管理产品待办、用户故事、验收条件和迭代计划。
 - [`canvas-design`](./skills/product-design/canvas-design/)：创作海报、静态视觉设计和 PNG、PDF 艺术作品。
+- [`design-mobile-apps`](./skills/product-design/design-mobile-apps/)：使用 Sleek 设计或迭代移动端界面，并落地为 React Native 或 HTML。
+- [`ios-design`](./skills/product-design/ios-design/)：设计或审查 iPhone 界面的导航、安全区、动态字体、旁白与输入交互。
 - [`landing-page-generator`](./skills/product-design/landing-page-generator/)：生成具备清晰文案、行动入口和可访问性的落地页。
 - [`product-manager-toolkit`](./skills/product-design/product-manager-toolkit/)：开展需求优先级排序、用户研究和产品需求文档编写。
 - [`product-strategist`](./skills/product-design/product-strategist/)：制定产品愿景、目标、市场分析和团队发展策略。
@@ -580,17 +601,21 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`saas-scaffolder`](./skills/product-design/saas-scaffolder/)：用于依据已验证产品需求搭建可演进的 SaaS 垂直切片，并覆盖鉴权、租户、计费、监控和验收。
 - [`trace`](./skills/product-design/trace/)：分析会话回放或行为日志时使用：行为模式、挫败信号、用户旅程和体验异常。
 - [`ui-design-system`](./skills/product-design/ui-design-system/)：创建和维护设计变量、组件规范及开发交接资料。
+- [`ui-taste`](./skills/product-design/ui-taste/)：依据视觉证据改进界面层次、一致性和交互状态。
 - [`ui-ux-pro-max`](./skills/product-design/ui-ux-pro-max/)：设计和审查网页、移动端及业务系统的界面体验。
 - [`ux-researcher-designer`](./skills/product-design/ux-researcher-designer/)：通过用户画像、旅程图和可用性研究验证设计。
 - [`voice`](./skills/product-design/voice/)：设计用户调研或分析评论与反馈时使用：情绪、主题、趋势和可执行洞察。
+- [`web-design-guidelines`](./skills/product-design/web-design-guidelines/)：审查网页交互、无障碍、表单和响应式状态，输出带文件位置的修复项。
 
 <a id="cat-security-reliability"></a>
-### 12. 安全治理与稳定性（security-and-reliability，22）
+### 12. 安全治理与稳定性（security-and-reliability，24）
 
+- [`azure-compliance`](./skills/security-and-reliability/azure-compliance/)：核对 Azure 策略与配置合规状态，并审查 Key Vault 到期信息。
 - [`breach`](./skills/security-and-reliability/breach/)：为授权红队和威胁建模工作设计桌面场景、检测覆盖与修复验收。
 - [`cloak`](./skills/security-and-reliability/cloak/)：用于识别个人信息、梳理隐私数据流、评估同意机制或开展隐私影响评估。
 - [`codeql-security-scanner`](./skills/security-and-reliability/codeql-security-scanner/)：用于通过 CodeQL 执行语义代码扫描、安全查询和自定义规则，并输出 SARIF 接入 GitHub Code Scanning。
 - [`comply`](./skills/security-and-reliability/comply/)：核对法规与合规框架要求，整理控制证据和整改计划。
+- [`entra-app-registration`](./skills/security-and-reliability/entra-app-registration/)：配置 Microsoft Entra 应用注册、OAuth 流程、重定向 URI、同意与最小权限。
 - [`firebase-security-rules-auditor`](./skills/security-and-reliability/firebase-security-rules-auditor/)：审计 Firestore 与 Cloud Storage 安全规则，检查授权、字段校验、权限提升、资源滥用和模拟器测试覆盖。
 - [`gha-security-review`](./skills/security-and-reliability/gha-security-review/)：审查 GitHub Actions 触发器、注入、凭据和供应链风险。
 - [`grype-syft-sbom-scanner`](./skills/security-and-reliability/grype-syft-sbom-scanner/)：用于通过 Syft 生成 SBOM，并用 Grype 扫描容器镜像、文件系统、软件包、归档和 SBOM 漏洞。
@@ -611,10 +636,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`vuls-linux-cve-scanner`](./skills/security-and-reliability/vuls-linux-cve-scanner/)：通过 Vuls 对授权的 Linux 或 FreeBSD 主机进行本地或 SSH 漏洞扫描，安排补丁优先级并核验重启需求。
 
 <a id="cat-multimodal-media"></a>
-### 13. 多模态内容（multimodal-media，11）
+### 13. 多模态内容（multimodal-media，13）
 
 - [`clay`](./skills/multimodal-media/clay/)：生成和优化面向目标引擎的三维模型及纹理资产。
 - [`gpt-image2`](./skills/multimodal-media/gpt-image2/)：让 Codex 通过本地配置的 gpt-image-2 兼容画图服务生成图片，支持提示词、参考图、比例、清晰度和本地保存。
+- [`hyperframes-animation`](./skills/multimodal-media/hyperframes-animation/)：为 HyperFrames 合成制作并验证可逐帧重现的动画、节奏和转场。
+- [`hyperframes-creative`](./skills/multimodal-media/hyperframes-creative/)：从需求出发制作 HyperFrames 原创视频，涵盖分镜、素材、字幕与渲染验收。
 - [`imagegen`](./skills/multimodal-media/imagegen/)：用于生成、编辑和迭代图像内容与视觉素材。
 - [`live-panel`](./skills/multimodal-media/live-panel/)：将系统架构和数据流 JSON 配置渲染为动态面板 HTML 或 MP4。
 - [`remotion-video`](./skills/multimodal-media/remotion-video/)：制作和修复 Remotion 视频，以帧时间线、抽帧检查和媒体元数据验证交付结果。
@@ -626,12 +653,14 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`transcribe`](./skills/multimodal-media/transcribe/)：用于将音频或视频中的语音转写为文本，并可结合说话人分离和已知说话人提示。
 
 <a id="cat-deployment-platforms"></a>
-### 14. 部署平台（deployment-platforms，8）
+### 14. 部署平台（deployment-platforms，10）
 
+- [`azure-deploy`](./skills/deployment-platforms/azure-deploy/)：使用已验证的 azd、Bicep 或 Terraform 工作流部署已准备好的 Azure 应用。
 - [`cloudflare-agents-sdk`](./skills/deployment-platforms/cloudflare-agents-sdk/)：使用 Cloudflare Agents SDK（`agents`、`AIChatAgent`）在 Workers 与 Durable Objects 上构建、调试及部署有状态 AI Agent、RPC、工作流与 MCP 服务。
 - [`cloudflare-deploy`](./skills/deployment-platforms/cloudflare-deploy/)：用于将应用部署到 Cloudflare 并处理相关发布流程。
 - [`netlify-deploy`](./skills/deployment-platforms/netlify-deploy/)：用于将网站或应用部署到 Netlify 并获取预览或生产链接。
 - [`pipe`](./skills/deployment-platforms/pipe/)：持续集成工作流、触发策略、安全加固和复用设计。
+- [`python-appservice-deploy`](./skills/deployment-platforms/python-appservice-deploy/)：将 Python 应用代码部署到 Azure App Service，并验证构建、启动和健康状态。
 - [`render-deploy`](./skills/deployment-platforms/render-deploy/)：用于将服务或应用部署到 Render 并处理运行配置。
 - [`scaffold`](./skills/deployment-platforms/scaffold/)：搭建云基础设施或本地开发环境时使用：Terraform/OpenTofu、Docker Compose、密钥管理与成本门禁。
 - [`shard`](./skills/deployment-platforms/shard/)：多租户架构、租户隔离、路由和规模化设计。
@@ -649,11 +678,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`warden`](./skills/openclaw-memory-and-safety/warden/)：按价值、用户自主性和体验韧性评估产品质量。
 
 <a id="cat-task-understanding"></a>
-### 16. 任务理解与拆解（task-understanding-decomposition，5）
+### 16. 任务理解与拆解（task-understanding-decomposition，6）
 
 - [`grill-me`](./skills/task-understanding-decomposition/grill-me/)：对方案、设计和关键决策进行追问，检验假设、取舍与遗漏的需求。
 - [`lens`](./skills/task-understanding-decomposition/lens/)：需要理解陌生代码库时使用：确认功能是否存在、追踪执行与数据流、梳理模块边界。
 - [`reflect-learn`](./skills/task-understanding-decomposition/reflect-learn/)：分析用户纠正和任务结果，提出可复用的改进建议。
+- [`research`](./skills/task-understanding-decomposition/research/)：围绕明确问题核对一手证据，生成带引用、可用于决策的 Markdown 笔记。
 - [`ripple`](./skills/task-understanding-decomposition/ripple/)：实施高风险变更前使用：评估依赖链、破坏性影响和一致性风险，并给出是否推进的建议。
 - [`scout`](./skills/task-understanding-decomposition/scout/)：调查缺陷时使用：复现问题、逐一验证假设、定位根因并评估影响，在修复前完成。
 

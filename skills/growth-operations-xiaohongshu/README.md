@@ -4,7 +4,7 @@
 
 聚焦小红书、社媒、内容、归因、竞品和增长分析的技能集合。
 
-当前分类共 **15** 个技能。
+当前分类共 **16** 个技能。
 
 ## 推荐先看
 
@@ -28,6 +28,7 @@
 | `marketing-demand-acquisition` | 规划付费投放、自然渠道和获客转化流程。 | [目录](./marketing-demand-acquisition/) | [SKILL.md](./marketing-demand-acquisition/SKILL.md) |
 | `marketing-strategy-pmm` | 制定产品定位、市场进入、竞争分析和销售支持策略。 | [目录](./marketing-strategy-pmm/) | [SKILL.md](./marketing-strategy-pmm/SKILL.md) |
 | `pulse` | 定义产品指标与埋点时使用：北极星指标、事件规范、漏斗、留存分析和仪表盘规格。 | [目录](./pulse/) | [SKILL.md](./pulse/SKILL.md) |
+| `reddit-automation` | 查找相关 Reddit 讨论，起草有帮助且披露关联关系的回复供人工审核。 | [目录](./reddit-automation/) | [SKILL.md](./reddit-automation/SKILL.md) |
 | `social-media-analyzer` | 分析社交媒体互动、受众、活动收益和跨平台表现。 | [目录](./social-media-analyzer/) | [SKILL.md](./social-media-analyzer/SKILL.md) |
 | `tweetclaw-source-research` | 通过 TweetClaw 收集和核实 X 平台研究资料。 | [目录](./tweetclaw-source-research/) | [SKILL.md](./tweetclaw-source-research/SKILL.md) |
 | `twitter-reader` | 用于通过 URL 抓取 Twitter/X 帖子内容、作者、时间、图片和线程回复。 | [目录](./twitter-reader/) | [SKILL.md](./twitter-reader/SKILL.md) |

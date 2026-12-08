@@ -4825,6 +4825,57 @@
       ]
     },
     {
+      "video_name": "ios-design",
+      "normalized_slug": "ios-design",
+      "status": "in_house",
+      "repo_skill": "skills/product-design/ios-design/SKILL.md",
+      "source": "https://github.com/seaworld008/Commonly-used-high-value-skills",
+      "notes": "In-house canonical skill (local repository source of truth).",
+      "upstream": {
+        "repo": "local-repo/in-house",
+        "path": "skills/product-design/ios-design",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": null,
+        "sync_mode": "local-only"
+      },
+      "kind": "in_house",
+      "origins": [
+        {
+          "repo": "local-repo/in-house",
+          "path": "skills/product-design/ios-design",
+          "license": "MIT",
+          "sync_mode": "local-only",
+          "artifacts": [
+            {
+              "source": "skills/product-design/ios-design/SKILL.md",
+              "target": "skills/product-design/ios-design/SKILL.md",
+              "type": "file"
+            }
+          ],
+          "tracking": {
+            "channel": "local",
+            "ref": "main",
+            "resolved_commit": null,
+            "path_commit": null,
+            "content_sha256": "2bc01b413a0a7d3d9fbee7ef4817e01957e283df5deb2f7baefc3f2ac24a134e",
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "sync_mode": "local-only",
+      "managed_files": [
+        {
+          "path": "skills/product-design/ios-design/SKILL.md",
+          "owner": "ios-design",
+          "sha256": "2bc01b413a0a7d3d9fbee7ef4817e01957e283df5deb2f7baefc3f2ac24a134e",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "video_name": "link-checker",
       "normalized_slug": "link-checker",
       "status": "in_house",
@@ -10548,6 +10599,57 @@
       ]
     },
     {
+      "video_name": "ui-taste",
+      "normalized_slug": "ui-taste",
+      "status": "in_house",
+      "repo_skill": "skills/product-design/ui-taste/SKILL.md",
+      "source": "https://github.com/seaworld008/Commonly-used-high-value-skills",
+      "notes": "In-house canonical skill (local repository source of truth).",
+      "upstream": {
+        "repo": "local-repo/in-house",
+        "path": "skills/product-design/ui-taste",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": null,
+        "sync_mode": "local-only"
+      },
+      "kind": "in_house",
+      "origins": [
+        {
+          "repo": "local-repo/in-house",
+          "path": "skills/product-design/ui-taste",
+          "license": "MIT",
+          "sync_mode": "local-only",
+          "artifacts": [
+            {
+              "source": "skills/product-design/ui-taste/SKILL.md",
+              "target": "skills/product-design/ui-taste/SKILL.md",
+              "type": "file"
+            }
+          ],
+          "tracking": {
+            "channel": "local",
+            "ref": "main",
+            "resolved_commit": null,
+            "path_commit": null,
+            "content_sha256": "1c175d16416534d59671961a39f391c9d9750be49affaca30e4000dbf6adf497",
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "sync_mode": "local-only",
+      "managed_files": [
+        {
+          "path": "skills/product-design/ui-taste/SKILL.md",
+          "owner": "ui-taste",
+          "sha256": "1c175d16416534d59671961a39f391c9d9750be49affaca30e4000dbf6adf497",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
       "video_name": "ui-ux-pro-max",
       "normalized_slug": "ui-ux-pro-max",
       "status": "in_house",
@@ -10700,6 +10802,57 @@
           "path": "skills/product-design/ux-researcher-designer/scripts/persona_generator.py",
           "owner": "ux-researcher-designer",
           "sha256": "8b4d3bf4d4a946ece102d75ce29156134d44af81da754117d73d79bb8c765268",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "vercel-composition-patterns",
+      "normalized_slug": "vercel-composition-patterns",
+      "status": "in_house",
+      "repo_skill": "skills/developer-engineering/vercel-composition-patterns/SKILL.md",
+      "source": "https://github.com/seaworld008/Commonly-used-high-value-skills",
+      "notes": "In-house canonical skill (local repository source of truth).",
+      "upstream": {
+        "repo": "local-repo/in-house",
+        "path": "skills/developer-engineering/vercel-composition-patterns",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": null,
+        "sync_mode": "local-only"
+      },
+      "kind": "in_house",
+      "origins": [
+        {
+          "repo": "local-repo/in-house",
+          "path": "skills/developer-engineering/vercel-composition-patterns",
+          "license": "MIT",
+          "sync_mode": "local-only",
+          "artifacts": [
+            {
+              "source": "skills/developer-engineering/vercel-composition-patterns/SKILL.md",
+              "target": "skills/developer-engineering/vercel-composition-patterns/SKILL.md",
+              "type": "file"
+            }
+          ],
+          "tracking": {
+            "channel": "local",
+            "ref": "main",
+            "resolved_commit": null,
+            "path_commit": null,
+            "content_sha256": "a6617be3ac28a7e1d65fc353fa52361d1017b9ca6346ff5f8e78ff8d02fd99e3",
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "sync_mode": "local-only",
+      "managed_files": [
+        {
+          "path": "skills/developer-engineering/vercel-composition-patterns/SKILL.md",
+          "owner": "vercel-composition-patterns",
+          "sha256": "a6617be3ac28a7e1d65fc353fa52361d1017b9ca6346ff5f8e78ff8d02fd99e3",
           "mode": "100644"
         }
       ]
@@ -11296,6 +11449,13 @@
       "target": "skills/*/*/SKILL.md",
       "result": "success",
       "evidence": "Merged provenance for 92 local skills"
+    },
+    {
+      "date": "2026-12-08",
+      "method": "local-scan",
+      "target": "skills/*/*/SKILL.md",
+      "result": "success",
+      "evidence": "Merged provenance for 95 local skills"
     }
   ],
   "schema_version": 2

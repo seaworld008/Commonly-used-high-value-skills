@@ -1,39 +1,46 @@
 # Tags Index
 
-> Auto-generated from 1165 skill-tag mappings across 536 tags.
+> Auto-generated from 1255 skill-tag mappings across 572 tags.
 > Last updated: see git log.
 
 ## Quick Navigation
 
-- [`workflow`](#workflow) (57)
+- [`workflow`](#workflow) (58)
 - [`development`](#development) (43)
-- [`ai`](#ai) (36)
+- [`ai`](#ai) (37)
 - [`agent`](#agent) (35)
 - [`engineering`](#engineering) (24)
-- [`lark`](#lark) (23)
+- [`lark`](#lark) (24)
 - [`feishu`](#feishu) (22)
 - [`lark-cli`](#lark-cli) (22)
-- [`security`](#security) (21)
+- [`security`](#security) (22)
+- [`design`](#design) (16)
 - [`finance`](#finance) (16)
 - [`automation`](#automation) (15)
-- [`design`](#design) (15)
 - [`growth`](#growth) (15)
 - [`planning`](#planning) (15)
+- [`azure`](#azure) (14)
 - [`marketing`](#marketing) (13)
 - [`sre`](#sre) (13)
 - [`devops`](#devops) (12)
 - [`product`](#product) (11)
 - [`productivity`](#productivity) (11)
-- [`deployment`](#deployment) (7)
-- [`performance`](#performance) (7)
+- [`deployment`](#deployment) (9)
+- [`performance`](#performance) (8)
+- [`accessibility`](#accessibility) (7)
 - [`api`](#api) (6)
+- [`architecture`](#architecture) (6)
 - [`designer`](#designer) (6)
 - [`mcp`](#mcp) (6)
-- [`accessibility`](#accessibility) (5)
 - [`cli`](#cli) (5)
 - [`code-review`](#code-review) (5)
+- [`database`](#database) (5)
 - [`expert`](#expert) (5)
 - [`frontend`](#frontend) (5)
+- [`prisma`](#prisma) (5)
+- [`react`](#react) (5)
+- [`research`](#research) (5)
+- [`typescript`](#typescript) (5)
 - [`analysis`](#analysis) (4)
 - [`animation`](#animation) (4)
 - [`architect`](#architect) (4)
@@ -41,7 +48,6 @@
 - [`builder`](#builder) (4)
 - [`ci`](#ci) (4)
 - [`cve`](#cve) (4)
-- [`database`](#database) (4)
 - [`deploy`](#deploy) (4)
 - [`docs`](#docs) (4)
 - [`knowledge`](#knowledge) (4)
@@ -49,28 +55,29 @@
 - [`manager`](#manager) (4)
 - [`media`](#media) (4)
 - [`memory`](#memory) (4)
+- [`migration`](#migration) (4)
 - [`notion`](#notion) (4)
-- [`react`](#react) (4)
-- [`research`](#research) (4)
 - [`safety`](#safety) (4)
 - [`skill`](#skill) (4)
 - [`skills`](#skills) (4)
 - [`tools`](#tools) (4)
+- [`video`](#video) (4)
 - [`vulnerability-scanning`](#vulnerability-scanning) (4)
+- [`web`](#web) (4)
 - [`appsec`](#appsec) (3)
-- [`architecture`](#architecture) (3)
 - [`browser`](#browser) (3)
 - [`cloudflare`](#cloudflare) (3)
 - [`creator`](#creator) (3)
+- [`design-review`](#design-review) (3)
 - [`generator`](#generator) (3)
 - [`github`](#github) (3)
 - [`go`](#go) (3)
 - [`knowledge-base`](#knowledge-base) (3)
 - [`markdown`](#markdown) (3)
 - [`meeting`](#meeting) (3)
-- [`migration`](#migration) (3)
 - [`observability`](#observability) (3)
 - [`office`](#office) (3)
+- [`postgres`](#postgres) (3)
 - [`review`](#review) (3)
 - [`reviewer`](#reviewer) (3)
 - [`sbom`](#sbom) (3)
@@ -78,10 +85,10 @@
 - [`social-media`](#social-media) (3)
 - [`supply-chain`](#supply-chain) (3)
 - [`system`](#system) (3)
+- [`transactions`](#transactions) (3)
 - [`twitter`](#twitter) (3)
-- [`typescript`](#typescript) (3)
+- [`validation`](#validation) (3)
 - [`vercel`](#vercel) (3)
-- [`web`](#web) (3)
 - [`agent-skill`](#agent-skill) (2)
 - [`analyst`](#analyst) (2)
 - [`analytics`](#analytics) (2)
@@ -90,15 +97,17 @@
 - [`application-security`](#application-security) (2)
 - [`auditor`](#auditor) (2)
 - [`authorization`](#authorization) (2)
-- [`azure`](#azure) (2)
 - [`checker`](#checker) (2)
 - [`code-scanning`](#code-scanning) (2)
 - [`codebase`](#codebase) (2)
+- [`compliance`](#compliance) (2)
+- [`components`](#components) (2)
 - [`configuration`](#configuration) (2)
 - [`container-security`](#container-security) (2)
 - [`css`](#css) (2)
-- [`design-review`](#design-review) (2)
+- [`debugging`](#debugging) (2)
 - [`docker`](#docker) (2)
+- [`documentation`](#documentation) (2)
 - [`driven`](#driven) (2)
 - [`engineer`](#engineer) (2)
 - [`evaluation`](#evaluation) (2)
@@ -110,23 +119,29 @@
 - [`graphql`](#graphql) (2)
 - [`hermes`](#hermes) (2)
 - [`html`](#html) (2)
+- [`hyperframes`](#hyperframes) (2)
+- [`iac`](#iac) (2)
+- [`identity`](#identity) (2)
 - [`incident`](#incident) (2)
 - [`integrations`](#integrations) (2)
 - [`interview`](#interview) (2)
+- [`ios`](#ios) (2)
 - [`linkedin`](#linkedin) (2)
+- [`messaging`](#messaging) (2)
 - [`metrics`](#metrics) (2)
 - [`minutes`](#minutes) (2)
+- [`mobile`](#mobile) (2)
+- [`motion`](#motion) (2)
 - [`nextjs`](#nextjs) (2)
 - [`notes`](#notes) (2)
 - [`outreach`](#outreach) (2)
 - [`plans`](#plans) (2)
 - [`playwright`](#playwright) (2)
-- [`postgres`](#postgres) (2)
 - [`practices`](#practices) (2)
 - [`presentation`](#presentation) (2)
-- [`prisma`](#prisma) (2)
 - [`profiling`](#profiling) (2)
 - [`project-management`](#project-management) (2)
+- [`python`](#python) (2)
 - [`quality-gate`](#quality-gate) (2)
 - [`refactoring`](#refactoring) (2)
 - [`researcher`](#researcher) (2)
@@ -138,11 +153,9 @@
 - [`terraform`](#terraform) (2)
 - [`testing`](#testing) (2)
 - [`tracker`](#tracker) (2)
-- [`transactions`](#transactions) (2)
 - [`transcript`](#transcript) (2)
-- [`validation`](#validation) (2)
+- [`ui`](#ui) (2)
 - [`verification`](#verification) (2)
-- [`video`](#video) (2)
 - [`wiki`](#wiki) (2)
 - [`x`](#x) (2)
 - [`a11y`](#a11y) (1)
@@ -157,12 +170,15 @@
 - [`agents`](#agents) (1)
 - [`agents-sdk`](#agents-sdk) (1)
 - [`agile`](#agile) (1)
+- [`ai-gateway`](#ai-gateway) (1)
 - [`ai-workflow`](#ai-workflow) (1)
 - [`aks`](#aks) (1)
 - [`algorithmic`](#algorithmic) (1)
 - [`android`](#android) (1)
 - [`anthropic`](#anthropic) (1)
 - [`api-and-interface-design`](#api-and-interface-design) (1)
+- [`api-management`](#api-management) (1)
+- [`app-service`](#app-service) (1)
 - [`approval`](#approval) (1)
 - [`apps`](#apps) (1)
 - [`arena`](#arena) (1)
@@ -175,6 +191,7 @@
 - [`authoring`](#authoring) (1)
 - [`aws`](#aws) (1)
 - [`axe-core`](#axe-core) (1)
+- [`azd`](#azd) (1)
 - [`backend`](#backend) (1)
 - [`backtester`](#backtester) (1)
 - [`base`](#base) (1)
@@ -215,12 +232,13 @@
 - [`commander`](#commander) (1)
 - [`comments`](#comments) (1)
 - [`communication`](#communication) (1)
+- [`community`](#community) (1)
 - [`compete`](#compete) (1)
 - [`competitors`](#competitors) (1)
-- [`compliance`](#compliance) (1)
 - [`comply`](#comply) (1)
-- [`components`](#components) (1)
+- [`composition`](#composition) (1)
 - [`comps`](#comps) (1)
+- [`connectivity`](#connectivity) (1)
 - [`contacts`](#contacts) (1)
 - [`content`](#content) (1)
 - [`context-engineering`](#context-engineering) (1)
@@ -230,7 +248,6 @@
 - [`data`](#data) (1)
 - [`dawn`](#dawn) (1)
 - [`debt`](#debt) (1)
-- [`debugging`](#debugging) (1)
 - [`debugging-and-error-recovery`](#debugging-and-error-recovery) (1)
 - [`decision-making`](#decision-making) (1)
 - [`deep`](#deep) (1)
@@ -238,28 +255,33 @@
 - [`demand`](#demand) (1)
 - [`demo`](#demo) (1)
 - [`dependency`](#dependency) (1)
+- [`dependency-cruiser`](#dependency-cruiser) (1)
 - [`dependency-scanning`](#dependency-scanning) (1)
 - [`deprecation-and-migration`](#deprecation-and-migration) (1)
 - [`design-system`](#design-system) (1)
 - [`develop`](#develop) (1)
+- [`diagnosis`](#diagnosis) (1)
 - [`diagram`](#diagram) (1)
 - [`dialectic`](#dialectic) (1)
-- [`documentation`](#documentation) (1)
 - [`documentation-and-adrs`](#documentation-and-adrs) (1)
 - [`documents`](#documents) (1)
 - [`docx`](#docx) (1)
 - [`doubt-driven-development`](#doubt-driven-development) (1)
+- [`drafting`](#drafting) (1)
 - [`drive`](#drive) (1)
+- [`driver-adapter`](#driver-adapter) (1)
 - [`durable-objects`](#durable-objects) (1)
 - [`e2e-testing`](#e2e-testing) (1)
 - [`earnings`](#earnings) (1)
 - [`eas`](#eas) (1)
 - [`editorial`](#editorial) (1)
 - [`email`](#email) (1)
+- [`entra`](#entra) (1)
 - [`env`](#env) (1)
 - [`evaluator`](#evaluator) (1)
 - [`event`](#event) (1)
 - [`events`](#events) (1)
+- [`evidence`](#evidence) (1)
 - [`execution`](#execution) (1)
 - [`experimentation`](#experimentation) (1)
 - [`expo`](#expo) (1)
@@ -283,6 +305,7 @@
 - [`gear`](#gear) (1)
 - [`gha`](#gha) (1)
 - [`gif`](#gif) (1)
+- [`git-hooks`](#git-hooks) (1)
 - [`git-workflow-and-versioning`](#git-workflow-and-versioning) (1)
 - [`github-actions`](#github-actions) (1)
 - [`governance`](#governance) (1)
@@ -298,27 +321,28 @@
 - [`honcho`](#honcho) (1)
 - [`host-security`](#host-security) (1)
 - [`hub`](#hub) (1)
+- [`husky`](#husky) (1)
 - [`i18n`](#i18n) (1)
-- [`iac`](#iac) (1)
 - [`idea-refine`](#idea-refine) (1)
-- [`identity`](#identity) (1)
 - [`image-generation`](#image-generation) (1)
 - [`imagegen`](#imagegen) (1)
 - [`implement`](#implement) (1)
 - [`implementation`](#implementation) (1)
 - [`incident-response`](#incident-response) (1)
 - [`incremental-implementation`](#incremental-implementation) (1)
+- [`infrastructure`](#infrastructure) (1)
 - [`input`](#input) (1)
 - [`intelligence`](#intelligence) (1)
 - [`interop`](#interop) (1)
 - [`interview-me`](#interview-me) (1)
 - [`investment`](#investment) (1)
-- [`ios`](#ios) (1)
 - [`isms`](#isms) (1)
 - [`iso27001`](#iso27001) (1)
 - [`issues`](#issues) (1)
 - [`jupyter`](#jupyter) (1)
+- [`kql`](#kql) (1)
 - [`landing`](#landing) (1)
+- [`landing-zone`](#landing-zone) (1)
 - [`latch`](#latch) (1)
 - [`lead-generation`](#lead-generation) (1)
 - [`learn`](#learn) (1)
@@ -327,6 +351,7 @@
 - [`levy`](#levy) (1)
 - [`linear`](#linear) (1)
 - [`link`](#link) (1)
+- [`lint-staged`](#lint-staged) (1)
 - [`linux`](#linux) (1)
 - [`llm-sdk`](#llm-sdk) (1)
 - [`loc`](#loc) (1)
@@ -340,14 +365,12 @@
 - [`meetings`](#meetings) (1)
 - [`memo`](#memo) (1)
 - [`mermaid`](#mermaid) (1)
-- [`messaging`](#messaging) (1)
+- [`miaoda`](#miaoda) (1)
 - [`mixer`](#mixer) (1)
-- [`mobile`](#mobile) (1)
 - [`model`](#model) (1)
 - [`monitor`](#monitor) (1)
 - [`monorepo`](#monorepo) (1)
 - [`morph`](#morph) (1)
-- [`motion`](#motion) (1)
 - [`multi-agent`](#multi-agent) (1)
 - [`multimodal`](#multimodal) (1)
 - [`natural-language-programming`](#natural-language-programming) (1)
@@ -357,6 +380,7 @@
 - [`nexus`](#nexus) (1)
 - [`nlpm`](#nlpm) (1)
 - [`notebook`](#notebook) (1)
+- [`oauth`](#oauth) (1)
 - [`observability-and-instrumentation`](#observability-and-instrumentation) (1)
 - [`observation`](#observation) (1)
 - [`obsidian`](#obsidian) (1)
@@ -377,6 +401,7 @@
 - [`options`](#options) (1)
 - [`oracle`](#oracle) (1)
 - [`orchestration`](#orchestration) (1)
+- [`orm`](#orm) (1)
 - [`osv`](#osv) (1)
 - [`output-style`](#output-style) (1)
 - [`owasp`](#owasp) (1)
@@ -410,13 +435,14 @@
 - [`promql`](#promql) (1)
 - [`pulse`](#pulse) (1)
 - [`pygount`](#pygount) (1)
-- [`python`](#python) (1)
 - [`qa`](#qa) (1)
 - [`rag`](#rag) (1)
 - [`rag-alternative`](#rag-alternative) (1)
 - [`rally`](#rally) (1)
+- [`rbac`](#rbac) (1)
 - [`react-native`](#react-native) (1)
 - [`reader`](#reader) (1)
+- [`reddit`](#reddit) (1)
 - [`reflect`](#reflect) (1)
 - [`regime`](#regime) (1)
 - [`registry`](#registry) (1)
@@ -451,6 +477,7 @@
 - [`scraper`](#scraper) (1)
 - [`screener`](#screener) (1)
 - [`screenshot`](#screenshot) (1)
+- [`sdk`](#sdk) (1)
 - [`search`](#search) (1)
 - [`sec`](#sec) (1)
 - [`security-and-hardening`](#security-and-hardening) (1)
@@ -461,16 +488,19 @@
 - [`semgrep`](#semgrep) (1)
 - [`senior`](#senior) (1)
 - [`sentry`](#sentry) (1)
+- [`service-bus`](#service-bus) (1)
 - [`setup`](#setup) (1)
 - [`shadcn`](#shadcn) (1)
 - [`shard`](#shard) (1)
 - [`sheets`](#sheets) (1)
 - [`sherpa`](#sherpa) (1)
 - [`shipping-and-launch`](#shipping-and-launch) (1)
+- [`shoehorn`](#shoehorn) (1)
 - [`sigil`](#sigil) (1)
 - [`sketch`](#sketch) (1)
 - [`skill-quality`](#skill-quality) (1)
 - [`slack`](#slack) (1)
+- [`sleek`](#sleek) (1)
 - [`social`](#social) (1)
 - [`solution`](#solution) (1)
 - [`sora`](#sora) (1)
@@ -486,21 +516,26 @@
 - [`stage`](#stage) (1)
 - [`standup`](#standup) (1)
 - [`stock`](#stock) (1)
+- [`storage`](#storage) (1)
 - [`store`](#store) (1)
+- [`storyboard`](#storyboard) (1)
 - [`strategist`](#strategist) (1)
 - [`structured-output`](#structured-output) (1)
 - [`subagent`](#subagent) (1)
 - [`suite`](#suite) (1)
 - [`summary`](#summary) (1)
+- [`swiftui`](#swiftui) (1)
 - [`syft`](#syft) (1)
 - [`systematic`](#systematic) (1)
 - [`tailwind`](#tailwind) (1)
 - [`taker`](#taker) (1)
 - [`tasks`](#tasks) (1)
 - [`tech`](#tech) (1)
+- [`telemetry`](#telemetry) (1)
 - [`test`](#test) (1)
 - [`test-driven-development`](#test-driven-development) (1)
 - [`tester`](#tester) (1)
+- [`tests`](#tests) (1)
 - [`theme`](#theme) (1)
 - [`threat`](#threat) (1)
 - [`threat-model`](#threat-model) (1)
@@ -515,12 +550,13 @@
 - [`triage`](#triage) (1)
 - [`troubleshooting`](#troubleshooting) (1)
 - [`typography`](#typography) (1)
-- [`ui`](#ui) (1)
 - [`ui-engineering`](#ui-engineering) (1)
 - [`user-modeling`](#user-modeling) (1)
 - [`using-agent-skills`](#using-agent-skills) (1)
 - [`ux`](#ux) (1)
+- [`ux-review`](#ux-review) (1)
 - [`valuation`](#valuation) (1)
+- [`visual`](#visual) (1)
 - [`visual-regression`](#visual-regression) (1)
 - [`visualization`](#visualization) (1)
 - [`voice`](#voice) (1)
@@ -546,7 +582,7 @@
 
 ## workflow
 
-**57 skills**
+**58 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
@@ -607,6 +643,7 @@
 | [gh-fix-ci](skills/engineering-workflow-automation/gh-fix-ci) | engineering-workflow-automation | ★★★☆☆ | Use when inspecting and fixing failing GitHub Actions PR checks using gh CLI log |
 | [yeet](skills/engineering-workflow-automation/yeet) | engineering-workflow-automation | ★★★☆☆ | Use only when explicitly asked to stage, commit, push, and open a GitHub pull re |
 | [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办 |
+| [lark-apps](skills/knowledge-and-pm-integrations/lark-apps) | knowledge-and-pm-integrations | ★★☆☆☆ | Develop, inspect, and release Feishu Miaoda apps using version-aware lark-cli ap |
 
 ## development
 
@@ -660,7 +697,7 @@
 
 ## ai
 
-**36 skills**
+**37 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
@@ -700,6 +737,7 @@
 | [using-agent-skills](skills/ai-workflow/using-agent-skills) | ai-workflow | ★★★★☆ | Find the most relevant engineering skill when task routing is unclear; load only |
 | [figma](skills/ai-agent-platform/figma) | ai-agent-platform | ★★★☆☆ | Read Figma design nodes, variables, visual references and assets; locate URL tar |
 | [openai-docs](skills/ai-agent-platform/openai-docs) | ai-agent-platform | ★★★☆☆ | Use when looking up current official OpenAI documentation for Codex, APIs, model |
+| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate or diagnose Azure AI services including Search, Speech, Document Intel |
 
 ## agent
 
@@ -776,7 +814,7 @@
 
 ## lark
 
-**23 skills**
+**24 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
@@ -803,6 +841,7 @@
 | [lark-shared](skills/knowledge-and-pm-integrations/lark-shared) | knowledge-and-pm-integrations | ★★★☆☆ | Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identit |
 | [lark-skill-maker](skills/knowledge-and-pm-integrations/lark-skill-maker) | knowledge-and-pm-integrations | ★★★☆☆ | Use when creating reusable skills around verified Lark CLI or OpenAPI operations |
 | [lark-whiteboard](skills/knowledge-and-pm-integrations/lark-whiteboard) | knowledge-and-pm-integrations | ★★★☆☆ | Use when querying, exporting, or editing Lark whiteboards, including preview ima |
+| [lark-apps](skills/knowledge-and-pm-integrations/lark-apps) | knowledge-and-pm-integrations | ★★☆☆☆ | Develop, inspect, and release Feishu Miaoda apps using version-aware lark-cli ap |
 
 ## feishu
 
@@ -864,7 +903,7 @@
 
 ## security
 
-**21 skills**
+**22 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
@@ -889,6 +928,30 @@
 | [link-checker](skills/security-and-reliability/link-checker) | security-and-reliability | ★★★☆☆ | Use when checking URL availability, dead links, redirect chains, suspicious doma |
 | [security-best-practices](skills/security-and-reliability/security-best-practices) | security-and-reliability | ★★★☆☆ | Use when checking language or framework security best practices, producing secur |
 | [security-threat-model](skills/security-and-reliability/security-threat-model) | security-and-reliability | ★★★☆☆ | Use when creating threat models from codebases, architectures, assets, trust bou |
+| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure configuration and policy posture, including scoped inventory and Ke |
+
+## design
+
+**16 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [figma-implement-design](skills/ai-agent-platform/figma-implement-design) | ai-agent-platform | ★★★★★ | Implement a specific Figma frame in an existing project, reuse its components an |
+| [api-design-reviewer](skills/developer-engineering/api-design-reviewer) | developer-engineering | ★★★★★ | Use when reviewing API designs for consistency, usability, versioning, error sem |
+| [agile-product-owner](skills/product-design/agile-product-owner) | product-design | ★★★★★ | Manage product backlogs and sprints: user stories, acceptance criteria, epic bre |
+| [product-manager-toolkit](skills/product-design/product-manager-toolkit) | product-design | ★★★★★ | Prioritize features, synthesize customer research, and write PRDs or go-to-marke |
+| [product-strategist](skills/product-design/product-strategist) | product-design | ★★★★★ | Strategic product leadership toolkit for Head of Product including OKR cascade g |
+| [researcher](skills/product-design/researcher) | product-design | ★★★★★ | User research specialist. Designs interview guides, usability test plans, qualit |
+| [saas-scaffolder](skills/product-design/saas-scaffolder) | product-design | ★★★★★ | Build a SaaS application or vertical slice from a validated brief, covering auth |
+| [trace](skills/product-design/trace) | product-design | ★★★★★ | Use when analyzing session replays or event logs for user behavior patterns, fru |
+| [ui-design-system](skills/product-design/ui-design-system) | product-design | ★★★★★ | Create or maintain UI design tokens, component documentation, responsive rules,  |
+| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Plan and synthesize UX research, personas, journey maps, and usability studies w |
+| [voice](skills/product-design/voice) | product-design | ★★★★★ | Use when designing feedback surveys (NPS, CSAT, CES) or analyzing reviews and fe |
+| [frontend-design](skills/developer-engineering/frontend-design) | developer-engineering | ★★★★☆ | Design and implement web pages, components, and application interfaces with a pr |
+| [tailwind-design-system](skills/developer-engineering/tailwind-design-system) | developer-engineering | ★★★★☆ | Build scalable design systems with Tailwind CSS v4, design tokens, component lib |
+| [canvas-design](skills/product-design/canvas-design) | product-design | ★★★★☆ | Create original static visual designs such as posters, artwork, and compositions |
+| [landing-page-generator](skills/product-design/landing-page-generator) | product-design | ★★★★☆ | Build React/Next.js landing pages with Tailwind, focused copy, accessible sectio |
+| [design-mobile-apps](skills/product-design/design-mobile-apps) | product-design | ★★☆☆☆ | Design or revise mobile app screens with Sleek and translate approved designs in |
 
 ## finance
 
@@ -935,28 +998,6 @@
 | [opencli-usage](skills/engineering-workflow-automation/opencli-usage) | engineering-workflow-automation | ★★★☆☆ | Use OpenCLI to discover and invoke website adapters, inspect command inputs, and |
 | [yeet](skills/engineering-workflow-automation/yeet) | engineering-workflow-automation | ★★★☆☆ | Use only when explicitly asked to stage, commit, push, and open a GitHub pull re |
 
-## design
-
-**15 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [figma-implement-design](skills/ai-agent-platform/figma-implement-design) | ai-agent-platform | ★★★★★ | Implement a specific Figma frame in an existing project, reuse its components an |
-| [api-design-reviewer](skills/developer-engineering/api-design-reviewer) | developer-engineering | ★★★★★ | Use when reviewing API designs for consistency, usability, versioning, error sem |
-| [agile-product-owner](skills/product-design/agile-product-owner) | product-design | ★★★★★ | Manage product backlogs and sprints: user stories, acceptance criteria, epic bre |
-| [product-manager-toolkit](skills/product-design/product-manager-toolkit) | product-design | ★★★★★ | Prioritize features, synthesize customer research, and write PRDs or go-to-marke |
-| [product-strategist](skills/product-design/product-strategist) | product-design | ★★★★★ | Strategic product leadership toolkit for Head of Product including OKR cascade g |
-| [researcher](skills/product-design/researcher) | product-design | ★★★★★ | User research specialist. Designs interview guides, usability test plans, qualit |
-| [saas-scaffolder](skills/product-design/saas-scaffolder) | product-design | ★★★★★ | Build a SaaS application or vertical slice from a validated brief, covering auth |
-| [trace](skills/product-design/trace) | product-design | ★★★★★ | Use when analyzing session replays or event logs for user behavior patterns, fru |
-| [ui-design-system](skills/product-design/ui-design-system) | product-design | ★★★★★ | Create or maintain UI design tokens, component documentation, responsive rules,  |
-| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Plan and synthesize UX research, personas, journey maps, and usability studies w |
-| [voice](skills/product-design/voice) | product-design | ★★★★★ | Use when designing feedback surveys (NPS, CSAT, CES) or analyzing reviews and fe |
-| [frontend-design](skills/developer-engineering/frontend-design) | developer-engineering | ★★★★☆ | Design and implement web pages, components, and application interfaces with a pr |
-| [tailwind-design-system](skills/developer-engineering/tailwind-design-system) | developer-engineering | ★★★★☆ | Build scalable design systems with Tailwind CSS v4, design tokens, component lib |
-| [canvas-design](skills/product-design/canvas-design) | product-design | ★★★★☆ | Create original static visual designs such as posters, artwork, and compositions |
-| [landing-page-generator](skills/product-design/landing-page-generator) | product-design | ★★★★☆ | Build React/Next.js landing pages with Tailwind, focused copy, accessible sectio |
-
 ## growth
 
 **15 skills**
@@ -1000,6 +1041,27 @@
 | [brainstorming](skills/ai-workflow/brainstorming) | ai-workflow | ★★★☆☆ | Use before creative product or engineering work when the user wants to design a  |
 | [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Use when executing implementation plans with independent tasks in the current se |
 | [grill-me](skills/task-understanding-decomposition/grill-me) | task-understanding-decomposition | ★★★☆☆ | Stress-test a plan, design, or decision when the user explicitly asks to be gril |
+
+## azure
+
+**14 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-kubernetes](skills/devops-sre/azure-kubernetes) | devops-sre | ★★★★☆ | Plan and configure Azure Kubernetes Service clusters, including SKU, networking, |
+| [azure-diagnostics](skills/devops-sre/azure-diagnostics) | devops-sre | ★★★☆☆ | Investigate AKS, VM, App Service, Functions and messaging incidents using scoped |
+| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate or diagnose Azure AI services including Search, Speech, Document Intel |
+| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure and verify Azure API Management as an AI gateway for model routing, to |
+| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy an already-prepared Azure application using its verified azd, Bicep, or T |
+| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Deploy Python application code to Azure App Service with the correct build, depe |
+| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Build scoped KQL investigations in Azure Data Explorer for schema discovery, tel |
+| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Assess and plan migration from another cloud or on-premises to Azure, including  |
+| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Plan enterprise Azure infrastructure with landing zones, network topology, ident |
+| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Event Hubs and Service Bus SDK connectivity, authentication, proc |
+| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI project with azure.yaml, infrastructure, environm |
+| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Choose, access, and troubleshoot Azure Blob, Files, Queue, Table, and Data Lake  |
+| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate Azure deployment readiness across project configuration, infrastructure |
+| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure configuration and policy posture, including scoped inventory and Ke |
 
 ## marketing
 
@@ -1098,7 +1160,7 @@
 
 ## deployment
 
-**7 skills**
+**9 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
@@ -1109,10 +1171,12 @@
 | [scaffold](skills/deployment-platforms/scaffold) | deployment-platforms | ★★★★★ | Use when provisioning infrastructure or dev environments: Terraform or OpenTofu  |
 | [shard](skills/deployment-platforms/shard) | deployment-platforms | ★★★★★ | Designing multi-tenant architectures with tenant isolation strategies, RLS, rout |
 | [vercel-deploy](skills/deployment-platforms/vercel-deploy) | deployment-platforms | ★★★☆☆ | Use when creating Vercel preview or production deployments for projects explicit |
+| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy an already-prepared Azure application using its verified azd, Bicep, or T |
+| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate Azure deployment readiness across project configuration, infrastructure |
 
 ## performance
 
-**7 skills**
+**8 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
@@ -1123,6 +1187,21 @@
 | [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
 | [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
 | [golang-performance](skills/developer-engineering/golang-performance) | developer-engineering | ★★★☆☆ | Use when optimizing Go hot paths, reducing heap allocations and GC pressure, or  |
+| [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose hard bugs and performance regressions with a tight reproduction, falsif |
+
+## accessibility
+
+**7 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [accessibility-engineering](skills/ai-workflow/accessibility-engineering) | ai-workflow | ★★★★☆ | Use when auditing existing UI for WCAG 2.2 AA conformance, running axe-core or p |
+| [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
+| [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
+| [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design and review iPhone interfaces for native navigation, safe areas, Dynamic T |
+| [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit web interfaces for interaction quality, accessibility, forms, responsive s |
 
 ## api
 
@@ -1136,6 +1215,19 @@
 | [mcporter](skills/ai-agent-platform/mcporter) | ai-agent-platform | ★★★★☆ | Use when a user explicitly needs terminal-based MCP discovery, schema inspection |
 | [arxiv](skills/knowledge-and-pm-integrations/arxiv) | knowledge-and-pm-integrations | ★★★★☆ | Use when searching arXiv for papers by keyword, author, category, or ID, or fetc |
 | [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | 飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。当用户的需求无法被现有 lark-* skill  |
+
+## architecture
+
+**6 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [andrej-karpathy-skills](skills/ai-workflow/andrej-karpathy-skills) | ai-workflow | ★★★★☆ | Karpathy-inspired coding discipline for AI agents: think before coding, keep cha |
+| [improve-codebase-architecture](skills/developer-engineering/improve-codebase-architecture) | developer-engineering | ★★★☆☆ | Use when reviewing module boundaries, interface depth, and high-leverage archite |
+| [live-panel](skills/multimodal-media/live-panel) | multimodal-media | ★★★☆☆ | Use when rendering animated system architecture diagrams or interactive status p |
+| [setup-ts-deep-modules](skills/developer-engineering/setup-ts-deep-modules) | developer-engineering | ★★☆☆☆ | Enforce TypeScript module boundaries with public entry points and dependency-cru |
+| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Assess and plan migration from another cloud or on-premises to Azure, including  |
+| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Plan enterprise Azure infrastructure with landing zones, network topology, ident |
 
 ## designer
 
@@ -1163,18 +1255,6 @@
 | [cloudflare-agents-sdk](skills/deployment-platforms/cloudflare-agents-sdk) | deployment-platforms | ★★★★☆ | Use when building, debugging, or reviewing Cloudflare Agents SDK applications (` |
 | [linear](skills/knowledge-and-pm-integrations/linear) | knowledge-and-pm-integrations | ★★★★☆ | Use when creating, querying, or updating Linear issues, projects, teams, and wor |
 
-## accessibility
-
-**5 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [accessibility-engineering](skills/ai-workflow/accessibility-engineering) | ai-workflow | ★★★★☆ | Use when auditing existing UI for WCAG 2.2 AA conformance, running axe-core or p |
-| [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
-| [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
-| [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
-
 ## cli
 
 **5 skills**
@@ -1199,6 +1279,18 @@
 | [security-audit](skills/security-and-reliability/security-audit) | security-and-reliability | ★★★★☆ | Use when auditing codebases for exploitable security vulnerabilities with concre |
 | [security-review](skills/security-and-reliability/security-review) | security-and-reliability | ★★★★☆ | Review code diffs, AI-generated code, and app vulnerabilities by tracing untrust |
 
+## database
+
+**5 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [database-designer](skills/developer-engineering/database-designer) | developer-engineering | ★★★★★ | Design, review, or migrate database schemas using workload requirements, data in |
+| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
+| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
+| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
+| [prisma-database-setup](skills/developer-engineering/prisma-database-setup) | developer-engineering | ★★☆☆☆ | Handle the Prisma database setup compatibility request and route ORM configurati |
+
 ## expert
 
 **5 skills**
@@ -1222,6 +1314,54 @@
 | [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
 | [vercel-react-view-transitions](skills/developer-engineering/vercel-react-view-transitions) | developer-engineering | ★★★★☆ | Implement React ViewTransition animations, navigation transitions, transition ty |
 | [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
+
+## prisma
+
+**5 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
+| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
+| [prisma-database-setup](skills/developer-engineering/prisma-database-setup) | developer-engineering | ★★☆☆☆ | Handle the Prisma database setup compatibility request and route ORM configurati |
+| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement or repair Prisma SQL driver adapters with correct query mapping, conne |
+| [prisma-postgres-setup](skills/developer-engineering/prisma-postgres-setup) | developer-engineering | ★★☆☆☆ | Provision or reuse Prisma Postgres and verify the application connection without |
+
+## react
+
+**5 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
+| [vercel-react-best-practices](skills/developer-engineering/vercel-react-best-practices) | developer-engineering | ★★★★☆ | Use when optimizing React and Next.js rendering, data fetching, bundle size, and |
+| [vercel-react-view-transitions](skills/developer-engineering/vercel-react-view-transitions) | developer-engineering | ★★★★☆ | Implement React ViewTransition animations, navigation transitions, transition ty |
+| [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
+| [vercel-composition-patterns](skills/developer-engineering/vercel-composition-patterns) | developer-engineering | ★★☆☆☆ | Refactor React component APIs with composition, scoped providers, and explicit v |
+
+## research
+
+**5 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [deep-research](skills/ai-workflow/deep-research) | ai-workflow | ★★★★★ | Produce source-backed research reports, literature reviews, or technical and mar |
+| [arxiv](skills/knowledge-and-pm-integrations/arxiv) | knowledge-and-pm-integrations | ★★★★☆ | Use when searching arXiv for papers by keyword, author, category, or ID, or fetc |
+| [llm-wiki](skills/knowledge-and-pm-integrations/llm-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Use when building, querying, ingesting sources into, or auditing an interlinked  |
+| [notion-research-documentation](skills/knowledge-and-pm-integrations/notion-research-documentation) | knowledge-and-pm-integrations | ★★★☆☆ | Use when synthesizing several Notion pages into a cited brief, comparison, or re |
+| [research](skills/task-understanding-decomposition/research) | task-understanding-decomposition | ★★☆☆☆ | Research a bounded question using primary sources and produce a cited, actionabl |
+
+## typescript
+
+**5 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
+| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
+| [typescript-best-practices](skills/developer-engineering/typescript-best-practices) | developer-engineering | ★★★★☆ | Use when writing or reviewing TypeScript for type safety, advanced types, API bo |
+| [migrate-to-shoehorn](skills/developer-engineering/migrate-to-shoehorn) | developer-engineering | ★★☆☆☆ | Migrate TypeScript test fixtures from broad casts to Shoehorn''s checked partial |
+| [setup-ts-deep-modules](skills/developer-engineering/setup-ts-deep-modules) | developer-engineering | ★★☆☆☆ | Enforce TypeScript module boundaries with public entry points and dependency-cru |
 
 ## analysis
 
@@ -1300,17 +1440,6 @@
 | [trivy-vulnerability-scanner](skills/security-and-reliability/trivy-vulnerability-scanner) | security-and-reliability | ★★★★☆ | Use when scanning repos, container images, filesystems, SBOMs, Kubernetes, or Ia |
 | [vuls-linux-cve-scanner](skills/security-and-reliability/vuls-linux-cve-scanner) | security-and-reliability | ★★★★☆ | Use Vuls for local or SSH vulnerability scans of authorized Linux or FreeBSD hos |
 
-## database
-
-**4 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [database-designer](skills/developer-engineering/database-designer) | developer-engineering | ★★★★★ | Design, review, or migrate database schemas using workload requirements, data in |
-| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
-| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
-
 ## deploy
 
 **4 skills**
@@ -1388,6 +1517,17 @@
 | [warden](skills/openclaw-memory-and-safety/warden) | openclaw-memory-and-safety | ★★★★★ | Guardian of V.A.I.R.E. quality standards (Value/Agency/Identity/Resilience/Echo) |
 | [honcho](skills/openclaw-memory-and-safety/honcho) | openclaw-memory-and-safety | ★★★★☆ | Use when setting up, tuning, or troubleshooting Honcho cross-session memory for  |
 
+## migration
+
+**4 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [migration-architect](skills/developer-engineering/migration-architect) | developer-engineering | ★★★★★ | Purpose: Zero-downtime migration planning, compatibility validation, and rollbac |
+| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
+| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
+| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Assess and plan migration from another cloud or on-premises to Azure, including  |
+
 ## notion
 
 **4 skills**
@@ -1398,28 +1538,6 @@
 | [notion-meeting-intelligence](skills/knowledge-and-pm-integrations/notion-meeting-intelligence) | knowledge-and-pm-integrations | ★★★☆☆ | Use when preparing for an upcoming meeting from Notion context: agenda, pre-read |
 | [notion-research-documentation](skills/knowledge-and-pm-integrations/notion-research-documentation) | knowledge-and-pm-integrations | ★★★☆☆ | Use when synthesizing several Notion pages into a cited brief, comparison, or re |
 | [notion-spec-to-implementation](skills/knowledge-and-pm-integrations/notion-spec-to-implementation) | knowledge-and-pm-integrations | ★★★☆☆ | Use when turning a Notion PRD or feature spec into a linked implementation plan  |
-
-## react
-
-**4 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
-| [vercel-react-best-practices](skills/developer-engineering/vercel-react-best-practices) | developer-engineering | ★★★★☆ | Use when optimizing React and Next.js rendering, data fetching, bundle size, and |
-| [vercel-react-view-transitions](skills/developer-engineering/vercel-react-view-transitions) | developer-engineering | ★★★★☆ | Implement React ViewTransition animations, navigation transitions, transition ty |
-| [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
-
-## research
-
-**4 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [deep-research](skills/ai-workflow/deep-research) | ai-workflow | ★★★★★ | Produce source-backed research reports, literature reviews, or technical and mar |
-| [arxiv](skills/knowledge-and-pm-integrations/arxiv) | knowledge-and-pm-integrations | ★★★★☆ | Use when searching arXiv for papers by keyword, author, category, or ID, or fetc |
-| [llm-wiki](skills/knowledge-and-pm-integrations/llm-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Use when building, querying, ingesting sources into, or auditing an interlinked  |
-| [notion-research-documentation](skills/knowledge-and-pm-integrations/notion-research-documentation) | knowledge-and-pm-integrations | ★★★☆☆ | Use when synthesizing several Notion pages into a cited brief, comparison, or re |
 
 ## safety
 
@@ -1465,6 +1583,17 @@
 | [markdown-tools](skills/office-white-collar/markdown-tools) | office-white-collar | ★★★★☆ | Convert PDF, DOCX, PPTX, and other documents to Markdown, preserving tables, ima |
 | [mermaid-tools](skills/office-white-collar/mermaid-tools) | office-white-collar | ★★★★☆ | Extract Mermaid diagrams from Markdown and render PNG images with the bundled to |
 
+## video
+
+**4 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [live-panel](skills/multimodal-media/live-panel) | multimodal-media | ★★★☆☆ | Use when rendering animated system architecture diagrams or interactive status p |
+| [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
+| [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Implement and verify deterministic motion, timing, and transitions in existing H |
+| [hyperframes-creative](skills/multimodal-media/hyperframes-creative) | multimodal-media | ★★☆☆☆ | Plan and produce an original HyperFrames video from a brief, with a storyboard,  |
+
 ## vulnerability-scanning
 
 **4 skills**
@@ -1476,6 +1605,17 @@
 | [trivy-vulnerability-scanner](skills/security-and-reliability/trivy-vulnerability-scanner) | security-and-reliability | ★★★★☆ | Use when scanning repos, container images, filesystems, SBOMs, Kubernetes, or Ia |
 | [vuls-linux-cve-scanner](skills/security-and-reliability/vuls-linux-cve-scanner) | security-and-reliability | ★★★★☆ | Use Vuls for local or SSH vulnerability scans of authorized Linux or FreeBSD hos |
 
+## web
+
+**4 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [develop-web-game](skills/ai-agent-platform/develop-web-game) | ai-agent-platform | ★★★★☆ | Build or iterate on HTML/JS web games with Playwright input bursts, gameplay scr |
+| [web-scraper](skills/engineering-workflow-automation/web-scraper) | engineering-workflow-automation | ★★★★☆ | Use when users need webpage scraping, structured data extraction, crawling strat |
+| [web-artifacts-builder](skills/developer-engineering/web-artifacts-builder) | developer-engineering | ★★★☆☆ | Build complex interactive HTML artifacts with React, Tailwind, and shadcn/ui whe |
+| [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit web interfaces for interaction quality, accessibility, forms, responsive s |
+
 ## appsec
 
 **3 skills**
@@ -1485,16 +1625,6 @@
 | [codeql-security-scanner](skills/security-and-reliability/codeql-security-scanner) | security-and-reliability | ★★★★☆ | Use when running CodeQL semantic code scanning: build databases, run security or |
 | [firebase-security-rules-auditor](skills/security-and-reliability/firebase-security-rules-auditor) | security-and-reliability | ★★★★☆ | Use when auditing changed Firestore or Cloud Storage rules for authorization, te |
 | [semgrep-appsec-scanner](skills/security-and-reliability/semgrep-appsec-scanner) | security-and-reliability | ★★★★☆ | Use when running Semgrep SAST on source code: registry or custom rules, secrets  |
-
-## architecture
-
-**3 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [andrej-karpathy-skills](skills/ai-workflow/andrej-karpathy-skills) | ai-workflow | ★★★★☆ | Karpathy-inspired coding discipline for AI agents: think before coding, keep cha |
-| [improve-codebase-architecture](skills/developer-engineering/improve-codebase-architecture) | developer-engineering | ★★★☆☆ | Use when reviewing module boundaries, interface depth, and high-leverage archite |
-| [live-panel](skills/multimodal-media/live-panel) | multimodal-media | ★★★☆☆ | Use when rendering animated system architecture diagrams or interactive status p |
 
 ## browser
 
@@ -1525,6 +1655,16 @@
 | [skill-creator](skills/ai-workflow/skill-creator) | ai-workflow | ★★★★★ | Create or improve agent skills, trigger descriptions, and evaluation cases; use  |
 | [content-creator](skills/growth-operations-xiaohongshu/content-creator) | growth-operations-xiaohongshu | ★★★★★ | Create or revise marketing content with a consistent brand voice, audience inten |
 | [slack-gif-creator](skills/operations-general/slack-gif-creator) | operations-general | ★★★★★ | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides |
+
+## design-review
+
+**3 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [grill-me](skills/task-understanding-decomposition/grill-me) | task-understanding-decomposition | ★★★☆☆ | Stress-test a plan, design, or decision when the user explicitly asks to be gril |
+| [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Critique and refine UI hierarchy, visual consistency, and interaction states wit |
 
 ## generator
 
@@ -1586,16 +1726,6 @@
 | [lark-meeting](skills/knowledge-and-pm-integrations/lark-meeting) | knowledge-and-pm-integrations | ★★★★☆ | Use Lark CLI to locate meetings, manage Minutes and AI notes, inspect transcript |
 | [notion-meeting-intelligence](skills/knowledge-and-pm-integrations/notion-meeting-intelligence) | knowledge-and-pm-integrations | ★★★☆☆ | Use when preparing for an upcoming meeting from Notion context: agenda, pre-read |
 
-## migration
-
-**3 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [migration-architect](skills/developer-engineering/migration-architect) | developer-engineering | ★★★★★ | Purpose: Zero-downtime migration planning, compatibility validation, and rollbac |
-| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
-| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-
 ## observability
 
 **3 skills**
@@ -1615,6 +1745,16 @@
 | [morph](skills/office-white-collar/morph) | office-white-collar | ★★★★★ | Converting document formats (Markdown/Word/Excel/PDF/HTML) and generating reusab |
 | [prism](skills/office-white-collar/prism) | office-white-collar | ★★★★★ | Consultant for NotebookLM steering prompt design. Optimizes Audio/Video/Slide/In |
 | [stage](skills/office-white-collar/stage) | office-white-collar | ★★★★★ | Use when creating or improving a talk or slide deck: Markdown slides (Marp, reve |
+
+## postgres
+
+**3 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [neon-postgres](skills/developer-engineering/neon-postgres) | developer-engineering | ★★★★★ | Build or troubleshoot Neon Postgres connections, branching, pooling, scaling, Au |
+| [supabase-postgres-best-practices](skills/developer-engineering/supabase-postgres-best-practices) | developer-engineering | ★★★☆☆ | Use when writing or reviewing Postgres schemas, queries, indexes, RLS policies,  |
+| [prisma-postgres-setup](skills/developer-engineering/prisma-postgres-setup) | developer-engineering | ★★☆☆☆ | Provision or reuse Prisma Postgres and verify the application connection without |
 
 ## review
 
@@ -1686,6 +1826,16 @@
 | [ui-design-system](skills/product-design/ui-design-system) | product-design | ★★★★★ | Create or maintain UI design tokens, component documentation, responsive rules,  |
 | [tailwind-design-system](skills/developer-engineering/tailwind-design-system) | developer-engineering | ★★★★☆ | Build scalable design systems with Tailwind CSS v4, design tokens, component lib |
 
+## transactions
+
+**3 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
+| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
+| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement or repair Prisma SQL driver adapters with correct query mapping, conne |
+
 ## twitter
 
 **3 skills**
@@ -1696,15 +1846,15 @@
 | [tweetclaw-source-research](skills/growth-operations-xiaohongshu/tweetclaw-source-research) | growth-operations-xiaohongshu | ★★★★☆ | Use TweetClaw through OpenClaw to collect X/Twitter source context before drafti |
 | [twitter-reader](skills/growth-operations-xiaohongshu/twitter-reader) | growth-operations-xiaohongshu | ★★★☆☆ | Read Twitter/X posts and threads from supplied URLs, including author, text, tim |
 
-## typescript
+## validation
 
 **3 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
-| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-| [typescript-best-practices](skills/developer-engineering/typescript-best-practices) | developer-engineering | ★★★★☆ | Use when writing or reviewing TypeScript for type safety, advanced types, API bo |
+| [security-audit](skills/security-and-reliability/security-audit) | security-and-reliability | ★★★★☆ | Use when auditing codebases for exploitable security vulnerabilities with concre |
+| [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
+| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate Azure deployment readiness across project configuration, infrastructure |
 
 ## vercel
 
@@ -1715,16 +1865,6 @@
 | [vercel-react-best-practices](skills/developer-engineering/vercel-react-best-practices) | developer-engineering | ★★★★☆ | Use when optimizing React and Next.js rendering, data fetching, bundle size, and |
 | [vercel-react-view-transitions](skills/developer-engineering/vercel-react-view-transitions) | developer-engineering | ★★★★☆ | Implement React ViewTransition animations, navigation transitions, transition ty |
 | [vercel-deploy](skills/deployment-platforms/vercel-deploy) | deployment-platforms | ★★★☆☆ | Use when creating Vercel preview or production deployments for projects explicit |
-
-## web
-
-**3 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [develop-web-game](skills/ai-agent-platform/develop-web-game) | ai-agent-platform | ★★★★☆ | Build or iterate on HTML/JS web games with Playwright input bursts, gameplay scr |
-| [web-scraper](skills/engineering-workflow-automation/web-scraper) | engineering-workflow-automation | ★★★★☆ | Use when users need webpage scraping, structured data extraction, crawling strat |
-| [web-artifacts-builder](skills/developer-engineering/web-artifacts-builder) | developer-engineering | ★★★☆☆ | Build complex interactive HTML artifacts with React, Tailwind, and shadcn/ui whe |
 
 ## agent-skill
 
@@ -1798,15 +1938,6 @@
 | [firebase-security-rules-auditor](skills/security-and-reliability/firebase-security-rules-auditor) | security-and-reliability | ★★★★☆ | Use when auditing changed Firestore or Cloud Storage rules for authorization, te |
 | [security-model](skills/security-and-reliability/security-model) | security-and-reliability | ★★★★☆ | Use when defining, reviewing, or maintaining SECURITY_MODEL.md policy that secur |
 
-## azure
-
-**2 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [azure-kubernetes](skills/devops-sre/azure-kubernetes) | devops-sre | ★★★★☆ | Plan and configure Azure Kubernetes Service clusters, including SKU, networking, |
-| [azure-diagnostics](skills/devops-sre/azure-diagnostics) | devops-sre | ★★★☆☆ | Investigate AKS, VM, App Service, Functions and messaging incidents using scoped |
-
 ## checker
 
 **2 skills**
@@ -1833,6 +1964,24 @@
 |-------|----------|---------|-------------|
 | [codebase-onboarding](skills/developer-engineering/codebase-onboarding) | developer-engineering | ★★★★★ | Create repository onboarding guides with architecture, key files, setup, debuggi |
 | [codebase-inspection](skills/developer-engineering/codebase-inspection) | developer-engineering | ★★★★☆ | Use when a user needs reproducible repository sizing, language composition, file |
+
+## compliance
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [information-security-manager-iso27001](skills/security-and-reliability/information-security-manager-iso27001) | security-and-reliability | ★★★★☆ | Design or audit ISO 27001 ISMS controls, security risk treatment, and compliance |
+| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure configuration and policy posture, including scoped inventory and Ke |
+
+## components
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
+| [vercel-composition-patterns](skills/developer-engineering/vercel-composition-patterns) | developer-engineering | ★★☆☆☆ | Refactor React component APIs with composition, scoped providers, and explicit v |
 
 ## configuration
 
@@ -1861,14 +2010,14 @@
 | [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
 | [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
 
-## design-review
+## debugging
 
 **2 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
-| [grill-me](skills/task-understanding-decomposition/grill-me) | task-understanding-decomposition | ★★★☆☆ | Stress-test a plan, design, or decision when the user explicitly asks to be gril |
+| [systematic-debugging](skills/developer-engineering/systematic-debugging) | developer-engineering | ★★★★☆ | Use when encountering any bug, test failure, or unexpected behavior, before prop |
+| [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose hard bugs and performance regressions with a tight reproduction, falsif |
 
 ## docker
 
@@ -1878,6 +2027,15 @@
 |-------|----------|---------|-------------|
 | [docker-expert](skills/developer-engineering/docker-expert) | developer-engineering | ★★★★☆ | Use when containerizing an application with Docker, optimizing multi-stage build |
 | [cc-devops-skills](skills/devops-sre/cc-devops-skills) | devops-sre | ★★★★☆ | SRE, DevOps, Kubernetes, CI/CD, PromQL, Terraform, Docker, and incident operatio |
+
+## documentation
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [notion-research-documentation](skills/knowledge-and-pm-integrations/notion-research-documentation) | knowledge-and-pm-integrations | ★★★☆☆ | Use when synthesizing several Notion pages into a cited brief, comparison, or re |
+| [research](skills/task-understanding-decomposition/research) | task-understanding-decomposition | ★★☆☆☆ | Research a bounded question using primary sources and produce a cited, actionabl |
 
 ## driven
 
@@ -1978,6 +2136,33 @@
 | [guizang-ppt-skill](skills/office-white-collar/guizang-ppt-skill) | office-white-collar | ★★★★★ | Create browser-based HTML slide decks from supplied content using the bundled ma |
 | [answer-me-with-html](skills/office-white-collar/answer-me-with-html) | office-white-collar | ★★★☆☆ | Use when expressly asked to create an offline static HTML technical report witho |
 
+## hyperframes
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Implement and verify deterministic motion, timing, and transitions in existing H |
+| [hyperframes-creative](skills/multimodal-media/hyperframes-creative) | multimodal-media | ★★☆☆☆ | Plan and produce an original HyperFrames video from a brief, with a storyboard,  |
+
+## iac
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [trivy-vulnerability-scanner](skills/security-and-reliability/trivy-vulnerability-scanner) | security-and-reliability | ★★★★☆ | Use when scanning repos, container images, filesystems, SBOMs, Kubernetes, or Ia |
+| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy an already-prepared Azure application using its verified azd, Bicep, or T |
+
+## identity
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以 |
+| [entra-app-registration](skills/security-and-reliability/entra-app-registration) | security-and-reliability | ★★☆☆☆ | Configure Microsoft Entra app registrations, OAuth flows, redirect URIs, consent |
+
 ## incident
 
 **2 skills**
@@ -2005,6 +2190,15 @@
 | [interview-system-designer](skills/operations-general/interview-system-designer) | operations-general | ★★★★★ | Design hiring interviews, competency matrices, question banks, scoring rubrics,  |
 | [grill-me](skills/task-understanding-decomposition/grill-me) | task-understanding-decomposition | ★★★☆☆ | Stress-test a plan, design, or decision when the user explicitly asks to be gril |
 
+## ios
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [react-native-engineering](skills/developer-engineering/react-native-engineering) | developer-engineering | ★★★★★ | Build, debug, upgrade, or ship React Native and Expo apps, including navigation, |
+| [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design and review iPhone interfaces for native navigation, safe areas, Dynamic T |
+
 ## linkedin
 
 **2 skills**
@@ -2013,6 +2207,15 @@
 |-------|----------|---------|-------------|
 | [linkedin-growth](skills/growth-operations-xiaohongshu/linkedin-growth) | growth-operations-xiaohongshu | ★★★★★ | Manage LinkedIn lead qualification and follow-up workflows through linkedin-cli  |
 | [linkedin](skills/operations-general/linkedin) | operations-general | ★★★★★ | General-purpose LinkedIn automation – fetch profiles, search people and companie |
+
+## messaging
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | 飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（ |
+| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Event Hubs and Service Bus SDK connectivity, authentication, proc |
 
 ## metrics
 
@@ -2031,6 +2234,24 @@
 |-------|----------|---------|-------------|
 | [meeting-minutes-taker](skills/office-white-collar/meeting-minutes-taker) | office-white-collar | ★★★★★ | Turn meeting transcripts into accurate minutes with decisions, actions, owners,  |
 | [lark-meeting](skills/knowledge-and-pm-integrations/lark-meeting) | knowledge-and-pm-integrations | ★★★★☆ | Use Lark CLI to locate meetings, manage Minutes and AI notes, inspect transcript |
+
+## mobile
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [react-native-engineering](skills/developer-engineering/react-native-engineering) | developer-engineering | ★★★★★ | Build, debug, upgrade, or ship React Native and Expo apps, including navigation, |
+| [design-mobile-apps](skills/product-design/design-mobile-apps) | product-design | ★★☆☆☆ | Design or revise mobile app screens with Sleek and translate approved designs in |
+
+## motion
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Implement and verify deterministic motion, timing, and transitions in existing H |
 
 ## nextjs
 
@@ -2077,15 +2298,6 @@
 | [playwright](skills/engineering-workflow-automation/playwright) | engineering-workflow-automation | ★★★★☆ | Use when the task requires automating a real browser from the terminal (navigati |
 | [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
 
-## postgres
-
-**2 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [neon-postgres](skills/developer-engineering/neon-postgres) | developer-engineering | ★★★★★ | Build or troubleshoot Neon Postgres connections, branching, pooling, scaling, Au |
-| [supabase-postgres-best-practices](skills/developer-engineering/supabase-postgres-best-practices) | developer-engineering | ★★★☆☆ | Use when writing or reviewing Postgres schemas, queries, indexes, RLS policies,  |
-
 ## practices
 
 **2 skills**
@@ -2104,15 +2316,6 @@
 | [guizang-ppt-skill](skills/office-white-collar/guizang-ppt-skill) | office-white-collar | ★★★★★ | Create browser-based HTML slide decks from supplied content using the bundled ma |
 | [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书幻灯片与页面；支持飞书或 doubao.com 的 /slides/ 链接和 token。文件导入导出转 lark-drive，独立画板转  |
 
-## prisma
-
-**2 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
-| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-
 ## profiling
 
 **2 skills**
@@ -2130,6 +2333,15 @@
 |-------|----------|---------|-------------|
 | [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | 飞书任务：管理任务、清单和任务智能体。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员、上传任务附件、注册或注销任务智能体、更新任务智能 |
 | [linear](skills/knowledge-and-pm-integrations/linear) | knowledge-and-pm-integrations | ★★★★☆ | Use when creating, querying, or updating Linear issues, projects, teams, and wor |
+
+## python
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [python-performance](skills/developer-engineering/python-performance) | developer-engineering | ★★★★☆ | Profile and optimize Python code using cProfile, memory profilers, and performan |
+| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Deploy Python application code to Azure App Service with the correct build, depe |
 
 ## quality-gate
 
@@ -2230,15 +2442,6 @@
 | [tech-debt-tracker](skills/developer-engineering/tech-debt-tracker) | developer-engineering | ★★★★★ | Identify technical debt, rank remediation by impact and effort, and track progre |
 | [event-driven-tracker](skills/finance-investing/event-driven-tracker) | finance-investing | ★★★★☆ | Use when tracking earnings, product launches, M&A, dividends, buybacks, unlocks, |
 
-## transactions
-
-**2 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
-| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-
 ## transcript
 
 **2 skills**
@@ -2248,14 +2451,14 @@
 | [lark-meeting](skills/knowledge-and-pm-integrations/lark-meeting) | knowledge-and-pm-integrations | ★★★★☆ | Use Lark CLI to locate meetings, manage Minutes and AI notes, inspect transcript |
 | [transcript-fixer](skills/office-white-collar/transcript-fixer) | office-white-collar | ★★★★☆ | Correct speech-recognition errors, homophones, and mixed Chinese/English termino |
 
-## validation
+## ui
 
 **2 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [security-audit](skills/security-and-reliability/security-audit) | security-and-reliability | ★★★★☆ | Use when auditing codebases for exploitable security vulnerabilities with concre |
-| [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
+| [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
+| [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Critique and refine UI hierarchy, visual consistency, and interaction states wit |
 
 ## verification
 
@@ -2265,15 +2468,6 @@
 |-------|----------|---------|-------------|
 | [andrej-karpathy-skills](skills/ai-workflow/andrej-karpathy-skills) | ai-workflow | ★★★★☆ | Karpathy-inspired coding discipline for AI agents: think before coding, keep cha |
 | [verification-before-completion](skills/ai-workflow/verification-before-completion) | ai-workflow | ★★★★☆ | Use when about to claim work is complete, fixed, or passing, before committing o |
-
-## video
-
-**2 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [live-panel](skills/multimodal-media/live-panel) | multimodal-media | ★★★☆☆ | Use when rendering animated system architecture diagrams or interactive status p |
-| [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
 
 ## wiki
 
@@ -2389,6 +2583,14 @@
 |-------|----------|---------|-------------|
 | [agile-product-owner](skills/product-design/agile-product-owner) | product-design | ★★★★★ | Manage product backlogs and sprints: user stories, acceptance criteria, epic bre |
 
+## ai-gateway
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure and verify Azure API Management as an AI gateway for model routing, to |
+
 ## ai-workflow
 
 **1 skills**
@@ -2436,6 +2638,22 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [api-and-interface-design](skills/ai-workflow/api-and-interface-design) | ai-workflow | ★★★★★ | Design REST/GraphQL APIs, module interfaces, and type contracts when creating en |
+
+## api-management
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure and verify Azure API Management as an AI gateway for model routing, to |
+
+## app-service
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Deploy Python application code to Azure App Service with the correct build, depe |
 
 ## approval
 
@@ -2532,6 +2750,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [accessibility-engineering](skills/ai-workflow/accessibility-engineering) | ai-workflow | ★★★★☆ | Use when auditing existing UI for WCAG 2.2 AA conformance, running axe-core or p |
+
+## azd
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI project with azure.yaml, infrastructure, environm |
 
 ## backend
 
@@ -2853,6 +3079,14 @@
 |-------|----------|---------|-------------|
 | [i-have-adhd](skills/operations-general/i-have-adhd) | operations-general | ★★★★☆ | Use when the user asks for ADHD-friendly structured output (/i-have-adhd): lead  |
 
+## community
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [reddit-automation](skills/growth-operations-xiaohongshu/reddit-automation) | growth-operations-xiaohongshu | ★★☆☆☆ | Find relevant Reddit discussions and draft useful, affiliation-disclosed replies |
+
 ## compete
 
 **1 skills**
@@ -2869,14 +3103,6 @@
 |-------|----------|---------|-------------|
 | [competitors-analysis](skills/growth-operations-xiaohongshu/competitors-analysis) | growth-operations-xiaohongshu | ★★★★★ | Compare competitor repositories using verified code and source evidence when tec |
 
-## compliance
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [information-security-manager-iso27001](skills/security-and-reliability/information-security-manager-iso27001) | security-and-reliability | ★★★★☆ | Design or audit ISO 27001 ISMS controls, security risk treatment, and compliance |
-
 ## comply
 
 **1 skills**
@@ -2885,13 +3111,13 @@
 |-------|----------|---------|-------------|
 | [comply](skills/security-and-reliability/comply) | security-and-reliability | ★★★★★ | Map regulatory controls, assess audit evidence and draft policies for SOC 2, PCI |
 
-## components
+## composition
 
 **1 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
+| [vercel-composition-patterns](skills/developer-engineering/vercel-composition-patterns) | developer-engineering | ★★☆☆☆ | Refactor React component APIs with composition, scoped providers, and explicit v |
 
 ## comps
 
@@ -2900,6 +3126,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [comps-valuation-analyst](skills/finance-investing/comps-valuation-analyst) | finance-investing | ★★★★☆ | Use when valuing a public company with peer multiples, building comparable-compa |
+
+## connectivity
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [prisma-postgres-setup](skills/developer-engineering/prisma-postgres-setup) | developer-engineering | ★★☆☆☆ | Provision or reuse Prisma Postgres and verify the application connection without |
 
 ## contacts
 
@@ -2973,14 +3207,6 @@
 |-------|----------|---------|-------------|
 | [tech-debt-tracker](skills/developer-engineering/tech-debt-tracker) | developer-engineering | ★★★★★ | Identify technical debt, rank remediation by impact and effort, and track progre |
 
-## debugging
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [systematic-debugging](skills/developer-engineering/systematic-debugging) | developer-engineering | ★★★★☆ | Use when encountering any bug, test failure, or unexpected behavior, before prop |
-
 ## debugging-and-error-recovery
 
 **1 skills**
@@ -3037,6 +3263,14 @@
 |-------|----------|---------|-------------|
 | [dependency-auditor](skills/developer-engineering/dependency-auditor) | developer-engineering | ★★★★★ | Audit dependency inventories, verify vulnerability and license evidence, and pla |
 
+## dependency-cruiser
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [setup-ts-deep-modules](skills/developer-engineering/setup-ts-deep-modules) | developer-engineering | ★★☆☆☆ | Enforce TypeScript module boundaries with public entry points and dependency-cru |
+
 ## dependency-scanning
 
 **1 skills**
@@ -3069,6 +3303,14 @@
 |-------|----------|---------|-------------|
 | [develop-web-game](skills/ai-agent-platform/develop-web-game) | ai-agent-platform | ★★★★☆ | Build or iterate on HTML/JS web games with Playwright input bursts, gameplay scr |
 
+## diagnosis
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose hard bugs and performance regressions with a tight reproduction, falsif |
+
 ## diagram
 
 **1 skills**
@@ -3084,14 +3326,6 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [honcho](skills/openclaw-memory-and-safety/honcho) | openclaw-memory-and-safety | ★★★★☆ | Use when setting up, tuning, or troubleshooting Honcho cross-session memory for  |
-
-## documentation
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [notion-research-documentation](skills/knowledge-and-pm-integrations/notion-research-documentation) | knowledge-and-pm-integrations | ★★★☆☆ | Use when synthesizing several Notion pages into a cited brief, comparison, or re |
 
 ## documentation-and-adrs
 
@@ -3125,6 +3359,14 @@
 |-------|----------|---------|-------------|
 | [doubt-driven-development](skills/ai-workflow/doubt-driven-development) | ai-workflow | ★★★★★ | Review high-risk or uncertain engineering decisions adversarially when independe |
 
+## drafting
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [reddit-automation](skills/growth-operations-xiaohongshu/reddit-automation) | growth-operations-xiaohongshu | ★★☆☆☆ | Find relevant Reddit discussions and draft useful, affiliation-disclosed replies |
+
 ## drive
 
 **1 skills**
@@ -3132,6 +3374,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书 Drive 云空间文件、目录、元数据、权限和版本，以及 Word/Markdown/Excel/CSV/PPTX 导入导出。搜索文件或解析资源链接时使 |
+
+## driver-adapter
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement or repair Prisma SQL driver adapters with correct query mapping, conne |
 
 ## durable-objects
 
@@ -3181,6 +3431,14 @@
 |-------|----------|---------|-------------|
 | [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | 飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系 |
 
+## entra
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [entra-app-registration](skills/security-and-reliability/entra-app-registration) | security-and-reliability | ★★☆☆☆ | Configure Microsoft Entra app registrations, OAuth flows, redirect URIs, consent |
+
 ## env
 
 **1 skills**
@@ -3212,6 +3470,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [lark-event](skills/knowledge-and-pm-integrations/lark-event) | knowledge-and-pm-integrations | ★★★★☆ | Consume Lark/Feishu events as NDJSON with lark-cli for EventKeys exposed by even |
+
+## evidence
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [research](skills/task-understanding-decomposition/research) | task-understanding-decomposition | ★★☆☆☆ | Research a bounded question using primary sources and produce a cited, actionabl |
 
 ## execution
 
@@ -3397,6 +3663,14 @@
 |-------|----------|---------|-------------|
 | [slack-gif-creator](skills/operations-general/slack-gif-creator) | operations-general | ★★★★★ | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides |
 
+## git-hooks
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [setup-pre-commit](skills/engineering-workflow-automation/setup-pre-commit) | engineering-workflow-automation | ★★☆☆☆ | Set up or revise Husky and lint-staged pre-commit checks in JavaScript and TypeS |
+
 ## git-workflow-and-versioning
 
 **1 skills**
@@ -3517,6 +3791,14 @@
 |-------|----------|---------|-------------|
 | [agent-hub](skills/ai-agent-platform/agent-hub) | ai-agent-platform | ★★★★☆ | Compare independent solutions with agent-hub when parallel competition is reques |
 
+## husky
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [setup-pre-commit](skills/engineering-workflow-automation/setup-pre-commit) | engineering-workflow-automation | ★★☆☆☆ | Set up or revise Husky and lint-staged pre-commit checks in JavaScript and TypeS |
+
 ## i18n
 
 **1 skills**
@@ -3525,14 +3807,6 @@
 |-------|----------|---------|-------------|
 | [i18n-expert](skills/developer-engineering/i18n-expert) | developer-engineering | ★★★★☆ | Implement or audit UI internationalization: translation keys, locale files, plur |
 
-## iac
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [trivy-vulnerability-scanner](skills/security-and-reliability/trivy-vulnerability-scanner) | security-and-reliability | ★★★★☆ | Use when scanning repos, container images, filesystems, SBOMs, Kubernetes, or Ia |
-
 ## idea-refine
 
 **1 skills**
@@ -3540,14 +3814,6 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [idea-refine](skills/ai-workflow/idea-refine) | ai-workflow | ★★★★☆ | Explore alternatives and stress-test assumptions when refining a vague idea into |
-
-## identity
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以 |
 
 ## image-generation
 
@@ -3597,6 +3863,14 @@
 |-------|----------|---------|-------------|
 | [incremental-implementation](skills/ai-workflow/incremental-implementation) | ai-workflow | ★★★★★ | Implement changes through independently verifiable behavior increments or depend |
 
+## infrastructure
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI project with azure.yaml, infrastructure, environm |
+
 ## input
 
 **1 skills**
@@ -3637,14 +3911,6 @@
 |-------|----------|---------|-------------|
 | [investment-memo-writer](skills/finance-investing/investment-memo-writer) | finance-investing | ★★★★☆ | Use when turning research notes into an investment memo, writing a buy or sell t |
 
-## ios
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [react-native-engineering](skills/developer-engineering/react-native-engineering) | developer-engineering | ★★★★★ | Build, debug, upgrade, or ship React Native and Expo apps, including navigation, |
-
 ## isms
 
 **1 skills**
@@ -3677,6 +3943,14 @@
 |-------|----------|---------|-------------|
 | [jupyter-notebook](skills/engineering-workflow-automation/jupyter-notebook) | engineering-workflow-automation | ★★★★☆ | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) |
 
+## kql
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Build scoped KQL investigations in Azure Data Explorer for schema discovery, tel |
+
 ## landing
 
 **1 skills**
@@ -3684,6 +3958,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [landing-page-generator](skills/product-design/landing-page-generator) | product-design | ★★★★☆ | Build React/Next.js landing pages with Tailwind, focused copy, accessible sectio |
+
+## landing-zone
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Plan enterprise Azure infrastructure with landing zones, network topology, ident |
 
 ## latch
 
@@ -3748,6 +4030,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [link-checker](skills/security-and-reliability/link-checker) | security-and-reliability | ★★★☆☆ | Use when checking URL availability, dead links, redirect chains, suspicious doma |
+
+## lint-staged
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [setup-pre-commit](skills/engineering-workflow-automation/setup-pre-commit) | engineering-workflow-automation | ★★☆☆☆ | Set up or revise Husky and lint-staged pre-commit checks in JavaScript and TypeS |
 
 ## linux
 
@@ -3853,13 +4143,13 @@
 |-------|----------|---------|-------------|
 | [mermaid-tools](skills/office-white-collar/mermaid-tools) | office-white-collar | ★★★★☆ | Extract Mermaid diagrams from Markdown and render PNG images with the bundled to |
 
-## messaging
+## miaoda
 
 **1 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | 飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（ |
+| [lark-apps](skills/knowledge-and-pm-integrations/lark-apps) | knowledge-and-pm-integrations | ★★☆☆☆ | Develop, inspect, and release Feishu Miaoda apps using version-aware lark-cli ap |
 
 ## mixer
 
@@ -3868,14 +4158,6 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [repomix-safe-mixer](skills/developer-engineering/repomix-safe-mixer) | developer-engineering | ★★★★★ | Scan for hardcoded credentials, report redacted findings, and block repomix pack |
-
-## mobile
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [react-native-engineering](skills/developer-engineering/react-native-engineering) | developer-engineering | ★★★★★ | Build, debug, upgrade, or ship React Native and Expo apps, including navigation, |
 
 ## model
 
@@ -3908,14 +4190,6 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [morph](skills/office-white-collar/morph) | office-white-collar | ★★★★★ | Converting document formats (Markdown/Word/Excel/PDF/HTML) and generating reusab |
-
-## motion
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
 
 ## multi-agent
 
@@ -3988,6 +4262,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [jupyter-notebook](skills/engineering-workflow-automation/jupyter-notebook) | engineering-workflow-automation | ★★★★☆ | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) |
+
+## oauth
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [entra-app-registration](skills/security-and-reliability/entra-app-registration) | security-and-reliability | ★★☆☆☆ | Configure Microsoft Entra app registrations, OAuth flows, redirect URIs, consent |
 
 ## observability-and-instrumentation
 
@@ -4148,6 +4430,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [hermes-open-gsd-workflow](skills/ai-agent-platform/hermes-open-gsd-workflow) | ai-agent-platform | ★★★★☆ | Use when a development task needs ownership and routing across Hermes Agent, Gra |
+
+## orm
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [prisma-database-setup](skills/developer-engineering/prisma-database-setup) | developer-engineering | ★★☆☆☆ | Handle the Prisma database setup compatibility request and route ORM configurati |
 
 ## osv
 
@@ -4413,14 +4703,6 @@
 |-------|----------|---------|-------------|
 | [codebase-inspection](skills/developer-engineering/codebase-inspection) | developer-engineering | ★★★★☆ | Use when a user needs reproducible repository sizing, language composition, file |
 
-## python
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [python-performance](skills/developer-engineering/python-performance) | developer-engineering | ★★★★☆ | Profile and optimize Python code using cProfile, memory profilers, and performan |
-
 ## qa
 
 **1 skills**
@@ -4453,6 +4735,14 @@
 |-------|----------|---------|-------------|
 | [rally](skills/ai-workflow/rally) | ai-workflow | ★★★★★ | Use when independent tasks should run in parallel across 3-5 agent sessions or e |
 
+## rbac
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Choose, access, and troubleshoot Azure Blob, Files, Queue, Table, and Data Lake  |
+
 ## react-native
 
 **1 skills**
@@ -4468,6 +4758,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [twitter-reader](skills/growth-operations-xiaohongshu/twitter-reader) | growth-operations-xiaohongshu | ★★★☆☆ | Read Twitter/X posts and threads from supplied URLs, including author, text, tim |
+
+## reddit
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [reddit-automation](skills/growth-operations-xiaohongshu/reddit-automation) | growth-operations-xiaohongshu | ★★☆☆☆ | Find relevant Reddit discussions and draft useful, affiliation-disclosed replies |
 
 ## reflect
 
@@ -4741,6 +5039,14 @@
 |-------|----------|---------|-------------|
 | [screenshot](skills/multimodal-media/screenshot) | multimodal-media | ★★★★★ | Use when the user explicitly asks for a desktop or system screenshot (full scree |
 
+## sdk
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate or diagnose Azure AI services including Search, Speech, Document Intel |
+
 ## search
 
 **1 skills**
@@ -4821,6 +5127,14 @@
 |-------|----------|---------|-------------|
 | [sentry](skills/security-and-reliability/sentry) | security-and-reliability | ★★★★☆ | Read Sentry issues and events with a scoped token to summarize production error  |
 
+## service-bus
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Event Hubs and Service Bus SDK connectivity, authentication, proc |
+
 ## setup
 
 **1 skills**
@@ -4869,6 +5183,14 @@
 |-------|----------|---------|-------------|
 | [shipping-and-launch](skills/ai-workflow/shipping-and-launch) | ai-workflow | ★★★★★ | Prepares production launches. Use when preparing to deploy to production. Use wh |
 
+## shoehorn
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [migrate-to-shoehorn](skills/developer-engineering/migrate-to-shoehorn) | developer-engineering | ★★☆☆☆ | Migrate TypeScript test fixtures from broad casts to Shoehorn''s checked partial |
+
 ## sigil
 
 **1 skills**
@@ -4900,6 +5222,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [slack-gif-creator](skills/operations-general/slack-gif-creator) | operations-general | ★★★★★ | Knowledge and utilities for creating animated GIFs optimized for Slack. Provides |
+
+## sleek
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [design-mobile-apps](skills/product-design/design-mobile-apps) | product-design | ★★☆☆☆ | Design or revise mobile app screens with Sleek and translate approved designs in |
 
 ## social
 
@@ -5021,6 +5351,14 @@
 |-------|----------|---------|-------------|
 | [stock-screener-builder](skills/finance-investing/stock-screener-builder) | finance-investing | ★★★★☆ | Use when building a stock screen, filtering a universe by valuation, growth, qua |
 
+## storage
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Choose, access, and troubleshoot Azure Blob, Files, Queue, Table, and Data Lake  |
+
 ## store
 
 **1 skills**
@@ -5028,6 +5366,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [app-store-optimization](skills/growth-operations-xiaohongshu/app-store-optimization) | growth-operations-xiaohongshu | ★★★★★ | App Store Optimization toolkit for researching keywords, optimizing metadata, an |
+
+## storyboard
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [hyperframes-creative](skills/multimodal-media/hyperframes-creative) | multimodal-media | ★★☆☆☆ | Plan and produce an original HyperFrames video from a brief, with a storyboard,  |
 
 ## strategist
 
@@ -5068,6 +5414,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | 会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。 |
+
+## swiftui
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design and review iPhone interfaces for native navigation, safe areas, Dynamic T |
 
 ## syft
 
@@ -5117,6 +5471,14 @@
 |-------|----------|---------|-------------|
 | [tech-debt-tracker](skills/developer-engineering/tech-debt-tracker) | developer-engineering | ★★★★★ | Identify technical debt, rank remediation by impact and effort, and track progre |
 
+## telemetry
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Build scoped KQL investigations in Azure Data Explorer for schema discovery, tel |
+
 ## test
 
 **1 skills**
@@ -5140,6 +5502,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [skill-tester](skills/developer-engineering/skill-tester) | developer-engineering | ★★★★★ | Validate skill structure, bundled scripts and expected outputs against the targe |
+
+## tests
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [migrate-to-shoehorn](skills/developer-engineering/migrate-to-shoehorn) | developer-engineering | ★★☆☆☆ | Migrate TypeScript test fixtures from broad casts to Shoehorn''s checked partial |
 
 ## theme
 
@@ -5253,14 +5623,6 @@
 |-------|----------|---------|-------------|
 | [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
 
-## ui
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
-
 ## ui-engineering
 
 **1 skills**
@@ -5293,6 +5655,14 @@
 |-------|----------|---------|-------------|
 | [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
 
+## ux-review
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit web interfaces for interaction quality, accessibility, forms, responsive s |
+
 ## valuation
 
 **1 skills**
@@ -5300,6 +5670,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [comps-valuation-analyst](skills/finance-investing/comps-valuation-analyst) | finance-investing | ★★★★☆ | Use when valuing a public company with peer multiples, building comparable-compa |
+
+## visual
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Critique and refine UI hierarchy, visual consistency, and interaction states wit |
 
 ## visual-regression
 

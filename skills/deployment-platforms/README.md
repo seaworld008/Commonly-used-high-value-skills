@@ -4,7 +4,7 @@
 
 聚焦 Vercel、Netlify、Render、Cloudflare 等部署平台的发布与接入技能。
 
-当前分类共 **8** 个技能。
+当前分类共 **10** 个技能。
 
 ## 推荐先看
 
@@ -17,10 +17,12 @@
 
 | 技能 | 简介 | 目录 | 详情 |
 |------|------|------|------|
+| `azure-deploy` | 使用已验证的 azd、Bicep 或 Terraform 工作流部署已准备好的 Azure 应用。 | [目录](./azure-deploy/) | [SKILL.md](./azure-deploy/SKILL.md) |
 | `cloudflare-agents-sdk` | 使用 Cloudflare Agents SDK（`agents`、`AIChatAgent`）在 Workers 与 Durable Objects 上构建、调试及部署有状态 AI Agent、RPC、工作流与 MCP 服务。 | [目录](./cloudflare-agents-sdk/) | [SKILL.md](./cloudflare-agents-sdk/SKILL.md) |
 | `cloudflare-deploy` | 用于将应用部署到 Cloudflare 并处理相关发布流程。 | [目录](./cloudflare-deploy/) | [SKILL.md](./cloudflare-deploy/SKILL.md) |
 | `netlify-deploy` | 用于将网站或应用部署到 Netlify 并获取预览或生产链接。 | [目录](./netlify-deploy/) | [SKILL.md](./netlify-deploy/SKILL.md) |
 | `pipe` | 持续集成工作流、触发策略、安全加固和复用设计。 | [目录](./pipe/) | [SKILL.md](./pipe/SKILL.md) |
+| `python-appservice-deploy` | 将 Python 应用代码部署到 Azure App Service，并验证构建、启动和健康状态。 | [目录](./python-appservice-deploy/) | [SKILL.md](./python-appservice-deploy/SKILL.md) |
 | `render-deploy` | 用于将服务或应用部署到 Render 并处理运行配置。 | [目录](./render-deploy/) | [SKILL.md](./render-deploy/SKILL.md) |
 | `scaffold` | 搭建云基础设施或本地开发环境时使用：Terraform/OpenTofu、Docker Compose、密钥管理与成本门禁。 | [目录](./scaffold/) | [SKILL.md](./scaffold/SKILL.md) |
 | `shard` | 多租户架构、租户隔离、路由和规模化设计。 | [目录](./shard/) | [SKILL.md](./shard/SKILL.md) |

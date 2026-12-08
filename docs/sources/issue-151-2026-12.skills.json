@@ -1,0 +1,2478 @@
+{
+  "schema_version": 2,
+  "video": {
+    "url": "https://github.com/seaworld008/Commonly-used-high-value-skills/issues/151",
+    "checked_at": "2026-12-08",
+    "note": "Issue #151 requested candidates, licensed and curated individually."
+  },
+  "official_references": [
+    {
+      "name": "azure-ai reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-ai/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-aigateway reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-aigateway/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-cloud-migrate reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-cloud-migrate/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-compliance reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-compliance/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-deploy reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-deploy/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-enterprise-infra-planner reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-enterprise-infra-planner/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-kusto reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-kusto/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-messaging reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-messaging/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-prepare reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-prepare/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-storage reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-storage/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "azure-validate reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-validate/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "design-mobile-apps reviewed source",
+      "url": "https://github.com/designed-by-ai/skills/blob/f47b51b1bccec1eb6394709edd0230db0c32863f/skills/design-mobile-apps/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "diagnosing-bugs reviewed source",
+      "url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/diagnosing-bugs/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "entra-app-registration reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/entra-app-registration/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "hyperframes-animation reviewed source",
+      "url": "https://github.com/heygen-com/hyperframes/blob/06dfdbda34a8132b4062b17ec05f5689b6abd5b4/skills/hyperframes/references/motion.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "hyperframes-creative reviewed source",
+      "url": "https://github.com/heygen-com/hyperframes/blob/06dfdbda34a8132b4062b17ec05f5689b6abd5b4/skills/hyperframes/references/storyboard-format.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "lark-apps reviewed source",
+      "url": "https://github.com/larksuite/cli/blob/71f8b946f483575999994023b31453eddf8110e8/skills/lark-apps/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "migrate-to-shoehorn reviewed source",
+      "url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/migrate-to-shoehorn/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "prisma-database-setup reviewed source",
+      "url": "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-database-setup/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "prisma-driver-adapter-implementation reviewed source",
+      "url": "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-driver-adapter-implementation/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "prisma-postgres-setup reviewed source",
+      "url": "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-postgres-setup/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "python-appservice-deploy reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/python-appservice-deploy/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "reddit-automation reviewed source",
+      "url": "https://github.com/flowkit-labs/skills/blob/90c852bee7aaf90a914b0ac066264a12690ed8ac/reddit-automation/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "research reviewed source",
+      "url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/research/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "setup-pre-commit reviewed source",
+      "url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/setup-pre-commit/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "setup-ts-deep-modules reviewed source",
+      "url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "purpose": "Immutable source used for candidate review."
+    },
+    {
+      "name": "web-design-guidelines reviewed source",
+      "url": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
+      "purpose": "Immutable source used for candidate review."
+    }
+  ],
+  "skills": [
+    {
+      "video_name": "azure-ai",
+      "normalized_slug": "azure-ai",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/ai-agent-platform/azure-ai/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-ai/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-ai/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "38835a02bce7ef1461a27a93e06e7f534dea3aca",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-ai/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-ai/SKILL.md",
+              "target": "skills/ai-agent-platform/azure-ai/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "9cc2c3349832276022b392b29df378df5510a647",
+                "content_sha256": "e9133a0cdc43100e2f43bd89e4f491d4bd29c9727787e83b2503c277d46766bf",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/ai-agent-platform/azure-ai/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "38835a02bce7ef1461a27a93e06e7f534dea3aca",
+            "content_sha256": "c6e9dc3f06bd47c3b464ba63301ac63b92f636e16509ba563dd13954d2f3e289",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/ai-agent-platform/azure-ai/SKILL.md",
+          "owner": "azure-ai",
+          "sha256": "c6e9dc3f06bd47c3b464ba63301ac63b92f636e16509ba563dd13954d2f3e289",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/ai-agent-platform/azure-ai/LICENSE.upstream.txt",
+          "owner": "azure-ai",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-aigateway",
+      "normalized_slug": "azure-aigateway",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/ai-agent-platform/azure-aigateway/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-aigateway/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-aigateway/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-aigateway/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-aigateway/SKILL.md",
+              "target": "skills/ai-agent-platform/azure-aigateway/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "2a02dbfc3871846ede816112878cf65f7c8427ca",
+                "content_sha256": "05acd88e75ab23776d2876a1f91f6cfe2fd666c48f4f45176e7ea9d3d873b9be",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/ai-agent-platform/azure-aigateway/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
+            "content_sha256": "d352573381c1628abd330d4c8e23ff820171134ad4aba4482abb884fe035a7cd",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/ai-agent-platform/azure-aigateway/SKILL.md",
+          "owner": "azure-aigateway",
+          "sha256": "d352573381c1628abd330d4c8e23ff820171134ad4aba4482abb884fe035a7cd",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/ai-agent-platform/azure-aigateway/LICENSE.upstream.txt",
+          "owner": "azure-aigateway",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-cloud-migrate",
+      "normalized_slug": "azure-cloud-migrate",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/devops-sre/azure-cloud-migrate/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-cloud-migrate/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-cloud-migrate/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-cloud-migrate/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-cloud-migrate/SKILL.md",
+              "target": "skills/devops-sre/azure-cloud-migrate/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "e371b8297b7e2be0a5521bc8bbbb4fb50aff6a5b",
+                "content_sha256": "b945cd3c343395e4618ea818d5527e1c7bf6374aed3e9fd7056572aa28701191",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/devops-sre/azure-cloud-migrate/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
+            "content_sha256": "494cf3253216e3f70e6bceffde27002b90dde53f587ab582a5f310d8da1d8d74",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/devops-sre/azure-cloud-migrate/SKILL.md",
+          "owner": "azure-cloud-migrate",
+          "sha256": "494cf3253216e3f70e6bceffde27002b90dde53f587ab582a5f310d8da1d8d74",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/devops-sre/azure-cloud-migrate/LICENSE.upstream.txt",
+          "owner": "azure-cloud-migrate",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-compliance",
+      "normalized_slug": "azure-compliance",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/security-and-reliability/azure-compliance/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-compliance/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-compliance/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-compliance/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-compliance/SKILL.md",
+              "target": "skills/security-and-reliability/azure-compliance/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "5f133e417691b7b4bf91ae44cc046c4d667821f2",
+                "content_sha256": "f5ef52fa1c810d80ffb89d1dd0cc427f43f88849a6aa32fd7a6ee358e8d1eef4",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/security-and-reliability/azure-compliance/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
+            "content_sha256": "81807bd9aedbc9d7f4637f604ab46e991082557bf7970388cae13d566f63a99d",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/security-and-reliability/azure-compliance/SKILL.md",
+          "owner": "azure-compliance",
+          "sha256": "81807bd9aedbc9d7f4637f604ab46e991082557bf7970388cae13d566f63a99d",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/security-and-reliability/azure-compliance/LICENSE.upstream.txt",
+          "owner": "azure-compliance",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-deploy",
+      "normalized_slug": "azure-deploy",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/deployment-platforms/azure-deploy/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-deploy/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-deploy/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-deploy/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-deploy/SKILL.md",
+              "target": "skills/deployment-platforms/azure-deploy/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "187e0206cdff0e0af4324761a0eca8aed2fc5ab6",
+                "content_sha256": "d44c25fde43a5ccfa4c16975ea75518e1d963e1c84f1da2545fb970ef79dd066",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/deployment-platforms/azure-deploy/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
+            "content_sha256": "c52322e52e25dc30500edd85bfa20369b054c56a6b5f4688957b1378e30f5a31",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/deployment-platforms/azure-deploy/SKILL.md",
+          "owner": "azure-deploy",
+          "sha256": "c52322e52e25dc30500edd85bfa20369b054c56a6b5f4688957b1378e30f5a31",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/deployment-platforms/azure-deploy/LICENSE.upstream.txt",
+          "owner": "azure-deploy",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-enterprise-infra-planner",
+      "normalized_slug": "azure-enterprise-infra-planner",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/devops-sre/azure-enterprise-infra-planner/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-enterprise-infra-planner/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-enterprise-infra-planner/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-enterprise-infra-planner/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-enterprise-infra-planner/SKILL.md",
+              "target": "skills/devops-sre/azure-enterprise-infra-planner/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "5bc6f5c5a894507b7f89d0d96edc57927780c690",
+                "content_sha256": "d378e313e247c42d33250a4f20b9b20deb0e6c7fa118ef267a8683965b15a70b",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/devops-sre/azure-enterprise-infra-planner/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
+            "content_sha256": "dcdfb97e7ed8478b6c2c76980f3d922c34aec74ec3d6bc03e5c171f79b45e3e7",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/devops-sre/azure-enterprise-infra-planner/SKILL.md",
+          "owner": "azure-enterprise-infra-planner",
+          "sha256": "dcdfb97e7ed8478b6c2c76980f3d922c34aec74ec3d6bc03e5c171f79b45e3e7",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/devops-sre/azure-enterprise-infra-planner/LICENSE.upstream.txt",
+          "owner": "azure-enterprise-infra-planner",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-kusto",
+      "normalized_slug": "azure-kusto",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/developer-engineering/azure-kusto/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-kusto/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-kusto/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "0727d81638d64b6888f796287ee00baecfb08ced",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-kusto/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-kusto/SKILL.md",
+              "target": "skills/developer-engineering/azure-kusto/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "5037190f2739a5d58d2130142571e940a01dde0d",
+                "content_sha256": "f0920e96ac8a4b8941e0bc29591d53bcfdd3a3a61e713249d3d489c55f6d98c8",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/developer-engineering/azure-kusto/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "0727d81638d64b6888f796287ee00baecfb08ced",
+            "content_sha256": "4a866687df8ea8a923992e3ec554da077e72ed4c307884c0fa0d111ff8fa40d0",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/developer-engineering/azure-kusto/SKILL.md",
+          "owner": "azure-kusto",
+          "sha256": "4a866687df8ea8a923992e3ec554da077e72ed4c307884c0fa0d111ff8fa40d0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/developer-engineering/azure-kusto/LICENSE.upstream.txt",
+          "owner": "azure-kusto",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-messaging",
+      "normalized_slug": "azure-messaging",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/devops-sre/azure-messaging/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-messaging/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-messaging/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-messaging/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-messaging/SKILL.md",
+              "target": "skills/devops-sre/azure-messaging/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "9a92df2d9548d268548d22d3f4b2cfd705c96a4c",
+                "content_sha256": "36f2b20f79c68f86a8dfe4d539c64971eecece198646dfb9080d7afa233210fa",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/devops-sre/azure-messaging/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
+            "content_sha256": "72979214ae8605228e4edb59737307485dac7704111d1284a7d0e64ff83a7073",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/devops-sre/azure-messaging/SKILL.md",
+          "owner": "azure-messaging",
+          "sha256": "72979214ae8605228e4edb59737307485dac7704111d1284a7d0e64ff83a7073",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/devops-sre/azure-messaging/LICENSE.upstream.txt",
+          "owner": "azure-messaging",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-prepare",
+      "normalized_slug": "azure-prepare",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/devops-sre/azure-prepare/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-prepare/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-prepare/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-prepare/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-prepare/SKILL.md",
+              "target": "skills/devops-sre/azure-prepare/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "6a47bf660db5e8664d9857fee3c63028c1e9ac24",
+                "content_sha256": "49f2540ed17d5f34a0d64fdd8b51e37cb62e6708495f7baeb40783954bf3bd3e",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/devops-sre/azure-prepare/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
+            "content_sha256": "566ed3207417bd01d4e23dc3f570e8b3a3406362ea3e209a4946c662ab663740",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/devops-sre/azure-prepare/SKILL.md",
+          "owner": "azure-prepare",
+          "sha256": "566ed3207417bd01d4e23dc3f570e8b3a3406362ea3e209a4946c662ab663740",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/devops-sre/azure-prepare/LICENSE.upstream.txt",
+          "owner": "azure-prepare",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-storage",
+      "normalized_slug": "azure-storage",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/devops-sre/azure-storage/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-storage/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-storage/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "344bd5b3e041445237de09007ef62f4b3c51805d",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-storage/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-storage/SKILL.md",
+              "target": "skills/devops-sre/azure-storage/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "09ab9126fcb8418d1fe34db1937ec51ee03eda60",
+                "content_sha256": "cf527b7c89b54194a9e2475dfaa25a454ef8f8417d7674b3a714d34368f613f9",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/devops-sre/azure-storage/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "344bd5b3e041445237de09007ef62f4b3c51805d",
+            "content_sha256": "3f7a9c4e2421e528459aab6358bd8ac26405d140089cd151b031bb08434f3a88",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/devops-sre/azure-storage/SKILL.md",
+          "owner": "azure-storage",
+          "sha256": "3f7a9c4e2421e528459aab6358bd8ac26405d140089cd151b031bb08434f3a88",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/devops-sre/azure-storage/LICENSE.upstream.txt",
+          "owner": "azure-storage",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "azure-validate",
+      "normalized_slug": "azure-validate",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/devops-sre/azure-validate/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-validate/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/azure-validate/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/azure-validate/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/azure-validate/SKILL.md",
+              "target": "skills/devops-sre/azure-validate/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "7aca2090d92c3bc4b7618b8ac702af306bb6325b",
+                "content_sha256": "83964928d33e8d938e5150020f804b06ab6c4e2ed7bdbe3e4db9b4038bcd3023",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/devops-sre/azure-validate/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
+            "content_sha256": "2cd7f9c1d9dc3b2cfc7d0792b60ec1b51b680a0726e46f3b3c027ff1951d7c5a",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/devops-sre/azure-validate/SKILL.md",
+          "owner": "azure-validate",
+          "sha256": "2cd7f9c1d9dc3b2cfc7d0792b60ec1b51b680a0726e46f3b3c027ff1951d7c5a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/devops-sre/azure-validate/LICENSE.upstream.txt",
+          "owner": "azure-validate",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "design-mobile-apps",
+      "normalized_slug": "design-mobile-apps",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/product-design/design-mobile-apps/SKILL.md",
+      "source": "https://github.com/designed-by-ai/skills/blob/f47b51b1bccec1eb6394709edd0230db0c32863f/skills/design-mobile-apps/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "designed-by-ai/skills",
+        "path": "skills/design-mobile-apps/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+        "path_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "designed-by-ai/skills",
+          "path": "skills/design-mobile-apps/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/design-mobile-apps/SKILL.md",
+              "target": "skills/product-design/design-mobile-apps/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+                "blob_sha": "116bf08d1a7735d8e34bbadb93adc57f82ce1b99",
+                "content_sha256": "8e6819da7c911ab6eb453d171e01655402ef15ce8a01d0a505673205379f0eed",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/product-design/design-mobile-apps/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+                "blob_sha": "820f5d6753a294d1063396c73dee5313e4a69dfc",
+                "content_sha256": "d03e92bb755ea67291cf4c042f6e3b557433c8ef2791ab951296ef40bbd5c738",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+            "path_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+            "content_sha256": "49e723fa679a017bb7292fd81b136edd01bc31a5d51a361b6b96243567d1e78f",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "820f5d6753a294d1063396c73dee5313e4a69dfc",
+              "content_sha256": "d03e92bb755ea67291cf4c042f6e3b557433c8ef2791ab951296ef40bbd5c738",
+              "spdx": "MIT",
+              "resolved_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/product-design/design-mobile-apps/SKILL.md",
+          "owner": "design-mobile-apps",
+          "sha256": "49e723fa679a017bb7292fd81b136edd01bc31a5d51a361b6b96243567d1e78f",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/product-design/design-mobile-apps/LICENSE.upstream.txt",
+          "owner": "design-mobile-apps",
+          "sha256": "d03e92bb755ea67291cf4c042f6e3b557433c8ef2791ab951296ef40bbd5c738",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "diagnosing-bugs",
+      "normalized_slug": "diagnosing-bugs",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/ai-workflow/diagnosing-bugs/SKILL.md",
+      "source": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/diagnosing-bugs/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "mattpocock/skills",
+        "path": "skills/engineering/diagnosing-bugs/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "path_commit": "f3fc5632f401156837ee3872f14fe33ccf1024ea",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "mattpocock/skills",
+          "path": "skills/engineering/diagnosing-bugs/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/engineering/diagnosing-bugs/SKILL.md",
+              "target": "skills/ai-workflow/diagnosing-bugs/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
+                "content_sha256": "849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/ai-workflow/diagnosing-bugs/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+                "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "path_commit": "f3fc5632f401156837ee3872f14fe33ccf1024ea",
+            "content_sha256": "096d5a584aeac561eeaab1602e874604f9eab3904b4c3c16a8e73831f80cc084",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+              "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+              "spdx": "MIT",
+              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/ai-workflow/diagnosing-bugs/SKILL.md",
+          "owner": "diagnosing-bugs",
+          "sha256": "096d5a584aeac561eeaab1602e874604f9eab3904b4c3c16a8e73831f80cc084",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/ai-workflow/diagnosing-bugs/LICENSE.upstream.txt",
+          "owner": "diagnosing-bugs",
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "entra-app-registration",
+      "normalized_slug": "entra-app-registration",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/security-and-reliability/entra-app-registration/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/entra-app-registration/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/entra-app-registration/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/entra-app-registration/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/entra-app-registration/SKILL.md",
+              "target": "skills/security-and-reliability/entra-app-registration/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "f7f472ade6f8ce489f3efae8bb8533dd0be6b3f0",
+                "content_sha256": "8f8e7b7429b04c3150c7393997d6ccd433defd497ad22a7e43979cc43e309c32",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/security-and-reliability/entra-app-registration/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
+            "content_sha256": "4ffa88e05f9b6f498da51a2a5629cf3bab2caa915fac037a6f201b7e4fff2bbd",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/security-and-reliability/entra-app-registration/SKILL.md",
+          "owner": "entra-app-registration",
+          "sha256": "4ffa88e05f9b6f498da51a2a5629cf3bab2caa915fac037a6f201b7e4fff2bbd",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/security-and-reliability/entra-app-registration/LICENSE.upstream.txt",
+          "owner": "entra-app-registration",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "hyperframes-animation",
+      "normalized_slug": "hyperframes-animation",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/multimodal-media/hyperframes-animation/SKILL.md",
+      "source": "https://github.com/heygen-com/hyperframes/blob/06dfdbda34a8132b4062b17ec05f5689b6abd5b4/skills/hyperframes/references/motion.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets. The old marketplace slug is preserved and mapped to its successor documentation in the integrated HyperFrames skill.",
+      "upstream": {
+        "repo": "heygen-com/hyperframes",
+        "path": "skills/hyperframes/references/motion.md",
+        "ref": "v0.10.23",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+        "path_commit": "ea2acd0ebbb2502b5de4f08c77934d29c8472299",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "heygen-com/hyperframes",
+          "path": "skills/hyperframes/references/motion.md",
+          "license": "Apache-2.0",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/hyperframes/references/motion.md",
+              "target": "skills/multimodal-media/hyperframes-animation/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+                "blob_sha": "9001e68d244ac85b8c0f402b4a9e82fff0a3c2fe",
+                "content_sha256": "860c0bec48a732c7b9721d3c459b4a616582ad84a29359bdb5777e58c2e2984e",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets. The old marketplace slug is preserved and mapped to its successor documentation in the integrated HyperFrames skill."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/multimodal-media/hyperframes-animation/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+                "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+                "content_sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v0.10.23",
+            "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+            "path_commit": "ea2acd0ebbb2502b5de4f08c77934d29c8472299",
+            "content_sha256": "7363d7de89ac51fb62373f0ee3676f18e4ddb0bb9fa42b1bf9bdf034cfb58183",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+              "content_sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+              "spdx": "Apache-2.0",
+              "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+              "api_spdx": "Apache-2.0"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/multimodal-media/hyperframes-animation/SKILL.md",
+          "owner": "hyperframes-animation",
+          "sha256": "7363d7de89ac51fb62373f0ee3676f18e4ddb0bb9fa42b1bf9bdf034cfb58183",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/multimodal-media/hyperframes-animation/LICENSE.upstream.txt",
+          "owner": "hyperframes-animation",
+          "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "hyperframes-creative",
+      "normalized_slug": "hyperframes-creative",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/multimodal-media/hyperframes-creative/SKILL.md",
+      "source": "https://github.com/heygen-com/hyperframes/blob/06dfdbda34a8132b4062b17ec05f5689b6abd5b4/skills/hyperframes/references/storyboard-format.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets. The old marketplace slug is preserved and mapped to its successor documentation in the integrated HyperFrames skill.",
+      "upstream": {
+        "repo": "heygen-com/hyperframes",
+        "path": "skills/hyperframes/references/storyboard-format.md",
+        "ref": "v0.10.23",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+        "path_commit": "688229314fb219c4317351c25483ecc3c56a519b",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "heygen-com/hyperframes",
+          "path": "skills/hyperframes/references/storyboard-format.md",
+          "license": "Apache-2.0",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/hyperframes/references/storyboard-format.md",
+              "target": "skills/multimodal-media/hyperframes-creative/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+                "blob_sha": "9653cd08240b90109a908bc9bdb240d69749953f",
+                "content_sha256": "f79e3be44cf2e506cdd2d1c46926319a0067f11889fe8aaf3a55759a9c61fb86",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets. The old marketplace slug is preserved and mapped to its successor documentation in the integrated HyperFrames skill."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/multimodal-media/hyperframes-creative/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+                "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+                "content_sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v0.10.23",
+            "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+            "path_commit": "688229314fb219c4317351c25483ecc3c56a519b",
+            "content_sha256": "27ee47e0075fe04a58aeb60d2a3b923b4290e3b9a5374c401c9ff317f818a501",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+              "content_sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+              "spdx": "Apache-2.0",
+              "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+              "api_spdx": "Apache-2.0"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/multimodal-media/hyperframes-creative/SKILL.md",
+          "owner": "hyperframes-creative",
+          "sha256": "27ee47e0075fe04a58aeb60d2a3b923b4290e3b9a5374c401c9ff317f818a501",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/multimodal-media/hyperframes-creative/LICENSE.upstream.txt",
+          "owner": "hyperframes-creative",
+          "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "lark-apps",
+      "normalized_slug": "lark-apps",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/knowledge-and-pm-integrations/lark-apps/SKILL.md",
+      "source": "https://github.com/larksuite/cli/blob/71f8b946f483575999994023b31453eddf8110e8/skills/lark-apps/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "larksuite/cli",
+        "path": "skills/lark-apps/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "71f8b946f483575999994023b31453eddf8110e8",
+        "path_commit": "71f8b946f483575999994023b31453eddf8110e8",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "larksuite/cli",
+          "path": "skills/lark-apps/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/lark-apps/SKILL.md",
+              "target": "skills/knowledge-and-pm-integrations/lark-apps/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "71f8b946f483575999994023b31453eddf8110e8",
+                "blob_sha": "1e871b0aea7fecd24d025cdcbcebb43f49e9614c",
+                "content_sha256": "406015cebbe6372e2c05b6303ece615ce8bc16478101267fb43a9191ec9aac94",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/knowledge-and-pm-integrations/lark-apps/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "71f8b946f483575999994023b31453eddf8110e8",
+                "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
+                "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "71f8b946f483575999994023b31453eddf8110e8",
+            "path_commit": "71f8b946f483575999994023b31453eddf8110e8",
+            "content_sha256": "ce261934539e8785fd501dcebfb30849d99e526b0ab218c47f62049dafe0420b",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
+              "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
+              "spdx": "MIT",
+              "resolved_commit": "71f8b946f483575999994023b31453eddf8110e8",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/knowledge-and-pm-integrations/lark-apps/SKILL.md",
+          "owner": "lark-apps",
+          "sha256": "ce261934539e8785fd501dcebfb30849d99e526b0ab218c47f62049dafe0420b",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/knowledge-and-pm-integrations/lark-apps/LICENSE.upstream.txt",
+          "owner": "lark-apps",
+          "sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "migrate-to-shoehorn",
+      "normalized_slug": "migrate-to-shoehorn",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/developer-engineering/migrate-to-shoehorn/SKILL.md",
+      "source": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/migrate-to-shoehorn/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "mattpocock/skills",
+        "path": "skills/misc/migrate-to-shoehorn/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "path_commit": "62f43a18177be6ec82da242e59ffbc490a4c22ea",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "mattpocock/skills",
+          "path": "skills/misc/migrate-to-shoehorn/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/misc/migrate-to-shoehorn/SKILL.md",
+              "target": "skills/developer-engineering/migrate-to-shoehorn/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "ae4f965e204fc93cedbc4e2c306e92829d93f800",
+                "content_sha256": "de4da4c11d924fac79c924b2ee3d2db4a5cb98386eb490a599119463d036ae72",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/developer-engineering/migrate-to-shoehorn/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+                "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "path_commit": "62f43a18177be6ec82da242e59ffbc490a4c22ea",
+            "content_sha256": "bc44f35c9322522b868a7643b3665ec4919854ec522b5390d52e34013afdff67",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+              "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+              "spdx": "MIT",
+              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/developer-engineering/migrate-to-shoehorn/SKILL.md",
+          "owner": "migrate-to-shoehorn",
+          "sha256": "bc44f35c9322522b868a7643b3665ec4919854ec522b5390d52e34013afdff67",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/developer-engineering/migrate-to-shoehorn/LICENSE.upstream.txt",
+          "owner": "migrate-to-shoehorn",
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "prisma-database-setup",
+      "normalized_slug": "prisma-database-setup",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/developer-engineering/prisma-database-setup/SKILL.md",
+      "source": "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-database-setup/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets. The retained compatibility name routes to the current version-aware Prisma ORM setup.",
+      "upstream": {
+        "repo": "prisma/skills",
+        "path": "prisma-database-setup/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "path_commit": "b491588a44bfeb9e12771d6893a8c657cf85f1e3",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "prisma/skills",
+          "path": "prisma-database-setup/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "prisma-database-setup/SKILL.md",
+              "target": "skills/developer-engineering/prisma-database-setup/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+                "blob_sha": "e505f7e8ae7e1046e9272b38ac30e648f533304e",
+                "content_sha256": "f1f95a5f596ad4260649a20e56cf77f1d24222b56ba6f7b12b24ec6e5ac39477",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets. The retained compatibility name routes to the current version-aware Prisma ORM setup."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/developer-engineering/prisma-database-setup/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+                "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
+                "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+            "path_commit": "b491588a44bfeb9e12771d6893a8c657cf85f1e3",
+            "content_sha256": "748ca46aaa3463fd0e57e144dd2237fd8b73ae550e7037bb0cde25d4a19a1b26",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
+              "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+              "spdx": "MIT",
+              "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/developer-engineering/prisma-database-setup/SKILL.md",
+          "owner": "prisma-database-setup",
+          "sha256": "748ca46aaa3463fd0e57e144dd2237fd8b73ae550e7037bb0cde25d4a19a1b26",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/developer-engineering/prisma-database-setup/LICENSE.upstream.txt",
+          "owner": "prisma-database-setup",
+          "sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "prisma-driver-adapter-implementation",
+      "normalized_slug": "prisma-driver-adapter-implementation",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/developer-engineering/prisma-driver-adapter-implementation/SKILL.md",
+      "source": "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-driver-adapter-implementation/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "prisma/skills",
+        "path": "prisma-driver-adapter-implementation/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "path_commit": "808913c1dac11dc425631c2454f7fcb2d5ade5ca",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "prisma/skills",
+          "path": "prisma-driver-adapter-implementation/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "prisma-driver-adapter-implementation/SKILL.md",
+              "target": "skills/developer-engineering/prisma-driver-adapter-implementation/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+                "blob_sha": "4bf3479c7fd3f0666305a5f4dd29116d3762b0f4",
+                "content_sha256": "cb8f4127acb259a1827140ee6201ed46f872021254902a86d5fadcd6d2b8a409",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/developer-engineering/prisma-driver-adapter-implementation/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+                "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
+                "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+            "path_commit": "808913c1dac11dc425631c2454f7fcb2d5ade5ca",
+            "content_sha256": "60fa7a83e3712b7b756a9f35fa1083520165e0f88a3f2d4b3933fb333f492708",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
+              "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+              "spdx": "MIT",
+              "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/developer-engineering/prisma-driver-adapter-implementation/SKILL.md",
+          "owner": "prisma-driver-adapter-implementation",
+          "sha256": "60fa7a83e3712b7b756a9f35fa1083520165e0f88a3f2d4b3933fb333f492708",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/developer-engineering/prisma-driver-adapter-implementation/LICENSE.upstream.txt",
+          "owner": "prisma-driver-adapter-implementation",
+          "sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "prisma-postgres-setup",
+      "normalized_slug": "prisma-postgres-setup",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/developer-engineering/prisma-postgres-setup/SKILL.md",
+      "source": "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-postgres-setup/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "prisma/skills",
+        "path": "prisma-postgres-setup/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "path_commit": "6d56d7def81044e9b02dd2eefcd1edaf833cbe6d",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "prisma/skills",
+          "path": "prisma-postgres-setup/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "prisma-postgres-setup/SKILL.md",
+              "target": "skills/developer-engineering/prisma-postgres-setup/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+                "blob_sha": "87323c13136d5be5efb68daab44b4c40317e050e",
+                "content_sha256": "cf616b449d5fabf69ffecf151d92ab41aaa429b4bd52c4323029db88eff644d6",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/developer-engineering/prisma-postgres-setup/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+                "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
+                "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+            "path_commit": "6d56d7def81044e9b02dd2eefcd1edaf833cbe6d",
+            "content_sha256": "18851b9eee97a5ca3f8d9df3529597f3777cc32919db1476fdcd815b6f84f7ff",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
+              "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+              "spdx": "MIT",
+              "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/developer-engineering/prisma-postgres-setup/SKILL.md",
+          "owner": "prisma-postgres-setup",
+          "sha256": "18851b9eee97a5ca3f8d9df3529597f3777cc32919db1476fdcd815b6f84f7ff",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/developer-engineering/prisma-postgres-setup/LICENSE.upstream.txt",
+          "owner": "prisma-postgres-setup",
+          "sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "python-appservice-deploy",
+      "normalized_slug": "python-appservice-deploy",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/deployment-platforms/python-appservice-deploy/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/python-appservice-deploy/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": "skills/python-appservice-deploy/SKILL.md",
+        "ref": "v1.2.145",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "path_commit": "40a30c5df5b79b5849d3293461c6a3581106133e",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": "skills/python-appservice-deploy/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/python-appservice-deploy/SKILL.md",
+              "target": "skills/deployment-platforms/python-appservice-deploy/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "b9f7c8ddb14f145b3aac2a37f2a52f2b059b2bd8",
+                "content_sha256": "51dd9e57e6ef46a0e7baac99dd38f7f36805f69fc087619dd7b136ef2bd93e98",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/deployment-platforms/python-appservice-deploy/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "latest_release",
+            "ref": "v1.2.145",
+            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "path_commit": "40a30c5df5b79b5849d3293461c6a3581106133e",
+            "content_sha256": "f1f6125bc75c7bc9f834d831822753502fae5c250c517f3acf88024006d067f6",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/deployment-platforms/python-appservice-deploy/SKILL.md",
+          "owner": "python-appservice-deploy",
+          "sha256": "f1f6125bc75c7bc9f834d831822753502fae5c250c517f3acf88024006d067f6",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/deployment-platforms/python-appservice-deploy/LICENSE.upstream.txt",
+          "owner": "python-appservice-deploy",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "reddit-automation",
+      "normalized_slug": "reddit-automation",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/growth-operations-xiaohongshu/reddit-automation/SKILL.md",
+      "source": "https://github.com/flowkit-labs/skills/blob/90c852bee7aaf90a914b0ac066264a12690ed8ac/reddit-automation/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "flowkit-labs/skills",
+        "path": "reddit-automation/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+        "path_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "flowkit-labs/skills",
+          "path": "reddit-automation/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "reddit-automation/SKILL.md",
+              "target": "skills/growth-operations-xiaohongshu/reddit-automation/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+                "blob_sha": "5d70576df538538dead8dd77183ec62f0b87ce18",
+                "content_sha256": "31c4be02fd9f8808b6d3c40f53776d763f75f0e02aea19181272c33e60645c3e",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/growth-operations-xiaohongshu/reddit-automation/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+                "blob_sha": "6931f58b745519f9213a0635c0ce97440877f8a1",
+                "content_sha256": "1b002bfea26e1c85cfd7805eb2c3752befbfe01121d02317ac90e839e89a4cd4",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+            "path_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+            "content_sha256": "219cbeb905ee043951ba084871ec7317ebb556387ff075ce8991b8c943d1b2fc",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "6931f58b745519f9213a0635c0ce97440877f8a1",
+              "content_sha256": "1b002bfea26e1c85cfd7805eb2c3752befbfe01121d02317ac90e839e89a4cd4",
+              "spdx": "MIT",
+              "resolved_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/growth-operations-xiaohongshu/reddit-automation/SKILL.md",
+          "owner": "reddit-automation",
+          "sha256": "219cbeb905ee043951ba084871ec7317ebb556387ff075ce8991b8c943d1b2fc",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/growth-operations-xiaohongshu/reddit-automation/LICENSE.upstream.txt",
+          "owner": "reddit-automation",
+          "sha256": "1b002bfea26e1c85cfd7805eb2c3752befbfe01121d02317ac90e839e89a4cd4",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "research",
+      "normalized_slug": "research",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/task-understanding-decomposition/research/SKILL.md",
+      "source": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/research/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "mattpocock/skills",
+        "path": "skills/engineering/research/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "path_commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "mattpocock/skills",
+          "path": "skills/engineering/research/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/engineering/research/SKILL.md",
+              "target": "skills/task-understanding-decomposition/research/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "ffc9eb89849cc4cf74962ce93d786ffd17c6a5dc",
+                "content_sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/task-understanding-decomposition/research/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+                "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "path_commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+            "content_sha256": "fa5700685b25e2916de5fd1882c0d375e65bbf387138cf480230fae844d7270a",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+              "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+              "spdx": "MIT",
+              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/task-understanding-decomposition/research/SKILL.md",
+          "owner": "research",
+          "sha256": "fa5700685b25e2916de5fd1882c0d375e65bbf387138cf480230fae844d7270a",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/task-understanding-decomposition/research/LICENSE.upstream.txt",
+          "owner": "research",
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "setup-pre-commit",
+      "normalized_slug": "setup-pre-commit",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/engineering-workflow-automation/setup-pre-commit/SKILL.md",
+      "source": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/setup-pre-commit/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "mattpocock/skills",
+        "path": "skills/misc/setup-pre-commit/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "path_commit": "321658273cb1d20b76026717d027d505790106d4",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "mattpocock/skills",
+          "path": "skills/misc/setup-pre-commit/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/misc/setup-pre-commit/SKILL.md",
+              "target": "skills/engineering-workflow-automation/setup-pre-commit/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "1b9708168263067adb4684d06ebb8f4ccfe9682c",
+                "content_sha256": "c9819d7f1e3b198064edc1faa3154224ed67395e9f07f5d3cea4b67cf0a11a98",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/engineering-workflow-automation/setup-pre-commit/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+                "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "path_commit": "321658273cb1d20b76026717d027d505790106d4",
+            "content_sha256": "39272468c4d4a7b666ad7ce42315e77315535780c636adb62cdc8c1c8895456e",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+              "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+              "spdx": "MIT",
+              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/engineering-workflow-automation/setup-pre-commit/SKILL.md",
+          "owner": "setup-pre-commit",
+          "sha256": "39272468c4d4a7b666ad7ce42315e77315535780c636adb62cdc8c1c8895456e",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/engineering-workflow-automation/setup-pre-commit/LICENSE.upstream.txt",
+          "owner": "setup-pre-commit",
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "setup-ts-deep-modules",
+      "normalized_slug": "setup-ts-deep-modules",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/developer-engineering/setup-ts-deep-modules/SKILL.md",
+      "source": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "mattpocock/skills",
+        "path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "path_commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "mattpocock/skills",
+          "path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+              "target": "skills/developer-engineering/setup-ts-deep-modules/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "75d5b870da2d71c08e86dbf24ebb29f78ffcbd4e",
+                "content_sha256": "c7356ee122a8a60d9f95d08d4a73b1156387699f91147a16e21c45e55af65a29",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/developer-engineering/setup-ts-deep-modules/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+                "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+                "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "path_commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+            "content_sha256": "bbbbf17b4d14c843490a4e97e5b25fde0750782b72944fb95b34648f531795b0",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+              "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+              "spdx": "MIT",
+              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/developer-engineering/setup-ts-deep-modules/SKILL.md",
+          "owner": "setup-ts-deep-modules",
+          "sha256": "bbbbf17b4d14c843490a4e97e5b25fde0750782b72944fb95b34648f531795b0",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/developer-engineering/setup-ts-deep-modules/LICENSE.upstream.txt",
+          "owner": "setup-ts-deep-modules",
+          "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "web-design-guidelines",
+      "normalized_slug": "web-design-guidelines",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/product-design/web-design-guidelines/SKILL.md",
+      "source": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
+      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "upstream": {
+        "repo": "vercel-labs/web-interface-guidelines",
+        "path": "command.md",
+        "ref": "main",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+        "path_commit": "4ecfb9fb8d1d3b7009674869b3aaee2f904042e1",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "vercel-labs/web-interface-guidelines",
+          "path": "command.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "command.md",
+              "target": "skills/product-design/web-design-guidelines/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+                "blob_sha": "3eb3a212b7b89493922ea418489d4c6f67ae8bd5",
+                "content_sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/product-design/web-design-guidelines/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+                "blob_sha": "b3575a3c1358eac4b9ee36a4c851872d81417760",
+                "content_sha256": "6cd1609c9c12233507cdd2ce0d32e9a721e3c27494951be06b90090deeeb7af2",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "default_branch",
+            "ref": "main",
+            "resolved_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+            "path_commit": "4ecfb9fb8d1d3b7009674869b3aaee2f904042e1",
+            "content_sha256": "8200009a4801bbb97e5eb596fc40b7eb1ff2c04cf90ce4b769ad13d94cacdbc3",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "b3575a3c1358eac4b9ee36a4c851872d81417760",
+              "content_sha256": "6cd1609c9c12233507cdd2ce0d32e9a721e3c27494951be06b90090deeeb7af2",
+              "spdx": "MIT",
+              "resolved_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/product-design/web-design-guidelines/SKILL.md",
+          "owner": "web-design-guidelines",
+          "sha256": "8200009a4801bbb97e5eb596fc40b7eb1ff2c04cf90ce4b769ad13d94cacdbc3",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/product-design/web-design-guidelines/LICENSE.upstream.txt",
+          "owner": "web-design-guidelines",
+          "sha256": "6cd1609c9c12233507cdd2ce0d32e9a721e3c27494951be06b90090deeeb7af2",
+          "mode": "100644"
+        }
+      ]
+    }
+  ],
+  "verification_attempts": [
+    {
+      "date": "2026-12-08",
+      "method": "commit-bound-candidate-review",
+      "target": "https://github.com/seaworld008/Commonly-used-high-value-skills/issues/151",
+      "result": "success",
+      "evidence": "Verified licenses and source blobs at reviewed commits, documented hosted or unverified source cases, and curated all 30 requested portfolio entries."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+---
+name: azure-validate
+description: 'Validate Azure deployment readiness across project configuration, infrastructure plans, RBAC, and dependencies.'
+zh_description: "部署前检查 Azure 项目配置、基础设施计划、权限和运行依赖。"
+version: "1.0.0"
+author: "Microsoft"
+source: "github:microsoft/azure-skills"
+source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-validate/SKILL.md"
+license: "MIT"
+tags: ["azure", "validation", "deployment"]
+created_at: "2026-12-08"
+updated_at: "2026-12-08"
+quality: 2
+complexity: "intermediate"
+---
+
+# Azure Validate
+
+## When to use
+
+Use before deployment or when asked for a readiness assessment. Produce concrete
+evidence for the selected commit and environment so the deployer can distinguish passed
+checks, failures and unknowns.
+
+## Workflow
+
+1. Read `azure.yaml`, the infrastructure entry point, deployment parameters and CI
+   workflow. Identify the exact target scope and required provider registrations or
+   quotas.
+
+2. Run the repository's local build and validation checks. Check template syntax,
+   environment variable names, declared service folders and packaged artifacts.
+
+3. Use Bicep what-if or a Terraform plan at the applicable deployment scope when
+   authorized. Inspect creates, updates, replacements and deletes before delivery.
+
+4. Validate identities and dependencies separately. A deployment principal can have
+   resource-write rights while the running service still lacks data-plane access.
+
+5. Record the commit, parameter context, expected changes and errors. Re-run affected
+   checks after config, parameters or source revision changes.
+
+## Choose the path
+
+| Situation | Action |
+| --- | --- |
+| Template validation | Checks structure and types. |
+| What-if or plan | Shows proposed changes and possible destructive replacements. |
+| Readiness test | Confirms runtime dependency access in the target environment when available. |
+
+## Example
+
+For Container Apps, validate the image reference and health path, then check that the
+runtime identity can read required secrets. If identity permissions cannot be inspected,
+explicitly record that check as unknown.
+
+```bash
+az deployment group what-if --resource-group "<test-rg>" --template-file infra/main.bicep
+```
+
+## Verify the result
+
+- A failed or unknown critical precondition is visible in the decision.
+- No secrets are copied into the plan or report.
+- Keep quota and policy checks tied to the actual subscription and region.
+
+## References
+
+- [Reviewed upstream](https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-validate/SKILL.md) and [distribution license](LICENSE.upstream.txt).
+- [Bicep deployment what-if](https://learn.microsoft.com/azure/azure-resource-manager/bicep/deploy-what-if)

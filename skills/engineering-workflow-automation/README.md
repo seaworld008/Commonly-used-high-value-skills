@@ -4,7 +4,7 @@
 
 聚焦 GitHub、浏览器自动化、CI 排障、Playwright 与工程协作自动化。
 
-当前分类共 **14** 个技能。
+当前分类共 **15** 个技能。
 
 ## 推荐先看
 
@@ -29,6 +29,7 @@
 | `opencli-usage` | 使用 OpenCLI 查找网站适配器、核对命令参数，并从公开页面或已授权的 Chrome 会话获取结构化结果。 | [目录](./opencli-usage/) | [SKILL.md](./opencli-usage/SKILL.md) |
 | `playwright` | 需要在终端用 playwright-cli 自动化真实浏览器时使用：页面导航、表单填写、快照截图、数据提取和界面流程调试。 | [目录](./playwright/) | [SKILL.md](./playwright/SKILL.md) |
 | `playwright-pro` | 用于高级 Playwright 测试、诊断、稳定性和浏览器自动化。 | [目录](./playwright-pro/) | [SKILL.md](./playwright-pro/SKILL.md) |
+| `setup-pre-commit` | 为 JavaScript 或 TypeScript 仓库配置 Husky 和 lint-staged 提交前检查。 | [目录](./setup-pre-commit/) | [SKILL.md](./setup-pre-commit/SKILL.md) |
 | `web-scraper` | 用于网页抓取、结构化数据提取、爬取策略、选择器设计和增量更新。 | [目录](./web-scraper/) | [SKILL.md](./web-scraper/SKILL.md) |
 | `yeet` | 按用户要求暂存、提交、推送改动并创建 GitHub PR。 | [目录](./yeet/) | [SKILL.md](./yeet/SKILL.md) |
 
