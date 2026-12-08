@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/NousResearch/hermes-agent",
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-08",
     "note": "Curated subset from Hermes Agent focused on persistent knowledge workflows and self-improving agent infrastructure."
   },
   "official_references": [
@@ -137,12 +137,12 @@
       "upstream": {
         "repo": "NousResearch/hermes-agent",
         "path": "skills/autonomous-ai-agents/hermes-agent/SKILL.md",
-        "ref": "v0.23.5",
-        "last_checked_at": "2026-11-29",
-        "last_synced_at": "2026-11-29",
-        "last_synced_commit": "a428f5344f777ccafe389c79d5b09384abef1437",
+        "ref": "v0.23.6",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "a6d60eda2aa6d0bf59189a79647ca8e35600a141",
         "sync_mode": "replace",
-        "path_commit": "debab4af4e97c1aed124bc0725d84fad42a0bc0b"
+        "path_commit": "e09ccb7fb39e98389d6f020c5f2a4f07ae9dc8de"
       },
       "kind": "mirror",
       "sync_mode": "replace",
@@ -176,18 +176,18 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v0.23.5",
-            "resolved_commit": "a428f5344f777ccafe389c79d5b09384abef1437",
-            "path_commit": "debab4af4e97c1aed124bc0725d84fad42a0bc0b",
-            "content_sha256": "d527159ac84d229f9af1c8888f97b33090e11cfb4c1b268b2ca743b585ef0112",
-            "last_checked_at": "2026-11-29",
-            "last_synced_at": "2026-11-29",
+            "ref": "v0.23.6",
+            "resolved_commit": "a6d60eda2aa6d0bf59189a79647ca8e35600a141",
+            "path_commit": "e09ccb7fb39e98389d6f020c5f2a4f07ae9dc8de",
+            "content_sha256": "038fe976779c1e56e14a0d33633562045d2831b5d87010ea75c1dc1e5f374d6c",
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "75410e73319c72cd3e991a501c5455eb78f38375",
               "content_sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
               "spdx": "MIT",
-              "resolved_commit": "a428f5344f777ccafe389c79d5b09384abef1437",
+              "resolved_commit": "a6d60eda2aa6d0bf59189a79647ca8e35600a141",
               "api_spdx": "MIT"
             }
           }
@@ -202,7 +202,7 @@
         },
         {
           "path": "skills/ai-agent-platform/hermes-agent/SKILL.md",
-          "sha256": "d527159ac84d229f9af1c8888f97b33090e11cfb4c1b268b2ca743b585ef0112",
+          "sha256": "038fe976779c1e56e14a0d33633562045d2831b5d87010ea75c1dc1e5f374d6c",
           "owner": "hermes-agent",
           "mode": "100644"
         },
@@ -220,19 +220,19 @@
         },
         {
           "path": "skills/ai-agent-platform/hermes-agent/references/configuration.md",
-          "sha256": "5f417d6f1206972c13333fb0e7d9e5467d56478b213a8420d610fa10c0a73be2",
+          "sha256": "f02b9bdda1216225f8e41c197540205c2931e7aa3aca77580d1adda29b4fd82d",
           "owner": "hermes-agent",
           "mode": "100644"
         },
         {
           "path": "skills/ai-agent-platform/hermes-agent/references/contributor-guide.md",
-          "sha256": "57d8bc73e9026c6c8ed5c078f400d5c372345ec7c94cfee620014363be4ff613",
+          "sha256": "6d82ab257b7ceb630f4a8ec60ae892a7a57ff3ef8399500c39eb016fe3aaf04e",
           "owner": "hermes-agent",
           "mode": "100644"
         },
         {
           "path": "skills/ai-agent-platform/hermes-agent/references/delegate-task-concurrency-diagnosis.md",
-          "sha256": "43e5879e568b3cb89be7b627ef8cc897f84ecbf770fcd889d65bc93644ad3b84",
+          "sha256": "c523c47c97bdd55ba9a5b793a46e461e3d55aaf37ff3eda4d29f9f709190fe84",
           "owner": "hermes-agent",
           "mode": "100644"
         },
@@ -244,7 +244,7 @@
         },
         {
           "path": "skills/ai-agent-platform/hermes-agent/references/native-mcp.md",
-          "sha256": "1143ce44e511c13376200a961697c7eb197f0adc9b83bccaa7f24b2d8150f09d",
+          "sha256": "b44465a4bb2fc3fd5dd55ee02edc0ad429f576e5cc8618670fcfeb2f7468284b",
           "owner": "hermes-agent",
           "mode": "100644"
         },
@@ -274,7 +274,7 @@
         },
         {
           "path": "skills/ai-agent-platform/hermes-agent/references/providers-and-models.md",
-          "sha256": "7eb85c6f7c70685b2684964fd8978e3a3a29b71e2aa5806380736a9a95bce317",
+          "sha256": "6896fdb4101a9868cfb8c24e99b823d26dac308773acecc8dd324c5bd9a4ed43",
           "owner": "hermes-agent",
           "mode": "100644"
         },
@@ -286,7 +286,7 @@
         },
         {
           "path": "skills/ai-agent-platform/hermes-agent/references/slash-commands.md",
-          "sha256": "4876dbd236bddf41e74cbf50ba88efe25d12f5be94310e46da346af9e99f42f0",
+          "sha256": "185239916d8204385fba7fd74a3b78711664977aca2b9b5dfba4c4a8f259390e",
           "owner": "hermes-agent",
           "mode": "100644"
         },

@@ -70,7 +70,7 @@
             "ref": "v0.9.123",
             "resolved_commit": "5d962d2da8a9d8f50d632aaa8686d63dcf2450ff",
             "path_commit": "d4a5b323ef8501518b82c58a05fe21b35ce24992",
-            "content_sha256": "35c5274697a435a31c3565fd6915235ec8b926a026d448279ec44a2bf059ee7d",
+            "content_sha256": "88c8a64c041fe840304f69c4b3ee54fe52075623ce8a48187b8142f5dbdea86e",
             "last_checked_at": "2026-11-29",
             "last_synced_at": "2026-11-29",
             "license_checkpoint": {
@@ -115,13 +115,13 @@
         {
           "path": "skills/developer-engineering/graphify/EXTENDED.md",
           "owner": "graphify",
-          "sha256": "819cade92e78148b87a984fb85695af6d9375309ef0ba9916c08c28c1784daea",
+          "sha256": "17f1c77aad734021056216d80820d58cfddb151f7b8e71ec4960f6185b0c0ab2",
           "mode": "100644"
         },
         {
           "path": "skills/developer-engineering/graphify/SKILL.md",
           "owner": "graphify",
-          "sha256": "35c5274697a435a31c3565fd6915235ec8b926a026d448279ec44a2bf059ee7d",
+          "sha256": "88c8a64c041fe840304f69c4b3ee54fe52075623ce8a48187b8142f5dbdea86e",
           "mode": "100644"
         },
         {

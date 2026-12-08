@@ -6,14 +6,14 @@ and proactive pre-execution network approval in approval-gated environments.
 Existing session authorization is reused; the current user and host govern
 execution. These are retained skill rules, not changes to global host settings.
 
-Reviewed distribution commit: `2b4aa13a72dd47cd135b06ce5abfccd92e19b24f`.
+Reviewed distribution commit: `583b65a74d801452949eee62242c1e432b804b1e`.
 The original upstream entry is `skills/modern-web-guidance/SKILL.md`.
 
 ## Sources to check together
 
 - Distribution: https://github.com/GoogleChrome/modern-web-guidance
 - Authoring and CLI source: https://github.com/GoogleChrome/modern-web-guidance-src
-- npm package: `modern-web-guidance`, reviewed at 1.0.2 (Node >=22).
+- npm package: `modern-web-guidance`, reviewed at 1.0.4 (Node >=22).
 
 The distribution repository's skill includes a generated `--skill-version` marker.
 That flag is documented as internal. Do not blindly freeze that marker in local
@@ -33,7 +33,8 @@ missing source or new release requires attention, not an automatic "current" res
    Preserve the upstream web-scope mandatory trigger and proactive approval rule;
    check their host-specific adaptation rather than silently removing them.
 3. Recheck scoped licenses in README and LICENSE before copying new assets.
-4. For a new CLI version, check its help, one search and retrieval of a returned ID.
+4. For a new CLI version, check its help, category listing, one search and
+   retrieval of a returned ID.
    Set `DISABLE_TELEMETRY=1` for those maintenance probes and use a generic query.
 5. Adapt material behavior changes, regenerate views, validate the repository,
    then advance the reviewed baselines with evidence in the same change.

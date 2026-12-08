@@ -18,9 +18,9 @@
         "cli/src/commands.rs",
         "cli/src/mcp.rs"
       ],
-      "reviewed_commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
-      "reviewed_tree_digest": "c415a828289f1c6de54918a59c0b9d45ca509472161820eae28b64fa18c5eddb",
-      "reviewed_at": "2026-11-29",
+      "reviewed_commit": "5e837c34b155d745e8d21b3e16726b53feded2b9",
+      "reviewed_tree_digest": "a35a41a29ae7c59660026dab6287aa2ce405a30c682835124574d7eeef76cdb5",
+      "reviewed_at": "2026-12-08",
       "package": "agent-browser",
       "reviewed_version": "0.45.0",
       "reviewed_release": "v0.45.0"
@@ -37,12 +37,12 @@
         "plugin.json",
         "mcp.json"
       ],
-      "reviewed_commit": "597b029dc9f1c1bbb48b71dc3d8abf25efec6f8c",
-      "reviewed_tree_digest": "431aafd6ae6d246a0c65f5cf2fe26d9242af6449a4730120c6de2b8c544b2b93",
-      "reviewed_at": "2026-11-29",
+      "reviewed_commit": "f5ca95af0bbf0a909f0d5a142c591f598399d58a",
+      "reviewed_tree_digest": "d9d4c4bcb6332557ddbd4b3be9614ac18661b6d8f582a556275f5673348c56b0",
+      "reviewed_at": "2026-12-08",
       "package": "chrome-devtools-mcp",
-      "reviewed_version": "1.14.0",
-      "reviewed_release": "chrome-devtools-mcp-v1.14.0"
+      "reviewed_version": "1.15.0",
+      "reviewed_release": "chrome-devtools-mcp-v1.15.0"
     },
     {
       "id": "playwright-mcp",
@@ -53,9 +53,9 @@
         "src",
         "config.d.ts"
       ],
-      "reviewed_commit": "2337aff0213d28db41d3e3daf48cee19b3d0bd82",
-      "reviewed_tree_digest": "d3c829e134cd66bba586147cd86234edbf1f74855eb1db30583d28e692e7cb8b",
-      "reviewed_at": "2026-11-23",
+      "reviewed_commit": "24f972d84083d56f87e95e41cf7dfa617b76f8a0",
+      "reviewed_tree_digest": "f1276f4f8120ad1ef22962f2d80cab7a7781feba606343ec7f4ceeb3baee080e",
+      "reviewed_at": "2026-12-08",
       "package": "@playwright/mcp",
       "reviewed_version": "0.0.86",
       "reviewed_release": "v0.0.86"
@@ -67,9 +67,9 @@
       "paths": [
         "skills/browser-testing-with-devtools"
       ],
-      "reviewed_commit": "39b723ceebf81474d0557c1fecd01eddab585563",
-      "reviewed_tree_digest": "4053d39025c255f18d6d629576bf9bc58876fcb9bc26e450748328c83ab3c2a1",
-      "reviewed_at": "2026-11-18"
+      "reviewed_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "reviewed_tree_digest": "995343372bd02dfdbfb2516d3c82a505be360fbba8752423a6315afd455cee05",
+      "reviewed_at": "2026-12-08"
     },
     {
       "id": "playwright-skill",
@@ -92,12 +92,12 @@
         "LICENSE",
         "README.md"
       ],
-      "reviewed_commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f",
-      "reviewed_tree_digest": "e4e35e2bd8be3c49a325d63e45f57592b0bb34bc814089ba3a7325a9956fe7a4",
-      "reviewed_at": "2026-11-25",
+      "reviewed_commit": "583b65a74d801452949eee62242c1e432b804b1e",
+      "reviewed_tree_digest": "94856f617290bf3f0cbb66842948187aa38907121b3eb6f726fad4630b66e67d",
+      "reviewed_at": "2026-12-08",
       "package": "modern-web-guidance",
-      "reviewed_version": "1.0.2",
-      "reviewed_release": "v1.0.2"
+      "reviewed_version": "1.0.4",
+      "reviewed_release": "v1.0.4"
     },
     {
       "id": "modern-web-guidance-source",
@@ -112,9 +112,9 @@
         "LICENSE",
         "README.md"
       ],
-      "reviewed_commit": "f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0",
-      "reviewed_tree_digest": "2f5e2bca7a8c613e5a13d48bbdcdd5152ad970f5a616069ad22c69220046726f",
-      "reviewed_at": "2026-11-29"
+      "reviewed_commit": "20b5518138a004a68e2ff4d55c746210f0980148",
+      "reviewed_tree_digest": "8156210f897a6c44475ce18f830361fc6a2132fb9b8a5c42f052c8101fe001f3",
+      "reviewed_at": "2026-12-08"
     }
   ],
   "host_managed": [
