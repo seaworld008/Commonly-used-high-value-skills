@@ -301,3 +301,30 @@ If the user says yes, run `/graphify query "[question]"` on the graph and walk t
 The graph is the map. Your job after the pipeline is to be the guide.
 
 ---
+
+## Targeted lookups
+
+Graphify v0.9.128 supports short location queries against an existing graph.
+Use the actual symbol or path from the task. For a pinned or locally maintained
+host skill, set `GRAPHIFY_NO_AUTO_REFRESH=1` for the invocation to preserve
+the installed instructions.
+
+| Question | Command |
+| --- | --- |
+| Where is this symbol defined? | `graphify def NAME` |
+| What calls it, directly or through intermediate callers? | `graphify callers NAME --depth 2` |
+| What does it call? | `graphify callees NAME` |
+| How does one symbol call another? | `graphify chain FROM TO` |
+| What imports a module or file? | `graphify importers FILE_OR_MODULE` |
+| What tests exercise the symbol? | `graphify tests NAME` |
+| Which symbols are in this file? | `graphify outline FILE` |
+
+These commands accept `--graph PATH` for a graph outside the default
+`graphify-out/graph.json`. Exit code 3 means several candidates matched.
+Disambiguate using the returned candidates, such as a class-qualified name or
+`FILE:NAME`. Exit code 4 means no match was found in the current graph.
+If `callers` reports source matches missing from the graph, inspect those
+locations before making an impact claim. On older versions, fall back to
+`query` and direct source inspection.
+
+[Graphify v0.9.128 command reference](https://github.com/Graphify-Labs/graphify/blob/v0.9.128/README.md#using-the-graph-directly)

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/addyosmani/agent-skills",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-12-08",
     "note": "Curated full import of addyosmani/agent-skills; refresh with scripts/sync_addyosmani_agent_skills.py."
   },
   "official_references": [
@@ -194,11 +194,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/browser-testing-with-devtools/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "57bfe5ddc533f43bd5d65b9f83665fda4c329bf1"
+        "path_commit": "821b836b734a23a166107c15b591330b210fd2a5"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -222,17 +222,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "57bfe5ddc533f43bd5d65b9f83665fda4c329bf1",
-            "content_sha256": "2b86f5ea033d7c8f64413a57612e4b1ccdb326dc15cf61c689fdfc59625fe6f9",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "821b836b734a23a166107c15b591330b210fd2a5",
+            "content_sha256": "8f7dc79a00f392f799209ba3bc84d4a668e0dc5cda7f72391b4a26637230e100",
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -299,7 +299,7 @@
         {
           "path": "skills/ai-workflow/browser-testing-with-devtools/SKILL.md",
           "owner": "browser-testing-with-devtools",
-          "sha256": "2b86f5ea033d7c8f64413a57612e4b1ccdb326dc15cf61c689fdfc59625fe6f9",
+          "sha256": "8f7dc79a00f392f799209ba3bc84d4a668e0dc5cda7f72391b4a26637230e100",
           "mode": "100644"
         },
         {
@@ -353,7 +353,7 @@
         {
           "path": "skills/ai-workflow/browser-testing-with-devtools/references/browser-backends.md",
           "owner": "browser-testing-with-devtools",
-          "sha256": "00c9fb1bf28e1200c2946b845de4bfa3848841696b0481c3cb9e74b2c1c57a45",
+          "sha256": "f302596cd901f2d97650a296fa93fab0aafb9f80e1d934d23f6112aa3b32fbc3",
           "mode": "100644"
         }
       ],
@@ -4717,6 +4717,13 @@
       "target": "addyosmani/agent-skills@e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "result": "success",
       "evidence": "Curated addyosmani/agent-skills@e997ac5b9a74eab332d5e9793bb38a38c8cfdd74: absorbed accessibility-engineering skill-directory script resolution and security-and-hardening SSRF DNS-rebinding/TLS SNI guidance; preserved local flattened references/ layout and executable 0755 permissions across all 25 monitored entries."
+    },
+    {
+      "date": "2026-12-08",
+      "method": "browser-foundation-monitor-review",
+      "target": "addyosmani/agent-skills@57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "result": "success",
+      "evidence": "Reviewed browser-testing-with-devtools SKILL.md against the unchanged MIT license and preserved the local browser backend guidance."
     }
   ]
 }

@@ -8,7 +8,26 @@ All notable changes to this repository are documented here.
 <!-- AUTO-CHANGELOG:START -->
 ### 自动更新 / Automated updates
 
-变更范围 / Revision range: `v7.0.1..HEAD`.
+变更范围 / Revision range: `v7.1.0..HEAD`.
+
+#### [2026-12-08]
+
+##### Added
+- `opencli-usage` (engineering-workflow-automation) — opencli-usage
+
+##### Changed
+- prepare v7.2.0
+- curate OpenCLI usage from v2.0.3
+
+##### Fixed
+- refresh browser, Hermes, Graphify and Claude API guidance
+<!-- AUTO-CHANGELOG:END -->
+
+## [7.1.0] - 2026-11-29
+
+### 自动更新 / Automated updates
+
+变更范围 / Revision range: `v7.0.1..v7.1.0`.
 
 #### [2026-11-29]
 
@@ -30,7 +49,6 @@ All notable changes to this repository are documented here.
 
 ##### Changed
 - refine bilingual READMEs into evergreen structure and align view sync
-<!-- AUTO-CHANGELOG:END -->
 
 ## [7.0.1] - 2026-11-25
 

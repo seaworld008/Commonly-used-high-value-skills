@@ -1,7 +1,7 @@
 {
   "video": {
     "url": "https://github.com/seaworld008/Commonly-used-high-value-skills",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-08",
     "note": "Auto-generated provenance mapping for all local skills."
   },
   "official_references": [
@@ -3935,8 +3935,8 @@
           }
         ],
         "dependency_lock": {
-          "hermes-agent": "d527159ac84d229f9af1c8888f97b33090e11cfb4c1b268b2ca743b585ef0112",
-          "graphify": "35c5274697a435a31c3565fd6915235ec8b926a026d448279ec44a2bf059ee7d",
+          "hermes-agent": "038fe976779c1e56e14a0d33633562045d2831b5d87010ea75c1dc1e5f374d6c",
+          "graphify": "88c8a64c041fe840304f69c4b3ee54fe52075623ce8a48187b8142f5dbdea86e",
           "open-gsd/gsd-core": "b7ed2186d397b270a52db5e9816a9fd88a240466b356b1f4a28823f93cb8fd9d",
           "open-gsd/gsd-pi": "16165f4b80211b9e3aa3801e68e04de2f5599ab9a0c247307b1712aa5a9b5df5"
         }
@@ -5771,8 +5771,8 @@
         "repo": "local-repo/in-house",
         "path": "skills/developer-engineering/modern-web-guidance",
         "ref": "main",
-        "last_checked_at": "2026-11-18",
-        "last_synced_at": "2026-11-18",
+        "last_checked_at": "2026-12-08",
+        "last_synced_at": "2026-12-08",
         "last_synced_commit": null,
         "sync_mode": "local-only"
       },
@@ -5805,9 +5805,9 @@
             "ref": "main",
             "resolved_commit": null,
             "path_commit": null,
-            "content_sha256": "4182c048ad88bf4d014b020c43ebec5378e3652c16cef495c257e4da40371397",
-            "last_checked_at": "2026-11-18",
-            "last_synced_at": "2026-11-18"
+            "content_sha256": "a53d3ec3887eb9cba8d620366d2d23d53ac0fb68b6c41f09c13e0fae19b38f53",
+            "last_checked_at": "2026-12-08",
+            "last_synced_at": "2026-12-08"
           }
         }
       ],
@@ -5822,13 +5822,13 @@
         {
           "path": "skills/developer-engineering/modern-web-guidance/SKILL.md",
           "owner": "modern-web-guidance",
-          "sha256": "4182c048ad88bf4d014b020c43ebec5378e3652c16cef495c257e4da40371397",
+          "sha256": "a53d3ec3887eb9cba8d620366d2d23d53ac0fb68b6c41f09c13e0fae19b38f53",
           "mode": "100644"
         },
         {
           "path": "skills/developer-engineering/modern-web-guidance/references/maintenance.md",
           "owner": "modern-web-guidance",
-          "sha256": "3376d022876b9034408e229a049f1160f6fc801f277cd9e93346c94639895ff7",
+          "sha256": "1c7a7dab6a3538a55cc5242517a65ba4057844b65f743fb23d3535f674492dce",
           "mode": "100644"
         }
       ]
@@ -11285,6 +11285,13 @@
     },
     {
       "date": "2026-11-25",
+      "method": "local-scan",
+      "target": "skills/*/*/SKILL.md",
+      "result": "success",
+      "evidence": "Merged provenance for 92 local skills"
+    },
+    {
+      "date": "2026-12-08",
       "method": "local-scan",
       "target": "skills/*/*/SKILL.md",
       "result": "success",

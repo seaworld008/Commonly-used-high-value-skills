@@ -90,3 +90,16 @@ python scripts/sync_all_upstream_skills.py
 
 - agent-browser 稳定版升至 0.45.0（`v0.45.0`，`f0a98351ec920bd826b22c98dacf8414f04b9832`）：同步 `upstream-core.md` 与 `commands.md` / `proxy-support.md` / `session-management.md` / `snapshot-refs.md` / `trust-boundaries.md`，更新 `SKILL.md` 补充 Firefox WebDriver BiDi 引擎（`--engine firefox`）及 `connect`/`--cdp` attach 模式与限制、嵌套 iframe 4 层展开及选中 `frame` 内 `eval`/`console`/`errors` 作用域、`dialogOpened: true`、命令报错不可信页面数据边界、`--allowed-domains` Firefox 行为与 `state` 命令更新；同时完成发版后默认分支（`3f43a2affd9944298104b7bb39d5f241aef85e91`）差异审阅并推进监控基线，未将未发布默认分支变更写入稳定版指引。
 - Chrome DevTools MCP（稳定版保持 1.14.0，`chrome-devtools-mcp-v1.14.0`）与 `modern-web-guidance-src`（分发稳定版保持 1.0.2，`v1.0.2`）：完成默认分支路径差异审阅（分别推进监控基线至 `597b029dc9f1c1bbb48b71dc3d8abf25efec6f8c` 与 `f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0`），确认许可边界无变化且未将未发布参数/规则写入稳定版指引。
+
+## 本次审阅（2026-12-08）
+
+- Chrome DevTools MCP 升至 1.15.0。核对了 `--idleTimeout` 的退出与断开行为、
+  独立 CLI 的 `--sessionId` 和扩展服务工作线程路由。实际 npm 发布包通过
+  MCP 初始化与 38 个工具的列表检查。
+- Modern Web Guidance 升至 1.0.4。纳入分类检索的回退路径和新版指南索引。
+  从实际 npm 发布包验证了版本、分类、搜索和按返回 ID 检索。
+- agent-browser 0.45.0 和 Playwright MCP 0.0.86 的稳定版保持不变。已审阅
+  agent-browser 的默认分支新增命令及 Playwright README 文字调整，保留
+  稳定版命令范围。Playwright 技能目录摘要无变化。
+- DevTools 技能来源与 Google 指南作者库的新差异已审阅，许可证范围保持原样。
+  更新后在线检查为 7 项全部通过，验证覆盖版本与接口，未使用已登录浏览器。
