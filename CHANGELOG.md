@@ -15,6 +15,9 @@ All notable changes to this repository are documented here.
 ##### Changed
 - prepare v8.0.0
 - feat(installer)!: share one user skill store across clients
+
+##### Fixed
+- preserve edits racing shared migration
 <!-- AUTO-CHANGELOG:END -->
 
 ## [7.3.0] - 2026-12-08

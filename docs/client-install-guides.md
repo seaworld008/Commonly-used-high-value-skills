@@ -35,6 +35,7 @@ npx github:seaworld008/Commonly-used-high-value-skills install --all
 - 保留同名技能的单一已管理本地定制。多个不同定制同时存在时，保持原路径并显示 `Preserved conflict`；旧的独立安装、外部链接和客户端无关文件继续保留。
 - 共享目录内的 `.high-value-skills-manifest.json` 记录发行基线。共享模式下的 `--prune-retired` 只清理未改动的已管理退役技能及已验证链接。
 - 在客户端通过技能菜单核对入口。出现错误时重跑 `--dry-run` 检查实际路径和冲突，解决后重试。
+- 安装器记录共享锁持有者的 PID。异常中断后，若确认 `.high-value-skills-shared-lock/owner.json` 中的进程已退出，可移除该锁文件和空锁目录后重试。迁移过程中发现的共享目录变更归档到单独的备份目录。
 
 ### 项目隔离和独立目录
 

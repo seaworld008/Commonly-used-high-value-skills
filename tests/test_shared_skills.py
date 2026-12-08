@@ -147,3 +147,63 @@ def test_foreign_variant_stays_in_its_own_client(host):
     assert "Preserved foreign entry:" in result.stdout
     assert (claude / "SKILL.md").read_text() == "# Local only\n"
     assert (home / ".agents/skills/demo/SKILL.md").read_bytes() == (source / "SKILL.md").read_bytes()
+
+
+def install_fault_hook(tmp_path, code):
+    hook = tmp_path / "fault.cjs"
+    hook.write_text(code, encoding="utf-8")
+    home_hook = tmp_path / "home.cjs"
+    existing = home_hook.read_text(encoding="utf-8")
+    home_hook.write_text(existing + f"require({json.dumps(str(hook))});\n", encoding="utf-8")
+    return home_hook, existing
+
+
+def test_edit_during_client_migration_is_restored(host, tmp_path):
+    home, _, cli = host
+    claude = home / ".claude/skills"
+    assert cli("--target", "claude", "--dir", str(claude)).returncode == 0
+    install_fault_hook(
+        tmp_path,
+        "const fs=require('node:fs'), path=require('node:path');\n"
+        "const rename=fs.renameSync;\n"
+        f"const client={json.dumps(str(claude / 'demo'))};\n"
+        "fs.renameSync=(a,b)=>{\n"
+        "  if (a===client && path.basename(b)==='previous') "
+        "fs.writeFileSync(path.join(a,'SKILL.md'), '# Editor saved a change\\n');\n"
+        "  return rename(a,b);\n"
+        "};\n",
+    )
+    failed = cli()
+    assert failed.returncode != 0 and "changed during migration" in failed.stderr
+    assert (claude / "demo/SKILL.md").read_text() == "# Editor saved a change\n"
+    assert (claude / "demo").resolve() == claude / "demo"
+    assert not (home / ".agents/skills/.high-value-skills-shared-lock").exists()
+
+
+def test_concurrent_shared_edit_is_archived_outside_lock_and_retry_succeeds(host, tmp_path):
+    home, source, cli = host
+    assert cli().returncode == 0
+    target = home / ".agents/skills/demo/SKILL.md"
+    (source / "SKILL.md").write_text("# New release\n", encoding="utf-8")
+    hook, original = install_fault_hook(
+        tmp_path,
+        "const fs=require('node:fs');\n"
+        "const copy=fs.cpSync;\n"
+        f"const canonical={json.dumps(str(target))};\n"
+        "fs.cpSync=(...args)=>{\n"
+        "  copy(...args);\n"
+        "  fs.writeFileSync(canonical, '# Concurrent local edit\\n');\n"
+        "};\n",
+    )
+    migrated = cli()
+    assert migrated.returncode == 0, migrated.stderr
+    assert "Preserved concurrent shared changes" in migrated.stdout
+    assert target.read_text() == "# New release\n"
+    archives = list((home / ".agents/.high-value-skills-backups").rglob("SKILL.md"))
+    assert [file.read_text() for file in archives] == ["# Concurrent local edit\n"]
+    assert not (home / ".agents/skills/.high-value-skills-shared-lock").exists()
+    hook.write_text(original, encoding="utf-8")
+    (source / "SKILL.md").write_text("# Later release\n", encoding="utf-8")
+    retry = cli()
+    assert retry.returncode == 0, retry.stderr
+    assert target.read_text() == "# Later release\n"

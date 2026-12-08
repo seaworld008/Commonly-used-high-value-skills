@@ -64,7 +64,7 @@ function planSkill(skill, canonical, clients, helpers) {
     const entry = path.join(client.root, name);
     const receipt = client.manifest.skills[name];
     const copy = pointsTo(entry, target, lstatExists)
-      ? { state: "linked", entry }
+      ? { state: "linked", entry, linkTarget: fs.readlinkSync(entry) }
       : describe(entry, name, receipt, published, helpers);
     // Unowned client content stays private to that client. Only a recorded
     // install can carry a local override into the shared user store.
@@ -90,7 +90,10 @@ function planSkill(skill, canonical, clients, helpers) {
 
 function unchanged(entry, helpers) {
   if (entry.state === "missing") return !helpers.lstatExists(entry.entry);
-  if (entry.state === "linked") return true;
+  if (entry.state === "linked") {
+    return helpers.lstatExists(entry.entry) && fs.lstatSync(entry.entry).isSymbolicLink() &&
+      fs.readlinkSync(entry.entry) === entry.linkTarget;
+  }
   return helpers.inventoryMatches(entry.entry, { ...entry.inventory, owner: entry.name });
 }
 
@@ -105,6 +108,8 @@ function reconcileClient(name, target, copy, helpers) {
   const stage = fs.mkdtempSync(path.join(client.root, ".high-value-skills-link-"));
   let originalMoved = false;
   let keepStage = false;
+  let created = false;
+  let installedTarget;
   const previous = path.join(stage, "previous");
   const next = path.join(stage, "next");
   try {
@@ -112,27 +117,40 @@ function reconcileClient(name, target, copy, helpers) {
       const isWindows = process.platform === "win32";
       const destination = isWindows ? target : path.relative(client.root, target);
       fs.symlinkSync(destination, next, isWindows ? "junction" : "dir");
+      installedTarget = fs.readlinkSync(next);
     }
-    if (lstatExists(entry)) {
+    if (!unchanged({ ...copy, name }, helpers)) {
+      throw new Error(`Client skill changed while staging: ${entry}`);
+    }
+    if (copy.state !== "missing") {
       fs.renameSync(entry, previous);
       originalMoved = true;
+      if (!unchanged({ ...copy, name, entry: previous }, helpers)) {
+        throw new Error(`Client skill changed during migration: ${entry}`);
+      }
     }
     if (!client.native) {
       fs.renameSync(next, entry);
+      created = true;
       if (!pointsTo(entry, target, lstatExists)) {
-        fs.unlinkSync(entry);
         throw new Error(`Could not verify skill link: ${entry}`);
       }
     }
+    if (originalMoved && !unchanged({ ...copy, name, entry: previous }, helpers)) {
+      throw new Error(`Client skill changed before migration cleanup: ${entry}`);
+    }
   } catch (error) {
-    if (originalMoved) {
-      try {
+    try {
+      if (created && unchanged({ entry, state: "linked", linkTarget: installedTarget }, helpers)) {
+        fs.unlinkSync(entry);
+      }
+      if (originalMoved) {
         if (lstatExists(entry)) throw new Error("destination already exists");
         fs.renameSync(previous, entry);
-      } catch (restoreError) {
-        keepStage = true;
-        throw new Error(`${error.message}; restore failed: ${restoreError.message}; previous skill: ${previous}`);
       }
+    } catch (restoreError) {
+      keepStage = true;
+      throw new Error(`${error.message}; restore failed: ${restoreError.message}; previous skill: ${previous}`);
     }
     throw error;
   } finally {
@@ -165,19 +183,60 @@ function describeRetirements(args, canonical, clients, helpers) {
   });
 }
 
+function retire(item, helpers) {
+  const { name, target, receipt, links } = item;
+  if (!helpers.inventoryMatches(target, receipt)) throw new Error(`Retired skill changed: ${target}`);
+  const stage = fs.mkdtempSync(path.join(path.dirname(target), ".high-value-skills-retire-"));
+  const previous = path.join(stage, "previous");
+  let moved = false;
+  let keepStage = false;
+  try {
+    fs.renameSync(target, previous);
+    moved = true;
+    if (!helpers.inventoryMatches(previous, receipt)) throw new Error(`Retired skill changed: ${target}`);
+    for (const client of links) {
+      const cleanup = { ...client, native: true };
+      const entry = path.join(client.root, name);
+      reconcileClient(name, target, {
+        entry, state: "linked", client: cleanup, linkTarget: fs.readlinkSync(entry),
+      }, helpers);
+      client.changed ||= cleanup.changed;
+    }
+    if (!helpers.inventoryMatches(previous, receipt)) throw new Error(`Retired skill changed: ${target}`);
+  } catch (error) {
+    if (moved) {
+      try {
+        if (helpers.lstatExists(target)) throw new Error("destination already exists");
+        fs.renameSync(previous, target);
+      } catch (restoreError) {
+        keepStage = true;
+        throw new Error(`${error.message}; restore failed: ${restoreError.message}; previous skill: ${previous}`);
+      }
+    }
+    throw error;
+  } finally {
+    if (!keepStage) fs.rmSync(stage, { recursive: true, force: true });
+  }
+}
+
 function execute(operations, retirements, canonical, clients, helpers) {
   const reusable = operations.filter((item) => !item.conflict);
   if (!retirements.length && !reusable.some((item) => item.write || item.links.length ||
       canonical.manifest.skills[item.name]?.source_digest !== item.published.source_digest)) return;
   fs.mkdirSync(canonical.destRoot, { recursive: true });
   const lock = path.join(canonical.destRoot, ".high-value-skills-shared-lock");
+  const owner = path.join(lock, "owner.json");
   try {
     fs.mkdirSync(lock);
   } catch (error) {
-    if (error.code === "EEXIST") throw new Error(`Shared skill installation is already in progress: ${lock}`);
+    if (error.code === "EEXIST") {
+      throw new Error(`Shared installer lock exists: ${lock}. Check owner.json before recovering a stale lock.`);
+    }
     throw error;
   }
   try {
+    fs.writeFileSync(owner, JSON.stringify({ pid: process.pid }), { flag: "wx", mode: 0o600 });
+    const timestamp = new Date().toISOString().replace(/[:.]/g, "-");
     for (const item of [{ root: canonical.destRoot, manifest: canonical.manifest }, ...clients]) {
       if (JSON.stringify(helpers.readInstallManifest(item.root)) !== JSON.stringify(item.manifest)) {
         throw new Error(`Installation manifest changed while planning: ${item.root}`);
@@ -191,8 +250,10 @@ function execute(operations, retirements, canonical, clients, helpers) {
         if (override && !helpers.inventoryMatches(source, expected)) {
           throw new Error(`Local skill changed while installing: ${source}`);
         }
-        helpers.copySkill(source, target, expected, primary.inventory && { ...primary.inventory, owner: name },
-          path.join(lock, name), transform);
+        const archive = path.join(helpers.backupRoot(canonical.destRoot, timestamp), name);
+        const archived = helpers.copySkill(source, target, expected,
+          primary.inventory && { ...primary.inventory, owner: name }, archive, transform);
+        if (archived) console.log(`Preserved concurrent shared changes: ${archive}`);
       }
       if (!helpers.inventoryMatches(target, expected)) throw new Error(`Shared skill failed verification: ${target}`);
       // Store the release baseline so merged user modifications stay visible on updates.
@@ -202,17 +263,9 @@ function execute(operations, retirements, canonical, clients, helpers) {
       }
       for (const copy of links) reconcileClient(name, target, copy, helpers);
     }
-    for (const {name, target, receipt, links} of retirements) {
-      if (!helpers.inventoryMatches(target, receipt)) throw new Error(`Retired skill changed: ${target}`);
-      for (const client of links) {
-        const cleanup = { ...client, native: true };
-        reconcileClient(name, target, {
-          entry: path.join(client.root, name), state: "linked", client: cleanup,
-        }, helpers);
-        client.changed ||= cleanup.changed;
-      }
-      fs.rmSync(target, { recursive: true });
-      delete canonical.manifest.skills[name];
+    for (const item of retirements) {
+      retire(item, helpers);
+      delete canonical.manifest.skills[item.name];
       canonicalChanged = true;
     }
     if (canonicalChanged) writeManifest(canonical.destRoot, canonical.manifest, helpers);
@@ -220,10 +273,8 @@ function execute(operations, retirements, canonical, clients, helpers) {
       if (client.changed) writeManifest(client.root, client.manifest, helpers);
     }
   } finally {
-    // A failed restore may have left a quarantined old copy. Never recursively delete it.
-    try { fs.rmdirSync(lock); } catch (error) {
-      if (!["ENOTEMPTY", "EEXIST"].includes(error.code)) throw error;
-    }
+    if (helpers.lstatExists(owner)) fs.unlinkSync(owner);
+    fs.rmdirSync(lock);
   }
 }
 

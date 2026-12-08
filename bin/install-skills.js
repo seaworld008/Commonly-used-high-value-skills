@@ -493,6 +493,7 @@ function runShared(args) {
     throw new Error(`The shared skill store must be a real directory: ${canonical.destRoot}`);
   }
   return require("./shared-skills").installShared(args, canonical, clients, {
+    backupRoot,
     canonicalPath,
     copySkill,
     inventoryMatches,
@@ -822,6 +823,13 @@ function copySkill(sourceDir, destDir, expected, owned, archive, transform) {
       fs.renameSync(destDir, previous);
     }
     try {
+      if (previous && !archived && !inventoryMatches(previous, owned)) {
+        fs.mkdirSync(path.dirname(archive), { recursive: true });
+        if (lstatExists(archive)) throw new Error(`Backup destination already exists: ${archive}`);
+        fs.renameSync(previous, archive);
+        previous = archive;
+        archived = true;
+      }
       fs.renameSync(next, destDir);
     } catch (error) {
       if (previous) {
