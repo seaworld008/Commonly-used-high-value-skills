@@ -6,7 +6,7 @@
 
 ## 最新版本
 
-**v7.1.0 actions-speedup 接入与 CI 提速、浏览器基础能力升级及全仓技能同步（2026-11-29）**：收录并安全加固 `actions-speedup`（规范技能增至 **296 个 / 16 分类**）且落地 `pytest-xdist`、`pip` 缓存与视图/索引热路径优化（`validate` 作业 `6m02s → 2m36s`、WSL2 本地 `203.40s → 41.99s–48.59s`，3,836 测试名 100% 一致）；升级 `agent-browser v0.45.0`（`7/7 current`）、`hermes-agent v0.23.5`、`llm-wiki`（`typed-graph.md`）、`azure-diagnostics 1.2.16`、`improve-codebase-architecture v1.3.2`，修复 `Jeffallan/claude-skills` 路径迁移并推进 80+ 项监控检查点（含 `graphify v0.9.123`）。[发布说明](./releases/v7.1.0.md)。
+**v7.2.0 OpenCLI 与技能库维护（2026-12-08）**。新增 `opencli-usage`，总计 **297 个规范技能 / 16 分类**。更新 DevTools MCP、Modern Web Guidance、Hermes Agent、Graphify 和 Claude API。[发布说明](./releases/v7.2.0.md)。
 
 从旧版本升级时，可用 `--prune-retired` 清理已退役的技能：只删除由本安装器安装且未改动过的副本，其余一律归档保留。
 
@@ -15,6 +15,8 @@ npx github:seaworld008/Commonly-used-high-value-skills install --target codex --
 ```
 
 ## 近期版本
+
+- **v7.1.0 actions-speedup 接入与 CI 提速、浏览器基础能力升级及全仓技能同步（2026-11-29）**：收录并安全加固 `actions-speedup`（规范技能增至 **296 个 / 16 分类**）且落地 `pytest-xdist`、`pip` 缓存与视图/索引热路径优化（`validate` 作业 `6m02s → 2m36s`、WSL2 本地 `203.40s → 41.99s–48.59s`，3,836 测试名 100% 一致）；升级 `agent-browser v0.45.0`（`7/7 current`）、`hermes-agent v0.23.5`、`llm-wiki`（`typed-graph.md`）、`azure-diagnostics 1.2.16`、`improve-codebase-architecture v1.3.2`，修复 `Jeffallan/claude-skills` 路径迁移并推进 80+ 项监控检查点（含 `graphify v0.9.123`）。[发布说明](./releases/v7.1.0.md)。
 
 - [v7.0.1](./releases/v7.0.1.md)（2026-11-25）：补全 `database-designer` PostgreSQL RLS 父子表成员校验与真实 PostgreSQL 回归测试，修复 PR #164 其余 3 处示例问题并加固 `.gitattributes`，升级 `agent-browser 0.44.0`、`chrome-devtools-mcp 1.14.0`、`modern-web-guidance 1.0.2` 与 `hermes-agent v0.23.4`。
 

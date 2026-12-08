@@ -1,0 +1,29 @@
+{
+  "tag": "v7.2.0",
+  "package_version": "7.2.0",
+  "title": "v7.2.0 · OpenCLI 与技能库维护",
+  "prerelease": false,
+  "generate_notes": false,
+  "changelog_range": "v7.1.0..v7.2.0",
+  "canonical_skills": 297,
+  "highlights": [
+    "收录 OpenCLI v2.0.3 的 opencli-usage，保留 Apache-2.0 许可证与固定来源",
+    "更新 Chrome DevTools MCP 1.15.0 和 Modern Web Guidance 1.0.4，在线浏览器基础检查 7 项通过",
+    "同步 Hermes Agent v0.23.6，补充 Graphify v0.9.128 结构查询，并修正 Claude API Managed Agents 模板来源"
+  ],
+  "release_gates": [
+    "完整仓库流水线和生成视图幂等性检查",
+    "PR 与合并提交的 Repository Validation、skills-provenance-ci、CodeQL",
+    "Verified Release 对合并提交、零开放 Code Scanning 告警、下载资产与 SHA-256 的复核"
+  ],
+  "validation_boundaries": {
+    "runtime": "核验实际发布包的 OpenCLI 命令发现、DevTools MCP 工具清单和 Modern Web Guidance 检索，在合成项目中验证 Graphify。未做登录站点、生产集成或模型行为评测。",
+    "sources": "保留许可或来源仍需验证的历史快照。默认分支差异经精选后再采用。"
+  },
+  "compatibility_notes": [
+    "保留 v7.1.0 的 296 个技能入口，新增 opencli-usage。",
+    "Claude API 中移除上游已退休的 performance-tuner 内部模板，使用标准 Managed Agents onboarding。"
+  ],
+  "audit": "docs/maintenance-audit-2026-12-08.md",
+  "publication_status": "ready"
+}
