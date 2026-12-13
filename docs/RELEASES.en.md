@@ -4,6 +4,8 @@
 
 This file summarizes the main changes in each release. Full notes for every release are in [`docs/releases/`](./releases/), itemized changes are in [CHANGELOG.md](../CHANGELOG.md), and release packages with checksums are on [GitHub Releases](https://github.com/seaworld008/Commonly-used-high-value-skills/releases).
 
+GitHub Releases keeps the five most recently published releases, including prereleases. [Automatic cleanup](https://github.com/seaworld008/Commonly-used-high-value-skills/actions/workflows/release-retention.yml) removes older releases and their assets after publication. Drafts, Git tags and historical notes remain available.
+
 ## Latest Release
 
 **v8.1.0 Bilingual skill search and portfolio review (2026-12-13)**. Search by task and category. Updated 75 entries and retained all 327 public skill names. [Release notes](./releases/v8.1.0.md) · [Selection guide](./maintenance-audit-2026-12-13.md)

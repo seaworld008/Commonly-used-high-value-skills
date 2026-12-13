@@ -1,0 +1,45 @@
+name: Release retention
+
+on:
+  # Releases created with GITHUB_TOKEN do not trigger another release workflow.
+  workflow_run:
+    workflows: [Verified Release]
+    branches: [main]
+    types: [completed]
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-retention
+  cancel-in-progress: false
+
+jobs:
+  prune:
+    if: >-
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') ||
+      github.event_name == 'release' ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Keep the five most recently published releases and all Git tags
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const repo = context.repo;
+            const rows = await github.paginate(github.rest.repos.listReleases, { ...repo, per_page: 100 });
+            const published = [...new Map(rows.map(r => [r.id, r])).values()]
+              .filter(r => r.draft === false && r.published_at);
+            if (published.some(r => !Number.isSafeInteger(r.id) || !Number.isFinite(Date.parse(r.published_at)))) {
+              throw new Error('Incomplete release metadata. No releases deleted.');
+            }
+            published.sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at) || b.id - a.id);
+            core.info(`Keeping ${Math.min(5, published.length)} of ${published.length} published releases`);
+            for (const release of published.slice(5)) {
+              await github.rest.repos.deleteRelease({ ...repo, release_id: release.id });
+              core.info(`Deleted release ID ${release.id}, published ${release.published_at}`);
+            }
