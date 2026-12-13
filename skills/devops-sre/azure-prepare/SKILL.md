@@ -1,15 +1,15 @@
 ---
 name: azure-prepare
-description: 'Prepare an Azure Developer CLI project with azure.yaml, infrastructure, environment wiring, and a deployment plan.'
+description: 'Prepare an Azure Developer CLI (azd) project. Use when creating azure.yaml, mapping service folders or wiring infrastructure outputs.'
 zh_description: "为 azd 项目准备 azure.yaml、基础设施、环境配置和部署计划。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-prepare/SKILL.md"
 license: "MIT"
 tags: ["azure", "azd", "infrastructure"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -40,8 +40,8 @@ anything.
    before moving on.
 
 5. Produce a deployment plan with resource ownership, expected writes, validation
-   commands and rollback. Hand the prepared project to `azure-validate`, then
-   `azure-deploy` when execution is in scope.
+   commands and rollback. For preflight use the checks in `azure-validate` when available.
+   Continue through deployment only within the requested scope.
 
 ## Choose the path
 
@@ -66,6 +66,23 @@ services:
     language: js
     host: containerapp
 ```
+
+## Check a monorepo service map
+
+Given a frontend and a worker that share a library, resolve every service
+path relative to the actual project definition. Compare the build context
+with imports, workspace dependencies and files excluded from packaging.
+A build that succeeds from the workspace root can fail in isolation.
+
+| Service | Input to trace | Evidence |
+| --- | --- | --- |
+| Frontend | Public API base URL | Confirm the setting is available at the build or runtime stage that consumes it. |
+| Worker | Queue endpoint | Match the infrastructure output and workload identity to the intended environment. |
+| Shared library | Workspace package | Verify that packaging includes its compiled output or build dependency. |
+
+Keep unresolved bindings visible in the plan. Preparation can finish with
+a reproducible local build and an explicit list of remote checks still
+needed, without provisioning anything.
 
 ## Verify the result
 

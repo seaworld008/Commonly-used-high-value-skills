@@ -15,6 +15,12 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+try:
+    from skill_metadata import parse_frontmatter
+except ModuleNotFoundError:
+    from scripts.skill_metadata import parse_frontmatter
+
+
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SKILLS_DIR = REPO_ROOT / "skills"
 DEFAULT_JSON = REPO_ROOT / "docs" / "sources" / "reports" / "skill-quality-audit.json"
@@ -25,20 +31,6 @@ TOKEN_STOPWORDS = {
     "in", "into", "is", "it", "of", "on", "or", "that", "the", "this", "to",
     "use", "uses", "using", "when", "with", "workflow", "skill", "skills",
 }
-
-
-def parse_frontmatter(text: str) -> dict[str, str]:
-    match = re.match(r"^---\s*\n(.*?)\n---\s*\n", text, re.DOTALL)
-    if not match:
-        return {}
-
-    data: dict[str, str] = {}
-    for line in match.group(1).splitlines():
-        if ":" not in line or line.startswith((" ", "\t")):
-            continue
-        key, _, value = line.partition(":")
-        data[key.strip()] = value.strip().strip("'").strip('"')
-    return data
 
 
 def strip_frontmatter(text: str) -> str:

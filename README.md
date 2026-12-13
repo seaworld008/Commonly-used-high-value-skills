@@ -33,6 +33,16 @@
 <a id="quick-start"></a>
 ## 快速开始
 
+### 按任务选技能
+
+```bash
+npx github:seaworld008/Commonly-used-high-value-skills search 动态字体
+npx github:seaworld008/Commonly-used-high-value-skills search "Azure KQL" --json
+npx github:seaworld008/Commonly-used-high-value-skills install --skill ios-design,azure-kusto --dry-run
+```
+
+`search` 在发行包目录里匹配名称、标签和中英文描述。可用空格分隔关键词，用 `--category` 缩小范围。搜索不会安装技能或改动客户端。查看[常见任务选型与本轮审查](./docs/maintenance-audit-2026-12-13.md)。
+
 ### 默认只安装一份
 
 仓库只分发 `skills/`。本机安装器把技能同步到 `~/.agents/skills`，Codex 直接读取该目录，Claude Code、Cursor、Antigravity 和 OpenClaw 的客户端目录按需建立目录链接。编辑共享目录中的技能后，各链接读取同一份内容。
@@ -58,7 +68,6 @@ npx github:seaworld008/Commonly-used-high-value-skills install
 需要按客户端确认目录、迁移行为或检查结果时，参见[客户端安装指南](./docs/client-install-guides.md)。使用 nlpm-audit 时可另查[技能使用说明](./docs/nlpm-audit-usage.md)。
 
 <a id="categories"></a>
-/a>
 ## 分类快速跳转
 
 | 分类 | 说明 | 文档跳转 | 目录 |
@@ -215,12 +224,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`skill-tester`](./skills/developer-engineering/skill-tester/)：用于对照目标仓库和宿主要求，验证技能目录结构、附带脚本和预期输出。
 - [`supabase`](./skills/developer-engineering/supabase/)：开发和排查 Supabase 数据库、认证、存储及应用集成。
 - [`supabase-postgres-best-practices`](./skills/developer-engineering/supabase-postgres-best-practices/)：用于编写或评审 Supabase/Postgres 的查询、Schema、索引、RLS、连接配置与迁移。
-- [`systematic-debugging`](./skills/developer-engineering/systematic-debugging/)：通过复现、假设检验和证据定位故障根因。
+- [`systematic-debugging`](./skills/developer-engineering/systematic-debugging/)：针对多种可能原因或反复修复失败的缺陷，沿调用链定位根因并验证假设。
 - [`tailwind-design-system`](./skills/developer-engineering/tailwind-design-system/)：用于 Tailwind CSS 设计系统、主题 token、组件样式和响应式布局规范。
 - [`tech-debt-tracker`](./skills/developer-engineering/tech-debt-tracker/)：识别和量化技术债，确定修复优先级并跟踪治理进度。
 - [`terraform-engineer`](./skills/developer-engineering/terraform-engineer/)：用于 Terraform IaC 设计、模块评审、状态管理、Provider 升级和基础设施部署优化。
 - [`typescript-best-practices`](./skills/developer-engineering/typescript-best-practices/)：用于 TypeScript 类型安全设计、高级类型、API 边界、strict 迁移和反模式规避。
-- [`vercel-composition-patterns`](./skills/developer-engineering/vercel-composition-patterns/)：用 React 组合、局部 Provider 和明确变体改善复杂组件接口。
+- [`vercel-composition-patterns`](./skills/developer-engineering/vercel-composition-patterns/)：通过 React 组件组合、局部 Provider 和明确变体，减少互斥布尔属性。
 - [`vercel-react-best-practices`](./skills/developer-engineering/vercel-react-best-practices/)：用于按 Vercel 工程规则优化 React 与 Next.js 的渲染、数据获取、打包体积和运行时性能。
 - [`vercel-react-view-transitions`](./skills/developer-engineering/vercel-react-view-transitions/)：用于在 React/Vercel 项目中实现和优化 View Transitions。
 - [`web-artifacts-builder`](./skills/developer-engineering/web-artifacts-builder/)：用于构建复杂多组件 HTML/React 网页 artifacts，尤其适合需要状态、路由或 shadcn/ui 的场景。
@@ -234,12 +243,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`andrej-karpathy-skills`](./skills/ai-workflow/andrej-karpathy-skills/)：用于按 Karpathy 风格约束 AI 编码：先想清楚再动手、保持改动简单、精准修改，并在实现前定义可验证的成功标准。
 - [`api-and-interface-design`](./skills/ai-workflow/api-and-interface-design/)：设计稳定的 API、模块接口和类型契约。
 - [`brainstorming`](./skills/ai-workflow/brainstorming/)：用于在实现前澄清创意型产品或工程需求，探索目标、约束、方案与取舍。
-- [`browser-testing-with-devtools`](./skills/ai-workflow/browser-testing-with-devtools/)：用于通过浏览器 DevTools 测试、调试和验证前端行为。
+- [`browser-testing-with-devtools`](./skills/ai-workflow/browser-testing-with-devtools/)：用 Chrome DevTools MCP 排查实时页面的样式、控制台、网络请求、无障碍树和性能。
 - [`ci-cd-and-automation`](./skills/ai-workflow/ci-cd-and-automation/)：建立和优化持续集成、质量检查与部署自动化。
-- [`code-review-and-quality`](./skills/ai-workflow/code-review-and-quality/)：审查代码正确性、可维护性、安全性和验证证据。
+- [`code-review-and-quality`](./skills/ai-workflow/code-review-and-quality/)：审查本地差异或代码片段，指出可复现的缺陷、影响范围和缺失测试。
 - [`code-simplification`](./skills/ai-workflow/code-simplification/)：在保持行为一致的前提下简化代码和消除重复。
 - [`context-engineering`](./skills/ai-workflow/context-engineering/)：智能体上下文缺失或过载时使用：诊断上下文质量，并配置项目规则文件等指令。
-- [`debugging-and-error-recovery`](./skills/ai-workflow/debugging-and-error-recovery/)：复现故障、定位根因并验证修复与恢复结果。
+- [`debugging-and-error-recovery`](./skills/ai-workflow/debugging-and-error-recovery/)：排查构建、测试或命令失败，保留首个错误，判断能否安全重试并验证恢复结果。
 - [`deep-research`](./skills/ai-workflow/deep-research/)：用于执行深度研究、资料收集、来源核验和综合分析。
 - [`deprecation-and-migration`](./skills/ai-workflow/deprecation-and-migration/)：规划旧系统、接口和功能的弃用及迁移。
 - [`diagnosing-bugs`](./skills/ai-workflow/diagnosing-bugs/)：用稳定复现、可证伪假设与回归验证排查复杂缺陷和性能退化。
@@ -262,7 +271,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`prompt-optimizer`](./skills/ai-workflow/prompt-optimizer/)：优化提示词的任务范围、约束和验收条件。
 - [`rally`](./skills/ai-workflow/rally/)：需要把独立任务并行分发到多个智能体会话或引擎时使用，含工作树隔离、冲突处理与汇总校验。
 - [`receiving-code-review`](./skills/ai-workflow/receiving-code-review/)：核实代码审查意见并处理有证据支持的问题。
-- [`requesting-code-review`](./skills/ai-workflow/requesting-code-review/)：用于在完成任务、实现重要功能或合并前请求代码审查并验证需求满足情况。
+- [`requesting-code-review`](./skills/ai-workflow/requesting-code-review/)：为审查者准备准确的变更范围、验收条件、测试证据和待核对问题。
 - [`security-and-hardening`](./skills/ai-workflow/security-and-hardening/)：加固身份认证、输入处理、数据存储和外部集成。
 - [`sherpa`](./skills/ai-workflow/sherpa/)：复杂任务需要拆成短小原子步骤、跟踪进度并防止范围漂移时使用。
 - [`shipping-and-launch`](./skills/ai-workflow/shipping-and-launch/)：准备生产发布、分批上线、监控和回滚方案。
@@ -312,8 +321,8 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`jupyter-notebook`](./skills/engineering-workflow-automation/jupyter-notebook/)：创建和维护用于分析、实验及教学的 Jupyter 笔记本。
 - [`latch`](./skills/engineering-workflow-automation/latch/)：配置和维护生命周期钩子、质量门禁和自动化守卫。
 - [`opencli-usage`](./skills/engineering-workflow-automation/opencli-usage/)：使用 OpenCLI 查找网站适配器、核对命令参数，并从公开页面或已授权的 Chrome 会话获取结构化结果。
-- [`playwright`](./skills/engineering-workflow-automation/playwright/)：需要在终端用 playwright-cli 自动化真实浏览器时使用：页面导航、表单填写、快照截图、数据提取和界面流程调试。
-- [`playwright-pro`](./skills/engineering-workflow-automation/playwright-pro/)：用于高级 Playwright 测试、诊断、稳定性和浏览器自动化。
+- [`playwright`](./skills/engineering-workflow-automation/playwright/)：使用 Playwright CLI 或 MCP 操作网页、填写表单、抓取快照、下载和排查界面问题。
+- [`playwright-pro`](./skills/engineering-workflow-automation/playwright-pro/)：编写和维护 Playwright Test 端到端测试套件，排查不稳定用例、视觉回归、CI 分片和迁移问题。
 - [`setup-pre-commit`](./skills/engineering-workflow-automation/setup-pre-commit/)：为 JavaScript 或 TypeScript 仓库配置 Husky 和 lint-staged 提交前检查。
 - [`web-scraper`](./skills/engineering-workflow-automation/web-scraper/)：用于网页抓取、结构化数据提取、爬取策略、选择器设计和增量更新。
 - [`yeet`](./skills/engineering-workflow-automation/yeet/)：按用户要求暂存、提交、推送改动并创建 GitHub PR。
@@ -404,13 +413,13 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 
 - [`arxiv`](./skills/knowledge-and-pm-integrations/arxiv/)：用于按关键词、作者、分类或编号检索 arXiv 论文。
 - [`grove`](./skills/knowledge-and-pm-integrations/grove/)：设计或审计仓库结构时使用：目录布局、文档与测试组织、结构反模式和渐进迁移。
-- [`lark-approval`](./skills/knowledge-and-pm-integrations/lark-approval/)：用于查询、处理和发起飞书原生审批，区分审批待办与普通飞书任务。
+- [`lark-approval`](./skills/knowledge-and-pm-integrations/lark-approval/)：查询和处理飞书审批待办、查找审批定义或发起原生审批实例。
 - [`lark-apps`](./skills/knowledge-and-pm-integrations/lark-apps/)：用 lark-cli 开发、检查和发布飞书妙搭应用，区分本地开发、云端会话与线上环境。
 - [`lark-attendance`](./skills/knowledge-and-pm-integrations/lark-attendance/)：用于查询飞书考勤记录、核对打卡缺失、整理异常考勤并生成可追溯说明。
-- [`lark-base`](./skills/knowledge-and-pm-integrations/lark-base/)：用于操作飞书 Base 数据表、记录、字段和自动化数据流程。
+- [`lark-base`](./skills/knowledge-and-pm-integrations/lark-base/)：管理飞书多维表格记录、字段、视图、仪表盘、BaseApp 页面和角色权限。
 - [`lark-calendar`](./skills/knowledge-and-pm-integrations/lark-calendar/)：用于查询、创建和管理飞书日历事件与日程安排。
 - [`lark-contact`](./skills/knowledge-and-pm-integrations/lark-contact/)：用于按姓名或邮箱解析飞书 open_id，并反查成员姓名、部门、邮箱和个人状态。
-- [`lark-doc`](./skills/knowledge-and-pm-integrations/lark-doc/)：用于读取、编辑和生成飞书云文档内容。
+- [`lark-doc`](./skills/knowledge-and-pm-integrations/lark-doc/)：读取或编辑飞书云文档和 Wiki 正文，处理文档块、图片、附件与思维笔记。
 - [`lark-drive`](./skills/knowledge-and-pm-integrations/lark-drive/)：用于搜索、读取和管理飞书云空间文件与权限。
 - [`lark-event`](./skills/knowledge-and-pm-integrations/lark-event/)：用于订阅、消费和处理飞书实时事件流，支持消息、任务、会议纪要和画板更新。
 - [`lark-im`](./skills/knowledge-and-pm-integrations/lark-im/)：用于发送、读取和处理飞书即时消息与群聊交互。
@@ -420,12 +429,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`lark-okr`](./skills/knowledge-and-pm-integrations/lark-okr/)：飞书 OKR：管理目标与关键结果。
 - [`lark-openapi-explorer`](./skills/knowledge-and-pm-integrations/lark-openapi-explorer/)：飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。
 - [`lark-shared`](./skills/knowledge-and-pm-integrations/lark-shared/)：配置飞书 CLI 的认证、权限和各业务技能共用能力。
-- [`lark-sheets`](./skills/knowledge-and-pm-integrations/lark-sheets/)：用于读取、编辑和分析飞书电子表格数据。
+- [`lark-sheets`](./skills/knowledge-and-pm-integrations/lark-sheets/)：编辑飞书电子表格的单元格、公式、工作表、图表和透视表。
 - [`lark-skill-maker`](./skills/knowledge-and-pm-integrations/lark-skill-maker/)：用于把飞书 API 操作封装为可复用技能、流程模板和多步自动化。
 - [`lark-slides`](./skills/knowledge-and-pm-integrations/lark-slides/)：飞书幻灯片：创建和编辑幻灯片。
-- [`lark-task`](./skills/knowledge-and-pm-integrations/lark-task/)：用于创建、查询和更新飞书任务及待办事项。
+- [`lark-task`](./skills/knowledge-and-pm-integrations/lark-task/)：创建和管理飞书任务、清单、子任务、负责人和截止时间。
 - [`lark-whiteboard`](./skills/knowledge-and-pm-integrations/lark-whiteboard/)：用于查询、导出和编辑飞书云文档中的画板内容和节点结构。
-- [`lark-wiki`](./skills/knowledge-and-pm-integrations/lark-wiki/)：飞书知识库：管理知识空间、空间成员和文档节点。
+- [`lark-wiki`](./skills/knowledge-and-pm-integrations/lark-wiki/)：管理飞书知识空间、成员和节点层级，查询、移动或解析 Wiki 节点。
 - [`lark-workflow-meeting-summary`](./skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary/)：用于汇总指定时间范围内的飞书会议纪要，并生成结构化会议报告或周报。
 - [`lark-workflow-standup-report`](./skills/knowledge-and-pm-integrations/lark-workflow-standup-report/)：用于汇总指定日期的飞书日程与未完成任务，生成站会或日程待办摘要。
 - [`linear`](./skills/knowledge-and-pm-integrations/linear/)：需要通过 GraphQL API 创建、查询或更新 Linear issue、项目和状态流转时使用。
@@ -464,14 +473,14 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`landing-page-generator`](./skills/product-design/landing-page-generator/)：生成具备清晰文案、行动入口和可访问性的落地页。
 - [`product-manager-toolkit`](./skills/product-design/product-manager-toolkit/)：开展需求优先级排序、用户研究和产品需求文档编写。
 - [`product-strategist`](./skills/product-design/product-strategist/)：制定产品愿景、目标、市场分析和团队发展策略。
-- [`researcher`](./skills/product-design/researcher/)：设计用户访谈、可用性研究并分析定性证据。
+- [`researcher`](./skills/product-design/researcher/)：设计用户访谈、样本招募、调研问卷和定性分析方法，审查研究伦理。
 - [`review-animations`](./skills/product-design/review-animations/)：按高精度交互动效标准审查 CSS 过渡、关键帧与 Motion 动画代码（缓动曲线、300ms 时长上限、GPU 属性、可中断性与无障碍降级）。
 - [`saas-scaffolder`](./skills/product-design/saas-scaffolder/)：用于依据已验证产品需求搭建可演进的 SaaS 垂直切片，并覆盖鉴权、租户、计费、监控和验收。
 - [`trace`](./skills/product-design/trace/)：分析会话回放或行为日志时使用：行为模式、挫败信号、用户旅程和体验异常。
 - [`ui-design-system`](./skills/product-design/ui-design-system/)：创建和维护设计变量、组件规范及开发交接资料。
 - [`ui-taste`](./skills/product-design/ui-taste/)：依据视觉证据改进界面层次、一致性和交互状态。
 - [`ui-ux-pro-max`](./skills/product-design/ui-ux-pro-max/)：设计和审查网页、移动端及业务系统的界面体验。
-- [`ux-researcher-designer`](./skills/product-design/ux-researcher-designer/)：通过用户画像、旅程图和可用性研究验证设计。
+- [`ux-researcher-designer`](./skills/product-design/ux-researcher-designer/)：将已有用户研究资料整理为用户画像、旅程图、可用性任务和设计改进建议。
 - [`voice`](./skills/product-design/voice/)：设计用户调研或分析评论与反馈时使用：情绪、主题、趋势和可执行洞察。
 - [`web-design-guidelines`](./skills/product-design/web-design-guidelines/)：审查网页交互、无障碍、表单和响应式状态，输出带文件位置的修复项。
 
@@ -617,13 +626,13 @@ node bin/install-skills.js install
 如果在本地 Codex skills 目录里看到 `invalid SKILL.md`、`missing YAML frontmatter`、`metadata` 类型错误等警告，可以运行：
 
 ```bash
-python3 scripts/normalize_codex_skills.py ~/.codex/skills
+python3 scripts/normalize_codex_skills.py ~/.agents/skills
 ```
 
 Windows PowerShell 示例：
 
 ```powershell
-python scripts/normalize_codex_skills.py "$env:USERPROFILE\.codex\skills"
+python scripts/normalize_codex_skills.py "$env:USERPROFILE\.agents\skills"
 ```
 
 版本新鲜度校验建议采用“离线快照 + 本地比对”，避免逐个技能联网探测触发风控：

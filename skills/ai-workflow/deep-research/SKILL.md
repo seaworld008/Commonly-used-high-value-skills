@@ -2,13 +2,13 @@
 name: deep-research
 description: 'Produce source-backed research reports, literature reviews, or technical and market briefs when evidence tracking and a defined report format matter.'
 zh_description: "用于执行深度研究、资料收集、来源核验和综合分析。"
-version: "1.0.2"
+version: "1.0.3"
 author: "seaworld008"
 source: "in-house"
 source_url: ""
 tags: ["deep", "planning", "research", "workflow"]
 created_at: "2026-03-04"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 5
 complexity: "intermediate"
 ---
@@ -25,11 +25,11 @@ Create high-fidelity research reports with strict format control, evidence mappi
 4. Triage sources and build an evidence table
 5. Draft from the evidence table; add independent comparisons only for concrete gaps
 6. Merge relevant verified findings, enforce format compliance, verify citations
-7. Present draft for human review and iterate
+7. Deliver the requested report and identify unresolved evidence
 
 ## Core Workflow
 
-Copy this checklist and track progress:
+Use this checklist for dependencies that need tracking.
 
 ```
 Deep Research Progress:
@@ -41,21 +41,18 @@ Deep Research Progress:
 - [ ] Step 6: Evidence-based draft; optional independent comparison
 - [ ] Step 7: Evidence-filtered merge and format compliance
 - [ ] Step 8: Evidence and citation verification
-- [ ] Step 9: Present draft for human review and iterate
+- [ ] Step 9: Deliver the requested report and identify unresolved evidence
 ```
 
 ### Step 1: Intake and Format Contract
 
-Establish the report requirements before any research:
+Use the requested audience, decision, time range and output format.
+Infer routine defaults from the supplied materials. Ask about a missing
+constraint only if it changes the investigation or the usefulness of
+the result. A narrow factual decision can use the shorter `research`
+workflow. Keep working notes private unless a separate file is requested.
 
-- Confirm audience, purpose, scope, time range, and geography
-- Lock output format: Markdown, DOCX, slides, or user-provided template
-- Capture required sections and exact formatting rules
-- Confirm citation style (footnotes, inline, numbered, APA, etc.)
-- Confirm length targets per section
-- Ask for any existing style guide or sample report
-
-Create a concise report spec file:
+For a structured report, select the relevant fields from this checklist.
 
 ```
 Report Spec:
@@ -179,20 +176,19 @@ Verify traceability:
 
 Use [references/completeness_review_checklist.md](references/completeness_review_checklist.md).
 
-### Step 9: Present Draft for Human Review and Iterate
+### Step 9: Deliver the requested report
 
-Present the draft as a reviewable version:
-
-- Emphasize that format compliance and factual accuracy need human review
-- Accept edits to format, structure, and scope
-- If the user provides another AI output, cross-compare claims against sources and merge relevant verified findings
+Return the completed report with uncertainties linked to the affected
+claims. For an explicitly iterative assignment, identify the decisions
+still open for review. If another draft is supplied, check material
+disagreements against primary evidence before merging the conclusions.
 
 ## Output Requirements
 
 - Match the requested language and tone
 - Preserve technical terms in English
 - Respect the report spec and formatting rules
-- Include a references section or bibliography
+- Use the requested citation style and keep supporting evidence easy to locate
 
 ## Reference Files
 

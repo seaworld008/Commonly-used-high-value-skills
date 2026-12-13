@@ -1,15 +1,15 @@
 ---
 name: research
-description: 'Research a bounded question using primary sources and produce a cited, actionable Markdown note.'
+description: 'Answer a bounded research question. Use for a short technical decision note with primary sources, version checks and a clearly stated conclusion.'
 zh_description: "围绕明确问题核对一手证据，生成带引用、可用于决策的 Markdown 笔记。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Matt Pocock"
 source: "github:mattpocock/skills"
 source_url: "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/research/SKILL.md"
 license: "MIT"
 tags: ["research", "evidence", "documentation"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -65,6 +65,24 @@ The selected version supports the proposed configuration.
 - Cross-check: link to the corresponding interface definition.
 - Open point: verify the same behavior in the deployed build.
 ```
+
+## Resolve disagreement between sources
+
+A release note introduces an option, the current manual documents it
+and the project's pinned executable rejects it. Separate the product
+claim from the question of whether the project can use it today.
+
+| Evidence | What it can establish |
+| --- | --- |
+| Versioned release note | The announced scope and version of the change. |
+| Project lockfile | The dependency selected for a reproducible install. |
+| Actual executable and help output | The version and interface available in this environment. |
+
+Check that the command resolves to the expected binary. If it does,
+report whether the feature requires an upgrade or an alternative.
+If it does not, explain the mismatch and limit the recommendation to
+the verified environment. A requested note can stay in the response
+unless a separate document is part of the deliverable.
 
 ## Verify the result
 

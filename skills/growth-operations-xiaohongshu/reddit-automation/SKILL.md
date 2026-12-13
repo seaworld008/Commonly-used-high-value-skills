@@ -1,15 +1,15 @@
 ---
 name: reddit-automation
-description: 'Find relevant Reddit discussions and draft useful, affiliation-disclosed replies for human review.'
+description: 'Draft Reddit replies for human review. Use when researching relevant community threads, checking posting rules or preparing transparent responses with affiliation disclosed.'
 zh_description: "查找相关 Reddit 讨论，起草有帮助且披露关联关系的回复供人工审核。"
-version: "1.0.0"
+version: "1.0.1"
 author: "doany.ai"
 source: "github:flowkit-labs/skills"
 source_url: "https://github.com/flowkit-labs/skills/blob/90c852bee7aaf90a914b0ac066264a12690ed8ac/reddit-automation/SKILL.md"
 license: "MIT"
 tags: ["reddit", "community", "drafting"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -64,6 +64,24 @@ Draft: Choose the order ID as the key. Export a backup, then compare row totals.
 Disclosure if a tool is mentioned: I work on <tool>.
 Review: confirm the community permits that mention.
 ```
+
+## Decide whether a thread deserves a reply
+
+Read the original question, accepted solutions and community rules before
+drafting. Check whether the author wants troubleshooting, a comparison
+or direct experience. A matching keyword alone gives little evidence of
+intent.
+
+| Thread context | Drafting decision |
+| --- | --- |
+| Existing answer resolves the issue | Skip unless a verifiable correction would materially help. |
+| Community prohibits promotion | Avoid promotional drafts and respect restrictions on participation. |
+| User asks for a reproducible example | Offer a small example and disclose relevant affiliations. |
+| A claim requires personal experience | Omit it unless the user supplied that experience. |
+
+For each retained draft include the thread link, the unanswered point
+and the basis for any factual claim. Remove tracking parameters and
+unnecessary product links. Leave account actions to the account owner.
 
 ## Verify the result
 

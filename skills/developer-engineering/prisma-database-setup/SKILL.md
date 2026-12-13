@@ -1,15 +1,15 @@
 ---
 name: prisma-database-setup
-description: Handle the Prisma database setup compatibility request and route ORM configuration or connection repair to version-matched docs.
+description: 'Repair Prisma ORM connections for an existing database. Use when explicitly invoking this compatibility entry for schema, client generation or environment wiring.'
 zh_description: "兼容既有 Prisma 数据库设置入口，将 ORM 配置和连接修复转到匹配版本的流程。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Prisma"
 source: "github:prisma/skills"
 source_url: "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-database-setup/SKILL.md"
 license: "MIT"
 tags: ["prisma", "database", "orm"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 disable-model-invocation: true
@@ -20,8 +20,8 @@ disable-model-invocation: true
 ## When to use
 
 Use when the user or an existing workflow explicitly invokes `prisma-database-setup`.
-The upstream replacement is `prisma-orm-setup`. Use its version-matched instructions for
-the actual setup.
+The upstream replacement is `prisma-orm-setup`. If available, consult its version-matched instructions. Otherwise use
+the project evidence and official setup guide below without installing another skill.
 
 ## Workflow
 
@@ -63,6 +63,23 @@ Inspect: package.json, lockfile, prisma.config and schema
 Confirm: provider, Prisma ORM major, intended database and environment
 Verify: installed Prisma schema check and a read-only application query
 ```
+
+## Localize a connection mismatch
+
+Start from the same workspace package as the failing application. Record
+the resolved client import, schema location and variable names read by
+the runtime. Keep secret values out of command output.
+
+| Observation | Investigation |
+| --- | --- |
+| CLI validates but client import fails | Compare generated output location, package exports and the app's build artifact. |
+| Local process connects but the deployed app fails | Compare runtime environment binding, network path and driver compatibility. |
+| Connection succeeds but expected tables are absent | Confirm the database and schema identity before proposing migration work. |
+
+A successful local query cannot establish deployed access. If the
+request is only to restore connectivity, leave provisioning and schema
+writes out of the repair. Check whether a code generation step would
+overwrite tracked files before rerunning it.
 
 ## Verify the result
 

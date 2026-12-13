@@ -2,14 +2,14 @@
 name: prisma-client-api
 description: 'Use when writing or reviewing Prisma Client queries, relation writes, transaction boundaries, filters, pagination, or raw SQL in a Prisma project.'
 zh_description: "用于 Prisma Client 查询、关联写入、事务、分页与原生 SQL 审查。"
-version: "1.0.0"
+version: "1.0.1"
 author: Prisma
 source: "github:prisma/skills"
 source_url: "https://github.com/prisma/skills/tree/1123817e60d15ca0f3af91878923241dee7e3b09/prisma-client-api"
 license: MIT
 tags: ["prisma", "database", "typescript", "transactions", "migration"]
 created_at: "2026-09-22"
-updated_at: "2026-09-22"
+updated_at: "2026-12-13"
 quality: 4
 complexity: advanced
 ---
@@ -217,9 +217,9 @@ references/client-methods.md     - $connect, $disconnect, $on, $extends
 
 ## Resources
 
-- [Prisma Client API Reference](https://www.prisma.io/docs/orm/reference/prisma-client-reference)
-- [CRUD Operations](https://www.prisma.io/docs/orm/prisma-client/queries/crud)
-- [Filtering and Sorting](https://www.prisma.io/docs/orm/prisma-client/queries/filtering-and-sorting)
+- [Prisma Client API Reference](https://www.prisma.io/docs/orm/v7/reference/prisma-client-reference)
+- [CRUD Operations](https://www.prisma.io/docs/orm/v7/prisma-client/queries/crud)
+- [Filtering and Sorting](https://www.prisma.io/docs/orm/v7/prisma-client/queries/filtering-and-sorting)
 
 ## How to Use
 

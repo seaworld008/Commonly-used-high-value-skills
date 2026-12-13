@@ -1,15 +1,15 @@
 ---
 name: ios-design
-description: 'Design and review iPhone interfaces for native navigation, safe areas, Dynamic Type, VoiceOver, and input behavior.'
+description: 'Design native iOS flows. Use when a SwiftUI or UIKit screen needs navigation, keyboard handling, safe areas, Dynamic Type or VoiceOver review.'
 zh_description: "设计或审查 iPhone 界面的导航、安全区、动态字体、旁白与输入交互。"
-version: "1.0.0"
+version: "1.0.1"
 author: "seaworld008"
 source: "in-house"
 source_url: ""
 license: "MIT"
 tags: ["ios", "swiftui", "accessibility"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -62,6 +62,24 @@ Action: submit an invalid field, then enable VoiceOver
 Expected: inline error visible, focus lands on the error, Save stays reachable
 ```
 
+## Reproduce a lost edit
+
+Open a saved contact, change its name and present a second sheet for
+choosing a photo. Cancel only the picker. The draft should survive and
+focus should return to the photo control. Now cancel the entire edit
+and reopen the contact to check which values persisted.
+
+| Variation | Observation that changes the fix |
+| --- | --- |
+| Larger text moves Save offscreen | Check scrolling and the order of actions before shrinking text. |
+| Returning from the picker resets the form | Inspect draft ownership and view identity across presentations. |
+| The error is visible but silent | Inspect the accessibility tree and focus after the failed submit. |
+
+Repeat the failing step with the keyboard open and the device rotated.
+Distinguish a clipped control from a control covered by the keyboard.
+A screenshot can demonstrate clipping. It cannot establish the spoken
+order, so record what VoiceOver actually announces when available.
+
 ## Verify the result
 
 - Capture tested device, OS version, appearance, text size and scenario.
@@ -70,5 +88,6 @@ Expected: inline error visible, focus lands on the error, Save stays reachable
 
 ## References
 
+- [Edit-session test sheet](references/edit-session.md)
 - [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
 - [Uizze domain distribution](https://uizze.sh/.well-known/agent-skills/index.json)

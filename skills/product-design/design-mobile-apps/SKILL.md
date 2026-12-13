@@ -1,15 +1,15 @@
 ---
 name: design-mobile-apps
-description: Design or revise mobile app screens with Sleek and translate approved designs into React Native or HTML.
+description: Design mobile screens with Sleek. Use when creating or revising a Sleek project or converting an approved screen into React Native or HTML.
 zh_description: "使用 Sleek 设计或迭代移动端界面，并落地为 React Native 或 HTML。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Sleek"
 source: "github:designed-by-ai/skills"
 source_url: "https://github.com/designed-by-ai/skills/blob/f47b51b1bccec1eb6394709edd0230db0c32863f/skills/design-mobile-apps/SKILL.md"
 license: "MIT"
 tags: ["mobile", "design", "sleek"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -60,6 +60,24 @@ with fake order data. Evaluate the spacing and flow before creating downstream c
 ```bash
 curl --fail --silent --show-error https://sleek.design/api/v1/spec.json -o sleek-openapi.json
 ```
+
+## Translate an approved screen into behavior
+
+For a saved-items screen, separate the layout in the design from the data
+the client must load. Map each layer to an existing component and note
+which interactions have no representation in the still image.
+
+| Design detail | Implementation check |
+| --- | --- |
+| Fixed bottom action | Verify keyboard, safe area and the last scrollable item. |
+| Thumbnail grid | Keep item positions stable on slow image loads and failure. |
+| Selected state | Verify selection survives a refresh or reports invalidated items. |
+| Empty collection | Distinguish an empty result from a failed request. |
+
+When only a screenshot is available, label unobserved gestures and
+navigation as assumptions. Use the supplied view for local implementation
+when sufficient. Avoid uploading project data or creating another remote
+screen merely to obtain a design ID.
 
 ## Verify the result
 

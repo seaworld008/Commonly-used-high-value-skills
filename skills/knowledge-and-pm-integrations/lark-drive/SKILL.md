@@ -1,15 +1,15 @@
 ---
 name: lark-drive
-description: '管理飞书 Drive 云空间文件、目录、元数据、权限和版本，以及 Word/Markdown/Excel/CSV/PPTX 导入导出。搜索文件或解析资源链接时使用；文档正文编辑转对应文档技能。'
+description: 'Find and manage Feishu/Lark Drive files and folders. Use for metadata, sharing, permissions, versions, moves and file import or export.'
 zh_description: "用于搜索、读取和管理飞书云空间文件与权限。"
-version: "1.0.19"
+version: "1.0.20"
 author: larksuite
 source: "github:larksuite/cli"
 source_url: "https://github.com/larksuite/cli/tree/7beffb086d7fa3c5b843d8affa7c089f49cfc65e/skills/lark-drive"
 license: MIT
 tags: [feishu, lark, lark-cli, drive, files]
 created_at: "2026-05-19"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 4
 complexity: intermediate
 metadata:

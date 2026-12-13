@@ -1,15 +1,15 @@
 ---
 name: subagent-driven-development
-description: Use when executing implementation plans with independent tasks in the current session
+description: Coordinate implementation and reviews across authorized subagents. Use when an existing plan has independent tasks with clear ownership and shared acceptance criteria.
 zh_description: "协调独立子任务的实现、审查和结果集成。"
-version: "1.0.9"
+version: "1.0.10"
 author: seaworld008
 source: "github:obra/superpowers"
 source_url: "https://github.com/obra/superpowers/blob/8ca22dba9a94f28898bbce59f2537ff4d87c747d/skills/subagent-driven-development/SKILL.md"
 license: MIT
 tags: ["development", "driven", "planning", "subagent", "workflow"]
 created_at: "2026-03-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 3
 complexity: intermediate
 ---
@@ -22,10 +22,14 @@ Execute plan by dispatching a fresh implementer subagent per task, a task review
 
 **Core principle:** Fresh subagent per task + task review (spec + quality) + broad final review = high quality, fast iteration
 
-**Narration:** between tool calls, narrate at most one short line — the
-ledger and the tool results carry the record.
+Before assigning work, verify the target checkout and branch, record
+existing edits, and pass plan-wide constraints with each task. Confirm
+which files each worker owns and whether workers may commit. Reconcile
+their changes against the starting revision before integrating.
 
-**Continuous execution:** Do not pause to check in with your human partner between tasks. Execute all tasks from the plan without stopping. The only reasons to stop are the four named below, or all tasks complete. "Should I continue?" prompts and progress summaries waste their time — they asked you to execute the plan, so execute it.
+Continue independent tasks while a decision is pending. Respect requests
+to pause or work alone. Report material progress, risks and unresolved
+decisions at the level requested by the user and host.
 
 **Resolve routine decisions.** Use the specification, repository evidence and
 current authorization for reversible implementation choices. Record material

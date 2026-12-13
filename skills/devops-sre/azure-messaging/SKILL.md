@@ -1,15 +1,15 @@
 ---
 name: azure-messaging
-description: 'Diagnose Azure Event Hubs and Service Bus SDK connectivity, authentication, processing, and reliability.'
+description: 'Diagnose Azure Service Bus or Event Hubs consumers. Use when messages repeat, partitions lag, locks expire, checkpoints stall or SDK connections fail.'
 zh_description: "排查 Azure Event Hubs 与 Service Bus 的连接、认证、消费和可靠性问题。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-messaging/SKILL.md"
 license: "MIT"
 tags: ["azure", "messaging", "service-bus"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -57,6 +57,25 @@ Service Bus receipt: delivery count, lock duration, dead-letter reason
 Event Hubs receipt: partition, consumer group, checkpoint age, lag
 Acceptance: process a fixture twice and verify one intended downstream effect
 ```
+
+## Distinguish duplicate work from duplicate delivery
+
+Trace a synthetic event with a stable business ID. Keep the producer
+attempt, broker delivery and durable side effect as separate observations.
+A consumer may complete its write and then fail before recording progress.
+
+| Symptom | Evidence to compare |
+| --- | --- |
+| Service Bus message returns | Delivery count, processing duration, lock renewal and settlement outcome. |
+| Event Hubs partition replays | Partition and offset, last persisted checkpoint, owner changes and restart time. |
+| Distinct broker records carry one business ID | Producer retries and the idempotency key used by the receiver. |
+
+In a disposable test consumer, interrupt processing after writing the
+result and before confirming progress. Restart and verify that replay
+does not duplicate the business effect. Keep the production consumer
+group, dead-letter queue and checkpoints untouched during diagnosis.
+
+A useful duplicate-delivery assertion checks one committed result for two processing attempts on the same business key.
 
 ## Verify the result
 

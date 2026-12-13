@@ -1,15 +1,15 @@
 ---
 name: azure-deploy
-description: 'Deploy an already-prepared Azure application using its verified azd, Bicep, or Terraform workflow.'
+description: 'Deploy a prepared Azure project. Use when shipping a validated artifact or applying an authorized azd, Bicep or Terraform plan to a known environment.'
 zh_description: "使用已验证的 azd、Bicep 或 Terraform 工作流部署已准备好的 Azure 应用。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-deploy/SKILL.md"
 license: "MIT"
 tags: ["azure", "deployment", "iac"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -59,6 +59,24 @@ az account show --query "{tenant:tenantId,subscription:id}" --output json
 azd env list
 azd deploy --help
 ```
+
+## Recover after a lost deployment response
+
+A CI job times out while the service still answers health probes. Record
+the deployment ID, package digest and expected application revision.
+Check control-plane status and the revision actually serving traffic
+before attempting another deploy.
+
+| Observed state | Decision |
+| --- | --- |
+| Operation still running | Follow the same operation to completion and avoid competing writes. |
+| New revision exists with no traffic | Check rollout policy, startup diagnostics and health on that revision. |
+| Healthy endpoint serves the old revision | Inspect slot, routing weights and cache behavior. |
+| Mixed revisions return different results | Compare a safe request per revision and record affected traffic. |
+
+Where a previous package is available, verify schema compatibility before
+a code rollback. If a data migration is irreversible, isolate that decision
+from the application deployment and describe the unresolved recovery risk.
 
 ## Verify the result
 

@@ -1,15 +1,15 @@
 ---
 name: lark-wiki
-description: '管理飞书知识空间、成员和文档节点，查询或调整节点层级。支持飞书或 doubao.com 的 /wiki/ 链接和 token；文件上传转 lark-drive，正文编辑转 lark-doc。'
-zh_description: "飞书知识库：管理知识空间、空间成员和文档节点。"
-version: "1.0.12"
+description: 'Manage Feishu/Lark Wiki spaces, members and node hierarchy. Use for moving or listing /wiki/ nodes and resolving their document tokens. For body edits use lark-doc.'
+zh_description: "管理飞书知识空间、成员和节点层级，查询、移动或解析 Wiki 节点。"
+version: "1.0.13"
 author: larksuite
 source: "github:larksuite/cli"
 source_url: "https://github.com/larksuite/cli/tree/7beffb086d7fa3c5b843d8affa7c089f49cfc65e/skills/lark-wiki"
 license: MIT
 tags: [feishu, lark, lark-cli, wiki, knowledge-base]
 created_at: "2026-05-19"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 4
 complexity: intermediate
 metadata:
@@ -83,7 +83,6 @@ Shortcut 是对常用操作的高级封装（`lark-cli wiki +<verb> [flags]`）�
 - 用户场景默认优先 `--member-type=openid`：用 `lark-cli contact +search-user --query "<姓名/邮箱/手机号>" --format json` 获取 `open_id`。
 - 群组场景使用 `--member-type=openchat`：用 `lark-cli im +chat-search --query "<群名关键词>" --format json` 获取 `chat_id`。
 - 应用场景使用 `--member-type=appid`：`--member-id` 传应用 ID，格式通常为 `cli_xxx`。
-- `userid` / `unionid` 只在下游明确要求时才使用；先拿到 `open_id`，再调用 `lark-cli api GET /open-apis/contact/v3/users/<open_id> --params '{"user_id_type":"open_id"}' --format json` 读取 `user_id` / `union_id`。
 - 部门场景使用 `--member-type=opendepartmentid`：当前 CLI 没有 shortcut，需调用 `lark-cli api POST /open-apis/contact/v3/departments/search --as user --params '{"department_id_type":"open_department_id"}' --data '{"query":"<部门名>"}'` 获取 `open_department_id`。
 - 只有在目标类型和身份都已确认可行后，才调用 `lark-cli wiki +member-add`。对于部门场景，这意味着必须是 `--as user`。
 

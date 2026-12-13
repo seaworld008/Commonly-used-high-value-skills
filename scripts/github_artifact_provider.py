@@ -34,6 +34,16 @@ CANONICAL_LICENSE_NORMALIZED_SHA256 = {
     # Match the whole text; headings or isolated grant phrases are insufficient.
     "146bec5e3de3d6ea981bc4bf22ee415c048af0f54a22205cf0aeb5d68ad588a3": "Apache-2.0",
     "95cef6332b35354c12f9d666ab9ff47002e6f7ef937924896882b2e0cdb7a0d6": "Apache-2.0",
+    # openai/skills@49f948fa nested licenses. Apache application appendix
+    # variants use Microsoft's copyright or escape the apostrophe in Don't.
+    "c0cbb0c3b73641c40f9bd9467af77f37a0d978fb92b2891fa5134fa93828c3aa": "Apache-2.0",
+    "8fc5a99a0386f8b6d44bdd6f1bcfacef3c5ebd81cc82908ba770feb3be514f09": "Apache-2.0",
+    # Complete MIT text with the Notion Labs and Vercel copyright lines.
+    "1505e112416ffb6e982c1714d1ea263744da5a96283a643d850354e417cccee5": "MIT",
+    "6004fbe17478e3b132573679c8c0769a66d009c2d001e6ebe97fa7bd376472f1": "MIT",
+    # NousResearch/hermes-agent@0d114645. Preserve the full notice about
+    # Google OAuth credentials. Changed license checkpoints still block sync.
+    "fe585d62b884542722840e8065442bf5a814445c7cb7be9b9f9552ca177e65b7": "MIT",
     "78f11354a160ad5309cb9d24f8c4385dc807d9d098e8d8878f8732a5c2d395cd": (
         "BSD-2-Clause"
     ),

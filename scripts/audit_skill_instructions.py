@@ -18,6 +18,9 @@ import yaml
 DESCRIPTION_LIMIT = 240
 ENTRY_LINE_LIMIT = 500
 RULES = {
+    "forced_model_default": re.compile(r"always use `claude-[a-z0-9.-]+` unless the user explicitly names a different model", re.I),
+    "attempt_count_gate": re.compile(r"don't attempt fix #4 without architectural discussion", re.I),
+    "universal_creation_gate": re.compile(r"先完整执行创建工作流.{0,8}简单任务不是跳过的理由"),
     "probability_trigger": re.compile(r"(?:even (?:a|an) )?1% chance.*skill", re.I),
     "universal_invocation": re.compile(r"requiring skill invocation before ANY response", re.I),
     "model_authoring_override": re.compile(r"Author for Opus [\d.]+ defaults", re.I),

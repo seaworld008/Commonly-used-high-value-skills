@@ -13,7 +13,9 @@ Usage:
 import sys
 import urllib.request
 import urllib.parse
-import xml.etree.ElementTree as ET
+from defusedxml import ElementTree as ET
+
+MAX_FEED_BYTES = 8 * 1024 * 1024
 
 NS = {'a': 'http://www.w3.org/2005/Atom'}
 
@@ -25,15 +27,15 @@ def search(query=None, author=None, category=None, ids=None, max_results=5, sort
     else:
         parts = []
         if query:
-            parts.append(f'all:{urllib.parse.quote(query)}')
+            parts.append(f'all:{query}')
         if author:
-            parts.append(f'au:{urllib.parse.quote(author)}')
+            parts.append(f'au:{author}')
         if category:
             parts.append(f'cat:{category}')
         if not parts:
             print("Error: provide a query, --author, --category, or --id")
             sys.exit(1)
-        params['search_query'] = '+AND+'.join(parts)
+        params['search_query'] = ' AND '.join(parts)
 
     params['max_results'] = str(max_results)
 
@@ -41,13 +43,17 @@ def search(query=None, author=None, category=None, ids=None, max_results=5, sort
     params['sortBy'] = sort_map.get(sort, sort)
     params['sortOrder'] = 'descending'
 
-    url = "https://export.arxiv.org/api/query?" + "&".join(f"{k}={v}" for k, v in params.items())
+    url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode(params)
 
     req = urllib.request.Request(url, headers={'User-Agent': 'HermesAgent/1.0'})
     with urllib.request.urlopen(req, timeout=15) as resp:
-        data = resp.read()
+        data = resp.read(MAX_FEED_BYTES + 1)
+    if len(data) > MAX_FEED_BYTES:
+        raise ValueError("arXiv feed exceeds 8 MiB. Narrow the query or lower --max.")
 
-    root = ET.fromstring(data)
+    root = ET.fromstring(data, forbid_dtd=True)
+    if root.tag != f"{{{NS['a']}}}feed":
+        raise ValueError("Expected an arXiv Atom feed")
     entries = root.findall('a:entry', NS)
 
     if not entries:
@@ -62,20 +68,18 @@ def search(query=None, author=None, category=None, ids=None, max_results=5, sort
         title = entry.find('a:title', NS).text.strip().replace('\n', ' ')
         raw_id = entry.find('a:id', NS).text.strip()
         full_id = raw_id.split('/abs/')[-1] if '/abs/' in raw_id else raw_id
-        arxiv_id = full_id.split('v')[0]  # base ID for links
         published = entry.find('a:published', NS).text[:10]
         updated = entry.find('a:updated', NS).text[:10]
         authors = ', '.join(a.find('a:name', NS).text for a in entry.findall('a:author', NS))
         summary = entry.find('a:summary', NS).text.strip().replace('\n', ' ')
         cats = ', '.join(c.get('term') for c in entry.findall('a:category', NS))
 
-        version = full_id[len(arxiv_id):] if full_id != arxiv_id else ""
         print(f"{i+1}. {title}")
-        print(f"   ID: {arxiv_id}{version} | Published: {published} | Updated: {updated}")
+        print(f"   ID: {full_id} | Published: {published} | Updated: {updated}")
         print(f"   Authors: {authors}")
         print(f"   Categories: {cats}")
         print(f"   Abstract: {summary[:300]}{'...' if len(summary) > 300 else ''}")
-        print(f"   Links: https://arxiv.org/abs/{arxiv_id} | https://arxiv.org/pdf/{arxiv_id}")
+        print(f"   Links: https://arxiv.org/abs/{full_id} | https://arxiv.org/pdf/{full_id}")
         print()
 
 

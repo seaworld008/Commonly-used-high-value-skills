@@ -2,13 +2,13 @@
 name: find-skills
 description: 'Use when users do not know which skill fits a task, need to search installed skills or public skill catalogs, compare candidates, or decide whether to install one.'
 zh_description: "在已安装技能和公开技能目录中检索、比较候选，帮助判断用哪个技能或是否安装。"
-version: "1.1.3"
+version: "1.1.4"
 author: "seaworld008"
 source: "in-house"
 source_url: ""
 tags: ["find", "planning", "skills", "workflow"]
 created_at: "2026-03-15"
-updated_at: "2026-11-25"
+updated_at: "2026-12-13"
 quality: 4
 complexity: "intermediate"
 ---
@@ -31,13 +31,16 @@ complexity: "intermediate"
 ## 检索顺序 / Search Order
 
 1. **宿主已提供的技能**：先看当前会话的技能列表或宿主的技能搜索工具。已有能力优先，不为同一意图再装一个。
-2. **本仓库目录**：在仓库或已安装副本中按功能检索，而不是只按名称。
+2. **本仓库目录** 在源码目录使用只读搜索，或在已安装命令中使用 `high-value-skills search`。
 
    ```bash
-   # 在仓库根目录执行；catalog.json 由生成器维护
-   python3 -c "import json;[print(s['path'],'|',s['description']) for s in json.load(open('docs/catalog.json'))['skills'] if 'pdf' in (s['name']+s['description']).lower()]"
-   rg -n -i --glob 'SKILL.md' '^description:.*(pdf|form)' skills/
+   node bin/install-skills.js search "Azure KQL" --json
+   node bin/install-skills.js search 动态字体 --category product-design
    ```
+
+   目录按名称、标签和中英文描述匹配全部关键词。找不到时可缩短关键词。
+   核对候选技能的适用范围和显式调用标记。目录包含可供选择的技能，
+   具体客户端是否已加载它们，仍需查询该客户端。
 
 3. **公开目录**：只有前两步没有覆盖时才查询，例如 skills.sh 或 ClawHub。先运行 `--help`
    确认当前 CLI 的子命令和参数，命令名可能随版本变化：

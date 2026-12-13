@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/obra/superpowers",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-12-13",
     "note": "Curated from obra/superpowers after validating current upstream paths and recent popularity/discovery signals."
   },
   "official_references": [
@@ -49,9 +49,9 @@
         "repo": "obra/superpowers",
         "path": "skills/dispatching-parallel-agents/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
         "path_commit": "6dbbbda3baeff8407f3dddb0cc9e8a9495a273bc"
       },
@@ -77,17 +77,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
             "path_commit": "6dbbbda3baeff8407f3dddb0cc9e8a9495a273bc",
             "content_sha256": "cca0dcfd13114a9c37be8d0f21c974e168979ee393b2479a333f604d3ab412d2",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -120,11 +120,11 @@
         "repo": "obra/superpowers",
         "path": "skills/executing-plans/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
-        "path_commit": "22f0b463e7a5e579904dd6211a520321035526f7"
+        "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -148,17 +148,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-            "path_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-            "content_sha256": "ea86efc7056b5bd9381f3463e711053ab7f5adc53c90991d96932ec615420cdb",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "content_sha256": "31a7cb5f838c83d8917057f8d876a879b93c2b217e03d76a544137ee7095bcdf",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -168,7 +168,7 @@
         {
           "path": "skills/ai-workflow/executing-plans/SKILL.md",
           "owner": "executing-plans",
-          "sha256": "ea86efc7056b5bd9381f3463e711053ab7f5adc53c90991d96932ec615420cdb",
+          "sha256": "31a7cb5f838c83d8917057f8d876a879b93c2b217e03d76a544137ee7095bcdf",
           "mode": "100644"
         },
         {
@@ -191,11 +191,11 @@
         "repo": "obra/superpowers",
         "path": "skills/finishing-a-development-branch/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
-        "path_commit": "b36e0829c6d0140e93cfef2ca599b1b07d4a7797"
+        "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "kind": "mirror",
       "sync_mode": "monitor",
@@ -219,17 +219,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-            "path_commit": "b36e0829c6d0140e93cfef2ca599b1b07d4a7797",
-            "content_sha256": "ba3989bee93cee8a9bd77ca43476f22ffef34a048f6b97d7b8f2ffb199646a6a",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "content_sha256": "c445cbb3923465463b4bf519dfe107d765d2a3d869b664dca799ff9ec44ac4a5",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -239,7 +239,7 @@
         {
           "path": "skills/ai-workflow/finishing-a-development-branch/SKILL.md",
           "owner": "finishing-a-development-branch",
-          "sha256": "ba3989bee93cee8a9bd77ca43476f22ffef34a048f6b97d7b8f2ffb199646a6a",
+          "sha256": "c445cbb3923465463b4bf519dfe107d765d2a3d869b664dca799ff9ec44ac4a5",
           "mode": "100644"
         },
         {
@@ -261,9 +261,9 @@
         "repo": "obra/superpowers",
         "path": "skills/receiving-code-review/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
         "path_commit": "3fb75974186ea7fada621d8ab77b3b02169baf57"
       },
@@ -289,17 +289,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
             "path_commit": "3fb75974186ea7fada621d8ab77b3b02169baf57",
             "content_sha256": "b1a30cc41faaf640c0f9947deecf504b5c5c3b6f16f21ab3c9da0a7b132c16f7",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -331,11 +331,11 @@
         "repo": "obra/superpowers",
         "path": "skills/requesting-code-review/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
-        "path_commit": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
+        "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -359,17 +359,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-            "path_commit": "bb92a77741419a4ab5f06e711a283343f1ada0c3",
-            "content_sha256": "4af82668e6ca2307a7dc139f40a4e1441c6808295251bfeff7a56fc867303c68",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "content_sha256": "9dc3ea6e0bb73e624c1e812ee8740f63ef7c384ee2ff6c8ea71346b066e2e577",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -401,7 +401,7 @@
         {
           "path": "skills/ai-workflow/requesting-code-review/SKILL.md",
           "owner": "requesting-code-review",
-          "sha256": "4af82668e6ca2307a7dc139f40a4e1441c6808295251bfeff7a56fc867303c68",
+          "sha256": "9dc3ea6e0bb73e624c1e812ee8740f63ef7c384ee2ff6c8ea71346b066e2e577",
           "mode": "100644"
         },
         {
@@ -429,11 +429,11 @@
         "repo": "obra/superpowers",
         "path": "skills/subagent-driven-development/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
-        "path_commit": "22f0b463e7a5e579904dd6211a520321035526f7"
+        "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -472,17 +472,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-            "path_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-            "content_sha256": "e7bb1794d0beb4bab0febd160a1886cdfc7fcf0281ad39292dc024b81ff99341",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "content_sha256": "af5f8c3ae91dcd52fc068d09652ca36ffd9ef89feb525eea56b62385fd5fff3b",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -524,13 +524,13 @@
         {
           "path": "skills/ai-workflow/subagent-driven-development/EXTENDED.md",
           "owner": "subagent-driven-development",
-          "sha256": "7884965876ddca370741e1278912b704287532154b69c9a2451bdedda9880385",
+          "sha256": "cd235ea2f54c52c908876ad3dcd0000540bb82e50885ebbbc0638e86503c1e1f",
           "mode": "100644"
         },
         {
           "path": "skills/ai-workflow/subagent-driven-development/SKILL.md",
           "owner": "subagent-driven-development",
-          "sha256": "e7bb1794d0beb4bab0febd160a1886cdfc7fcf0281ad39292dc024b81ff99341",
+          "sha256": "af5f8c3ae91dcd52fc068d09652ca36ffd9ef89feb525eea56b62385fd5fff3b",
           "mode": "100644"
         },
         {
@@ -542,13 +542,13 @@
         {
           "path": "skills/ai-workflow/subagent-driven-development/implementer-prompt.md",
           "owner": "subagent-driven-development",
-          "sha256": "81dd9d5a3fb0b09b96b5829f03b9796842f3199ef7591d1ba1c2db2a515f64d0",
+          "sha256": "429e9ed226c8ff809ad6ad34ee06e73dee08166ac20805c7c6fcc14a8a798389",
           "mode": "100644"
         },
         {
           "path": "skills/ai-workflow/subagent-driven-development/re-review-prompt.md",
           "owner": "subagent-driven-development",
-          "sha256": "0828a5e9cbb12ba49f14621dd8c3953c48c0fc383e75bb5494f055ed0d6d824f",
+          "sha256": "34e8171fbee601800f17940f6ee1e14ade0be3a30eca1a3647280229a28919ea",
           "mode": "100644"
         },
         {
@@ -560,7 +560,7 @@
         {
           "path": "skills/ai-workflow/subagent-driven-development/task-reviewer-prompt.md",
           "owner": "subagent-driven-development",
-          "sha256": "bfed55c8f19d0ff6ed57b0fe09127c92890e9311c6c73917129598826bf9ebe8",
+          "sha256": "c8908420b974db97aa5faa95afc775016b851fe262c8230c22c1b837619de86d",
           "mode": "100644"
         },
         {
@@ -583,11 +583,11 @@
         "repo": "obra/superpowers",
         "path": "skills/systematic-debugging/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
-        "path_commit": "bb92a77741419a4ab5f06e711a283343f1ada0c3"
+        "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "kind": "mirror",
       "sync_mode": "monitor",
@@ -636,17 +636,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-            "path_commit": "bb92a77741419a4ab5f06e711a283343f1ada0c3",
-            "content_sha256": "9d7896c3497e1b295a9aca2897599dde055f71591ae2e6661ea210b296c2d0c9",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "content_sha256": "2ab1cec7380c2935d1c5fdf62d339d600f5d18d9014dd89f301cca7f883a6a27",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -656,7 +656,7 @@
         {
           "path": "skills/developer-engineering/systematic-debugging/SKILL.md",
           "owner": "systematic-debugging",
-          "sha256": "9d7896c3497e1b295a9aca2897599dde055f71591ae2e6661ea210b296c2d0c9",
+          "sha256": "2ab1cec7380c2935d1c5fdf62d339d600f5d18d9014dd89f301cca7f883a6a27",
           "mode": "100644"
         },
         {
@@ -708,11 +708,11 @@
         "repo": "obra/superpowers",
         "path": "skills/using-git-worktrees/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
-        "path_commit": "bc868020bbcec32bbaf9d6b51fa0538dba0b487f"
+        "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -736,17 +736,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-            "path_commit": "bc868020bbcec32bbaf9d6b51fa0538dba0b487f",
-            "content_sha256": "e54d6f902f2627516cdf2efafc911892c137eaf72b41b06993ee5b1cd8ba43df",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "content_sha256": "16fd53ec1c332cca4299d0fa6622a46054c0dbf171e9cdeebb8774b30a9985e8",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -778,7 +778,7 @@
         {
           "path": "skills/ai-workflow/using-git-worktrees/SKILL.md",
           "owner": "using-git-worktrees",
-          "sha256": "e54d6f902f2627516cdf2efafc911892c137eaf72b41b06993ee5b1cd8ba43df",
+          "sha256": "16fd53ec1c332cca4299d0fa6622a46054c0dbf171e9cdeebb8774b30a9985e8",
           "mode": "100644"
         },
         {
@@ -806,9 +806,9 @@
         "repo": "obra/superpowers",
         "path": "skills/using-superpowers/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
         "path_commit": "5bf4e78011075bcfc0dc295f0724994cd123ee71"
       },
@@ -840,17 +840,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
             "path_commit": "5bf4e78011075bcfc0dc295f0724994cd123ee71",
-            "content_sha256": "772417510b9f6d77b35a461e6b522c4dc2a1b0e1b67367ac9120b72af63fcc7c",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "content_sha256": "75e55049b9c3bdb321b77cfb18a44de50878673aa1ec6f883ae867ad82be2689",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -860,7 +860,7 @@
         {
           "path": "skills/ai-workflow/using-superpowers/SKILL.md",
           "owner": "using-superpowers",
-          "sha256": "772417510b9f6d77b35a461e6b522c4dc2a1b0e1b67367ac9120b72af63fcc7c",
+          "sha256": "75e55049b9c3bdb321b77cfb18a44de50878673aa1ec6f883ae867ad82be2689",
           "mode": "100644"
         },
         {
@@ -872,13 +872,13 @@
         {
           "path": "skills/ai-workflow/using-superpowers/references/claude-code-tools.md",
           "owner": "using-superpowers",
-          "sha256": "21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b",
+          "sha256": "43fbb215699e6a0ca7f72c7bab4e1c9043245cbcfea80185d5f6329511ab27ea",
           "mode": "100644"
         },
         {
           "path": "skills/ai-workflow/using-superpowers/references/codex-tools.md",
           "owner": "using-superpowers",
-          "sha256": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
+          "sha256": "115b627484989bd2ca809eb046bf53214f4d3ce2bef67441470fb7d4665509af",
           "mode": "100644"
         },
         {
@@ -890,7 +890,7 @@
         {
           "path": "skills/ai-workflow/using-superpowers/references/hermes-tools.md",
           "owner": "using-superpowers",
-          "sha256": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
+          "sha256": "f6c28f1ce1de1587aa9abebfee6cb1e64ca2db6ed8666dbc33eaf788a9801632",
           "mode": "100644"
         },
         {
@@ -924,9 +924,9 @@
         "repo": "obra/superpowers",
         "path": "skills/verification-before-completion/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
         "path_commit": "3be5aad3dd2400ef23b15680969f4bcd3b6d7b8b"
       },
@@ -952,17 +952,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
             "path_commit": "3be5aad3dd2400ef23b15680969f4bcd3b6d7b8b",
-            "content_sha256": "97b324db106796ea4164e1ef4959103f70b862f670261e9a8072682a5c08cddf",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "content_sha256": "ffd4cc91dc84c0821aa94cb9b443f9f4e669e368ebf978b27f8b68f9689486b1",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -972,7 +972,7 @@
         {
           "path": "skills/ai-workflow/verification-before-completion/SKILL.md",
           "owner": "verification-before-completion",
-          "sha256": "97b324db106796ea4164e1ef4959103f70b862f670261e9a8072682a5c08cddf",
+          "sha256": "ffd4cc91dc84c0821aa94cb9b443f9f4e669e368ebf978b27f8b68f9689486b1",
           "mode": "100644"
         },
         {
@@ -994,11 +994,11 @@
         "repo": "obra/superpowers",
         "path": "skills/writing-skills/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
         "sync_mode": "monitor",
-        "path_commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b"
+        "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1042,17 +1042,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
-            "path_commit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
-            "content_sha256": "3f237774918bfef2a7fffefa169cde4de9813f838ab043b8e2a3bbaa4fd3b572",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "path_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+            "content_sha256": "cda7279e6d9ba384f857599e04e17c9c72028aae42df33628d28f37a35974a47",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
               "content_sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
               "spdx": "MIT",
-              "resolved_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+              "resolved_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
               "api_spdx": "MIT"
             }
           }
@@ -1105,7 +1105,7 @@
         {
           "path": "skills/ai-workflow/writing-skills/SKILL.md",
           "owner": "writing-skills",
-          "sha256": "3f237774918bfef2a7fffefa169cde4de9813f838ab043b8e2a3bbaa4fd3b572",
+          "sha256": "cda7279e6d9ba384f857599e04e17c9c72028aae42df33628d28f37a35974a47",
           "mode": "100644"
         },
         {
@@ -1141,7 +1141,7 @@
         {
           "path": "skills/ai-workflow/writing-skills/render-graphs.js",
           "owner": "writing-skills",
-          "sha256": "c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196",
+          "sha256": "bb594600b14c9cface9032957d76155735323e4ddc4c9338991495e7d965a41a",
           "mode": "100755"
         },
         {
@@ -1213,6 +1213,20 @@
       "date": "2026-11-17",
       "method": "commit-aware-manual-monitor-review",
       "target": "obra/superpowers@22f0b463e7a5e579904dd6211a520321035526f7",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "obra/superpowers@522986dabe61efd8bee711a6ffe30df679cf6195",
       "result": "success",
       "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }

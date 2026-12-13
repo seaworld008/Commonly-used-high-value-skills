@@ -40,38 +40,28 @@ For the latest, authoritative version (with code samples in every supported lang
 
 ---
 
-## Step 0: Confirm the migration scope
+## Step 0: Identify the migration scope
 
-**Before any Write, Edit, or MultiEdit call, confirm the scope.** If the user's request does not explicitly name a single file, a specific directory, or an explicit file list, **ask first - do not start editing**. This is non-negotiable: even imperative-sounding requests like "migrate my codebase", "move my project to X", "upgrade to Sonnet 4.6", or bare "migrate to Opus 4.7" leave the scope ambiguous and require a clarifying question. Phrases like "my project", "my code", "my codebase", "the whole thing", "everywhere", or "across the repo" are **ambiguous, not directive** - they tell you *what* to do but not *where*. Ask before doing.
+Use the requested deployment, repository instructions and project layout
+to identify the target. Inspect SDK imports, deployable services, model
+configuration and tests before editing. A project-wide request covers
+its owned integrations. Keep unrelated providers, vendored code and
+generated files outside the patch unless the migration requires a
+documented regeneration step.
 
-Offer the common scopes explicitly and wait for the answer before touching any file:
+When a workspace contains multiple independently deployed applications
+and the intended target is unclear, inventory the callers and ask which
+deployment is in scope. Continue read-only analysis while that decision
+is open. Reuse a clear scope already provided in the conversation.
 
-1. The entire working directory
-2. A specific subdirectory (e.g. `src/`, `app/`, `services/billing/`)
-3. A specific file or a list of files
+For example, migrating a billing worker in a monorepo can include its
+configuration, caller and fixtures. A separate analytics service that
+uses the same SDK has a different owner and release path. Check shared
+packages for impact and leave unrelated model settings intact.
 
-Surface this as a single clarifying question so the user can answer in one turn. **Proceed without asking only when the scope is already unambiguous** - the user named an exact file ("migrate `extract.py` to Sonnet 4.6"), pointed at a specific directory ("migrate everything under `services/billing/` to Opus 4.6"), listed specific files ("update `a.py` and `b.py`"), or already answered the scope question in an earlier turn. If you can answer the question "which files is this change going to touch?" with a precise list from the prompt alone, proceed. If not, ask.
-
-**Worked example.** If the user says *"Move my project to Opus 4.6. I want adaptive thinking everywhere it makes sense."* you do not know whether "my project" means the whole working directory, just `src/`, just the production code, or something else - the `everywhere` makes the intent clear (update every call site *within scope*) but the scope itself is still not defined. Do not start editing. Respond with:
-
-> Before I start editing, can you confirm the scope? I can migrate:
-> 1. Every `.py` file in the working directory
-> 2. Just the files under `src/` (production code)
-> 3. A specific subdirectory or list of files you name
->
-> Which one?
-
-Then wait for the answer. The same applies to *"Migrate to Opus 4.7"* and bare *"Help me upgrade to Sonnet 4.6"* - ask before editing.
-
-**Sizing the scope question (large repos).** Before asking, get a per-directory count so the user can pick concretely:
-
-```sh
-rg -l "<old-model-id>" --type-not md | cut -d/ -f1 | sort | uniq -c | sort -rn
-```
-
-Present the breakdown in your scope question (e.g. *"Found 217 references across 3 directories: api/ (130), api-go/ (62), routing/ (25). Which to migrate?"*). Also confirm `git status` is clean before surveying - unexpected modifications mean a concurrent process; stop and investigate before proceeding.
-
----
+For a migration review, report each affected path, current model and
+required compatibility check. For authorized edits, verify behavior
+against the selected target and record any missing runtime evidence.
 
 ## Step 1: Classify each file
 

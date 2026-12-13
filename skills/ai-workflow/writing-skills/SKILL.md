@@ -1,15 +1,15 @@
 ---
 name: writing-skills
-description: 'Use when creating new skills, editing existing skills, or verifying skills work before deployment'
+description: 'Test and refine skill instructions. Use when a SKILL.md causes missed triggers, unnecessary pauses or inconsistent behavior and needs controlled evaluation.'
 zh_description: "编写可复用的技能指导并验证实际触发和执行行为。"
-version: "1.0.7"
+version: "1.0.8"
 author: "seaworld008"
 source: "github:obra/superpowers"
 source_url: "https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md"
 license: MIT
 tags: ["skills", "authoring", "workflow"]
 created_at: "2026-04-13"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 4
 complexity: "intermediate"
 ---
@@ -20,13 +20,13 @@ complexity: "intermediate"
 
 **Writing skills IS Test-Driven Development applied to process documentation.**
 
-**Personal skills live in your runtime's skills directory** (`~/.claude/skills/` on Claude Code) — see [codex-tools.md](../using-superpowers/references/codex-tools.md) or [gemini-tools.md](../using-superpowers/references/gemini-tools.md) for the path on those runtimes. Codex, Copilot CLI, and Gemini CLI all also recognize `~/.agents/skills/` as a cross-runtime alias.
+Resolve the active skill directory through the host and current project.
+A shared installation can expose one skill through several clients.
+Check which copy is active before changing an entry.
 
-You write test cases (pressure scenarios with subagents), watch them fail (baseline behavior), write the skill (documentation), watch tests pass (agents comply), and refactor (close loopholes).
-
-**Core principle:** If you didn't watch an agent fail without the skill, you don't know if the skill teaches the right thing.
-
-Use baseline and candidate scenarios when evaluating behavior changes. Minor editorial corrections need appropriate static checks, not a mandatory agent-evaluation loop.
+For behavioral changes, compare a concrete failure with and without the
+guidance. Include an ordinary request where the skill should stay inactive.
+Use static checks for editorial changes. Report the scope of evidence.
 
 **Official guidance:** For Anthropic's official skill authoring best practices, see anthropic-best-practices.md. This document provides additional patterns and guidelines that complement the TDD-focused approach in this skill.
 
@@ -136,8 +136,8 @@ Read [the detailed procedure and examples](EXTENDED.md#section-1) when working o
 **When writing documentation that references other skills:**
 
 Use skill name only, with explicit requirement markers:
-- ✅ Good: `**REQUIRED SUB-SKILL:** Use superpowers:test-driven-development`
-- ✅ Good: `**REQUIRED BACKGROUND:** You MUST understand superpowers:systematic-debugging`
+- ✅ Good: `For regression test design, consult test-driven-development if available`
+- ✅ Good: `**REQUIRED BACKGROUND:** Use systematic debugging if the cause is unclear`
 - ❌ Bad: `See skills/testing/test-driven-development` (unclear if required)
 - ❌ Bad: `@skills/testing/test-driven-development/SKILL.md` (force-loads, burns context)
 
@@ -285,37 +285,24 @@ Skills that enforce discipline (like TDD) need to resist rationalization. Agents
 
 **Psychology note:** Understanding WHY persuasion techniques work helps you apply them systematically. See persuasion-principles.md for research foundation (Cialdini, 2021; Meincke et al., 2025) on authority, commitment, scarcity, social proof, and unity principles.
 
-### Close Every Loophole Explicitly
+### State the decision boundary
 
-Don't just state the rule - forbid specific workarounds:
+Describe the condition, protected value and observable outcome.
+For example, when a migration could discard local edits, compare the
+current digest to the last installed copy. Preserve a changed file
+and report the conflict. A clean file with verified ownership follows
+the ordinary update path.
 
-<Bad>
-```markdown
-Write code before test? Delete it.
-```
-</Bad>
+Use a failing example and a nearby allowed case. A broad prohibition
+may protect the first while blocking the second. Prefer a targeted
+test for each behavior. Avoid prescribing a model, word count, approval
+ritual or tool sequence unless it is part of the actual interface.
 
-<Good>
-```markdown
-Write code before test? Delete it. Start over.
-
-**No exceptions:**
-- Don't keep it as "reference"
-- Don't "adapt" it while writing tests
-- Don't look at it
-- Delete means delete
-```
-</Good>
-
-### Address "Spirit vs Letter" Arguments
-
-Add foundational principle early:
-
-```markdown
-**Violating the letter of the rules is violating the spirit of the rules.**
-```
-
-This cuts off entire class of "I'm following the spirit" rationalizations.
+For a skill that summarizes logs, compare a short successful build
+with an interrupted run containing partial output. Verify the result
+mentions the interruption, preserves the decisive error and avoids
+reporting success from a previous run. A user who asks for one line
+should still receive the essential result.
 
 ### Build Rationalization Table
 
@@ -359,22 +346,23 @@ Follow the TDD cycle:
 
 ### RED: Write Failing Test (Baseline)
 
-Run pressure scenario with subagent WITHOUT the skill. Document exact behavior:
-- What choices did they make?
-- What rationalizations did they use (verbatim)?
-- Which pressures triggered violations?
-
-This is "watch the test fail" - you must see what agents naturally do before writing the skill.
+For behavior changes, capture the observable failure using a representative
+request without the proposed guidance. Preserve the tool trace, outcome
+and any unexpected questions. Keep the model, host, inputs and permissions
+comparable between runs. Use a delegated evaluation only if authorized.
+When model runs are unavailable, add a reproducible scenario and report
+the behavior as untested. Editorial and executable changes follow the
+verification guidance above.
 
 ### GREEN: Write Minimal Skill
 
 Write skill that addresses those specific rationalizations. Don't add extra content for hypothetical cases.
 
-Run same scenarios WITH skill. Agent should now comply.
+Repeat the scenario with the skill when evaluation is available. Include a near miss that should leave the skill inactive and check that useful model judgment is preserved.
 
 ### REFACTOR: Close Loopholes
 
-Agent found new rationalization? Add explicit counter. Re-test until bulletproof.
+Agent found new rationalization? Add explicit counter. Repeat the relevant cases and record failures and limitations.
 
 ### Micro-Test Wording Before Full Scenarios
 
@@ -415,22 +403,18 @@ step2 [label="read file"];
 helper1, helper2, step3, pattern4
 **Why bad:** Labels should have semantic meaning
 
-## STOP: Before Moving to Next Skill
+## Validation scope
 
-Before shipping a skill, run the checks required by its changed behavior and repository policy. Batch related editorial edits before validation.
-
-**Do NOT:**
-- Create multiple skills in batch without testing each
-- Move to next skill before current one is verified
-- Skip testing because "batching is more efficient"
-
-Use the checklist for substantive behavior changes; share static checks across a batch and record the evaluation scope.
-
-Deploying untested skills = deploying untested code. It's a violation of quality standards.
+Batch related edits and run the repository checks on the resulting set.
+A shared check can cover many skills. Identify the changed behavior and
+which scenario, executable test or manual inspection addresses it. Record
+unknowns separately from observed failures.
 
 ## Skill Creation Checklist (TDD Adapted)
 
-**IMPORTANT: Create a todo for EACH checklist item below.**
+Choose the checks relevant to the change. Track unresolved work using
+the available project workflow. A model comparison requires the same
+host, model and tools on both sides.
 
 **RED Phase - Write Failing Test:**
 - [ ] Create pressure scenarios (3+ combined pressures for discipline skills)
@@ -438,10 +422,10 @@ Deploying untested skills = deploying untested code. It's a violation of quality
 - [ ] Identify patterns in rationalizations/failures
 
 **GREEN Phase - Write Minimal Skill:**
-- [ ] Name uses only letters, numbers, hyphens (no parentheses/special chars)
+- [ ] Name matches its directory and uses at most 64 lowercase letters, digits or single internal hyphens
 - [ ] YAML frontmatter with required `name` and `description` fields (max 1024 chars; see [spec](https://agentskills.io/specification))
-- [ ] Description starts with "Use when..." and includes specific triggers/symptoms
-- [ ] Description written in third person
+- [ ] Description puts the concrete task and distinguishing cues first
+- [ ] Description distinguishes the nearest competing task
 - [ ] Keywords throughout for search (errors, symptoms, tools)
 - [ ] Clear overview with core principle
 - [ ] Address specific baseline failures identified in RED
@@ -456,7 +440,7 @@ Deploying untested skills = deploying untested code. It's a violation of quality
 - [ ] Add explicit counters (if discipline skill)
 - [ ] Build rationalization table from all test iterations
 - [ ] Create red flags list
-- [ ] Re-test until bulletproof
+- [ ] Repeat the relevant cases and record failures and limitations
 
 **Quality Checks:**
 - [ ] Small flowchart only if decision non-obvious

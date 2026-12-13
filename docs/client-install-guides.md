@@ -1,5 +1,14 @@
 # 客户端安装指南
 
+## 按任务查找技能
+
+```bash
+npx github:seaworld008/Commonly-used-high-value-skills search "Playwright E2E"
+npx github:seaworld008/Commonly-used-high-value-skills search 飞书审批 --category knowledge-and-pm-integrations --json
+```
+
+搜索使用发行包内置目录，无需读取已安装的技能、账号或个人配置。首次通过 npx 获取发行包需要联网。在检出目录直接运行 `node bin/install-skills.js search 动态字体` 可以离线查询。搜索结果包含目录、名称和用途，`explicit_invocation` 表示技能声明了显式调用限制，具体行为取决于宿主。用 `--skill` 选择所需名称，搭配 `--dry-run` 检查安装计划。
+
 ## 共享安装
 
 默认命令将本仓库发行包中 `skills/<分类>/<技能>` 平铺到用户共享目录 `~/.agents/skills`。安装器自动发现已有的客户端目录，并按技能建立目录链接。在 Windows 上使用目录联接。

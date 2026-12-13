@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/seaworld008/Commonly-used-high-value-skills/issues/151",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-13",
     "note": "Issue #151 requested candidates, licensed and curated individually."
   },
   "official_references": [
@@ -153,10 +153,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-ai/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "38835a02bce7ef1461a27a93e06e7f534dea3aca",
         "sync_mode": "monitor"
       },
@@ -197,20 +197,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "38835a02bce7ef1461a27a93e06e7f534dea3aca",
-            "content_sha256": "c6e9dc3f06bd47c3b464ba63301ac63b92f636e16509ba563dd13954d2f3e289",
+            "content_sha256": "7104f51fc7d279e3c678a7c042086d971435cdf5db0a8ed38ffc090b8798804c",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -218,7 +218,7 @@
         {
           "path": "skills/ai-agent-platform/azure-ai/SKILL.md",
           "owner": "azure-ai",
-          "sha256": "c6e9dc3f06bd47c3b464ba63301ac63b92f636e16509ba563dd13954d2f3e289",
+          "sha256": "7104f51fc7d279e3c678a7c042086d971435cdf5db0a8ed38ffc090b8798804c",
           "mode": "100644"
         },
         {
@@ -239,10 +239,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-aigateway/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
         "sync_mode": "monitor"
       },
@@ -283,20 +283,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
-            "content_sha256": "d352573381c1628abd330d4c8e23ff820171134ad4aba4482abb884fe035a7cd",
+            "content_sha256": "b97c975bd40c2c6ab1300297cbaa7d34e6bc070b7e017ecce9a89ada2cd9ec3e",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -304,7 +304,7 @@
         {
           "path": "skills/ai-agent-platform/azure-aigateway/SKILL.md",
           "owner": "azure-aigateway",
-          "sha256": "d352573381c1628abd330d4c8e23ff820171134ad4aba4482abb884fe035a7cd",
+          "sha256": "b97c975bd40c2c6ab1300297cbaa7d34e6bc070b7e017ecce9a89ada2cd9ec3e",
           "mode": "100644"
         },
         {
@@ -325,10 +325,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-cloud-migrate/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
         "sync_mode": "monitor"
       },
@@ -369,20 +369,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
-            "content_sha256": "494cf3253216e3f70e6bceffde27002b90dde53f587ab582a5f310d8da1d8d74",
+            "content_sha256": "7bbf906605f6131f31ff76b9440a1be56dcc4863dfd4f8f8fdbeff1a8e2c9a41",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -390,7 +390,7 @@
         {
           "path": "skills/devops-sre/azure-cloud-migrate/SKILL.md",
           "owner": "azure-cloud-migrate",
-          "sha256": "494cf3253216e3f70e6bceffde27002b90dde53f587ab582a5f310d8da1d8d74",
+          "sha256": "7bbf906605f6131f31ff76b9440a1be56dcc4863dfd4f8f8fdbeff1a8e2c9a41",
           "mode": "100644"
         },
         {
@@ -411,10 +411,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-compliance/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
         "sync_mode": "monitor"
       },
@@ -455,20 +455,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
-            "content_sha256": "81807bd9aedbc9d7f4637f604ab46e991082557bf7970388cae13d566f63a99d",
+            "content_sha256": "40d6da3f77567339950c4108c17f656eda0ebbe1f81063242e2d032d7f0d26a6",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -476,7 +476,7 @@
         {
           "path": "skills/security-and-reliability/azure-compliance/SKILL.md",
           "owner": "azure-compliance",
-          "sha256": "81807bd9aedbc9d7f4637f604ab46e991082557bf7970388cae13d566f63a99d",
+          "sha256": "40d6da3f77567339950c4108c17f656eda0ebbe1f81063242e2d032d7f0d26a6",
           "mode": "100644"
         },
         {
@@ -497,10 +497,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-deploy/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
         "sync_mode": "monitor"
       },
@@ -541,20 +541,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
-            "content_sha256": "c52322e52e25dc30500edd85bfa20369b054c56a6b5f4688957b1378e30f5a31",
+            "content_sha256": "d9cb69a24890c16e31f52327660b8995b57306af86aa7ddd95e973f750161b7e",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -562,7 +562,7 @@
         {
           "path": "skills/deployment-platforms/azure-deploy/SKILL.md",
           "owner": "azure-deploy",
-          "sha256": "c52322e52e25dc30500edd85bfa20369b054c56a6b5f4688957b1378e30f5a31",
+          "sha256": "d9cb69a24890c16e31f52327660b8995b57306af86aa7ddd95e973f750161b7e",
           "mode": "100644"
         },
         {
@@ -583,10 +583,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-enterprise-infra-planner/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
         "sync_mode": "monitor"
       },
@@ -627,20 +627,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "74f27068b21b85807e35ae69ab3976756b060c03",
-            "content_sha256": "dcdfb97e7ed8478b6c2c76980f3d922c34aec74ec3d6bc03e5c171f79b45e3e7",
+            "content_sha256": "f55f9876f6c55d3bbbf11a3fe7f3e0f349dd05599f1f9b128daa94a24eed089b",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -648,7 +648,7 @@
         {
           "path": "skills/devops-sre/azure-enterprise-infra-planner/SKILL.md",
           "owner": "azure-enterprise-infra-planner",
-          "sha256": "dcdfb97e7ed8478b6c2c76980f3d922c34aec74ec3d6bc03e5c171f79b45e3e7",
+          "sha256": "f55f9876f6c55d3bbbf11a3fe7f3e0f349dd05599f1f9b128daa94a24eed089b",
           "mode": "100644"
         },
         {
@@ -669,10 +669,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-kusto/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "0727d81638d64b6888f796287ee00baecfb08ced",
         "sync_mode": "monitor"
       },
@@ -713,20 +713,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "0727d81638d64b6888f796287ee00baecfb08ced",
-            "content_sha256": "4a866687df8ea8a923992e3ec554da077e72ed4c307884c0fa0d111ff8fa40d0",
+            "content_sha256": "c9423a7f84ede7e131a89f8dd68f389b8006062bf3f19ed83bd4a212be24cdb0",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -734,7 +734,7 @@
         {
           "path": "skills/developer-engineering/azure-kusto/SKILL.md",
           "owner": "azure-kusto",
-          "sha256": "4a866687df8ea8a923992e3ec554da077e72ed4c307884c0fa0d111ff8fa40d0",
+          "sha256": "c9423a7f84ede7e131a89f8dd68f389b8006062bf3f19ed83bd4a212be24cdb0",
           "mode": "100644"
         },
         {
@@ -755,10 +755,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-messaging/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
         "sync_mode": "monitor"
       },
@@ -799,20 +799,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
-            "content_sha256": "72979214ae8605228e4edb59737307485dac7704111d1284a7d0e64ff83a7073",
+            "content_sha256": "2c57fea8754cbd85a3161db4c4f88af8fa5c0d071ce03aa6c3e36b69fb8b259d",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -820,7 +820,7 @@
         {
           "path": "skills/devops-sre/azure-messaging/SKILL.md",
           "owner": "azure-messaging",
-          "sha256": "72979214ae8605228e4edb59737307485dac7704111d1284a7d0e64ff83a7073",
+          "sha256": "2c57fea8754cbd85a3161db4c4f88af8fa5c0d071ce03aa6c3e36b69fb8b259d",
           "mode": "100644"
         },
         {
@@ -841,11 +841,11 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-prepare/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
-        "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+        "path_commit": "196378d7df21574f4ede6c5ad1d7d6dcebc37669",
         "sync_mode": "monitor"
       },
       "kind": "overlay",
@@ -885,20 +885,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
-            "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
-            "content_sha256": "566ed3207417bd01d4e23dc3f570e8b3a3406362ea3e209a4946c662ab663740",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+            "path_commit": "196378d7df21574f4ede6c5ad1d7d6dcebc37669",
+            "content_sha256": "aa43c2e4fa7d65d26ce8ec9652fcee497480ab538c99ecf7305d38304550af7a",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -906,7 +906,7 @@
         {
           "path": "skills/devops-sre/azure-prepare/SKILL.md",
           "owner": "azure-prepare",
-          "sha256": "566ed3207417bd01d4e23dc3f570e8b3a3406362ea3e209a4946c662ab663740",
+          "sha256": "aa43c2e4fa7d65d26ce8ec9652fcee497480ab538c99ecf7305d38304550af7a",
           "mode": "100644"
         },
         {
@@ -927,11 +927,11 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-storage/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
-        "path_commit": "344bd5b3e041445237de09007ef62f4b3c51805d",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+        "path_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "sync_mode": "monitor"
       },
       "kind": "overlay",
@@ -971,20 +971,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
-            "path_commit": "344bd5b3e041445237de09007ef62f4b3c51805d",
-            "content_sha256": "3f7a9c4e2421e528459aab6358bd8ac26405d140089cd151b031bb08434f3a88",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+            "path_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+            "content_sha256": "e5f68a3551c7812fa3b4d375fbac086b932637b11563795799a310b04900cfca",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -992,7 +992,7 @@
         {
           "path": "skills/devops-sre/azure-storage/SKILL.md",
           "owner": "azure-storage",
-          "sha256": "3f7a9c4e2421e528459aab6358bd8ac26405d140089cd151b031bb08434f3a88",
+          "sha256": "e5f68a3551c7812fa3b4d375fbac086b932637b11563795799a310b04900cfca",
           "mode": "100644"
         },
         {
@@ -1013,10 +1013,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-validate/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
         "sync_mode": "monitor"
       },
@@ -1057,20 +1057,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "aad97c458177847b26060c646d7a4ef9124e3711",
-            "content_sha256": "2cd7f9c1d9dc3b2cfc7d0792b60ec1b51b680a0726e46f3b3c027ff1951d7c5a",
+            "content_sha256": "a617709fb71a225a07df2253fac2572563260a734a612a43d0665baa7b4edee4",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1078,7 +1078,7 @@
         {
           "path": "skills/devops-sre/azure-validate/SKILL.md",
           "owner": "azure-validate",
-          "sha256": "2cd7f9c1d9dc3b2cfc7d0792b60ec1b51b680a0726e46f3b3c027ff1951d7c5a",
+          "sha256": "a617709fb71a225a07df2253fac2572563260a734a612a43d0665baa7b4edee4",
           "mode": "100644"
         },
         {
@@ -1146,7 +1146,7 @@
             "ref": "main",
             "resolved_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
             "path_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
-            "content_sha256": "49e723fa679a017bb7292fd81b136edd01bc31a5d51a361b6b96243567d1e78f",
+            "content_sha256": "fc1fadfe3e4133af7b45fb7c099514fce0f0e03afc5d3d8d56bd2d1f56ce7262",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "820f5d6753a294d1063396c73dee5313e4a69dfc",
@@ -1164,7 +1164,7 @@
         {
           "path": "skills/product-design/design-mobile-apps/SKILL.md",
           "owner": "design-mobile-apps",
-          "sha256": "49e723fa679a017bb7292fd81b136edd01bc31a5d51a361b6b96243567d1e78f",
+          "sha256": "fc1fadfe3e4133af7b45fb7c099514fce0f0e03afc5d3d8d56bd2d1f56ce7262",
           "mode": "100644"
         },
         {
@@ -1186,9 +1186,9 @@
         "repo": "mattpocock/skills",
         "path": "skills/engineering/diagnosing-bugs/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
         "path_commit": "f3fc5632f401156837ee3872f14fe33ccf1024ea",
         "sync_mode": "monitor"
       },
@@ -1230,19 +1230,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
             "path_commit": "f3fc5632f401156837ee3872f14fe33ccf1024ea",
-            "content_sha256": "096d5a584aeac561eeaab1602e874604f9eab3904b4c3c16a8e73831f80cc084",
+            "content_sha256": "2571840163f4c8cc996888db095f88d10f9e9cba5a595b9d2b30cc06dbd918aa",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
               "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
               "spdx": "MIT",
-              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1250,7 +1250,7 @@
         {
           "path": "skills/ai-workflow/diagnosing-bugs/SKILL.md",
           "owner": "diagnosing-bugs",
-          "sha256": "096d5a584aeac561eeaab1602e874604f9eab3904b4c3c16a8e73831f80cc084",
+          "sha256": "2571840163f4c8cc996888db095f88d10f9e9cba5a595b9d2b30cc06dbd918aa",
           "mode": "100644"
         },
         {
@@ -1271,10 +1271,10 @@
       "upstream": {
         "repo": "microsoft/azure-skills",
         "path": "skills/entra-app-registration/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
         "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
         "sync_mode": "monitor"
       },
@@ -1315,20 +1315,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
             "path_commit": "9cd2049b35a580e5cd6e6a8288aff5c81e34b4d8",
-            "content_sha256": "4ffa88e05f9b6f498da51a2a5629cf3bab2caa915fac037a6f201b7e4fff2bbd",
+            "content_sha256": "3c754cecd90ae36cae609985cbc8c48898fc2e6d8981fdc8beb431bcc8cb1ab5",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1336,7 +1336,7 @@
         {
           "path": "skills/security-and-reliability/entra-app-registration/SKILL.md",
           "owner": "entra-app-registration",
-          "sha256": "4ffa88e05f9b6f498da51a2a5629cf3bab2caa915fac037a6f201b7e4fff2bbd",
+          "sha256": "3c754cecd90ae36cae609985cbc8c48898fc2e6d8981fdc8beb431bcc8cb1ab5",
           "mode": "100644"
         },
         {
@@ -1357,11 +1357,11 @@
       "upstream": {
         "repo": "heygen-com/hyperframes",
         "path": "skills/hyperframes/references/motion.md",
-        "ref": "v0.10.23",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
-        "path_commit": "ea2acd0ebbb2502b5de4f08c77934d29c8472299",
+        "ref": "v0.10.40",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "529233546147571119dc28a5a8d733bc97ec0278",
+        "path_commit": "18d67e145a3e8f28a039adb074d2030055fda88a",
         "sync_mode": "monitor"
       },
       "kind": "overlay",
@@ -1401,20 +1401,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v0.10.23",
-            "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
-            "path_commit": "ea2acd0ebbb2502b5de4f08c77934d29c8472299",
-            "content_sha256": "8b5c61eec0c1a961371cd449ca3e8d615076471032bf73b0e5f90e59ef84e2cd",
+            "ref": "v0.10.40",
+            "resolved_commit": "529233546147571119dc28a5a8d733bc97ec0278",
+            "path_commit": "18d67e145a3e8f28a039adb074d2030055fda88a",
+            "content_sha256": "1ca8158a9ef5e6d3aa777fe3719cfb8b5609f7f22fa1b5d580653633e358210e",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
               "content_sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
               "spdx": "Apache-2.0",
-              "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+              "resolved_commit": "529233546147571119dc28a5a8d733bc97ec0278",
               "api_spdx": "Apache-2.0"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1422,7 +1422,7 @@
         {
           "path": "skills/multimodal-media/hyperframes-animation/SKILL.md",
           "owner": "hyperframes-animation",
-          "sha256": "8b5c61eec0c1a961371cd449ca3e8d615076471032bf73b0e5f90e59ef84e2cd",
+          "sha256": "1ca8158a9ef5e6d3aa777fe3719cfb8b5609f7f22fa1b5d580653633e358210e",
           "mode": "100644"
         },
         {
@@ -1443,10 +1443,10 @@
       "upstream": {
         "repo": "heygen-com/hyperframes",
         "path": "skills/hyperframes/references/storyboard-format.md",
-        "ref": "v0.10.23",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+        "ref": "v0.10.40",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "529233546147571119dc28a5a8d733bc97ec0278",
         "path_commit": "688229314fb219c4317351c25483ecc3c56a519b",
         "sync_mode": "monitor"
       },
@@ -1487,20 +1487,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v0.10.23",
-            "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+            "ref": "v0.10.40",
+            "resolved_commit": "529233546147571119dc28a5a8d733bc97ec0278",
             "path_commit": "688229314fb219c4317351c25483ecc3c56a519b",
-            "content_sha256": "b8b284e28acce4076236d81778899b70ae5cf4f0c3db61feef5e9da4a0f2db1e",
+            "content_sha256": "7c8a34819263271161a72a172238d67bb4a0cb14ab0f0a8dfb98b1cba12cf998",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
               "content_sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
               "spdx": "Apache-2.0",
-              "resolved_commit": "06dfdbda34a8132b4062b17ec05f5689b6abd5b4",
+              "resolved_commit": "529233546147571119dc28a5a8d733bc97ec0278",
               "api_spdx": "Apache-2.0"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1508,7 +1508,7 @@
         {
           "path": "skills/multimodal-media/hyperframes-creative/SKILL.md",
           "owner": "hyperframes-creative",
-          "sha256": "b8b284e28acce4076236d81778899b70ae5cf4f0c3db61feef5e9da4a0f2db1e",
+          "sha256": "7c8a34819263271161a72a172238d67bb4a0cb14ab0f0a8dfb98b1cba12cf998",
           "mode": "100644"
         },
         {
@@ -1530,9 +1530,9 @@
         "repo": "larksuite/cli",
         "path": "skills/lark-apps/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "71f8b946f483575999994023b31453eddf8110e8",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "ed1250820a5838b150a94488a8ecde50a0bdf009",
         "path_commit": "71f8b946f483575999994023b31453eddf8110e8",
         "sync_mode": "monitor"
       },
@@ -1574,19 +1574,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "71f8b946f483575999994023b31453eddf8110e8",
+            "resolved_commit": "ed1250820a5838b150a94488a8ecde50a0bdf009",
             "path_commit": "71f8b946f483575999994023b31453eddf8110e8",
-            "content_sha256": "ce261934539e8785fd501dcebfb30849d99e526b0ab218c47f62049dafe0420b",
+            "content_sha256": "01af837c1cf387e8787f4707d2a6b41296ccfcc3718a053606b6a07e059b017a",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "2b8bbb5e9c46b1abc3a5ac68ee190baf046ba968",
               "content_sha256": "c969fc7e3af68e6bf40b0d8dd9c3dcc377eb685a2139535b203b39fdcad739ee",
               "spdx": "MIT",
-              "resolved_commit": "71f8b946f483575999994023b31453eddf8110e8",
+              "resolved_commit": "ed1250820a5838b150a94488a8ecde50a0bdf009",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1594,7 +1594,7 @@
         {
           "path": "skills/knowledge-and-pm-integrations/lark-apps/SKILL.md",
           "owner": "lark-apps",
-          "sha256": "ce261934539e8785fd501dcebfb30849d99e526b0ab218c47f62049dafe0420b",
+          "sha256": "01af837c1cf387e8787f4707d2a6b41296ccfcc3718a053606b6a07e059b017a",
           "mode": "100644"
         },
         {
@@ -1616,9 +1616,9 @@
         "repo": "mattpocock/skills",
         "path": "skills/misc/migrate-to-shoehorn/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
         "path_commit": "62f43a18177be6ec82da242e59ffbc490a4c22ea",
         "sync_mode": "monitor"
       },
@@ -1660,19 +1660,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
             "path_commit": "62f43a18177be6ec82da242e59ffbc490a4c22ea",
-            "content_sha256": "bc44f35c9322522b868a7643b3665ec4919854ec522b5390d52e34013afdff67",
+            "content_sha256": "31670d6cc6793d61e02d127365131d09651d615fab3f9b6e55fdbc2d7ead7a6c",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
               "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
               "spdx": "MIT",
-              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1680,7 +1680,7 @@
         {
           "path": "skills/developer-engineering/migrate-to-shoehorn/SKILL.md",
           "owner": "migrate-to-shoehorn",
-          "sha256": "bc44f35c9322522b868a7643b3665ec4919854ec522b5390d52e34013afdff67",
+          "sha256": "31670d6cc6793d61e02d127365131d09651d615fab3f9b6e55fdbc2d7ead7a6c",
           "mode": "100644"
         },
         {
@@ -1702,9 +1702,9 @@
         "repo": "prisma/skills",
         "path": "prisma-database-setup/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "path_commit": "b491588a44bfeb9e12771d6893a8c657cf85f1e3",
         "sync_mode": "monitor"
       },
@@ -1746,19 +1746,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+            "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
             "path_commit": "b491588a44bfeb9e12771d6893a8c657cf85f1e3",
-            "content_sha256": "748ca46aaa3463fd0e57e144dd2237fd8b73ae550e7037bb0cde25d4a19a1b26",
+            "content_sha256": "007e2c37530744c1920477c5461af29996b55ed3c3b01c5fa8113d82de43a517",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
               "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
               "spdx": "MIT",
-              "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+              "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1766,7 +1766,7 @@
         {
           "path": "skills/developer-engineering/prisma-database-setup/SKILL.md",
           "owner": "prisma-database-setup",
-          "sha256": "748ca46aaa3463fd0e57e144dd2237fd8b73ae550e7037bb0cde25d4a19a1b26",
+          "sha256": "007e2c37530744c1920477c5461af29996b55ed3c3b01c5fa8113d82de43a517",
           "mode": "100644"
         },
         {
@@ -1788,9 +1788,9 @@
         "repo": "prisma/skills",
         "path": "prisma-driver-adapter-implementation/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "path_commit": "808913c1dac11dc425631c2454f7fcb2d5ade5ca",
         "sync_mode": "monitor"
       },
@@ -1832,19 +1832,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+            "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
             "path_commit": "808913c1dac11dc425631c2454f7fcb2d5ade5ca",
-            "content_sha256": "60fa7a83e3712b7b756a9f35fa1083520165e0f88a3f2d4b3933fb333f492708",
+            "content_sha256": "73447f81dc6d35b8b3b6e4e758efcdcc039d827463ae60bda3d6162f289677cd",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
               "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
               "spdx": "MIT",
-              "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+              "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1852,7 +1852,7 @@
         {
           "path": "skills/developer-engineering/prisma-driver-adapter-implementation/SKILL.md",
           "owner": "prisma-driver-adapter-implementation",
-          "sha256": "60fa7a83e3712b7b756a9f35fa1083520165e0f88a3f2d4b3933fb333f492708",
+          "sha256": "73447f81dc6d35b8b3b6e4e758efcdcc039d827463ae60bda3d6162f289677cd",
           "mode": "100644"
         },
         {
@@ -1874,9 +1874,9 @@
         "repo": "prisma/skills",
         "path": "prisma-postgres-setup/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "path_commit": "6d56d7def81044e9b02dd2eefcd1edaf833cbe6d",
         "sync_mode": "monitor"
       },
@@ -1918,19 +1918,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+            "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
             "path_commit": "6d56d7def81044e9b02dd2eefcd1edaf833cbe6d",
-            "content_sha256": "18851b9eee97a5ca3f8d9df3529597f3777cc32919db1476fdcd815b6f84f7ff",
+            "content_sha256": "8fc08671d5f8543d920277fa3fcd57b67378cd5bd79b94db06036bc0da2c5a2c",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
               "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
               "spdx": "MIT",
-              "resolved_commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+              "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -1938,7 +1938,7 @@
         {
           "path": "skills/developer-engineering/prisma-postgres-setup/SKILL.md",
           "owner": "prisma-postgres-setup",
-          "sha256": "18851b9eee97a5ca3f8d9df3529597f3777cc32919db1476fdcd815b6f84f7ff",
+          "sha256": "8fc08671d5f8543d920277fa3fcd57b67378cd5bd79b94db06036bc0da2c5a2c",
           "mode": "100644"
         },
         {
@@ -1954,16 +1954,16 @@
       "normalized_slug": "python-appservice-deploy",
       "status": "verified_in_repo",
       "repo_skill": "skills/deployment-platforms/python-appservice-deploy/SKILL.md",
-      "source": "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/python-appservice-deploy/SKILL.md",
-      "notes": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets.",
+      "source": "https://github.com/microsoft/azure-skills/blob/6ba8673946c3571c5b0dcf51fe0422cc26d2ada6/skills/azure-appservice-deploy/SKILL.md",
+      "notes": "Original Python-specific contract retained. Monitor the Linux App Service code-only guide for Python changes. Provisioning remains a distinct task.",
       "upstream": {
         "repo": "microsoft/azure-skills",
-        "path": "skills/python-appservice-deploy/SKILL.md",
-        "ref": "v1.2.145",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
-        "path_commit": "40a30c5df5b79b5849d3293461c6a3581106133e",
+        "path": "skills/azure-appservice-deploy/SKILL.md",
+        "ref": "v1.2.149",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+        "path_commit": "196378d7df21574f4ede6c5ad1d7d6dcebc37669",
         "sync_mode": "monitor"
       },
       "kind": "overlay",
@@ -1971,21 +1971,21 @@
       "origins": [
         {
           "repo": "microsoft/azure-skills",
-          "path": "skills/python-appservice-deploy/SKILL.md",
+          "path": "skills/azure-appservice-deploy/SKILL.md",
           "license": "MIT",
           "sync_mode": "monitor",
           "artifacts": [
             {
-              "source": "skills/python-appservice-deploy/SKILL.md",
+              "source": "skills/azure-appservice-deploy/SKILL.md",
               "target": "skills/deployment-platforms/python-appservice-deploy/SKILL.md",
               "type": "file",
               "evidence": {
-                "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
-                "blob_sha": "b9f7c8ddb14f145b3aac2a37f2a52f2b059b2bd8",
-                "content_sha256": "51dd9e57e6ef46a0e7baac99dd38f7f36805f69fc087619dd7b136ef2bd93e98",
+                "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+                "blob_sha": "75906bc90056ec390b191d2cb94e7a9a13be0ba5",
+                "content_sha256": "f12534556fb21c0e4e6c2e658c15e928c4ba8f909404b66929854451346e7b83",
                 "mode": "100644",
                 "relation": "licensed_local_adaptation",
-                "modifications": "Rebuilt the local entry around narrowly scoped triggers, practical decisions, a worked scenario, and verification. Linked versioned source documentation without bundling scripts, telemetry or additional runtime assets."
+                "modifications": "Kept the Python-only entry, prior source attribution and slot recovery checks after the upstream multi-runtime rename."
               }
             },
             {
@@ -2003,20 +2003,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.2.145",
-            "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
-            "path_commit": "40a30c5df5b79b5849d3293461c6a3581106133e",
-            "content_sha256": "f1f6125bc75c7bc9f834d831822753502fae5c250c517f3acf88024006d067f6",
+            "ref": "v1.2.149",
+            "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+            "path_commit": "196378d7df21574f4ede6c5ad1d7d6dcebc37669",
+            "content_sha256": "00db645def3e2b814659da1047e2e0fd0286af4eb8a52d8262c202088ccfe54d",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
               "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
               "spdx": "MIT",
-              "resolved_commit": "2863dac2d3dfe067dfa7cee58fc202dc2044fe16",
+              "resolved_commit": "6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -2024,7 +2024,7 @@
         {
           "path": "skills/deployment-platforms/python-appservice-deploy/SKILL.md",
           "owner": "python-appservice-deploy",
-          "sha256": "f1f6125bc75c7bc9f834d831822753502fae5c250c517f3acf88024006d067f6",
+          "sha256": "00db645def3e2b814659da1047e2e0fd0286af4eb8a52d8262c202088ccfe54d",
           "mode": "100644"
         },
         {
@@ -2092,7 +2092,7 @@
             "ref": "main",
             "resolved_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
             "path_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
-            "content_sha256": "219cbeb905ee043951ba084871ec7317ebb556387ff075ce8991b8c943d1b2fc",
+            "content_sha256": "332f95ad0bfdcee0fedb0f6aa9895492d41f4183bbc1abdfde87de586a85b6e7",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "6931f58b745519f9213a0635c0ce97440877f8a1",
@@ -2110,7 +2110,7 @@
         {
           "path": "skills/growth-operations-xiaohongshu/reddit-automation/SKILL.md",
           "owner": "reddit-automation",
-          "sha256": "219cbeb905ee043951ba084871ec7317ebb556387ff075ce8991b8c943d1b2fc",
+          "sha256": "332f95ad0bfdcee0fedb0f6aa9895492d41f4183bbc1abdfde87de586a85b6e7",
           "mode": "100644"
         },
         {
@@ -2132,9 +2132,9 @@
         "repo": "mattpocock/skills",
         "path": "skills/engineering/research/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
         "path_commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
         "sync_mode": "monitor"
       },
@@ -2176,19 +2176,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
             "path_commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
-            "content_sha256": "fa5700685b25e2916de5fd1882c0d375e65bbf387138cf480230fae844d7270a",
+            "content_sha256": "bf3c9b793273f65cbcf2e198f8fed2ac9b5ab014996e6073575dd3eb3eeae850",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
               "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
               "spdx": "MIT",
-              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -2196,7 +2196,7 @@
         {
           "path": "skills/task-understanding-decomposition/research/SKILL.md",
           "owner": "research",
-          "sha256": "fa5700685b25e2916de5fd1882c0d375e65bbf387138cf480230fae844d7270a",
+          "sha256": "bf3c9b793273f65cbcf2e198f8fed2ac9b5ab014996e6073575dd3eb3eeae850",
           "mode": "100644"
         },
         {
@@ -2218,9 +2218,9 @@
         "repo": "mattpocock/skills",
         "path": "skills/misc/setup-pre-commit/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
         "path_commit": "321658273cb1d20b76026717d027d505790106d4",
         "sync_mode": "monitor"
       },
@@ -2262,19 +2262,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
             "path_commit": "321658273cb1d20b76026717d027d505790106d4",
-            "content_sha256": "39272468c4d4a7b666ad7ce42315e77315535780c636adb62cdc8c1c8895456e",
+            "content_sha256": "9d16a7ef1607407b3c36d68be855d5ba91a86d6d9d5e8d227f2200ff448d0802",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
               "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
               "spdx": "MIT",
-              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -2282,7 +2282,7 @@
         {
           "path": "skills/engineering-workflow-automation/setup-pre-commit/SKILL.md",
           "owner": "setup-pre-commit",
-          "sha256": "39272468c4d4a7b666ad7ce42315e77315535780c636adb62cdc8c1c8895456e",
+          "sha256": "9d16a7ef1607407b3c36d68be855d5ba91a86d6d9d5e8d227f2200ff448d0802",
           "mode": "100644"
         },
         {
@@ -2304,9 +2304,9 @@
         "repo": "mattpocock/skills",
         "path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
         "path_commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
         "sync_mode": "monitor"
       },
@@ -2348,19 +2348,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+            "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
             "path_commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
-            "content_sha256": "bbbbf17b4d14c843490a4e97e5b25fde0750782b72944fb95b34648f531795b0",
+            "content_sha256": "e34388143dddaa6aa43288b54c08db854f41d83fa9c4bccad90472b89ed6f0a1",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
               "content_sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
               "spdx": "MIT",
-              "resolved_commit": "9169c92c5e536f285f006f878095963b4afc675e",
+              "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -2368,7 +2368,7 @@
         {
           "path": "skills/developer-engineering/setup-ts-deep-modules/SKILL.md",
           "owner": "setup-ts-deep-modules",
-          "sha256": "bbbbf17b4d14c843490a4e97e5b25fde0750782b72944fb95b34648f531795b0",
+          "sha256": "e34388143dddaa6aa43288b54c08db854f41d83fa9c4bccad90472b89ed6f0a1",
           "mode": "100644"
         },
         {
@@ -2436,7 +2436,7 @@
             "ref": "main",
             "resolved_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
             "path_commit": "4ecfb9fb8d1d3b7009674869b3aaee2f904042e1",
-            "content_sha256": "8200009a4801bbb97e5eb596fc40b7eb1ff2c04cf90ce4b769ad13d94cacdbc3",
+            "content_sha256": "bb1d0a4c1413ccccbbef2b9403d6fcda3e85e664e77952a348be669a90f34f1c",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "b3575a3c1358eac4b9ee36a4c851872d81417760",
@@ -2454,7 +2454,7 @@
         {
           "path": "skills/product-design/web-design-guidelines/SKILL.md",
           "owner": "web-design-guidelines",
-          "sha256": "8200009a4801bbb97e5eb596fc40b7eb1ff2c04cf90ce4b769ad13d94cacdbc3",
+          "sha256": "bb1d0a4c1413ccccbbef2b9403d6fcda3e85e664e77952a348be669a90f34f1c",
           "mode": "100644"
         },
         {
@@ -2473,6 +2473,41 @@
       "target": "https://github.com/seaworld008/Commonly-used-high-value-skills/issues/151",
       "result": "success",
       "evidence": "Verified licenses and source blobs at reviewed commits, documented hosted or unverified source cases, and curated all 30 requested portfolio entries."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "heygen-com/hyperframes@529233546147571119dc28a5a8d733bc97ec0278",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "larksuite/cli@ed1250820a5838b150a94488a8ecde50a0bdf009",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "mattpocock/skills@8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "microsoft/azure-skills@6ba8673946c3571c5b0dcf51fe0422cc26d2ada6",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "prisma/skills@4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }
   ]
 }

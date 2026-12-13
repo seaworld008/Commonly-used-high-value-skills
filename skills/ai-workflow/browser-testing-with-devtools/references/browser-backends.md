@@ -1,6 +1,6 @@
 # Browser backend compatibility
 
-Reviewed on 2026-11-25. This reference separates tool interfaces that can reach
+Reviewed on 2026-12-13. This reference separates tool interfaces that can reach
 the same web page but have different session, lifecycle and version contracts.
 
 ## Select the available backend
@@ -37,8 +37,17 @@ An old globally installed `browser-skill` wrapper is not authoritative over the
 host's current instructions. Repository compatibility guidance complements the
 runtime contract and does not replace or override it.
 
-## Chrome DevTools MCP 1.15.0
+## Chrome DevTools MCP 1.16.0
 
+- `take_snapshot` with `selector: "#form"` inspects the first matching main-frame
+  element and its accessible descendants. Use a unique selector. Omitting
+  the selector restores the full snapshot. Reacquire UIDs after navigation.
+- `get_devtools_comments` may wait for input. `resolve_devtools_comment` appends
+  a reply and closes a thread. Use `--no-devtools-comments` for a server that
+  should omit these tools.
+- For the standalone CLI, distinguish the RPC wait (`--rpc-timeout`) from the
+  individual tool timeout. If the caller times out during a write, inspect
+  the resulting state before considering a retry.
 - `--pageIdRouting` is enabled by default. Inventory pages and pass the returned
   page ID to page-scoped tools where their schema requires it.
 - `--categoryNetworkMocks` enables page-scoped network mock tools (including abort and allow-origin mocks in 1.14.0). Mocking changes
@@ -77,7 +86,7 @@ Refresh the running server or open a new host session when the client retains ol
 tool schemas. Merely editing a package specification to `@latest` does not prove
 that the active process, cached package or tool schema is current.
 
-Sources: [DevTools 1.15.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.15.0),
-[DevTools configuration](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/chrome-devtools-mcp-v1.15.0/README.md),
+Sources: [DevTools 1.16.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.16.0),
+[DevTools configuration](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/chrome-devtools-mcp-v1.16.0/README.md),
 [agent-browser 0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0),
 [OpenAI browser walkthrough](https://developers.openai.com/training/walkthroughs/using-your-computer-and-browser).

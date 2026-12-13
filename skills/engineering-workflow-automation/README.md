@@ -9,7 +9,7 @@
 ## 推荐先看
 
 - [jupyter-notebook](./jupyter-notebook/) - 创建和维护用于分析、实验及教学的 Jupyter 笔记本。
-- [playwright](./playwright/) - 需要在终端用 playwright-cli 自动化真实浏览器时使用：页面导航、表单填写、快照截图、数据提取和界面流程调试。
+- [playwright](./playwright/) - 使用 Playwright CLI 或 MCP 操作网页、填写表单、抓取快照、下载和排查界面问题。
 - [actions-speedup](./actions-speedup/) - 诊断 GitHub Actions CI 耗时瓶颈，基于运行日志与代码层分析在不减测的前提下实施并验证提速。
 - [gh-address-comments](./gh-address-comments/) - 用于通过 gh CLI 处理当前分支的 GitHub PR Review 评论或 Issue 评论。
 
@@ -27,8 +27,8 @@
 | `jupyter-notebook` | 创建和维护用于分析、实验及教学的 Jupyter 笔记本。 | [目录](./jupyter-notebook/) | [SKILL.md](./jupyter-notebook/SKILL.md) |
 | `latch` | 配置和维护生命周期钩子、质量门禁和自动化守卫。 | [目录](./latch/) | [SKILL.md](./latch/SKILL.md) |
 | `opencli-usage` | 使用 OpenCLI 查找网站适配器、核对命令参数，并从公开页面或已授权的 Chrome 会话获取结构化结果。 | [目录](./opencli-usage/) | [SKILL.md](./opencli-usage/SKILL.md) |
-| `playwright` | 需要在终端用 playwright-cli 自动化真实浏览器时使用：页面导航、表单填写、快照截图、数据提取和界面流程调试。 | [目录](./playwright/) | [SKILL.md](./playwright/SKILL.md) |
-| `playwright-pro` | 用于高级 Playwright 测试、诊断、稳定性和浏览器自动化。 | [目录](./playwright-pro/) | [SKILL.md](./playwright-pro/SKILL.md) |
+| `playwright` | 使用 Playwright CLI 或 MCP 操作网页、填写表单、抓取快照、下载和排查界面问题。 | [目录](./playwright/) | [SKILL.md](./playwright/SKILL.md) |
+| `playwright-pro` | 编写和维护 Playwright Test 端到端测试套件，排查不稳定用例、视觉回归、CI 分片和迁移问题。 | [目录](./playwright-pro/) | [SKILL.md](./playwright-pro/SKILL.md) |
 | `setup-pre-commit` | 为 JavaScript 或 TypeScript 仓库配置 Husky 和 lint-staged 提交前检查。 | [目录](./setup-pre-commit/) | [SKILL.md](./setup-pre-commit/SKILL.md) |
 | `web-scraper` | 用于网页抓取、结构化数据提取、爬取策略、选择器设计和增量更新。 | [目录](./web-scraper/) | [SKILL.md](./web-scraper/SKILL.md) |
 | `yeet` | 按用户要求暂存、提交、推送改动并创建 GitHub PR。 | [目录](./yeet/) | [SKILL.md](./yeet/SKILL.md) |

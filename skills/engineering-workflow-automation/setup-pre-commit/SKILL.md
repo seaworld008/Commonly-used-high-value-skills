@@ -1,15 +1,15 @@
 ---
 name: setup-pre-commit
-description: Set up or revise Husky and lint-staged pre-commit checks in JavaScript and TypeScript repositories.
+description: Configure Husky and lint-staged. Use when adding fast pre-commit checks to JavaScript or TypeScript projects or debugging partially staged commits.
 zh_description: "为 JavaScript 或 TypeScript 仓库配置 Husky 和 lint-staged 提交前检查。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Matt Pocock"
 source: "github:mattpocock/skills"
 source_url: "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/setup-pre-commit/SKILL.md"
 license: "MIT"
 tags: ["git-hooks", "husky", "lint-staged"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -58,6 +58,25 @@ leaves an unrelated unstaged edit alone.
   "*.{js,jsx,ts,tsx,md,json}": "prettier --write"
 }
 ```
+
+## Verify that unstaged edits stay private
+
+Use a disposable repository or clean fixture with the project's actual
+hook configuration. Stage one line and then edit a different line in
+the same file. Record both diffs before invoking the hook through the
+project's supported test path.
+
+| Fixture | Expected result |
+| --- | --- |
+| No matching staged paths | Skip irrelevant tools without formatting the entire project. |
+| Partially staged file | Only the intended staged change and applicable formatting enter the index. |
+| Filename containing spaces | The tool receives one file argument. |
+| Failing checker | The commit is blocked and both sets of edits remain recoverable. |
+
+Compare staged and unstaged diffs again after success and failure.
+Check existing hook path configuration before proposing changes.
+Avoid replacing a user's hooks or staging unrelated work as part of
+an installation test.
 
 ## Verify the result
 

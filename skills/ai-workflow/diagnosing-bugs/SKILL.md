@@ -1,15 +1,15 @@
 ---
 name: diagnosing-bugs
-description: 'Diagnose hard bugs and performance regressions with a tight reproduction, falsifiable hypotheses, and measured verification.'
+description: 'Diagnose intermittent bugs. Use when a failure is hard to reproduce or a performance regression needs measured trials, controls and a discriminating probe.'
 zh_description: "用稳定复现、可证伪假设与回归验证排查复杂缺陷和性能退化。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Matt Pocock"
 source: "github:mattpocock/skills"
 source_url: "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/engineering/diagnosing-bugs/SKILL.md"
 license: "MIT"
 tags: ["debugging", "diagnosis", "performance"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -36,7 +36,7 @@ user-visible symptom, target revision, input and environment before suggesting c
    distinguish wall time, retries, latency percentile, queueing and external dependency
    delays.
 
-5. Implement the smallest fix that preserves callers. Re-run the failing scenario,
+5. For diagnosis only, present the evidence and a proposed test. When repair is in scope, implement the smallest fix that preserves callers. Re-run the failing scenario,
    control and relevant suite and report observed limits.
 
 ## Choose the path
@@ -59,6 +59,24 @@ Prediction: one invalid request creates more than one backend attempt.
 Probe: add a synthetic request ID and count attempts in the test trace.
 Control: a valid request creates one attempt.
 ```
+
+## Make an intermittent failure testable
+
+A queue test fails 3 times in 40 runs on a busy runner. Keep revision,
+seed, worker count, timeout and fixture size with each run. Compare the
+same revision with one worker, then restore concurrency before changing
+the code. Lower load can hide a race without explaining it.
+
+| Prediction | Discriminating observation |
+| --- | --- |
+| Two workers claim one item | Both traces show a successful claim before the first completion. |
+| A deadline expires in the queue | Affected items wait longer before work starts. |
+| An assertion reads stale state | Completion precedes a read of an older revision. |
+
+If duplicate claims explain the symptom, force that interleaving with
+a controlled barrier in a local test. Show the failure on the baseline
+and run the same case after the repair. Report counts and remaining
+uncertainty when only statistical reproduction is possible.
 
 ## Verify the result
 

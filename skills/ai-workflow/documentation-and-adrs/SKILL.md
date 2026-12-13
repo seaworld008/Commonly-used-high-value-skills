@@ -2,14 +2,14 @@
 name: documentation-and-adrs
 description: 'Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.'
 zh_description: "记录架构决策、接口变化和工程交接信息。"
-version: "1.0.5"
+version: "1.0.6"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/documentation-and-adrs/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "documentation-and-adrs", "engineering", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 5
 complexity: advanced
 upstream_slug: documentation-and-adrs
@@ -284,7 +284,12 @@ A document that was true when written still reads as authoritative after the cod
 ```bash
 code=$(git log -1 --format=%H -- src/rate-limiter.js)
 doc=$(git log -1 --format=%H -- docs/rate-limiter.md)
-if [ "$code" = "$doc" ]; then echo "review: changed together"
+shallow=$(git rev-parse --git-path shallow)
+if [ -z "$code" ] || [ -z "$doc" ]; then
+  echo "unknown history for one or both paths"
+elif [ -f "$shallow" ] && grep -Fxq -e "$code" -e "$doc" "$shallow"; then
+  echo "unknown history at shallow boundary"
+elif [ "$code" = "$doc" ]; then echo "review: changed together"
 elif git merge-base --is-ancestor "$doc" "$code"; then echo "stale: code changed after the doc"
 elif git merge-base --is-ancestor "$code" "$doc"; then echo "review: doc changed after the code"
 else echo "can't tell"; fi
@@ -292,7 +297,7 @@ else echo "can't tell"; fi
 
 Commit order is only a triage signal: a newer document can still be incorrect. Inspect the actual code and documentation before declaring it current.
 
-Unordered history (divergent branches, a rebase, a shallow clone) means "can't tell". Say that; never report it as current.
+In shallow CI checkouts the oldest fetched commit may appear to touch every file. If either path ends there, inspect deeper history when available. Also check renames, missing paths and divergence before inferring freshness.
 
 When you correct a doc that has a change log, append a dated entry that says why it changed. Never rewrite or collapse earlier entries: git keeps the old text, but the log is the only record of the reasons.
 

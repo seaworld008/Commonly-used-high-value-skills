@@ -9,7 +9,7 @@
 ## 推荐先看
 
 - [lark-mail](./lark-mail/) - 用于飞书邮件起草、查询、回复、转发及经授权的发送与邮箱管理。
-- [lark-sheets](./lark-sheets/) - 用于读取、编辑和分析飞书电子表格数据。
+- [lark-sheets](./lark-sheets/) - 编辑飞书电子表格的单元格、公式、工作表、图表和透视表。
 - [lark-slides](./lark-slides/) - 飞书幻灯片：创建和编辑幻灯片。
 - [arxiv](./arxiv/) - 用于按关键词、作者、分类或编号检索 arXiv 论文。
 
@@ -19,13 +19,13 @@
 |------|------|------|------|
 | `arxiv` | 用于按关键词、作者、分类或编号检索 arXiv 论文。 | [目录](./arxiv/) | [SKILL.md](./arxiv/SKILL.md) |
 | `grove` | 设计或审计仓库结构时使用：目录布局、文档与测试组织、结构反模式和渐进迁移。 | [目录](./grove/) | [SKILL.md](./grove/SKILL.md) |
-| `lark-approval` | 用于查询、处理和发起飞书原生审批，区分审批待办与普通飞书任务。 | [目录](./lark-approval/) | [SKILL.md](./lark-approval/SKILL.md) |
+| `lark-approval` | 查询和处理飞书审批待办、查找审批定义或发起原生审批实例。 | [目录](./lark-approval/) | [SKILL.md](./lark-approval/SKILL.md) |
 | `lark-apps` | 用 lark-cli 开发、检查和发布飞书妙搭应用，区分本地开发、云端会话与线上环境。 | [目录](./lark-apps/) | [SKILL.md](./lark-apps/SKILL.md) |
 | `lark-attendance` | 用于查询飞书考勤记录、核对打卡缺失、整理异常考勤并生成可追溯说明。 | [目录](./lark-attendance/) | [SKILL.md](./lark-attendance/SKILL.md) |
-| `lark-base` | 用于操作飞书 Base 数据表、记录、字段和自动化数据流程。 | [目录](./lark-base/) | [SKILL.md](./lark-base/SKILL.md) |
+| `lark-base` | 管理飞书多维表格记录、字段、视图、仪表盘、BaseApp 页面和角色权限。 | [目录](./lark-base/) | [SKILL.md](./lark-base/SKILL.md) |
 | `lark-calendar` | 用于查询、创建和管理飞书日历事件与日程安排。 | [目录](./lark-calendar/) | [SKILL.md](./lark-calendar/SKILL.md) |
 | `lark-contact` | 用于按姓名或邮箱解析飞书 open_id，并反查成员姓名、部门、邮箱和个人状态。 | [目录](./lark-contact/) | [SKILL.md](./lark-contact/SKILL.md) |
-| `lark-doc` | 用于读取、编辑和生成飞书云文档内容。 | [目录](./lark-doc/) | [SKILL.md](./lark-doc/SKILL.md) |
+| `lark-doc` | 读取或编辑飞书云文档和 Wiki 正文，处理文档块、图片、附件与思维笔记。 | [目录](./lark-doc/) | [SKILL.md](./lark-doc/SKILL.md) |
 | `lark-drive` | 用于搜索、读取和管理飞书云空间文件与权限。 | [目录](./lark-drive/) | [SKILL.md](./lark-drive/SKILL.md) |
 | `lark-event` | 用于订阅、消费和处理飞书实时事件流，支持消息、任务、会议纪要和画板更新。 | [目录](./lark-event/) | [SKILL.md](./lark-event/SKILL.md) |
 | `lark-im` | 用于发送、读取和处理飞书即时消息与群聊交互。 | [目录](./lark-im/) | [SKILL.md](./lark-im/SKILL.md) |
@@ -35,12 +35,12 @@
 | `lark-okr` | 飞书 OKR：管理目标与关键结果。 | [目录](./lark-okr/) | [SKILL.md](./lark-okr/SKILL.md) |
 | `lark-openapi-explorer` | 飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。 | [目录](./lark-openapi-explorer/) | [SKILL.md](./lark-openapi-explorer/SKILL.md) |
 | `lark-shared` | 配置飞书 CLI 的认证、权限和各业务技能共用能力。 | [目录](./lark-shared/) | [SKILL.md](./lark-shared/SKILL.md) |
-| `lark-sheets` | 用于读取、编辑和分析飞书电子表格数据。 | [目录](./lark-sheets/) | [SKILL.md](./lark-sheets/SKILL.md) |
+| `lark-sheets` | 编辑飞书电子表格的单元格、公式、工作表、图表和透视表。 | [目录](./lark-sheets/) | [SKILL.md](./lark-sheets/SKILL.md) |
 | `lark-skill-maker` | 用于把飞书 API 操作封装为可复用技能、流程模板和多步自动化。 | [目录](./lark-skill-maker/) | [SKILL.md](./lark-skill-maker/SKILL.md) |
 | `lark-slides` | 飞书幻灯片：创建和编辑幻灯片。 | [目录](./lark-slides/) | [SKILL.md](./lark-slides/SKILL.md) |
-| `lark-task` | 用于创建、查询和更新飞书任务及待办事项。 | [目录](./lark-task/) | [SKILL.md](./lark-task/SKILL.md) |
+| `lark-task` | 创建和管理飞书任务、清单、子任务、负责人和截止时间。 | [目录](./lark-task/) | [SKILL.md](./lark-task/SKILL.md) |
 | `lark-whiteboard` | 用于查询、导出和编辑飞书云文档中的画板内容和节点结构。 | [目录](./lark-whiteboard/) | [SKILL.md](./lark-whiteboard/SKILL.md) |
-| `lark-wiki` | 飞书知识库：管理知识空间、空间成员和文档节点。 | [目录](./lark-wiki/) | [SKILL.md](./lark-wiki/SKILL.md) |
+| `lark-wiki` | 管理飞书知识空间、成员和节点层级，查询、移动或解析 Wiki 节点。 | [目录](./lark-wiki/) | [SKILL.md](./lark-wiki/SKILL.md) |
 | `lark-workflow-meeting-summary` | 用于汇总指定时间范围内的飞书会议纪要，并生成结构化会议报告或周报。 | [目录](./lark-workflow-meeting-summary/) | [SKILL.md](./lark-workflow-meeting-summary/SKILL.md) |
 | `lark-workflow-standup-report` | 用于汇总指定日期的飞书日程与未完成任务，生成站会或日程待办摘要。 | [目录](./lark-workflow-standup-report/) | [SKILL.md](./lark-workflow-standup-report/SKILL.md) |
 | `linear` | 需要通过 GraphQL API 创建、查询或更新 Linear issue、项目和状态流转时使用。 | [目录](./linear/) | [SKILL.md](./linear/SKILL.md) |

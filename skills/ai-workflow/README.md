@@ -22,12 +22,12 @@
 | `andrej-karpathy-skills` | 用于按 Karpathy 风格约束 AI 编码：先想清楚再动手、保持改动简单、精准修改，并在实现前定义可验证的成功标准。 | [目录](./andrej-karpathy-skills/) | [SKILL.md](./andrej-karpathy-skills/SKILL.md) |
 | `api-and-interface-design` | 设计稳定的 API、模块接口和类型契约。 | [目录](./api-and-interface-design/) | [SKILL.md](./api-and-interface-design/SKILL.md) |
 | `brainstorming` | 用于在实现前澄清创意型产品或工程需求，探索目标、约束、方案与取舍。 | [目录](./brainstorming/) | [SKILL.md](./brainstorming/SKILL.md) |
-| `browser-testing-with-devtools` | 用于通过浏览器 DevTools 测试、调试和验证前端行为。 | [目录](./browser-testing-with-devtools/) | [SKILL.md](./browser-testing-with-devtools/SKILL.md) |
+| `browser-testing-with-devtools` | 用 Chrome DevTools MCP 排查实时页面的样式、控制台、网络请求、无障碍树和性能。 | [目录](./browser-testing-with-devtools/) | [SKILL.md](./browser-testing-with-devtools/SKILL.md) |
 | `ci-cd-and-automation` | 建立和优化持续集成、质量检查与部署自动化。 | [目录](./ci-cd-and-automation/) | [SKILL.md](./ci-cd-and-automation/SKILL.md) |
-| `code-review-and-quality` | 审查代码正确性、可维护性、安全性和验证证据。 | [目录](./code-review-and-quality/) | [SKILL.md](./code-review-and-quality/SKILL.md) |
+| `code-review-and-quality` | 审查本地差异或代码片段，指出可复现的缺陷、影响范围和缺失测试。 | [目录](./code-review-and-quality/) | [SKILL.md](./code-review-and-quality/SKILL.md) |
 | `code-simplification` | 在保持行为一致的前提下简化代码和消除重复。 | [目录](./code-simplification/) | [SKILL.md](./code-simplification/SKILL.md) |
 | `context-engineering` | 智能体上下文缺失或过载时使用：诊断上下文质量，并配置项目规则文件等指令。 | [目录](./context-engineering/) | [SKILL.md](./context-engineering/SKILL.md) |
-| `debugging-and-error-recovery` | 复现故障、定位根因并验证修复与恢复结果。 | [目录](./debugging-and-error-recovery/) | [SKILL.md](./debugging-and-error-recovery/SKILL.md) |
+| `debugging-and-error-recovery` | 排查构建、测试或命令失败，保留首个错误，判断能否安全重试并验证恢复结果。 | [目录](./debugging-and-error-recovery/) | [SKILL.md](./debugging-and-error-recovery/SKILL.md) |
 | `deep-research` | 用于执行深度研究、资料收集、来源核验和综合分析。 | [目录](./deep-research/) | [SKILL.md](./deep-research/SKILL.md) |
 | `deprecation-and-migration` | 规划旧系统、接口和功能的弃用及迁移。 | [目录](./deprecation-and-migration/) | [SKILL.md](./deprecation-and-migration/SKILL.md) |
 | `diagnosing-bugs` | 用稳定复现、可证伪假设与回归验证排查复杂缺陷和性能退化。 | [目录](./diagnosing-bugs/) | [SKILL.md](./diagnosing-bugs/SKILL.md) |
@@ -50,7 +50,7 @@
 | `prompt-optimizer` | 优化提示词的任务范围、约束和验收条件。 | [目录](./prompt-optimizer/) | [SKILL.md](./prompt-optimizer/SKILL.md) |
 | `rally` | 需要把独立任务并行分发到多个智能体会话或引擎时使用，含工作树隔离、冲突处理与汇总校验。 | [目录](./rally/) | [SKILL.md](./rally/SKILL.md) |
 | `receiving-code-review` | 核实代码审查意见并处理有证据支持的问题。 | [目录](./receiving-code-review/) | [SKILL.md](./receiving-code-review/SKILL.md) |
-| `requesting-code-review` | 用于在完成任务、实现重要功能或合并前请求代码审查并验证需求满足情况。 | [目录](./requesting-code-review/) | [SKILL.md](./requesting-code-review/SKILL.md) |
+| `requesting-code-review` | 为审查者准备准确的变更范围、验收条件、测试证据和待核对问题。 | [目录](./requesting-code-review/) | [SKILL.md](./requesting-code-review/SKILL.md) |
 | `security-and-hardening` | 加固身份认证、输入处理、数据存储和外部集成。 | [目录](./security-and-hardening/) | [SKILL.md](./security-and-hardening/SKILL.md) |
 | `sherpa` | 复杂任务需要拆成短小原子步骤、跟踪进度并防止范围漂移时使用。 | [目录](./sherpa/) | [SKILL.md](./sherpa/SKILL.md) |
 | `shipping-and-launch` | 准备生产发布、分批上线、监控和回滚方案。 | [目录](./shipping-and-launch/) | [SKILL.md](./shipping-and-launch/SKILL.md) |

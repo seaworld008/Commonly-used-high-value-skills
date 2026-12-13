@@ -1,15 +1,15 @@
 ---
 name: playwright
-description: 'Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script.'
-zh_description: "需要在终端用 playwright-cli 自动化真实浏览器时使用：页面导航、表单填写、快照截图、数据提取和界面流程调试。"
-version: "1.0.4"
+description: 'Automate a browser with Playwright CLI or MCP. Use for interactive navigation, form filling, snapshots, downloads and UI troubleshooting. For a reusable test suite use playwright-pro.'
+zh_description: "使用 Playwright CLI 或 MCP 操作网页、填写表单、抓取快照、下载和排查界面问题。"
+version: "1.0.5"
 author: "OpenAI contributors; local curators"
 source: "https://github.com/openai/skills"
 source_url: "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright/SKILL.md"
 license: "Apache-2.0"
 tags: ["automation", "playwright", "workflow"]
 created_at: "2026-03-04"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 4
 complexity: "intermediate"
 ---
@@ -23,14 +23,29 @@ Treat this skill as CLI-first automation. Do not pivot to `@playwright/test` unl
 ## Capability Discovery
 
 `@playwright/cli` and `@playwright/mcp` are different packages and interfaces.
-The reviewed Playwright MCP release is 0.0.86 (Node.js >= 20 required); it does not
-establish the CLI's version or command support. When driving `@playwright/mcp` 0.0.86+:
-extension tab-group sessions support `--session-name` / `--session-color`, `browser_close`
-closes the entire browser and all tabs (use `browser_tabs` with `action: "close"` to close
-a single tab), downloads preserve collision-safe filenames, and Linux ARM64 Chrome installs
-via `npx @playwright/mcp@0.0.86 install-browser chrome`. Native Browser/Chrome plugins use
-their host's current tools and lifecycle documentation. Keep refs and session handles within
-the chosen backend instead of translating them by name.
+The reviewed [Playwright MCP 0.0.87](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87)
+requires Node.js 20 or later. Verify the installed npm package separately
+from the Playwright engine identifier returned by MCP initialization.
+
+- For an existing extension session, check extension 0.7.0 compatibility.
+  With a token and explicit `--session-name`, `--resume-session` needs a
+  unique free gray group of that name. Check for a new blank tab on a miss.
+- Browser sharing with the dashboard or other clients requires `--bind`.
+  Leave sharing off unless requested. `--close-tabs-on-disconnect` can
+  close user-selected extension tabs. For a single task-owned tab use
+  `browser_tabs` with `action: "close"`. `browser_close` closes all tabs.
+- `browser_find` includes context around a match. For "Save draft", choose
+  the ref on the named button, even if a parent ref appears first. Pass
+  that ref as `target` to `browser_click` when the schema supports it.
+  Verify the resulting label or stored value. A successful click and a
+  snapshot with no changes may mean the wrong element received the event.
+- With `--caps=network`, scope `browser_route` to a fixture. Inspect hit counts
+  and errors via `browser_route_list`, then remove the test route. Avoid
+  redirecting authenticated traffic to a different upstream.
+- Downloads preserve collision-safe filenames. On Linux ARM64 the MCP
+  browser installer is `npx @playwright/mcp@0.0.87 install-browser chrome`.
+  Use only for an authorized install. Native plugins have their own lifecycle.
+  Keep refs and session handles within the selected backend.
 
 Check the project's installed CLI and the host's browser tools before choosing
 an execution path. Missing `npx` alone is not a reason to stop all work. If a

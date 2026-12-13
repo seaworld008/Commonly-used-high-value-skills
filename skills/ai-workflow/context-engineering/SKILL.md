@@ -2,14 +2,14 @@
 name: context-engineering
 description: Diagnose missing or overloaded agent context and configure project instructions when setup or context quality is the task.
 zh_description: "智能体上下文缺失或过载时使用：诊断上下文质量，并配置项目规则文件等指令。"
-version: "1.0.6"
+version: "1.0.7"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/context-engineering/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "context-engineering", "engineering", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 5
 complexity: advanced
 upstream_slug: context-engineering
@@ -30,6 +30,14 @@ Feed agents the right information at the right time. Context is the single bigge
 - The agent is not following project conventions
 
 Routine startup reading or moving between files does not by itself activate this workflow.
+
+## Retrieve only the missing evidence
+
+For a missing feature, locate its entry point, follow one call path and
+inspect the relevant tests before loading broad design documents. Scope
+searches to likely directories. Distinguish no matches from a failed search
+or an excluded directory. Preserve paths and revision IDs so a short
+summary can be checked against the original after a context reset.
 
 ## The Context Hierarchy
 

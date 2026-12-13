@@ -588,12 +588,12 @@
 |-------|----------|---------|-------------|
 | [agent-workflow-designer](skills/ai-workflow/agent-workflow-designer) | ai-workflow | ★★★★★ | Design agent orchestration, handoffs, state, recovery, and evaluation when a wor |
 | [api-and-interface-design](skills/ai-workflow/api-and-interface-design) | ai-workflow | ★★★★★ | Design REST/GraphQL APIs, module interfaces, and type contracts when creating en |
-| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Inspect browser DOM, network, console, screenshots, and performance with Chrome  |
+| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Debug a live page with Chrome DevTools MCP. Use for DOM and CSS inspection, cons |
 | [ci-cd-and-automation](skills/ai-workflow/ci-cd-and-automation) | ai-workflow | ★★★★★ | Automates CI/CD pipeline setup. Use when setting up or modifying build and deplo |
-| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a diff, pull request, or pasted code for correctness, regressions, securi |
+| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a local diff or pasted code. Use for evidence of regressions, incorrect b |
 | [code-simplification](skills/ai-workflow/code-simplification) | ai-workflow | ★★★★★ | Refactor working code for clarity and maintainability while preserving behavior; |
 | [context-engineering](skills/ai-workflow/context-engineering) | ai-workflow | ★★★★★ | Diagnose missing or overloaded agent context and configure project instructions  |
-| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Diagnose failing tests, broken builds, and unexpected runtime behavior through r |
+| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Recover from a broken build, failed test run or interrupted command. Use for imm |
 | [deep-research](skills/ai-workflow/deep-research) | ai-workflow | ★★★★★ | Produce source-backed research reports, literature reviews, or technical and mar |
 | [deprecation-and-migration](skills/ai-workflow/deprecation-and-migration) | ai-workflow | ★★★★★ | Plan deprecation and migration of systems, APIs, and production schemas, includi |
 | [documentation-and-adrs](skills/ai-workflow/documentation-and-adrs) | ai-workflow | ★★★★★ | Records decisions and documentation. Use when making architectural decisions, ch |
@@ -620,30 +620,30 @@
 | [reflect-learn](skills/task-understanding-decomposition/reflect-learn) | task-understanding-decomposition | ★★★★★ | Review user corrections or session outcomes to propose durable workflow improvem |
 | [dispatching-parallel-agents](skills/ai-workflow/dispatching-parallel-agents) | ai-workflow | ★★★★☆ | Use when facing 2+ independent tasks that can be worked on without shared state  |
 | [find-skills](skills/ai-workflow/find-skills) | ai-workflow | ★★★★☆ | Use when users do not know which skill fits a task, need to search installed ski |
-| [finishing-a-development-branch](skills/ai-workflow/finishing-a-development-branch) | ai-workflow | ★★★★☆ | Use when implementation is complete, all tests pass, and you need to decide how  |
+| [finishing-a-development-branch](skills/ai-workflow/finishing-a-development-branch) | ai-workflow | ★★★★☆ | Deliver a finished development branch. Use when preparing a pull request, mergin |
 | [idea-refine](skills/ai-workflow/idea-refine) | ai-workflow | ★★★★☆ | Explore alternatives and stress-test assumptions when refining a vague idea into |
 | [prompt-optimizer](skills/ai-workflow/prompt-optimizer) | ai-workflow | ★★★★☆ | Refine prompts or ambiguous requirements into testable specifications when the u |
 | [receiving-code-review](skills/ai-workflow/receiving-code-review) | ai-workflow | ★★★★☆ | Use when receiving code review feedback, before implementing suggestions, especi |
-| [requesting-code-review](skills/ai-workflow/requesting-code-review) | ai-workflow | ★★★★☆ | Use when completing tasks, implementing major features, or before merging to ver |
+| [requesting-code-review](skills/ai-workflow/requesting-code-review) | ai-workflow | ★★★★☆ | Prepare a review request. Use when handing a change to a reviewer who needs an e |
 | [source-driven-development](skills/ai-workflow/source-driven-development) | ai-workflow | ★★★★☆ | Verify implementation against official documentation when the task requests sour |
 | [using-agent-skills](skills/ai-workflow/using-agent-skills) | ai-workflow | ★★★★☆ | Find the most relevant engineering skill when task routing is unclear; load only |
-| [using-git-worktrees](skills/ai-workflow/using-git-worktrees) | ai-workflow | ★★★★☆ | Use when starting feature work that needs isolation from current workspace or be |
-| [using-superpowers](skills/ai-workflow/using-superpowers) | ai-workflow | ★★★★☆ | Use when selecting relevant Superpowers workflow skills for a user-requested wor |
-| [verification-before-completion](skills/ai-workflow/verification-before-completion) | ai-workflow | ★★★★☆ | Use when about to claim work is complete, fixed, or passing, before committing o |
+| [using-git-worktrees](skills/ai-workflow/using-git-worktrees) | ai-workflow | ★★★★☆ | Create or reuse a Git worktree. Use when parallel changes or review need an isol |
+| [using-superpowers](skills/ai-workflow/using-superpowers) | ai-workflow | ★★★★☆ | Select a Superpowers workflow. Use when explicitly requested or when choosing am |
+| [verification-before-completion](skills/ai-workflow/verification-before-completion) | ai-workflow | ★★★★☆ | Verify a completion claim. Use when reporting a fix, passing checks or delivery  |
 | [writing-plans](skills/ai-workflow/writing-plans) | ai-workflow | ★★★★☆ | Use when the user requests an implementation plan or multi-step work needs docum |
-| [writing-skills](skills/ai-workflow/writing-skills) | ai-workflow | ★★★★☆ | Use when creating new skills, editing existing skills, or verifying skills work  |
+| [writing-skills](skills/ai-workflow/writing-skills) | ai-workflow | ★★★★☆ | Test and refine skill instructions. Use when a SKILL.md causes missed triggers,  |
 | [jupyter-notebook](skills/engineering-workflow-automation/jupyter-notebook) | engineering-workflow-automation | ★★★★☆ | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) |
-| [playwright](skills/engineering-workflow-automation/playwright) | engineering-workflow-automation | ★★★★☆ | Use when the task requires automating a real browser from the terminal (navigati |
+| [playwright](skills/engineering-workflow-automation/playwright) | engineering-workflow-automation | ★★★★☆ | Automate a browser with Playwright CLI or MCP. Use for interactive navigation, f |
 | [web-scraper](skills/engineering-workflow-automation/web-scraper) | engineering-workflow-automation | ★★★★☆ | Use when users need webpage scraping, structured data extraction, crawling strat |
 | [brainstorming](skills/ai-workflow/brainstorming) | ai-workflow | ★★★☆☆ | Use before creative product or engineering work when the user wants to design a  |
 | [executing-plans](skills/ai-workflow/executing-plans) | ai-workflow | ★★★☆☆ | Use when executing an existing implementation plan, tracking dependencies, adapt |
-| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Use when executing implementation plans with independent tasks in the current se |
+| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Coordinate implementation and reviews across authorized subagents. Use when an e |
 | [billing-automation](skills/engineering-workflow-automation/billing-automation) | engineering-workflow-automation | ★★★☆☆ | Build automated billing systems for recurring payments, invoicing, subscription  |
 | [gh-address-comments](skills/engineering-workflow-automation/gh-address-comments) | engineering-workflow-automation | ★★★☆☆ | Use when addressing GitHub PR review comments or issue comments on the current b |
 | [gh-fix-ci](skills/engineering-workflow-automation/gh-fix-ci) | engineering-workflow-automation | ★★★☆☆ | Use when inspecting and fixing failing GitHub Actions PR checks using gh CLI log |
 | [yeet](skills/engineering-workflow-automation/yeet) | engineering-workflow-automation | ★★★☆☆ | Use only when explicitly asked to stage, commit, push, and open a GitHub pull re |
-| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办 |
-| [lark-apps](skills/knowledge-and-pm-integrations/lark-apps) | knowledge-and-pm-integrations | ★★☆☆☆ | Develop, inspect, and release Feishu Miaoda apps using version-aware lark-cli ap |
+| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | Handle Feishu/Lark approvals. Use for pending approval requests, instance status |
+| [lark-apps](skills/knowledge-and-pm-integrations/lark-apps) | knowledge-and-pm-integrations | ★★☆☆☆ | Work on Feishu Miaoda apps. Use for a Lark /page/ link, app source review, previ |
 
 ## development
 
@@ -685,12 +685,12 @@
 | [python-performance](skills/developer-engineering/python-performance) | developer-engineering | ★★★★☆ | Profile and optimize Python code using cProfile, memory profilers, and performan |
 | [rust-engineer](skills/developer-engineering/rust-engineer) | developer-engineering | ★★★★☆ | Implement and review Rust code: ownership, typed errors, trait contracts, async  |
 | [supabase](skills/developer-engineering/supabase) | developer-engineering | ★★★★☆ | Build or troubleshoot Supabase Database, Auth, Storage, Realtime, Edge Functions |
-| [systematic-debugging](skills/developer-engineering/systematic-debugging) | developer-engineering | ★★★★☆ | Use when encountering any bug, test failure, or unexpected behavior, before prop |
+| [systematic-debugging](skills/developer-engineering/systematic-debugging) | developer-engineering | ★★★★☆ | Trace a bug to its root cause. Use when several explanations fit a reproducible  |
 | [tailwind-design-system](skills/developer-engineering/tailwind-design-system) | developer-engineering | ★★★★☆ | Build scalable design systems with Tailwind CSS v4, design tokens, component lib |
 | [terraform-engineer](skills/developer-engineering/terraform-engineer) | developer-engineering | ★★★★☆ | Use when designing Terraform IaC, reviewing modules, managing state, planning pr |
 | [typescript-best-practices](skills/developer-engineering/typescript-best-practices) | developer-engineering | ★★★★☆ | Use when writing or reviewing TypeScript for type safety, advanced types, API bo |
 | [vercel-react-best-practices](skills/developer-engineering/vercel-react-best-practices) | developer-engineering | ★★★★☆ | Use when optimizing React and Next.js rendering, data fetching, bundle size, and |
-| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Use when executing implementation plans with independent tasks in the current se |
+| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Coordinate implementation and reviews across authorized subagents. Use when an e |
 | [supabase-postgres-best-practices](skills/developer-engineering/supabase-postgres-best-practices) | developer-engineering | ★★★☆☆ | Use when writing or reviewing Postgres schemas, queries, indexes, RLS policies,  |
 | [web-artifacts-builder](skills/developer-engineering/web-artifacts-builder) | developer-engineering | ★★★☆☆ | Build complex interactive HTML artifacts with React, Tailwind, and shadcn/ui whe |
 | [webapp-testing](skills/developer-engineering/webapp-testing) | developer-engineering | ★★★☆☆ | Use when testing local web applications with Playwright, verifying frontend beha |
@@ -707,12 +707,12 @@
 | [oracle](skills/ai-agent-platform/oracle) | ai-agent-platform | ★★★★★ | Use when designing or reviewing LLM applications: prompts, RAG pipelines, agent  |
 | [sigil](skills/ai-agent-platform/sigil) | ai-agent-platform | ★★★★★ | Use when generating, validating, or updating project-specific agent skills that  |
 | [api-and-interface-design](skills/ai-workflow/api-and-interface-design) | ai-workflow | ★★★★★ | Design REST/GraphQL APIs, module interfaces, and type contracts when creating en |
-| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Inspect browser DOM, network, console, screenshots, and performance with Chrome  |
+| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Debug a live page with Chrome DevTools MCP. Use for DOM and CSS inspection, cons |
 | [ci-cd-and-automation](skills/ai-workflow/ci-cd-and-automation) | ai-workflow | ★★★★★ | Automates CI/CD pipeline setup. Use when setting up or modifying build and deplo |
-| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a diff, pull request, or pasted code for correctness, regressions, securi |
+| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a local diff or pasted code. Use for evidence of regressions, incorrect b |
 | [code-simplification](skills/ai-workflow/code-simplification) | ai-workflow | ★★★★★ | Refactor working code for clarity and maintainability while preserving behavior; |
 | [context-engineering](skills/ai-workflow/context-engineering) | ai-workflow | ★★★★★ | Diagnose missing or overloaded agent context and configure project instructions  |
-| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Diagnose failing tests, broken builds, and unexpected runtime behavior through r |
+| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Recover from a broken build, failed test run or interrupted command. Use for imm |
 | [deprecation-and-migration](skills/ai-workflow/deprecation-and-migration) | ai-workflow | ★★★★★ | Plan deprecation and migration of systems, APIs, and production schemas, includi |
 | [documentation-and-adrs](skills/ai-workflow/documentation-and-adrs) | ai-workflow | ★★★★★ | Records decisions and documentation. Use when making architectural decisions, ch |
 | [doubt-driven-development](skills/ai-workflow/doubt-driven-development) | ai-workflow | ★★★★★ | Review high-risk or uncertain engineering decisions adversarially when independe |
@@ -737,7 +737,7 @@
 | [using-agent-skills](skills/ai-workflow/using-agent-skills) | ai-workflow | ★★★★☆ | Find the most relevant engineering skill when task routing is unclear; load only |
 | [figma](skills/ai-agent-platform/figma) | ai-agent-platform | ★★★☆☆ | Read Figma design nodes, variables, visual references and assets; locate URL tar |
 | [openai-docs](skills/ai-agent-platform/openai-docs) | ai-agent-platform | ★★★☆☆ | Use when looking up current official OpenAI documentation for Codex, APIs, model |
-| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate or diagnose Azure AI services including Search, Speech, Document Intel |
+| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate Azure AI services. Use when Search indexing or retrieval, Speech recog |
 
 ## agent
 
@@ -752,12 +752,12 @@
 | [sigil](skills/ai-agent-platform/sigil) | ai-agent-platform | ★★★★★ | Use when generating, validating, or updating project-specific agent skills that  |
 | [agent-workflow-designer](skills/ai-workflow/agent-workflow-designer) | ai-workflow | ★★★★★ | Design agent orchestration, handoffs, state, recovery, and evaluation when a wor |
 | [api-and-interface-design](skills/ai-workflow/api-and-interface-design) | ai-workflow | ★★★★★ | Design REST/GraphQL APIs, module interfaces, and type contracts when creating en |
-| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Inspect browser DOM, network, console, screenshots, and performance with Chrome  |
+| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Debug a live page with Chrome DevTools MCP. Use for DOM and CSS inspection, cons |
 | [ci-cd-and-automation](skills/ai-workflow/ci-cd-and-automation) | ai-workflow | ★★★★★ | Automates CI/CD pipeline setup. Use when setting up or modifying build and deplo |
-| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a diff, pull request, or pasted code for correctness, regressions, securi |
+| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a local diff or pasted code. Use for evidence of regressions, incorrect b |
 | [code-simplification](skills/ai-workflow/code-simplification) | ai-workflow | ★★★★★ | Refactor working code for clarity and maintainability while preserving behavior; |
 | [context-engineering](skills/ai-workflow/context-engineering) | ai-workflow | ★★★★★ | Diagnose missing or overloaded agent context and configure project instructions  |
-| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Diagnose failing tests, broken builds, and unexpected runtime behavior through r |
+| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Recover from a broken build, failed test run or interrupted command. Use for imm |
 | [deprecation-and-migration](skills/ai-workflow/deprecation-and-migration) | ai-workflow | ★★★★★ | Plan deprecation and migration of systems, APIs, and production schemas, includi |
 | [documentation-and-adrs](skills/ai-workflow/documentation-and-adrs) | ai-workflow | ★★★★★ | Records decisions and documentation. Use when making architectural decisions, ch |
 | [doubt-driven-development](skills/ai-workflow/doubt-driven-development) | ai-workflow | ★★★★★ | Review high-risk or uncertain engineering decisions adversarially when independe |
@@ -788,12 +788,12 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [api-and-interface-design](skills/ai-workflow/api-and-interface-design) | ai-workflow | ★★★★★ | Design REST/GraphQL APIs, module interfaces, and type contracts when creating en |
-| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Inspect browser DOM, network, console, screenshots, and performance with Chrome  |
+| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Debug a live page with Chrome DevTools MCP. Use for DOM and CSS inspection, cons |
 | [ci-cd-and-automation](skills/ai-workflow/ci-cd-and-automation) | ai-workflow | ★★★★★ | Automates CI/CD pipeline setup. Use when setting up or modifying build and deplo |
-| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a diff, pull request, or pasted code for correctness, regressions, securi |
+| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a local diff or pasted code. Use for evidence of regressions, incorrect b |
 | [code-simplification](skills/ai-workflow/code-simplification) | ai-workflow | ★★★★★ | Refactor working code for clarity and maintainability while preserving behavior; |
 | [context-engineering](skills/ai-workflow/context-engineering) | ai-workflow | ★★★★★ | Diagnose missing or overloaded agent context and configure project instructions  |
-| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Diagnose failing tests, broken builds, and unexpected runtime behavior through r |
+| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Recover from a broken build, failed test run or interrupted command. Use for imm |
 | [deprecation-and-migration](skills/ai-workflow/deprecation-and-migration) | ai-workflow | ★★★★★ | Plan deprecation and migration of systems, APIs, and production schemas, includi |
 | [documentation-and-adrs](skills/ai-workflow/documentation-and-adrs) | ai-workflow | ★★★★★ | Records decisions and documentation. Use when making architectural decisions, ch |
 | [doubt-driven-development](skills/ai-workflow/doubt-driven-development) | ai-workflow | ★★★★★ | Review high-risk or uncertain engineering decisions adversarially when independe |
@@ -818,30 +818,30 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
-| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | 飞书日历：管理日历日程和会议室。查看/搜索日程、创建/更新日程、管理参会人、查询忙闲和推荐时段、预定会议室。当用户需要查看日程安排、创建/修改会议、查询/预定会 |
-| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书 Drive 云空间文件、目录、元数据、权限和版本，以及 Word/Markdown/Excel/CSV/PPTX 导入导出。搜索文件或解析资源链接时使 |
+| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Base records, field types, views, permissions and dashboards. |
+| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | Schedule Feishu/Lark calendar events. Use for availability, room booking, invita |
+| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | Find and manage Feishu/Lark Drive files and folders. Use for metadata, sharing,  |
 | [lark-event](skills/knowledge-and-pm-integrations/lark-event) | knowledge-and-pm-integrations | ★★★★☆ | Consume Lark/Feishu events as NDJSON with lark-cli for EventKeys exposed by even |
-| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | 飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（ |
-| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | 飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系 |
+| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | Use Feishu/Lark chat for message history, replies, group members, attachments, r |
+| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark email. Use for searching a mailbox, reading threads, drafting |
 | [lark-meeting](skills/knowledge-and-pm-integrations/lark-meeting) | knowledge-and-pm-integrations | ★★★★☆ | Use Lark CLI to locate meetings, manage Minutes and AI notes, inspect transcript |
-| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | 飞书 OKR：管理目标与关键结果。查看和编辑 OKR 周期、目标、关键结果、对齐关系、量化指标和进展记录。当用户需要查看或创建 OKR、管理目标和关键结果、查看 |
-| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | 飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。当用户的需求无法被现有 lark-* skill  |
-| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书电子表格，处理单元格、公式、工作表、图表、透视表和财务模型；搜索云空间文件转 lark-drive，Base 多维表格转 lark-base |
-| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书幻灯片与页面；支持飞书或 doubao.com 的 /slides/ 链接和 token。文件导入导出转 lark-drive，独立画板转  |
-| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | 飞书任务：管理任务、清单和任务智能体。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员、上传任务附件、注册或注销任务智能体、更新任务智能 |
-| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书知识空间、成员和文档节点，查询或调整节点层级。支持飞书或 doubao.com 的 /wiki/ 链接和 token；文件上传转 lark-drive， |
-| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | 会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。 |
-| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | 日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的 |
-| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办 |
+| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark OKRs. Use for objectives, key results, alignment, periods, pr |
+| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | Find a Feishu/Lark OpenAPI operation. Use when the installed CLI and dedicated L |
+| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | Edit Feishu/Lark spreadsheets. Use for cells, ranges, formulas, worksheets, pivo |
+| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | Create or edit a Feishu/Lark slide deck. Use for /slides/ links, slide tokens, p |
+| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Tasks. Use for assignments, due dates, task lists, subtasks,  |
+| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Wiki spaces, members and node hierarchy. Use for moving or li |
+| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | Compile a Feishu/Lark meeting digest. Use for a date range, weekly recap or acti |
+| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | Prepare a Feishu/Lark standup report. Use when the user wants a combined agenda  |
+| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | Handle Feishu/Lark approvals. Use for pending approval requests, instance status |
 | [lark-attendance](skills/knowledge-and-pm-integrations/lark-attendance) | knowledge-and-pm-integrations | ★★★☆☆ | Use when querying Lark attendance records, checking missing clock-ins, and prepa |
-| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以 |
-| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | 用于读取、创建和编辑飞书 Docx/Wiki，处理正文图片、附件与思维笔记。用户提供 /docx/、/wiki/ URL/token（含 doubao.com） |
-| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | 操作飞书云空间中的 Markdown 文件：读取、创建、上传、局部编辑和比较。用于飞书 Markdown 资源操作；本地 Markdown 编辑无需此技能，导入 |
+| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | Resolve Feishu/Lark contacts. Use for a directory lookup by name, email or open_ |
+| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | Read, create or edit Feishu/Lark Docx content, including a Wiki page body. Use f |
+| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | Read, compare or edit Markdown files in Feishu/Lark cloud storage. Use for hoste |
 | [lark-shared](skills/knowledge-and-pm-integrations/lark-shared) | knowledge-and-pm-integrations | ★★★☆☆ | Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identit |
 | [lark-skill-maker](skills/knowledge-and-pm-integrations/lark-skill-maker) | knowledge-and-pm-integrations | ★★★☆☆ | Use when creating reusable skills around verified Lark CLI or OpenAPI operations |
 | [lark-whiteboard](skills/knowledge-and-pm-integrations/lark-whiteboard) | knowledge-and-pm-integrations | ★★★☆☆ | Use when querying, exporting, or editing Lark whiteboards, including preview ima |
-| [lark-apps](skills/knowledge-and-pm-integrations/lark-apps) | knowledge-and-pm-integrations | ★★☆☆☆ | Develop, inspect, and release Feishu Miaoda apps using version-aware lark-cli ap |
+| [lark-apps](skills/knowledge-and-pm-integrations/lark-apps) | knowledge-and-pm-integrations | ★★☆☆☆ | Work on Feishu Miaoda apps. Use for a Lark /page/ link, app source review, previ |
 
 ## feishu
 
@@ -849,25 +849,25 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
-| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | 飞书日历：管理日历日程和会议室。查看/搜索日程、创建/更新日程、管理参会人、查询忙闲和推荐时段、预定会议室。当用户需要查看日程安排、创建/修改会议、查询/预定会 |
-| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书 Drive 云空间文件、目录、元数据、权限和版本，以及 Word/Markdown/Excel/CSV/PPTX 导入导出。搜索文件或解析资源链接时使 |
+| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Base records, field types, views, permissions and dashboards. |
+| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | Schedule Feishu/Lark calendar events. Use for availability, room booking, invita |
+| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | Find and manage Feishu/Lark Drive files and folders. Use for metadata, sharing,  |
 | [lark-event](skills/knowledge-and-pm-integrations/lark-event) | knowledge-and-pm-integrations | ★★★★☆ | Consume Lark/Feishu events as NDJSON with lark-cli for EventKeys exposed by even |
-| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | 飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（ |
-| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | 飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系 |
-| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | 飞书 OKR：管理目标与关键结果。查看和编辑 OKR 周期、目标、关键结果、对齐关系、量化指标和进展记录。当用户需要查看或创建 OKR、管理目标和关键结果、查看 |
-| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | 飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。当用户的需求无法被现有 lark-* skill  |
-| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书电子表格，处理单元格、公式、工作表、图表、透视表和财务模型；搜索云空间文件转 lark-drive，Base 多维表格转 lark-base |
-| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书幻灯片与页面；支持飞书或 doubao.com 的 /slides/ 链接和 token。文件导入导出转 lark-drive，独立画板转  |
-| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | 飞书任务：管理任务、清单和任务智能体。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员、上传任务附件、注册或注销任务智能体、更新任务智能 |
-| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书知识空间、成员和文档节点，查询或调整节点层级。支持飞书或 doubao.com 的 /wiki/ 链接和 token；文件上传转 lark-drive， |
-| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | 会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。 |
-| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | 日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的 |
-| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办 |
+| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | Use Feishu/Lark chat for message history, replies, group members, attachments, r |
+| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark email. Use for searching a mailbox, reading threads, drafting |
+| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark OKRs. Use for objectives, key results, alignment, periods, pr |
+| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | Find a Feishu/Lark OpenAPI operation. Use when the installed CLI and dedicated L |
+| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | Edit Feishu/Lark spreadsheets. Use for cells, ranges, formulas, worksheets, pivo |
+| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | Create or edit a Feishu/Lark slide deck. Use for /slides/ links, slide tokens, p |
+| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Tasks. Use for assignments, due dates, task lists, subtasks,  |
+| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Wiki spaces, members and node hierarchy. Use for moving or li |
+| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | Compile a Feishu/Lark meeting digest. Use for a date range, weekly recap or acti |
+| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | Prepare a Feishu/Lark standup report. Use when the user wants a combined agenda  |
+| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | Handle Feishu/Lark approvals. Use for pending approval requests, instance status |
 | [lark-attendance](skills/knowledge-and-pm-integrations/lark-attendance) | knowledge-and-pm-integrations | ★★★☆☆ | Use when querying Lark attendance records, checking missing clock-ins, and prepa |
-| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以 |
-| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | 用于读取、创建和编辑飞书 Docx/Wiki，处理正文图片、附件与思维笔记。用户提供 /docx/、/wiki/ URL/token（含 doubao.com） |
-| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | 操作飞书云空间中的 Markdown 文件：读取、创建、上传、局部编辑和比较。用于飞书 Markdown 资源操作；本地 Markdown 编辑无需此技能，导入 |
+| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | Resolve Feishu/Lark contacts. Use for a directory lookup by name, email or open_ |
+| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | Read, create or edit Feishu/Lark Docx content, including a Wiki page body. Use f |
+| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | Read, compare or edit Markdown files in Feishu/Lark cloud storage. Use for hoste |
 | [lark-shared](skills/knowledge-and-pm-integrations/lark-shared) | knowledge-and-pm-integrations | ★★★☆☆ | Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identit |
 | [lark-skill-maker](skills/knowledge-and-pm-integrations/lark-skill-maker) | knowledge-and-pm-integrations | ★★★☆☆ | Use when creating reusable skills around verified Lark CLI or OpenAPI operations |
 | [lark-whiteboard](skills/knowledge-and-pm-integrations/lark-whiteboard) | knowledge-and-pm-integrations | ★★★☆☆ | Use when querying, exporting, or editing Lark whiteboards, including preview ima |
@@ -878,25 +878,25 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
-| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | 飞书日历：管理日历日程和会议室。查看/搜索日程、创建/更新日程、管理参会人、查询忙闲和推荐时段、预定会议室。当用户需要查看日程安排、创建/修改会议、查询/预定会 |
-| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书 Drive 云空间文件、目录、元数据、权限和版本，以及 Word/Markdown/Excel/CSV/PPTX 导入导出。搜索文件或解析资源链接时使 |
+| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Base records, field types, views, permissions and dashboards. |
+| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | Schedule Feishu/Lark calendar events. Use for availability, room booking, invita |
+| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | Find and manage Feishu/Lark Drive files and folders. Use for metadata, sharing,  |
 | [lark-event](skills/knowledge-and-pm-integrations/lark-event) | knowledge-and-pm-integrations | ★★★★☆ | Consume Lark/Feishu events as NDJSON with lark-cli for EventKeys exposed by even |
-| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | 飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（ |
-| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | 飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系 |
-| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | 飞书 OKR：管理目标与关键结果。查看和编辑 OKR 周期、目标、关键结果、对齐关系、量化指标和进展记录。当用户需要查看或创建 OKR、管理目标和关键结果、查看 |
-| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | 飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。当用户的需求无法被现有 lark-* skill  |
-| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书电子表格，处理单元格、公式、工作表、图表、透视表和财务模型；搜索云空间文件转 lark-drive，Base 多维表格转 lark-base |
-| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书幻灯片与页面；支持飞书或 doubao.com 的 /slides/ 链接和 token。文件导入导出转 lark-drive，独立画板转  |
-| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | 飞书任务：管理任务、清单和任务智能体。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员、上传任务附件、注册或注销任务智能体、更新任务智能 |
-| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书知识空间、成员和文档节点，查询或调整节点层级。支持飞书或 doubao.com 的 /wiki/ 链接和 token；文件上传转 lark-drive， |
-| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | 会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。 |
-| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | 日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的 |
-| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办 |
+| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | Use Feishu/Lark chat for message history, replies, group members, attachments, r |
+| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark email. Use for searching a mailbox, reading threads, drafting |
+| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark OKRs. Use for objectives, key results, alignment, periods, pr |
+| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | Find a Feishu/Lark OpenAPI operation. Use when the installed CLI and dedicated L |
+| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | Edit Feishu/Lark spreadsheets. Use for cells, ranges, formulas, worksheets, pivo |
+| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | Create or edit a Feishu/Lark slide deck. Use for /slides/ links, slide tokens, p |
+| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Tasks. Use for assignments, due dates, task lists, subtasks,  |
+| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Wiki spaces, members and node hierarchy. Use for moving or li |
+| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | Compile a Feishu/Lark meeting digest. Use for a date range, weekly recap or acti |
+| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | Prepare a Feishu/Lark standup report. Use when the user wants a combined agenda  |
+| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | Handle Feishu/Lark approvals. Use for pending approval requests, instance status |
 | [lark-attendance](skills/knowledge-and-pm-integrations/lark-attendance) | knowledge-and-pm-integrations | ★★★☆☆ | Use when querying Lark attendance records, checking missing clock-ins, and prepa |
-| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以 |
-| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | 用于读取、创建和编辑飞书 Docx/Wiki，处理正文图片、附件与思维笔记。用户提供 /docx/、/wiki/ URL/token（含 doubao.com） |
-| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | 操作飞书云空间中的 Markdown 文件：读取、创建、上传、局部编辑和比较。用于飞书 Markdown 资源操作；本地 Markdown 编辑无需此技能，导入 |
+| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | Resolve Feishu/Lark contacts. Use for a directory lookup by name, email or open_ |
+| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | Read, create or edit Feishu/Lark Docx content, including a Wiki page body. Use f |
+| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | Read, compare or edit Markdown files in Feishu/Lark cloud storage. Use for hoste |
 | [lark-shared](skills/knowledge-and-pm-integrations/lark-shared) | knowledge-and-pm-integrations | ★★★☆☆ | Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identit |
 | [lark-skill-maker](skills/knowledge-and-pm-integrations/lark-skill-maker) | knowledge-and-pm-integrations | ★★★☆☆ | Use when creating reusable skills around verified Lark CLI or OpenAPI operations |
 | [lark-whiteboard](skills/knowledge-and-pm-integrations/lark-whiteboard) | knowledge-and-pm-integrations | ★★★☆☆ | Use when querying, exporting, or editing Lark whiteboards, including preview ima |
@@ -928,7 +928,7 @@
 | [link-checker](skills/security-and-reliability/link-checker) | security-and-reliability | ★★★☆☆ | Use when checking URL availability, dead links, redirect chains, suspicious doma |
 | [security-best-practices](skills/security-and-reliability/security-best-practices) | security-and-reliability | ★★★☆☆ | Use when checking language or framework security best practices, producing secur |
 | [security-threat-model](skills/security-and-reliability/security-threat-model) | security-and-reliability | ★★★☆☆ | Use when creating threat models from codebases, architectures, assets, trust bou |
-| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure configuration and policy posture, including scoped inventory and Ke |
+| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure governance. Use when reviewing Azure Policy assignments, exemptions |
 
 ## design
 
@@ -941,17 +941,17 @@
 | [agile-product-owner](skills/product-design/agile-product-owner) | product-design | ★★★★★ | Manage product backlogs and sprints: user stories, acceptance criteria, epic bre |
 | [product-manager-toolkit](skills/product-design/product-manager-toolkit) | product-design | ★★★★★ | Prioritize features, synthesize customer research, and write PRDs or go-to-marke |
 | [product-strategist](skills/product-design/product-strategist) | product-design | ★★★★★ | Strategic product leadership toolkit for Head of Product including OKR cascade g |
-| [researcher](skills/product-design/researcher) | product-design | ★★★★★ | User research specialist. Designs interview guides, usability test plans, qualit |
+| [researcher](skills/product-design/researcher) | product-design | ★★★★★ | Design a UX study. Use for participant recruitment, interview guides, survey des |
 | [saas-scaffolder](skills/product-design/saas-scaffolder) | product-design | ★★★★★ | Build a SaaS application or vertical slice from a validated brief, covering auth |
 | [trace](skills/product-design/trace) | product-design | ★★★★★ | Use when analyzing session replays or event logs for user behavior patterns, fru |
 | [ui-design-system](skills/product-design/ui-design-system) | product-design | ★★★★★ | Create or maintain UI design tokens, component documentation, responsive rules,  |
-| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Plan and synthesize UX research, personas, journey maps, and usability studies w |
+| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Turn existing UX evidence into design artifacts. Use for persona generation, jou |
 | [voice](skills/product-design/voice) | product-design | ★★★★★ | Use when designing feedback surveys (NPS, CSAT, CES) or analyzing reviews and fe |
 | [frontend-design](skills/developer-engineering/frontend-design) | developer-engineering | ★★★★☆ | Design and implement web pages, components, and application interfaces with a pr |
 | [tailwind-design-system](skills/developer-engineering/tailwind-design-system) | developer-engineering | ★★★★☆ | Build scalable design systems with Tailwind CSS v4, design tokens, component lib |
 | [canvas-design](skills/product-design/canvas-design) | product-design | ★★★★☆ | Create original static visual designs such as posters, artwork, and compositions |
 | [landing-page-generator](skills/product-design/landing-page-generator) | product-design | ★★★★☆ | Build React/Next.js landing pages with Tailwind, focused copy, accessible sectio |
-| [design-mobile-apps](skills/product-design/design-mobile-apps) | product-design | ★★☆☆☆ | Design or revise mobile app screens with Sleek and translate approved designs in |
+| [design-mobile-apps](skills/product-design/design-mobile-apps) | product-design | ★★☆☆☆ | Design mobile screens with Sleek. Use when creating or revising a Sleek project  |
 
 ## finance
 
@@ -989,9 +989,9 @@
 | [linkedin](skills/operations-general/linkedin) | operations-general | ★★★★★ | General-purpose LinkedIn automation – fetch profiles, search people and companie |
 | [agent-browser](skills/engineering-workflow-automation/agent-browser) | engineering-workflow-automation | ★★★★☆ | Automate authorized web workflows with the agent-browser CLI: task sessions, acc |
 | [jupyter-notebook](skills/engineering-workflow-automation/jupyter-notebook) | engineering-workflow-automation | ★★★★☆ | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) |
-| [playwright](skills/engineering-workflow-automation/playwright) | engineering-workflow-automation | ★★★★☆ | Use when the task requires automating a real browser from the terminal (navigati |
+| [playwright](skills/engineering-workflow-automation/playwright) | engineering-workflow-automation | ★★★★☆ | Automate a browser with Playwright CLI or MCP. Use for interactive navigation, f |
 | [web-scraper](skills/engineering-workflow-automation/web-scraper) | engineering-workflow-automation | ★★★★☆ | Use when users need webpage scraping, structured data extraction, crawling strat |
-| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
+| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Base records, field types, views, permissions and dashboards. |
 | [billing-automation](skills/engineering-workflow-automation/billing-automation) | engineering-workflow-automation | ★★★☆☆ | Build automated billing systems for recurring payments, invoicing, subscription  |
 | [gh-address-comments](skills/engineering-workflow-automation/gh-address-comments) | engineering-workflow-automation | ★★★☆☆ | Use when addressing GitHub PR review comments or issue comments on the current b |
 | [gh-fix-ci](skills/engineering-workflow-automation/gh-fix-ci) | engineering-workflow-automation | ★★★☆☆ | Use when inspecting and fixing failing GitHub Actions PR checks using gh CLI log |
@@ -1037,9 +1037,9 @@
 | [find-skills](skills/ai-workflow/find-skills) | ai-workflow | ★★★★☆ | Use when users do not know which skill fits a task, need to search installed ski |
 | [prompt-optimizer](skills/ai-workflow/prompt-optimizer) | ai-workflow | ★★★★☆ | Refine prompts or ambiguous requirements into testable specifications when the u |
 | [writing-plans](skills/ai-workflow/writing-plans) | ai-workflow | ★★★★☆ | Use when the user requests an implementation plan or multi-step work needs docum |
-| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | 飞书 OKR：管理目标与关键结果。查看和编辑 OKR 周期、目标、关键结果、对齐关系、量化指标和进展记录。当用户需要查看或创建 OKR、管理目标和关键结果、查看 |
+| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark OKRs. Use for objectives, key results, alignment, periods, pr |
 | [brainstorming](skills/ai-workflow/brainstorming) | ai-workflow | ★★★☆☆ | Use before creative product or engineering work when the user wants to design a  |
-| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Use when executing implementation plans with independent tasks in the current se |
+| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Coordinate implementation and reviews across authorized subagents. Use when an e |
 | [grill-me](skills/task-understanding-decomposition/grill-me) | task-understanding-decomposition | ★★★☆☆ | Stress-test a plan, design, or decision when the user explicitly asks to be gril |
 
 ## azure
@@ -1050,18 +1050,18 @@
 |-------|----------|---------|-------------|
 | [azure-kubernetes](skills/devops-sre/azure-kubernetes) | devops-sre | ★★★★☆ | Plan and configure Azure Kubernetes Service clusters, including SKU, networking, |
 | [azure-diagnostics](skills/devops-sre/azure-diagnostics) | devops-sre | ★★★☆☆ | Investigate AKS, VM, App Service, Functions and messaging incidents using scoped |
-| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate or diagnose Azure AI services including Search, Speech, Document Intel |
-| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure and verify Azure API Management as an AI gateway for model routing, to |
-| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy an already-prepared Azure application using its verified azd, Bicep, or T |
-| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Deploy Python application code to Azure App Service with the correct build, depe |
-| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Build scoped KQL investigations in Azure Data Explorer for schema discovery, tel |
-| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Assess and plan migration from another cloud or on-premises to Azure, including  |
-| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Plan enterprise Azure infrastructure with landing zones, network topology, ident |
-| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Event Hubs and Service Bus SDK connectivity, authentication, proc |
-| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI project with azure.yaml, infrastructure, environm |
-| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Choose, access, and troubleshoot Azure Blob, Files, Queue, Table, and Data Lake  |
-| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate Azure deployment readiness across project configuration, infrastructure |
-| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure configuration and policy posture, including scoped inventory and Ke |
+| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate Azure AI services. Use when Search indexing or retrieval, Speech recog |
+| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure Azure API Management for model traffic. Use when an AI gateway needs r |
+| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy a prepared Azure project. Use when shipping a validated artifact or apply |
+| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Ship Python code to Linux Azure App Service. Use for Flask, Django or FastAPI bu |
+| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Write Kusto Query Language (KQL) for Azure Data Explorer. Use for telemetry inve |
+| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Plan migration to Azure. Use when moving an on-premises or other cloud workload  |
+| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Design Azure landing zones. Use when planning subscriptions, network topology, i |
+| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Service Bus or Event Hubs consumers. Use when messages repeat, pa |
+| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI (azd) project. Use when creating azure.yaml, mapp |
+| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Troubleshoot Azure Storage access. Use for Blob, Files, Queue, Table or Data Lak |
+| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate an Azure deployment before execution. Use for azd preflight, Bicep what |
+| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure governance. Use when reviewing Azure Policy assignments, exemptions |
 
 ## marketing
 
@@ -1131,11 +1131,11 @@
 | [agile-product-owner](skills/product-design/agile-product-owner) | product-design | ★★★★★ | Manage product backlogs and sprints: user stories, acceptance criteria, epic bre |
 | [product-manager-toolkit](skills/product-design/product-manager-toolkit) | product-design | ★★★★★ | Prioritize features, synthesize customer research, and write PRDs or go-to-marke |
 | [product-strategist](skills/product-design/product-strategist) | product-design | ★★★★★ | Strategic product leadership toolkit for Head of Product including OKR cascade g |
-| [researcher](skills/product-design/researcher) | product-design | ★★★★★ | User research specialist. Designs interview guides, usability test plans, qualit |
+| [researcher](skills/product-design/researcher) | product-design | ★★★★★ | Design a UX study. Use for participant recruitment, interview guides, survey des |
 | [saas-scaffolder](skills/product-design/saas-scaffolder) | product-design | ★★★★★ | Build a SaaS application or vertical slice from a validated brief, covering auth |
 | [trace](skills/product-design/trace) | product-design | ★★★★★ | Use when analyzing session replays or event logs for user behavior patterns, fru |
 | [ui-design-system](skills/product-design/ui-design-system) | product-design | ★★★★★ | Create or maintain UI design tokens, component documentation, responsive rules,  |
-| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Plan and synthesize UX research, personas, journey maps, and usability studies w |
+| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Turn existing UX evidence into design artifacts. Use for persona generation, jou |
 | [voice](skills/product-design/voice) | product-design | ★★★★★ | Use when designing feedback surveys (NPS, CSAT, CES) or analyzing reviews and fe |
 | [canvas-design](skills/product-design/canvas-design) | product-design | ★★★★☆ | Create original static visual designs such as posters, artwork, and compositions |
 | [landing-page-generator](skills/product-design/landing-page-generator) | product-design | ★★★★☆ | Build React/Next.js landing pages with Tailwind, focused copy, accessible sectio |
@@ -1171,8 +1171,8 @@
 | [scaffold](skills/deployment-platforms/scaffold) | deployment-platforms | ★★★★★ | Use when provisioning infrastructure or dev environments: Terraform or OpenTofu  |
 | [shard](skills/deployment-platforms/shard) | deployment-platforms | ★★★★★ | Designing multi-tenant architectures with tenant isolation strategies, RLS, rout |
 | [vercel-deploy](skills/deployment-platforms/vercel-deploy) | deployment-platforms | ★★★☆☆ | Use when creating Vercel preview or production deployments for projects explicit |
-| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy an already-prepared Azure application using its verified azd, Bicep, or T |
-| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate Azure deployment readiness across project configuration, infrastructure |
+| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy a prepared Azure project. Use when shipping a validated artifact or apply |
+| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate an Azure deployment before execution. Use for azd preflight, Bicep what |
 
 ## performance
 
@@ -1187,7 +1187,7 @@
 | [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
 | [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
 | [golang-performance](skills/developer-engineering/golang-performance) | developer-engineering | ★★★☆☆ | Use when optimizing Go hot paths, reducing heap allocations and GC pressure, or  |
-| [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose hard bugs and performance regressions with a tight reproduction, falsif |
+| [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose intermittent bugs. Use when a failure is hard to reproduce or a perform |
 
 ## accessibility
 
@@ -1200,8 +1200,8 @@
 | [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
 | [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
 | [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
-| [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design and review iPhone interfaces for native navigation, safe areas, Dynamic T |
-| [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit web interfaces for interaction quality, accessibility, forms, responsive s |
+| [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design native iOS flows. Use when a SwiftUI or UIKit screen needs navigation, ke |
+| [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit a web page against UI guidelines. Use for a file-level review of form beha |
 
 ## api
 
@@ -1214,7 +1214,7 @@
 | [x-twitter-scraper](skills/growth-operations-xiaohongshu/x-twitter-scraper) | growth-operations-xiaohongshu | ★★★★★ | Use Xquik for authorized X/Twitter REST reads and account-change confirmation pl |
 | [mcporter](skills/ai-agent-platform/mcporter) | ai-agent-platform | ★★★★☆ | Use when a user explicitly needs terminal-based MCP discovery, schema inspection |
 | [arxiv](skills/knowledge-and-pm-integrations/arxiv) | knowledge-and-pm-integrations | ★★★★☆ | Use when searching arXiv for papers by keyword, author, category, or ID, or fetc |
-| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | 飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。当用户的需求无法被现有 lark-* skill  |
+| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | Find a Feishu/Lark OpenAPI operation. Use when the installed CLI and dedicated L |
 
 ## architecture
 
@@ -1225,9 +1225,9 @@
 | [andrej-karpathy-skills](skills/ai-workflow/andrej-karpathy-skills) | ai-workflow | ★★★★☆ | Karpathy-inspired coding discipline for AI agents: think before coding, keep cha |
 | [improve-codebase-architecture](skills/developer-engineering/improve-codebase-architecture) | developer-engineering | ★★★☆☆ | Use when reviewing module boundaries, interface depth, and high-leverage archite |
 | [live-panel](skills/multimodal-media/live-panel) | multimodal-media | ★★★☆☆ | Use when rendering animated system architecture diagrams or interactive status p |
-| [setup-ts-deep-modules](skills/developer-engineering/setup-ts-deep-modules) | developer-engineering | ★★☆☆☆ | Enforce TypeScript module boundaries with public entry points and dependency-cru |
-| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Assess and plan migration from another cloud or on-premises to Azure, including  |
-| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Plan enterprise Azure infrastructure with landing zones, network topology, ident |
+| [setup-ts-deep-modules](skills/developer-engineering/setup-ts-deep-modules) | developer-engineering | ★★☆☆☆ | Enforce TypeScript module boundaries. Use when explicitly asked to configure dep |
+| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Plan migration to Azure. Use when moving an on-premises or other cloud workload  |
+| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Design Azure landing zones. Use when planning subscriptions, network topology, i |
 
 ## designer
 
@@ -1240,7 +1240,7 @@
 | [database-designer](skills/developer-engineering/database-designer) | developer-engineering | ★★★★★ | Design, review, or migrate database schemas using workload requirements, data in |
 | [observability-designer](skills/devops-sre/observability-designer) | devops-sre | ★★★★★ | Design production observability with SLI/SLO definitions, actionable alerts, tel |
 | [interview-system-designer](skills/operations-general/interview-system-designer) | operations-general | ★★★★★ | Design hiring interviews, competency matrices, question banks, scoring rubrics,  |
-| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Plan and synthesize UX research, personas, journey maps, and usability studies w |
+| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Turn existing UX evidence into design artifacts. Use for persona generation, jou |
 
 ## mcp
 
@@ -1251,7 +1251,7 @@
 | [mcp-builder](skills/developer-engineering/mcp-builder) | developer-engineering | ★★★★★ | Use when building Model Context Protocol (MCP) servers in Python or TypeScript t |
 | [x-twitter-scraper](skills/growth-operations-xiaohongshu/x-twitter-scraper) | growth-operations-xiaohongshu | ★★★★★ | Use Xquik for authorized X/Twitter REST reads and account-change confirmation pl |
 | [mcporter](skills/ai-agent-platform/mcporter) | ai-agent-platform | ★★★★☆ | Use when a user explicitly needs terminal-based MCP discovery, schema inspection |
-| [native-mcp](skills/ai-agent-platform/native-mcp) | ai-agent-platform | ★★★★☆ | Configure Hermes Agent''s built-in MCP client: server discovery, stdio/HTTP conn |
+| [native-mcp](skills/ai-agent-platform/native-mcp) | ai-agent-platform | ★★★★☆ | Configure Hermes Agent's built-in MCP client: server discovery, stdio/HTTP conne |
 | [cloudflare-agents-sdk](skills/deployment-platforms/cloudflare-agents-sdk) | deployment-platforms | ★★★★☆ | Use when building, debugging, or reviewing Cloudflare Agents SDK applications (` |
 | [linear](skills/knowledge-and-pm-integrations/linear) | knowledge-and-pm-integrations | ★★★★☆ | Use when creating, querying, or updating Linear issues, projects, teams, and wor |
 
@@ -1275,7 +1275,7 @@
 |-------|----------|---------|-------------|
 | [andrej-karpathy-skills](skills/ai-workflow/andrej-karpathy-skills) | ai-workflow | ★★★★☆ | Karpathy-inspired coding discipline for AI agents: think before coding, keep cha |
 | [receiving-code-review](skills/ai-workflow/receiving-code-review) | ai-workflow | ★★★★☆ | Use when receiving code review feedback, before implementing suggestions, especi |
-| [requesting-code-review](skills/ai-workflow/requesting-code-review) | ai-workflow | ★★★★☆ | Use when completing tasks, implementing major features, or before merging to ver |
+| [requesting-code-review](skills/ai-workflow/requesting-code-review) | ai-workflow | ★★★★☆ | Prepare a review request. Use when handing a change to a reviewer who needs an e |
 | [security-audit](skills/security-and-reliability/security-audit) | security-and-reliability | ★★★★☆ | Use when auditing codebases for exploitable security vulnerabilities with concre |
 | [security-review](skills/security-and-reliability/security-review) | security-and-reliability | ★★★★☆ | Review code diffs, AI-generated code, and app vulnerabilities by tracing untrust |
 
@@ -1288,8 +1288,8 @@
 | [database-designer](skills/developer-engineering/database-designer) | developer-engineering | ★★★★★ | Design, review, or migrate database schemas using workload requirements, data in |
 | [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
 | [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
-| [prisma-database-setup](skills/developer-engineering/prisma-database-setup) | developer-engineering | ★★☆☆☆ | Handle the Prisma database setup compatibility request and route ORM configurati |
+| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Base records, field types, views, permissions and dashboards. |
+| [prisma-database-setup](skills/developer-engineering/prisma-database-setup) | developer-engineering | ★★☆☆☆ | Repair Prisma ORM connections for an existing database. Use when explicitly invo |
 
 ## expert
 
@@ -1323,9 +1323,9 @@
 |-------|----------|---------|-------------|
 | [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
 | [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-| [prisma-database-setup](skills/developer-engineering/prisma-database-setup) | developer-engineering | ★★☆☆☆ | Handle the Prisma database setup compatibility request and route ORM configurati |
-| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement or repair Prisma SQL driver adapters with correct query mapping, conne |
-| [prisma-postgres-setup](skills/developer-engineering/prisma-postgres-setup) | developer-engineering | ★★☆☆☆ | Provision or reuse Prisma Postgres and verify the application connection without |
+| [prisma-database-setup](skills/developer-engineering/prisma-database-setup) | developer-engineering | ★★☆☆☆ | Repair Prisma ORM connections for an existing database. Use when explicitly invo |
+| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement a Prisma SQL driver adapter. Use when translating parameters or result |
+| [prisma-postgres-setup](skills/developer-engineering/prisma-postgres-setup) | developer-engineering | ★★☆☆☆ | Connect an app to Prisma Postgres. Use when selecting, reusing or provisioning a |
 
 ## react
 
@@ -1337,7 +1337,7 @@
 | [vercel-react-best-practices](skills/developer-engineering/vercel-react-best-practices) | developer-engineering | ★★★★☆ | Use when optimizing React and Next.js rendering, data fetching, bundle size, and |
 | [vercel-react-view-transitions](skills/developer-engineering/vercel-react-view-transitions) | developer-engineering | ★★★★☆ | Implement React ViewTransition animations, navigation transitions, transition ty |
 | [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
-| [vercel-composition-patterns](skills/developer-engineering/vercel-composition-patterns) | developer-engineering | ★★☆☆☆ | Refactor React component APIs with composition, scoped providers, and explicit v |
+| [vercel-composition-patterns](skills/developer-engineering/vercel-composition-patterns) | developer-engineering | ★★☆☆☆ | Refactor React component APIs. Use when boolean props produce invalid combinatio |
 
 ## research
 
@@ -1349,7 +1349,7 @@
 | [arxiv](skills/knowledge-and-pm-integrations/arxiv) | knowledge-and-pm-integrations | ★★★★☆ | Use when searching arXiv for papers by keyword, author, category, or ID, or fetc |
 | [llm-wiki](skills/knowledge-and-pm-integrations/llm-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Use when building, querying, ingesting sources into, or auditing an interlinked  |
 | [notion-research-documentation](skills/knowledge-and-pm-integrations/notion-research-documentation) | knowledge-and-pm-integrations | ★★★☆☆ | Use when synthesizing several Notion pages into a cited brief, comparison, or re |
-| [research](skills/task-understanding-decomposition/research) | task-understanding-decomposition | ★★☆☆☆ | Research a bounded question using primary sources and produce a cited, actionabl |
+| [research](skills/task-understanding-decomposition/research) | task-understanding-decomposition | ★★☆☆☆ | Answer a bounded research question. Use for a short technical decision note with |
 
 ## typescript
 
@@ -1360,8 +1360,8 @@
 | [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
 | [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
 | [typescript-best-practices](skills/developer-engineering/typescript-best-practices) | developer-engineering | ★★★★☆ | Use when writing or reviewing TypeScript for type safety, advanced types, API bo |
-| [migrate-to-shoehorn](skills/developer-engineering/migrate-to-shoehorn) | developer-engineering | ★★☆☆☆ | Migrate TypeScript test fixtures from broad casts to Shoehorn''s checked partial |
-| [setup-ts-deep-modules](skills/developer-engineering/setup-ts-deep-modules) | developer-engineering | ★★☆☆☆ | Enforce TypeScript module boundaries with public entry points and dependency-cru |
+| [migrate-to-shoehorn](skills/developer-engineering/migrate-to-shoehorn) | developer-engineering | ★★☆☆☆ | Migrate TypeScript test fixtures to Shoehorn. Use when broad casts hide missing  |
+| [setup-ts-deep-modules](skills/developer-engineering/setup-ts-deep-modules) | developer-engineering | ★★☆☆☆ | Enforce TypeScript module boundaries. Use when explicitly asked to configure dep |
 
 ## analysis
 
@@ -1426,7 +1426,7 @@
 |-------|----------|---------|-------------|
 | [nlpm-audit](skills/ai-workflow/nlpm-audit) | ai-workflow | ★★★★☆ | Audit SKILL.md, AGENTS.md, prompts, hooks, and plugin manifests for instruction  |
 | [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
-| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
+| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, vis |
 | [semgrep-appsec-scanner](skills/security-and-reliability/semgrep-appsec-scanner) | security-and-reliability | ★★★★☆ | Use when running Semgrep SAST on source code: registry or custom rules, secrets  |
 
 ## cve
@@ -1458,8 +1458,8 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [openai-docs](skills/ai-agent-platform/openai-docs) | ai-agent-platform | ★★★☆☆ | Use when looking up current official OpenAI documentation for Codex, APIs, model |
-| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | 用于读取、创建和编辑飞书 Docx/Wiki，处理正文图片、附件与思维笔记。用户提供 /docx/、/wiki/ URL/token（含 doubao.com） |
-| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | 操作飞书云空间中的 Markdown 文件：读取、创建、上传、局部编辑和比较。用于飞书 Markdown 资源操作；本地 Markdown 编辑无需此技能，导入 |
+| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | Read, create or edit Feishu/Lark Docx content, including a Wiki page body. Use f |
+| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | Read, compare or edit Markdown files in Feishu/Lark cloud storage. Use for hoste |
 | [docs-cleaner](skills/operations-general/docs-cleaner) | operations-general | ★★★☆☆ | Consolidate overlapping documentation and remove repetition while preserving use |
 
 ## knowledge
@@ -1526,7 +1526,7 @@
 | [migration-architect](skills/developer-engineering/migration-architect) | developer-engineering | ★★★★★ | Purpose: Zero-downtime migration planning, compatibility validation, and rollbac |
 | [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
 | [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Assess and plan migration from another cloud or on-premises to Azure, including  |
+| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Plan migration to Azure. Use when moving an on-premises or other cloud workload  |
 
 ## notion
 
@@ -1568,8 +1568,8 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [find-skills](skills/ai-workflow/find-skills) | ai-workflow | ★★★★☆ | Use when users do not know which skill fits a task, need to search installed ski |
-| [using-superpowers](skills/ai-workflow/using-superpowers) | ai-workflow | ★★★★☆ | Use when selecting relevant Superpowers workflow skills for a user-requested wor |
-| [writing-skills](skills/ai-workflow/writing-skills) | ai-workflow | ★★★★☆ | Use when creating new skills, editing existing skills, or verifying skills work  |
+| [using-superpowers](skills/ai-workflow/using-superpowers) | ai-workflow | ★★★★☆ | Select a Superpowers workflow. Use when explicitly requested or when choosing am |
+| [writing-skills](skills/ai-workflow/writing-skills) | ai-workflow | ★★★★☆ | Test and refine skill instructions. Use when a SKILL.md causes missed triggers,  |
 | [lark-skill-maker](skills/knowledge-and-pm-integrations/lark-skill-maker) | knowledge-and-pm-integrations | ★★★☆☆ | Use when creating reusable skills around verified Lark CLI or OpenAPI operations |
 
 ## tools
@@ -1579,7 +1579,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [mcporter](skills/ai-agent-platform/mcporter) | ai-agent-platform | ★★★★☆ | Use when a user explicitly needs terminal-based MCP discovery, schema inspection |
-| [native-mcp](skills/ai-agent-platform/native-mcp) | ai-agent-platform | ★★★★☆ | Configure Hermes Agent''s built-in MCP client: server discovery, stdio/HTTP conn |
+| [native-mcp](skills/ai-agent-platform/native-mcp) | ai-agent-platform | ★★★★☆ | Configure Hermes Agent's built-in MCP client: server discovery, stdio/HTTP conne |
 | [markdown-tools](skills/office-white-collar/markdown-tools) | office-white-collar | ★★★★☆ | Convert PDF, DOCX, PPTX, and other documents to Markdown, preserving tables, ima |
 | [mermaid-tools](skills/office-white-collar/mermaid-tools) | office-white-collar | ★★★★☆ | Extract Mermaid diagrams from Markdown and render PNG images with the bundled to |
 
@@ -1591,8 +1591,8 @@
 |-------|----------|---------|-------------|
 | [live-panel](skills/multimodal-media/live-panel) | multimodal-media | ★★★☆☆ | Use when rendering animated system architecture diagrams or interactive status p |
 | [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
-| [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Implement and verify deterministic motion, timing, and transitions in existing H |
-| [hyperframes-creative](skills/multimodal-media/hyperframes-creative) | multimodal-media | ★★☆☆☆ | Plan and produce an original HyperFrames video from a brief, with a storyboard,  |
+| [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Animate an existing HyperFrames composition. Use when adjusting keyframes, easin |
+| [hyperframes-creative](skills/multimodal-media/hyperframes-creative) | multimodal-media | ★★☆☆☆ | Plan a HyperFrames video from a brief. Use for concept development, storyboard,  |
 
 ## vulnerability-scanning
 
@@ -1614,7 +1614,7 @@
 | [develop-web-game](skills/ai-agent-platform/develop-web-game) | ai-agent-platform | ★★★★☆ | Build or iterate on HTML/JS web games with Playwright input bursts, gameplay scr |
 | [web-scraper](skills/engineering-workflow-automation/web-scraper) | engineering-workflow-automation | ★★★★☆ | Use when users need webpage scraping, structured data extraction, crawling strat |
 | [web-artifacts-builder](skills/developer-engineering/web-artifacts-builder) | developer-engineering | ★★★☆☆ | Build complex interactive HTML artifacts with React, Tailwind, and shadcn/ui whe |
-| [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit web interfaces for interaction quality, accessibility, forms, responsive s |
+| [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit a web page against UI guidelines. Use for a file-level review of form beha |
 
 ## appsec
 
@@ -1664,7 +1664,7 @@
 |-------|----------|---------|-------------|
 | [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
 | [grill-me](skills/task-understanding-decomposition/grill-me) | task-understanding-decomposition | ★★★☆☆ | Stress-test a plan, design, or decision when the user explicitly asks to be gril |
-| [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Critique and refine UI hierarchy, visual consistency, and interaction states wit |
+| [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Review an existing screen for visual hierarchy. Use when a screenshot or prototy |
 
 ## generator
 
@@ -1702,7 +1702,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书知识空间、成员和文档节点，查询或调整节点层级。支持飞书或 doubao.com 的 /wiki/ 链接和 token；文件上传转 lark-drive， |
+| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Wiki spaces, members and node hierarchy. Use for moving or li |
 | [llm-wiki](skills/knowledge-and-pm-integrations/llm-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Use when building, querying, ingesting sources into, or auditing an interlinked  |
 | [obsidian](skills/knowledge-and-pm-integrations/obsidian) | knowledge-and-pm-integrations | ★★★☆☆ | Use when reading, searching, creating, or editing notes in an authorized Obsidia |
 
@@ -1714,7 +1714,7 @@
 |-------|----------|---------|-------------|
 | [llm-wiki](skills/knowledge-and-pm-integrations/llm-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Use when building, querying, ingesting sources into, or auditing an interlinked  |
 | [markdown-tools](skills/office-white-collar/markdown-tools) | office-white-collar | ★★★★☆ | Convert PDF, DOCX, PPTX, and other documents to Markdown, preserving tables, ima |
-| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | 操作飞书云空间中的 Markdown 文件：读取、创建、上传、局部编辑和比较。用于飞书 Markdown 资源操作；本地 Markdown 编辑无需此技能，导入 |
+| [lark-markdown](skills/knowledge-and-pm-integrations/lark-markdown) | knowledge-and-pm-integrations | ★★★☆☆ | Read, compare or edit Markdown files in Feishu/Lark cloud storage. Use for hoste |
 
 ## meeting
 
@@ -1754,7 +1754,7 @@
 |-------|----------|---------|-------------|
 | [neon-postgres](skills/developer-engineering/neon-postgres) | developer-engineering | ★★★★★ | Build or troubleshoot Neon Postgres connections, branching, pooling, scaling, Au |
 | [supabase-postgres-best-practices](skills/developer-engineering/supabase-postgres-best-practices) | developer-engineering | ★★★☆☆ | Use when writing or reviewing Postgres schemas, queries, indexes, RLS policies,  |
-| [prisma-postgres-setup](skills/developer-engineering/prisma-postgres-setup) | developer-engineering | ★★☆☆☆ | Provision or reuse Prisma Postgres and verify the application connection without |
+| [prisma-postgres-setup](skills/developer-engineering/prisma-postgres-setup) | developer-engineering | ★★☆☆☆ | Connect an app to Prisma Postgres. Use when selecting, reusing or provisioning a |
 
 ## review
 
@@ -1834,7 +1834,7 @@
 |-------|----------|---------|-------------|
 | [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
 | [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement or repair Prisma SQL driver adapters with correct query mapping, conne |
+| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement a Prisma SQL driver adapter. Use when translating parameters or result |
 
 ## twitter
 
@@ -1854,7 +1854,7 @@
 |-------|----------|---------|-------------|
 | [security-audit](skills/security-and-reliability/security-audit) | security-and-reliability | ★★★★☆ | Use when auditing codebases for exploitable security vulnerabilities with concre |
 | [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
-| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate Azure deployment readiness across project configuration, infrastructure |
+| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate an Azure deployment before execution. Use for azd preflight, Bicep what |
 
 ## vercel
 
@@ -1972,7 +1972,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [information-security-manager-iso27001](skills/security-and-reliability/information-security-manager-iso27001) | security-and-reliability | ★★★★☆ | Design or audit ISO 27001 ISMS controls, security risk treatment, and compliance |
-| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure configuration and policy posture, including scoped inventory and Ke |
+| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure governance. Use when reviewing Azure Policy assignments, exemptions |
 
 ## components
 
@@ -1981,7 +1981,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
-| [vercel-composition-patterns](skills/developer-engineering/vercel-composition-patterns) | developer-engineering | ★★☆☆☆ | Refactor React component APIs with composition, scoped providers, and explicit v |
+| [vercel-composition-patterns](skills/developer-engineering/vercel-composition-patterns) | developer-engineering | ★★☆☆☆ | Refactor React component APIs. Use when boolean props produce invalid combinatio |
 
 ## configuration
 
@@ -2016,8 +2016,8 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [systematic-debugging](skills/developer-engineering/systematic-debugging) | developer-engineering | ★★★★☆ | Use when encountering any bug, test failure, or unexpected behavior, before prop |
-| [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose hard bugs and performance regressions with a tight reproduction, falsif |
+| [systematic-debugging](skills/developer-engineering/systematic-debugging) | developer-engineering | ★★★★☆ | Trace a bug to its root cause. Use when several explanations fit a reproducible  |
+| [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose intermittent bugs. Use when a failure is hard to reproduce or a perform |
 
 ## docker
 
@@ -2035,7 +2035,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [notion-research-documentation](skills/knowledge-and-pm-integrations/notion-research-documentation) | knowledge-and-pm-integrations | ★★★☆☆ | Use when synthesizing several Notion pages into a cited brief, comparison, or re |
-| [research](skills/task-understanding-decomposition/research) | task-understanding-decomposition | ★★☆☆☆ | Research a bounded question using primary sources and produce a cited, actionabl |
+| [research](skills/task-understanding-decomposition/research) | task-understanding-decomposition | ★★☆☆☆ | Answer a bounded research question. Use for a short technical decision note with |
 
 ## driven
 
@@ -2044,7 +2044,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [event-driven-tracker](skills/finance-investing/event-driven-tracker) | finance-investing | ★★★★☆ | Use when tracking earnings, product launches, M&A, dividends, buybacks, unlocks, |
-| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Use when executing implementation plans with independent tasks in the current se |
+| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Coordinate implementation and reviews across authorized subagents. Use when an e |
 
 ## engineer
 
@@ -2097,8 +2097,8 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [finishing-a-development-branch](skills/ai-workflow/finishing-a-development-branch) | ai-workflow | ★★★★☆ | Use when implementation is complete, all tests pass, and you need to decide how  |
-| [using-git-worktrees](skills/ai-workflow/using-git-worktrees) | ai-workflow | ★★★★☆ | Use when starting feature work that needs isolation from current workspace or be |
+| [finishing-a-development-branch](skills/ai-workflow/finishing-a-development-branch) | ai-workflow | ★★★★☆ | Deliver a finished development branch. Use when preparing a pull request, mergin |
+| [using-git-worktrees](skills/ai-workflow/using-git-worktrees) | ai-workflow | ★★★★☆ | Create or reuse a Git worktree. Use when parallel changes or review need an isol |
 
 ## graphify
 
@@ -2142,8 +2142,8 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Implement and verify deterministic motion, timing, and transitions in existing H |
-| [hyperframes-creative](skills/multimodal-media/hyperframes-creative) | multimodal-media | ★★☆☆☆ | Plan and produce an original HyperFrames video from a brief, with a storyboard,  |
+| [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Animate an existing HyperFrames composition. Use when adjusting keyframes, easin |
+| [hyperframes-creative](skills/multimodal-media/hyperframes-creative) | multimodal-media | ★★☆☆☆ | Plan a HyperFrames video from a brief. Use for concept development, storyboard,  |
 
 ## iac
 
@@ -2152,7 +2152,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [trivy-vulnerability-scanner](skills/security-and-reliability/trivy-vulnerability-scanner) | security-and-reliability | ★★★★☆ | Use when scanning repos, container images, filesystems, SBOMs, Kubernetes, or Ia |
-| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy an already-prepared Azure application using its verified azd, Bicep, or T |
+| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy a prepared Azure project. Use when shipping a validated artifact or apply |
 
 ## identity
 
@@ -2160,8 +2160,8 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以 |
-| [entra-app-registration](skills/security-and-reliability/entra-app-registration) | security-and-reliability | ★★☆☆☆ | Configure Microsoft Entra app registrations, OAuth flows, redirect URIs, consent |
+| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | Resolve Feishu/Lark contacts. Use for a directory lookup by name, email or open_ |
+| [entra-app-registration](skills/security-and-reliability/entra-app-registration) | security-and-reliability | ★★☆☆☆ | Set up Microsoft Entra app registrations. Use when sign-in, redirect URIs, audie |
 
 ## incident
 
@@ -2179,7 +2179,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [mcporter](skills/ai-agent-platform/mcporter) | ai-agent-platform | ★★★★☆ | Use when a user explicitly needs terminal-based MCP discovery, schema inspection |
-| [native-mcp](skills/ai-agent-platform/native-mcp) | ai-agent-platform | ★★★★☆ | Configure Hermes Agent''s built-in MCP client: server discovery, stdio/HTTP conn |
+| [native-mcp](skills/ai-agent-platform/native-mcp) | ai-agent-platform | ★★★★☆ | Configure Hermes Agent's built-in MCP client: server discovery, stdio/HTTP conne |
 
 ## interview
 
@@ -2197,7 +2197,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [react-native-engineering](skills/developer-engineering/react-native-engineering) | developer-engineering | ★★★★★ | Build, debug, upgrade, or ship React Native and Expo apps, including navigation, |
-| [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design and review iPhone interfaces for native navigation, safe areas, Dynamic T |
+| [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design native iOS flows. Use when a SwiftUI or UIKit screen needs navigation, ke |
 
 ## linkedin
 
@@ -2214,8 +2214,8 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | 飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（ |
-| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Event Hubs and Service Bus SDK connectivity, authentication, proc |
+| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | Use Feishu/Lark chat for message history, replies, group members, attachments, r |
+| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Service Bus or Event Hubs consumers. Use when messages repeat, pa |
 
 ## metrics
 
@@ -2242,7 +2242,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [react-native-engineering](skills/developer-engineering/react-native-engineering) | developer-engineering | ★★★★★ | Build, debug, upgrade, or ship React Native and Expo apps, including navigation, |
-| [design-mobile-apps](skills/product-design/design-mobile-apps) | product-design | ★★☆☆☆ | Design or revise mobile app screens with Sleek and translate approved designs in |
+| [design-mobile-apps](skills/product-design/design-mobile-apps) | product-design | ★★☆☆☆ | Design mobile screens with Sleek. Use when creating or revising a Sleek project  |
 
 ## motion
 
@@ -2251,7 +2251,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
-| [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Implement and verify deterministic motion, timing, and transitions in existing H |
+| [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Animate an existing HyperFrames composition. Use when adjusting keyframes, easin |
 
 ## nextjs
 
@@ -2295,8 +2295,8 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [playwright](skills/engineering-workflow-automation/playwright) | engineering-workflow-automation | ★★★★☆ | Use when the task requires automating a real browser from the terminal (navigati |
-| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
+| [playwright](skills/engineering-workflow-automation/playwright) | engineering-workflow-automation | ★★★★☆ | Automate a browser with Playwright CLI or MCP. Use for interactive navigation, f |
+| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, vis |
 
 ## practices
 
@@ -2314,7 +2314,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [guizang-ppt-skill](skills/office-white-collar/guizang-ppt-skill) | office-white-collar | ★★★★★ | Create browser-based HTML slide decks from supplied content using the bundled ma |
-| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书幻灯片与页面；支持飞书或 doubao.com 的 /slides/ 链接和 token。文件导入导出转 lark-drive，独立画板转  |
+| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | Create or edit a Feishu/Lark slide deck. Use for /slides/ links, slide tokens, p |
 
 ## profiling
 
@@ -2331,7 +2331,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | 飞书任务：管理任务、清单和任务智能体。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员、上传任务附件、注册或注销任务智能体、更新任务智能 |
+| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Tasks. Use for assignments, due dates, task lists, subtasks,  |
 | [linear](skills/knowledge-and-pm-integrations/linear) | knowledge-and-pm-integrations | ★★★★☆ | Use when creating, querying, or updating Linear issues, projects, teams, and wor |
 
 ## python
@@ -2341,7 +2341,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [python-performance](skills/developer-engineering/python-performance) | developer-engineering | ★★★★☆ | Profile and optimize Python code using cProfile, memory profilers, and performan |
-| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Deploy Python application code to Azure App Service with the correct build, depe |
+| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Ship Python code to Linux Azure App Service. Use for Flask, Django or FastAPI bu |
 
 ## quality-gate
 
@@ -2349,8 +2349,8 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [requesting-code-review](skills/ai-workflow/requesting-code-review) | ai-workflow | ★★★★☆ | Use when completing tasks, implementing major features, or before merging to ver |
-| [verification-before-completion](skills/ai-workflow/verification-before-completion) | ai-workflow | ★★★★☆ | Use when about to claim work is complete, fixed, or passing, before committing o |
+| [requesting-code-review](skills/ai-workflow/requesting-code-review) | ai-workflow | ★★★★☆ | Prepare a review request. Use when handing a change to a reviewer who needs an e |
+| [verification-before-completion](skills/ai-workflow/verification-before-completion) | ai-workflow | ★★★★☆ | Verify a completion claim. Use when reporting a fix, passing checks or delivery  |
 
 ## refactoring
 
@@ -2367,8 +2367,8 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [researcher](skills/product-design/researcher) | product-design | ★★★★★ | User research specialist. Designs interview guides, usability test plans, qualit |
-| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Plan and synthesize UX research, personas, journey maps, and usability studies w |
+| [researcher](skills/product-design/researcher) | product-design | ★★★★★ | Design a UX study. Use for participant recruitment, interview guides, survey des |
+| [ux-researcher-designer](skills/product-design/ux-researcher-designer) | product-design | ★★★★★ | Turn existing UX evidence into design artifacts. Use for persona generation, jou |
 
 ## saas
 
@@ -2395,7 +2395,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [guizang-ppt-skill](skills/office-white-collar/guizang-ppt-skill) | office-white-collar | ★★★★★ | Create browser-based HTML slide decks from supplied content using the bundled ma |
-| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书幻灯片与页面；支持飞书或 doubao.com 的 /slides/ 链接和 token。文件导入导出转 lark-drive，独立画板转  |
+| [lark-slides](skills/knowledge-and-pm-integrations/lark-slides) | knowledge-and-pm-integrations | ★★★★☆ | Create or edit a Feishu/Lark slide deck. Use for /slides/ links, slide tokens, p |
 
 ## strategy
 
@@ -2458,7 +2458,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
-| [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Critique and refine UI hierarchy, visual consistency, and interaction states wit |
+| [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Review an existing screen for visual hierarchy. Use when a screenshot or prototy |
 
 ## verification
 
@@ -2467,7 +2467,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [andrej-karpathy-skills](skills/ai-workflow/andrej-karpathy-skills) | ai-workflow | ★★★★☆ | Karpathy-inspired coding discipline for AI agents: think before coding, keep cha |
-| [verification-before-completion](skills/ai-workflow/verification-before-completion) | ai-workflow | ★★★★☆ | Use when about to claim work is complete, fixed, or passing, before committing o |
+| [verification-before-completion](skills/ai-workflow/verification-before-completion) | ai-workflow | ★★★★☆ | Verify a completion claim. Use when reporting a fix, passing checks or delivery  |
 
 ## wiki
 
@@ -2475,7 +2475,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书知识空间、成员和文档节点，查询或调整节点层级。支持飞书或 doubao.com 的 /wiki/ 链接和 token；文件上传转 lark-drive， |
+| [lark-wiki](skills/knowledge-and-pm-integrations/lark-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Wiki spaces, members and node hierarchy. Use for moving or li |
 | [llm-wiki](skills/knowledge-and-pm-integrations/llm-wiki) | knowledge-and-pm-integrations | ★★★★☆ | Use when building, querying, ingesting sources into, or auditing an interlinked  |
 
 ## x
@@ -2589,7 +2589,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure and verify Azure API Management as an AI gateway for model routing, to |
+| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure Azure API Management for model traffic. Use when an AI gateway needs r |
 
 ## ai-workflow
 
@@ -2629,7 +2629,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Use when building, migrating, auditing, or debugging applications with the Anthr |
+| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Build, migrate or debug a Claude API integration. Use for Anthropic SDK calls, t |
 
 ## api-and-interface-design
 
@@ -2645,7 +2645,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure and verify Azure API Management as an AI gateway for model routing, to |
+| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure Azure API Management for model traffic. Use when an AI gateway needs r |
 
 ## app-service
 
@@ -2653,7 +2653,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Deploy Python application code to Azure App Service with the correct build, depe |
+| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Ship Python code to Linux Azure App Service. Use for Flask, Django or FastAPI bu |
 
 ## approval
 
@@ -2661,7 +2661,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办 |
+| [lark-approval](skills/knowledge-and-pm-integrations/lark-approval) | knowledge-and-pm-integrations | ★★★☆☆ | Handle Feishu/Lark approvals. Use for pending approval requests, instance status |
 
 ## apps
 
@@ -2733,7 +2733,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [writing-skills](skills/ai-workflow/writing-skills) | ai-workflow | ★★★★☆ | Use when creating new skills, editing existing skills, or verifying skills work  |
+| [writing-skills](skills/ai-workflow/writing-skills) | ai-workflow | ★★★★☆ | Test and refine skill instructions. Use when a SKILL.md causes missed triggers,  |
 
 ## aws
 
@@ -2757,7 +2757,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI project with azure.yaml, infrastructure, environm |
+| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI (azd) project. Use when creating azure.yaml, mapp |
 
 ## backend
 
@@ -2781,7 +2781,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | 操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-dri |
+| [lark-base](skills/knowledge-and-pm-integrations/lark-base) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Base records, field types, views, permissions and dashboards. |
 
 ## beacon
 
@@ -2837,7 +2837,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
+| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, vis |
 
 ## browser-testing-with-devtools
 
@@ -2845,7 +2845,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Inspect browser DOM, network, console, screenshots, and performance with Chrome  |
+| [browser-testing-with-devtools](skills/ai-workflow/browser-testing-with-devtools) | ai-workflow | ★★★★★ | Debug a live page with Chrome DevTools MCP. Use for DOM and CSS inspection, cons |
 
 ## calendar
 
@@ -2853,7 +2853,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | 飞书日历：管理日历日程和会议室。查看/搜索日程、创建/更新日程、管理参会人、查询忙闲和推荐时段、预定会议室。当用户需要查看日程安排、创建/修改会议、查询/预定会 |
+| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | Schedule Feishu/Lark calendar events. Use for availability, room booking, invita |
 
 ## call
 
@@ -2909,7 +2909,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | 飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（ |
+| [lark-im](skills/knowledge-and-pm-integrations/lark-im) | knowledge-and-pm-integrations | ★★★★☆ | Use Feishu/Lark chat for message history, replies, group members, attachments, r |
 
 ## chatgpt
 
@@ -2941,7 +2941,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Use when building, migrating, auditing, or debugging applications with the Anthr |
+| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Build, migrate or debug a Claude API integration. Use for Anthropic SDK calls, t |
 
 ## claude-api
 
@@ -2949,7 +2949,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Use when building, migrating, auditing, or debugging applications with the Anthr |
+| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Build, migrate or debug a Claude API integration. Use for Anthropic SDK calls, t |
 
 ## clay
 
@@ -3005,7 +3005,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a diff, pull request, or pasted code for correctness, regressions, securi |
+| [code-review-and-quality](skills/ai-workflow/code-review-and-quality) | ai-workflow | ★★★★★ | Review a local diff or pasted code. Use for evidence of regressions, incorrect b |
 
 ## code-simplification
 
@@ -3085,7 +3085,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [reddit-automation](skills/growth-operations-xiaohongshu/reddit-automation) | growth-operations-xiaohongshu | ★★☆☆☆ | Find relevant Reddit discussions and draft useful, affiliation-disclosed replies |
+| [reddit-automation](skills/growth-operations-xiaohongshu/reddit-automation) | growth-operations-xiaohongshu | ★★☆☆☆ | Draft Reddit replies for human review. Use when researching relevant community t |
 
 ## compete
 
@@ -3117,7 +3117,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [vercel-composition-patterns](skills/developer-engineering/vercel-composition-patterns) | developer-engineering | ★★☆☆☆ | Refactor React component APIs with composition, scoped providers, and explicit v |
+| [vercel-composition-patterns](skills/developer-engineering/vercel-composition-patterns) | developer-engineering | ★★☆☆☆ | Refactor React component APIs. Use when boolean props produce invalid combinatio |
 
 ## comps
 
@@ -3133,7 +3133,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [prisma-postgres-setup](skills/developer-engineering/prisma-postgres-setup) | developer-engineering | ★★☆☆☆ | Provision or reuse Prisma Postgres and verify the application connection without |
+| [prisma-postgres-setup](skills/developer-engineering/prisma-postgres-setup) | developer-engineering | ★★☆☆☆ | Connect an app to Prisma Postgres. Use when selecting, reusing or provisioning a |
 
 ## contacts
 
@@ -3141,7 +3141,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | 飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以 |
+| [lark-contact](skills/knowledge-and-pm-integrations/lark-contact) | knowledge-and-pm-integrations | ★★★☆☆ | Resolve Feishu/Lark contacts. Use for a directory lookup by name, email or open_ |
 
 ## content
 
@@ -3213,7 +3213,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Diagnose failing tests, broken builds, and unexpected runtime behavior through r |
+| [debugging-and-error-recovery](skills/ai-workflow/debugging-and-error-recovery) | ai-workflow | ★★★★★ | Recover from a broken build, failed test run or interrupted command. Use for imm |
 
 ## decision-making
 
@@ -3237,7 +3237,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [finishing-a-development-branch](skills/ai-workflow/finishing-a-development-branch) | ai-workflow | ★★★★☆ | Use when implementation is complete, all tests pass, and you need to decide how  |
+| [finishing-a-development-branch](skills/ai-workflow/finishing-a-development-branch) | ai-workflow | ★★★★☆ | Deliver a finished development branch. Use when preparing a pull request, mergin |
 
 ## demand
 
@@ -3269,7 +3269,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [setup-ts-deep-modules](skills/developer-engineering/setup-ts-deep-modules) | developer-engineering | ★★☆☆☆ | Enforce TypeScript module boundaries with public entry points and dependency-cru |
+| [setup-ts-deep-modules](skills/developer-engineering/setup-ts-deep-modules) | developer-engineering | ★★☆☆☆ | Enforce TypeScript module boundaries. Use when explicitly asked to configure dep |
 
 ## dependency-scanning
 
@@ -3309,7 +3309,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose hard bugs and performance regressions with a tight reproduction, falsif |
+| [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose intermittent bugs. Use when a failure is hard to reproduce or a perform |
 
 ## diagram
 
@@ -3341,7 +3341,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | 用于读取、创建和编辑飞书 Docx/Wiki，处理正文图片、附件与思维笔记。用户提供 /docx/、/wiki/ URL/token（含 doubao.com） |
+| [lark-doc](skills/knowledge-and-pm-integrations/lark-doc) | knowledge-and-pm-integrations | ★★★☆☆ | Read, create or edit Feishu/Lark Docx content, including a Wiki page body. Use f |
 
 ## docx
 
@@ -3365,7 +3365,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [reddit-automation](skills/growth-operations-xiaohongshu/reddit-automation) | growth-operations-xiaohongshu | ★★☆☆☆ | Find relevant Reddit discussions and draft useful, affiliation-disclosed replies |
+| [reddit-automation](skills/growth-operations-xiaohongshu/reddit-automation) | growth-operations-xiaohongshu | ★★☆☆☆ | Draft Reddit replies for human review. Use when researching relevant community t |
 
 ## drive
 
@@ -3373,7 +3373,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书 Drive 云空间文件、目录、元数据、权限和版本，以及 Word/Markdown/Excel/CSV/PPTX 导入导出。搜索文件或解析资源链接时使 |
+| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | Find and manage Feishu/Lark Drive files and folders. Use for metadata, sharing,  |
 
 ## driver-adapter
 
@@ -3381,7 +3381,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement or repair Prisma SQL driver adapters with correct query mapping, conne |
+| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement a Prisma SQL driver adapter. Use when translating parameters or result |
 
 ## durable-objects
 
@@ -3397,7 +3397,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
+| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, vis |
 
 ## earnings
 
@@ -3429,7 +3429,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | 飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系 |
+| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark email. Use for searching a mailbox, reading threads, drafting |
 
 ## entra
 
@@ -3437,7 +3437,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [entra-app-registration](skills/security-and-reliability/entra-app-registration) | security-and-reliability | ★★☆☆☆ | Configure Microsoft Entra app registrations, OAuth flows, redirect URIs, consent |
+| [entra-app-registration](skills/security-and-reliability/entra-app-registration) | security-and-reliability | ★★☆☆☆ | Set up Microsoft Entra app registrations. Use when sign-in, redirect URIs, audie |
 
 ## env
 
@@ -3477,7 +3477,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [research](skills/task-understanding-decomposition/research) | task-understanding-decomposition | ★★☆☆☆ | Research a bounded question using primary sources and produce a cited, actionabl |
+| [research](skills/task-understanding-decomposition/research) | task-understanding-decomposition | ★★☆☆☆ | Answer a bounded research question. Use for a short technical decision note with |
 
 ## execution
 
@@ -3549,7 +3549,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | 管理飞书 Drive 云空间文件、目录、元数据、权限和版本，以及 Word/Markdown/Excel/CSV/PPTX 导入导出。搜索文件或解析资源链接时使 |
+| [lark-drive](skills/knowledge-and-pm-integrations/lark-drive) | knowledge-and-pm-integrations | ★★★★☆ | Find and manage Feishu/Lark Drive files and folders. Use for metadata, sharing,  |
 
 ## filing
 
@@ -3605,7 +3605,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
+| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, vis |
 
 ## freebsd
 
@@ -3669,7 +3669,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [setup-pre-commit](skills/engineering-workflow-automation/setup-pre-commit) | engineering-workflow-automation | ★★☆☆☆ | Set up or revise Husky and lint-staged pre-commit checks in JavaScript and TypeS |
+| [setup-pre-commit](skills/engineering-workflow-automation/setup-pre-commit) | engineering-workflow-automation | ★★☆☆☆ | Configure Husky and lint-staged. Use when adding fast pre-commit checks to JavaS |
 
 ## git-workflow-and-versioning
 
@@ -3797,7 +3797,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [setup-pre-commit](skills/engineering-workflow-automation/setup-pre-commit) | engineering-workflow-automation | ★★☆☆☆ | Set up or revise Husky and lint-staged pre-commit checks in JavaScript and TypeS |
+| [setup-pre-commit](skills/engineering-workflow-automation/setup-pre-commit) | engineering-workflow-automation | ★★☆☆☆ | Configure Husky and lint-staged. Use when adding fast pre-commit checks to JavaS |
 
 ## i18n
 
@@ -3869,7 +3869,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI project with azure.yaml, infrastructure, environm |
+| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI (azd) project. Use when creating azure.yaml, mapp |
 
 ## input
 
@@ -3949,7 +3949,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Build scoped KQL investigations in Azure Data Explorer for schema discovery, tel |
+| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Write Kusto Query Language (KQL) for Azure Data Explorer. Use for telemetry inve |
 
 ## landing
 
@@ -3965,7 +3965,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Plan enterprise Azure infrastructure with landing zones, network topology, ident |
+| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Design Azure landing zones. Use when planning subscriptions, network topology, i |
 
 ## latch
 
@@ -4037,7 +4037,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [setup-pre-commit](skills/engineering-workflow-automation/setup-pre-commit) | engineering-workflow-automation | ★★☆☆☆ | Set up or revise Husky and lint-staged pre-commit checks in JavaScript and TypeS |
+| [setup-pre-commit](skills/engineering-workflow-automation/setup-pre-commit) | engineering-workflow-automation | ★★☆☆☆ | Configure Husky and lint-staged. Use when adding fast pre-commit checks to JavaS |
 
 ## linux
 
@@ -4053,7 +4053,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Use when building, migrating, auditing, or debugging applications with the Anthr |
+| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Build, migrate or debug a Claude API integration. Use for Anthropic SDK calls, t |
 
 ## loc
 
@@ -4101,7 +4101,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | 飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系 |
+| [lark-mail](skills/knowledge-and-pm-integrations/lark-mail) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark email. Use for searching a mailbox, reading threads, drafting |
 
 ## managed-agents
 
@@ -4109,7 +4109,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Use when building, migrating, auditing, or debugging applications with the Anthr |
+| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Build, migrate or debug a Claude API integration. Use for Anthropic SDK calls, t |
 
 ## map
 
@@ -4125,7 +4125,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | 会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。 |
+| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | Compile a Feishu/Lark meeting digest. Use for a date range, weekly recap or acti |
 
 ## memo
 
@@ -4149,7 +4149,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-apps](skills/knowledge-and-pm-integrations/lark-apps) | knowledge-and-pm-integrations | ★★☆☆☆ | Develop, inspect, and release Feishu Miaoda apps using version-aware lark-cli ap |
+| [lark-apps](skills/knowledge-and-pm-integrations/lark-apps) | knowledge-and-pm-integrations | ★★☆☆☆ | Work on Feishu Miaoda apps. Use for a Lark /page/ link, app source review, previ |
 
 ## mixer
 
@@ -4269,7 +4269,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [entra-app-registration](skills/security-and-reliability/entra-app-registration) | security-and-reliability | ★★☆☆☆ | Configure Microsoft Entra app registrations, OAuth flows, redirect URIs, consent |
+| [entra-app-registration](skills/security-and-reliability/entra-app-registration) | security-and-reliability | ★★☆☆☆ | Set up Microsoft Entra app registrations. Use when sign-in, redirect URIs, audie |
 
 ## observability-and-instrumentation
 
@@ -4317,7 +4317,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | 飞书 OKR：管理目标与关键结果。查看和编辑 OKR 周期、目标、关键结果、对齐关系、量化指标和进展记录。当用户需要查看或创建 OKR、管理目标和关键结果、查看 |
+| [lark-okr](skills/knowledge-and-pm-integrations/lark-okr) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark OKRs. Use for objectives, key results, alignment, periods, pr |
 
 ## omen
 
@@ -4357,7 +4357,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | 飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。当用户的需求无法被现有 lark-* skill  |
+| [lark-openapi-explorer](skills/knowledge-and-pm-integrations/lark-openapi-explorer) | knowledge-and-pm-integrations | ★★★★☆ | Find a Feishu/Lark OpenAPI operation. Use when the installed CLI and dedicated L |
 
 ## openclaw
 
@@ -4437,7 +4437,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [prisma-database-setup](skills/developer-engineering/prisma-database-setup) | developer-engineering | ★★☆☆☆ | Handle the Prisma database setup compatibility request and route ORM configurati |
+| [prisma-database-setup](skills/developer-engineering/prisma-database-setup) | developer-engineering | ★★☆☆☆ | Repair Prisma ORM connections for an existing database. Use when explicitly invo |
 
 ## osv
 
@@ -4621,7 +4621,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [using-superpowers](skills/ai-workflow/using-superpowers) | ai-workflow | ★★★★☆ | Use when selecting relevant Superpowers workflow skills for a user-requested wor |
+| [using-superpowers](skills/ai-workflow/using-superpowers) | ai-workflow | ★★★★☆ | Select a Superpowers workflow. Use when explicitly requested or when choosing am |
 
 ## product-engineering
 
@@ -4661,7 +4661,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Use when building, migrating, auditing, or debugging applications with the Anthr |
+| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Build, migrate or debug a Claude API integration. Use for Anthropic SDK calls, t |
 
 ## prompt-engineering
 
@@ -4709,7 +4709,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
+| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, vis |
 
 ## rag
 
@@ -4741,7 +4741,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Choose, access, and troubleshoot Azure Blob, Files, Queue, Table, and Data Lake  |
+| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Troubleshoot Azure Storage access. Use for Blob, Files, Queue, Table or Data Lak |
 
 ## react-native
 
@@ -4765,7 +4765,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [reddit-automation](skills/growth-operations-xiaohongshu/reddit-automation) | growth-operations-xiaohongshu | ★★☆☆☆ | Find relevant Reddit discussions and draft useful, affiliation-disclosed replies |
+| [reddit-automation](skills/growth-operations-xiaohongshu/reddit-automation) | growth-operations-xiaohongshu | ★★☆☆☆ | Draft Reddit replies for human review. Use when researching relevant community t |
 
 ## reflect
 
@@ -4797,7 +4797,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
+| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, vis |
 
 ## release
 
@@ -4853,7 +4853,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | 日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的 |
+| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | Prepare a Feishu/Lark standup report. Use when the user wants a combined agenda  |
 
 ## repository
 
@@ -4989,7 +4989,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | 飞书日历：管理日历日程和会议室。查看/搜索日程、创建/更新日程、管理参会人、查询忙闲和推荐时段、预定会议室。当用户需要查看日程安排、创建/修改会议、查询/预定会 |
+| [lark-calendar](skills/knowledge-and-pm-integrations/lark-calendar) | knowledge-and-pm-integrations | ★★★★☆ | Schedule Feishu/Lark calendar events. Use for availability, room booking, invita |
 
 ## schema
 
@@ -5045,7 +5045,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate or diagnose Azure AI services including Search, Speech, Document Intel |
+| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate Azure AI services. Use when Search indexing or retrieval, Speech recog |
 
 ## search
 
@@ -5133,7 +5133,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Event Hubs and Service Bus SDK connectivity, authentication, proc |
+| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Service Bus or Event Hubs consumers. Use when messages repeat, pa |
 
 ## setup
 
@@ -5165,7 +5165,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书电子表格，处理单元格、公式、工作表、图表、透视表和财务模型；搜索云空间文件转 lark-drive，Base 多维表格转 lark-base |
+| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | Edit Feishu/Lark spreadsheets. Use for cells, ranges, formulas, worksheets, pivo |
 
 ## sherpa
 
@@ -5189,7 +5189,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [migrate-to-shoehorn](skills/developer-engineering/migrate-to-shoehorn) | developer-engineering | ★★☆☆☆ | Migrate TypeScript test fixtures from broad casts to Shoehorn''s checked partial |
+| [migrate-to-shoehorn](skills/developer-engineering/migrate-to-shoehorn) | developer-engineering | ★★☆☆☆ | Migrate TypeScript test fixtures to Shoehorn. Use when broad casts hide missing  |
 
 ## sigil
 
@@ -5229,7 +5229,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [design-mobile-apps](skills/product-design/design-mobile-apps) | product-design | ★★☆☆☆ | Design or revise mobile app screens with Sleek and translate approved designs in |
+| [design-mobile-apps](skills/product-design/design-mobile-apps) | product-design | ★★☆☆☆ | Design mobile screens with Sleek. Use when creating or revising a Sleek project  |
 
 ## social
 
@@ -5309,7 +5309,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [speech](skills/multimodal-media/speech) | multimodal-media | ★★★★☆ | Create text-to-speech narration, voiceovers, or batch audio with OpenAI''s Audio |
+| [speech](skills/multimodal-media/speech) | multimodal-media | ★★★★☆ | Create text-to-speech narration, voiceovers, or batch audio with OpenAI's Audio  |
 
 ## speedup
 
@@ -5325,7 +5325,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | 创建、读取和编辑飞书电子表格，处理单元格、公式、工作表、图表、透视表和财务模型；搜索云空间文件转 lark-drive，Base 多维表格转 lark-base |
+| [lark-sheets](skills/knowledge-and-pm-integrations/lark-sheets) | knowledge-and-pm-integrations | ★★★★☆ | Edit Feishu/Lark spreadsheets. Use for cells, ranges, formulas, worksheets, pivo |
 
 ## stage
 
@@ -5341,7 +5341,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | 日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的 |
+| [lark-workflow-standup-report](skills/knowledge-and-pm-integrations/lark-workflow-standup-report) | knowledge-and-pm-integrations | ★★★★☆ | Prepare a Feishu/Lark standup report. Use when the user wants a combined agenda  |
 
 ## stock
 
@@ -5357,7 +5357,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Choose, access, and troubleshoot Azure Blob, Files, Queue, Table, and Data Lake  |
+| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Troubleshoot Azure Storage access. Use for Blob, Files, Queue, Table or Data Lak |
 
 ## store
 
@@ -5373,7 +5373,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [hyperframes-creative](skills/multimodal-media/hyperframes-creative) | multimodal-media | ★★☆☆☆ | Plan and produce an original HyperFrames video from a brief, with a storyboard,  |
+| [hyperframes-creative](skills/multimodal-media/hyperframes-creative) | multimodal-media | ★★☆☆☆ | Plan a HyperFrames video from a brief. Use for concept development, storyboard,  |
 
 ## strategist
 
@@ -5397,7 +5397,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Use when executing implementation plans with independent tasks in the current se |
+| [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Coordinate implementation and reviews across authorized subagents. Use when an e |
 
 ## suite
 
@@ -5413,7 +5413,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | 会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。 |
+| [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | Compile a Feishu/Lark meeting digest. Use for a date range, weekly recap or acti |
 
 ## swiftui
 
@@ -5421,7 +5421,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design and review iPhone interfaces for native navigation, safe areas, Dynamic T |
+| [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design native iOS flows. Use when a SwiftUI or UIKit screen needs navigation, ke |
 
 ## syft
 
@@ -5437,7 +5437,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [systematic-debugging](skills/developer-engineering/systematic-debugging) | developer-engineering | ★★★★☆ | Use when encountering any bug, test failure, or unexpected behavior, before prop |
+| [systematic-debugging](skills/developer-engineering/systematic-debugging) | developer-engineering | ★★★★☆ | Trace a bug to its root cause. Use when several explanations fit a reproducible  |
 
 ## tailwind
 
@@ -5461,7 +5461,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | 飞书任务：管理任务、清单和任务智能体。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员、上传任务附件、注册或注销任务智能体、更新任务智能 |
+| [lark-task](skills/knowledge-and-pm-integrations/lark-task) | knowledge-and-pm-integrations | ★★★★☆ | Manage Feishu/Lark Tasks. Use for assignments, due dates, task lists, subtasks,  |
 
 ## tech
 
@@ -5477,7 +5477,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Build scoped KQL investigations in Azure Data Explorer for schema discovery, tel |
+| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Write Kusto Query Language (KQL) for Azure Data Explorer. Use for telemetry inve |
 
 ## test
 
@@ -5509,7 +5509,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [migrate-to-shoehorn](skills/developer-engineering/migrate-to-shoehorn) | developer-engineering | ★★☆☆☆ | Migrate TypeScript test fixtures from broad casts to Shoehorn''s checked partial |
+| [migrate-to-shoehorn](skills/developer-engineering/migrate-to-shoehorn) | developer-engineering | ★★☆☆☆ | Migrate TypeScript test fixtures to Shoehorn. Use when broad casts hide missing  |
 
 ## theme
 
@@ -5565,7 +5565,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Use when building, migrating, auditing, or debugging applications with the Anthr |
+| [claude-api](skills/ai-agent-platform/claude-api) | ai-agent-platform | ★★★★★ | Build, migrate or debug a Claude API integration. Use for Anthropic SDK calls, t |
 
 ## toolkit
 
@@ -5661,7 +5661,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit web interfaces for interaction quality, accessibility, forms, responsive s |
+| [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit a web page against UI guidelines. Use for a file-level review of form beha |
 
 ## valuation
 
@@ -5677,7 +5677,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Critique and refine UI hierarchy, visual consistency, and interaction states wit |
+| [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Review an existing screen for visual hierarchy. Use when a screenshot or prototy |
 
 ## visual-regression
 
@@ -5685,7 +5685,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Production-grade Playwright testing skill for E2E suites, flaky test diagnosis,  |
+| [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, vis |
 
 ## visualization
 
@@ -5805,7 +5805,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [using-git-worktrees](skills/ai-workflow/using-git-worktrees) | ai-workflow | ★★★★☆ | Use when starting feature work that needs isolation from current workspace or be |
+| [using-git-worktrees](skills/ai-workflow/using-git-worktrees) | ai-workflow | ★★★★☆ | Create or reuse a Git worktree. Use when parallel changes or review need an isol |
 
 ## writer
 

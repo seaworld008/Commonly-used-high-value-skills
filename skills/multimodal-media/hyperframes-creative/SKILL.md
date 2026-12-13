@@ -1,15 +1,15 @@
 ---
 name: hyperframes-creative
-description: 'Plan and produce an original HyperFrames video from a brief, with a storyboard, shot assets, captions, and render review.'
+description: 'Plan a HyperFrames video from a brief. Use for concept development, storyboard, shot selection, captions and review of the complete rendered sequence.'
 zh_description: "从需求出发制作 HyperFrames 原创视频，涵盖分镜、素材、字幕与渲染验收。"
-version: "1.0.0"
+version: "1.0.1"
 author: "HeyGen"
 source: "github:heygen-com/hyperframes"
 source_url: "https://github.com/heygen-com/hyperframes/blob/06dfdbda34a8132b4062b17ec05f5689b6abd5b4/skills/hyperframes/references/storyboard-format.md"
 license: "Apache-2.0"
 tags: ["hyperframes", "storyboard", "video"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -68,6 +68,23 @@ not silently shift all other beats.
 - duration: 5s
 - scene: Demonstrate the improved flow and outcome
 ```
+
+## Turn a feature brief into a cut list
+
+For a twelve-second demonstration, identify one observable outcome
+and choose shots that explain it without narration. Use synthetic data
+for the example and keep the important change inside the target crop.
+
+| Range | Shot purpose | Review cue |
+| --- | --- | --- |
+| 0–3 seconds | Show an unsorted inbox | The problem is readable before movement begins. |
+| 3–7 seconds | Apply one filter | The action and affected list stay in view together. |
+| 7–12 seconds | Hold the resulting list | The result remains legible with captions enabled. |
+
+Play the sequence muted, then with audio. If the viewer needs narration
+to identify the change, revise the framing or hold before adding more
+text. A timing defect confined to one existing shot belongs in the
+animation pass. Preserve approved shots around it.
 
 ## Verify the result
 

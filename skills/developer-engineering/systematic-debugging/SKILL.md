@@ -1,15 +1,15 @@
 ---
 name: systematic-debugging
-description: 'Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes'
-zh_description: "通过复现、假设检验和证据定位故障根因。"
-version: "1.0.6"
+description: 'Trace a bug to its root cause. Use when several explanations fit a reproducible failure, fixes keep missing the symptom or state crosses component boundaries.'
+zh_description: "针对多种可能原因或反复修复失败的缺陷，沿调用链定位根因并验证假设。"
+version: "1.0.7"
 author: seaworld008
 source: "github:obra/superpowers"
 source_url: "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
 license: MIT
 tags: ["debugging", "development", "systematic"]
 created_at: "2026-03-27"
-updated_at: "2026-10-16"
+updated_at: "2026-12-13"
 quality: 4
 complexity: intermediate
 ---
@@ -18,43 +18,27 @@ complexity: intermediate
 
 ## Overview
 
-**Core principle:** ALWAYS find root cause before attempting fixes. Symptom fixes are failure.
+Use when several causes fit a failure or a previous repair missed its
+target. Trace one failing input to the first point where expected and
+observed behavior diverge. Work from existing reproduction steps, logs
+and tests whenever they already isolate the cause.
 
-**Violating the letter of this process is violating the spirit of debugging.**
+## Choose the depth of investigation
 
-## The Iron Law
-
-```
-NO FIXES WITHOUT ROOT CAUSE INVESTIGATION FIRST
-```
-
-If you haven't completed Phase 1, you cannot propose fixes.
-
-## When to Use
-
-Use for ANY technical issue:
-- Test failures
-- Bugs in production
-- Unexpected behavior
-- Performance problems
-- Build failures
-- Integration issues
-
-**Use this ESPECIALLY when:**
-- Under time pressure (emergencies make guessing tempting)
-- "Just one quick fix" seems obvious
-- You've already tried multiple fixes
-- Previous fix didn't work
-- You don't fully understand the issue
-
-**Don't skip when:**
-- Issue seems simple (simple bugs have root causes too)
-- You're in a hurry (rushing guarantees rework)
-- Manager wants it fixed NOW (systematic is faster than thrashing)
+- For a build break with a clear diagnostic, confirm the affected path
+  and run the smallest check that distinguishes a fix from a workaround.
+- For an intermittent failure, measure the event rate and control the
+  environment. The `diagnosing-bugs` trial example can help if available.
+- For incidents, respect the incident owner's authority. An authorized
+  mitigation can restore service while causal investigation continues.
+  Report the two outcomes separately.
+- For a diagnosis-only request, return the evidence, residual uncertainty
+  and next discriminating test. Leave implementation out of scope.
 
 ## The Four Phases
 
-You MUST complete each phase before proceeding to the next.
+Use the phases to close gaps in evidence. A reliable existing trace may
+already answer several of the questions below.
 
 ### Phase 1: Root Cause Investigation
 
@@ -137,14 +121,12 @@ You MUST complete each phase before proceeding to the next.
    - What works that's similar to what's broken?
 
 2. **Compare Against References**
-   - If implementing pattern, read reference implementation COMPLETELY
-   - Don't skim - read every line
-   - Understand the pattern fully before applying
+   - Inspect the reference path and its assumptions, including version and environment.
+   - Read enough surrounding code to identify who owns the invariant.
 
 3. **Identify Differences**
-   - What's different between working and broken?
-   - List every difference, however small
-   - Don't assume "that can't matter"
+   - Compare the working and failing paths at the first divergence.
+   - Prioritize differences that predict a distinct observable outcome.
 
 4. **Understand Dependencies**
    - What other components does this need?
@@ -184,8 +166,9 @@ You MUST complete each phase before proceeding to the next.
    - Simplest possible reproduction
    - Automated test if possible
    - One-off test script if no framework
-   - MUST have before fixing
-   - Use the `superpowers:test-driven-development` skill for writing proper failing tests
+   - Prefer a failing regression test. For a defect that cannot safely be
+     reproduced, preserve the trace and use a controlled simulation or a
+     read-only invariant check. State the limits of that evidence.
 
 2. **Implement Single Fix**
    - Address the root cause identified
@@ -197,30 +180,21 @@ You MUST complete each phase before proceeding to the next.
    - Test passes now?
    - No other tests broken?
    - Issue actually resolved?
-   - Use the `superpowers:verification-before-completion` skill before claiming success
+   - Recheck the original symptom and a neighboring unaffected case.
 
-4. **If Fix Doesn't Work**
-   - STOP
-   - Count: How many fixes have you tried?
-   - If < 3: Return to Phase 1, re-analyze with new information
-   - **If ≥ 3: STOP and question the architecture (step 5 below)**
-   - DON'T attempt Fix #4 without architectural discussion
+4. **If a fix fails**
+   - Record the prediction that failed and rule out stale output or an invalid fixture.
+   - Compare what changed with what stayed constant. Avoid stacking speculative patches.
+   - Return to the earliest unsupported link in the explanation.
 
-5. **If 3+ Fixes Failed: Question Architecture**
-
-   **Pattern indicating architectural problem:**
-   - Each fix reveals new shared state/coupling/problem in different place
-   - Fixes require "massive refactoring" to implement
-   - Each fix creates new symptoms elsewhere
-
-   **STOP and question fundamentals:**
-   - Is this pattern fundamentally sound?
-   - Are we "sticking with it through sheer inertia"?
-   - Should we refactor architecture vs. continue fixing symptoms?
-
-   **Discuss with your human partner before attempting more fixes**
-
-   This is NOT a failed hypothesis - this is a wrong architecture.
+5. **Revisit the design when evidence points to coupling**
+   - Failures that migrate between components may reflect shared mutable
+     state or a mismatched lifetime. Trace ownership across the boundary.
+   - Test a smaller change that would distinguish a design issue from an
+     incorrect implementation before proposing a redesign.
+   - An attempt count alone cannot diagnose architecture. Continue scoped
+     investigation. Ask for direction if alternatives change compatibility,
+     data ownership or delivery scope.
 
 ## Red Flags - STOP and Follow Process
 
@@ -239,7 +213,7 @@ If you catch yourself thinking:
 
 **ALL of these mean: STOP. Return to Phase 1.**
 
-**If 3+ fixes failed:** Question the architecture (see Phase 4.5)
+Repeated failures warrant a review of the assumptions and ownership boundaries.
 
 ## your human partner's Signals You're Doing It Wrong
 
@@ -263,7 +237,7 @@ If you catch yourself thinking:
 | "Multiple fixes at once saves time" | Can't isolate what worked. Causes new bugs. |
 | "Reference too long, I'll adapt the pattern" | Partial understanding guarantees bugs. Read it completely. |
 | "I see the problem, let me fix it" | Seeing symptoms ≠ understanding root cause. |
-| "One more fix attempt" (after 2+ failures) | 3+ failures = architectural problem. Question pattern, don't fix again. |
+| "One more fix attempt" (after 2+ failures) | Identify which prediction failed before changing another variable. |
 
 ## Quick Reference
 

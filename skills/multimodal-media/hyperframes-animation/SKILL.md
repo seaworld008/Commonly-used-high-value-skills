@@ -1,15 +1,15 @@
 ---
 name: hyperframes-animation
-description: 'Implement and verify deterministic motion, timing, and transitions in existing HyperFrames compositions.'
+description: 'Animate an existing HyperFrames composition. Use when adjusting keyframes, easing, scene transitions, frame timing or synchronization with audio.'
 zh_description: "为 HyperFrames 合成制作并验证可逐帧重现的动画、节奏和转场。"
-version: "1.0.0"
+version: "1.0.1"
 author: "HeyGen"
 source: "github:heygen-com/hyperframes"
 source_url: "https://github.com/heygen-com/hyperframes/blob/06dfdbda34a8132b4062b17ec05f5689b6abd5b4/skills/hyperframes/references/motion.md"
 license: "Apache-2.0"
 tags: ["hyperframes", "motion", "video"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -62,6 +62,28 @@ the global speed.
 hyperframes --version
 hyperframes lint --help
 ```
+
+## Check a cut frame by frame
+
+At 30 frames per second, a cut scheduled at 2 seconds starts on
+zero-based frame 60. In a half-open interval the outgoing shot owns
+frame 59 and the incoming shot owns frame 60. Inspect frames 59, 60
+and 61 to distinguish a blank transition from an intended overlap.
+
+- Seek directly to frame 60 from the start and from the end. Different
+  output at the same timestamp suggests state inherited from playback.
+- Render the range twice with matching fonts and media readiness.
+  Check scene visibility, opacity and transform separately before
+  introducing another transition.
+- When a cue occurs between frames, round its absolute position once
+  using the project's convention. Derive later positions from the
+  original clock to keep small rounding errors from accumulating.
+
+For a crossfade, specify both opacity curves and check the midpoint against the intended combined exposure.
+
+For connected writing systems such as Arabic, animate a whole word
+or line so glyphs remain joined. Compare the settled frame with the
+original typeset text and verify reading order with the final font.
 
 ## Verify the result
 

@@ -2,14 +2,14 @@
 name: opencli-usage
 description: 'Use OpenCLI to discover and invoke website adapters, inspect command inputs, and read structured results from public or authorized Chrome sessions.'
 zh_description: "使用 OpenCLI 查找网站适配器、核对命令参数，并从公开页面或已授权的 Chrome 会话获取结构化结果。"
-version: "1.0.0"
+version: "1.0.1"
 author: "jackwener"
 source: "github:jackwener/opencli"
 source_url: "https://github.com/jackwener/opencli/blob/v2.0.3/skills/opencli-usage/SKILL.md"
 license: "Apache-2.0"
 tags: ["browser", "automation", "cli", "adapters", "structured-output"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 3
 complexity: "intermediate"
 ---
@@ -30,7 +30,7 @@ runtime or authoring adapters, see [the upstream guidance](references/upstream.m
 
 ## 1. Verify the runtime
 
-Run `opencli --version` and compare with the reviewed CLI version, **2.0.3**.
+Run `opencli --version` and compare with the reviewed CLI version, **2.1.0**.
 The pinned npm package requires Node.js 20.18.1 or newer. Installing this skill
 only provides documentation. If the CLI is absent and the task authorizes
 acquisition, see the pinned package and Browser Bridge steps in
@@ -43,11 +43,14 @@ before opening the browser. Use `opencli doctor` when the bridge fails to connec
 ## 2. Discover commands and inspect arguments
 
 ```sh
-opencli list search --site arxiv --limit 5
+opencli list "arxiv search" --limit 5 -f json
 opencli arxiv search --help -f json
 ```
 
-`list [query]` searches available commands. Use the exact command returned by
+`list` accepts at most one positional query. Quote several words together
+to search for all of them, or pass `--site arxiv` with a single search term.
+For `commander.excessArguments`, check argument grouping before investigating
+the browser bridge. The word `search` here is a filter, not a subcommand. Use the exact command returned by
 the installed version, then check help for access, positionals, options and
 output. If `data.nextOffset` is present, pass it as `--offset` with the same
 query and site filter. An empty page is a reason to adjust the filter or choose

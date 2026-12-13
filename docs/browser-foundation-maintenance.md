@@ -103,3 +103,10 @@ python scripts/sync_all_upstream_skills.py
   稳定版命令范围。Playwright 技能目录摘要无变化。
 - DevTools 技能来源与 Google 指南作者库的新差异已审阅，许可证范围保持原样。
   更新后在线检查为 7 项全部通过，验证覆盖版本与接口，未使用已登录浏览器。
+
+## 本次审阅（2026-12-13）
+
+- [Chrome DevTools MCP 1.16.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.16.0) 的默认工具清单有 37 项。核对了评论工具、作用于元素的快照和 CLI 等待时间。在隔离 Chrome 页面用 `#form` 取得局部快照，确认排除了相邻内容，按 UID 点击并重新验证按钮状态。
+- [Playwright MCP 0.0.87](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87) 的默认工具清单有 25 项。核对了扩展会话、显式共享、网络能力和快照版本。合成页的搜索返回父节点和按钮，点击父节点后界面状态未变，按角色及名称选择按钮后快照由 r1 更新为 r2。MCP 初始化返回的引擎标识与 npm 包版本分开记录。
+- agent-browser 0.45.0 保持稳定版。默认分支中的观察参数、差异快照和后端变化继续监控。Google Modern Web Guidance 分发版为 1.0.4，作者库更新了表单评分控件、非矩形样式与评测工具。本地未复制指南语料。
+- 重新运行在线检查，7 项均与审阅基线一致。实测使用本地合成数据，未替换个人浏览器配置或宿主插件。

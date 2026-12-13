@@ -1,15 +1,15 @@
 ---
 name: lark-markdown
-description: '操作飞书云空间中的 Markdown 文件：读取、创建、上传、局部编辑和比较。用于飞书 Markdown 资源操作；本地 Markdown 编辑无需此技能，导入在线文档和云盘管理转对应技能。'
+description: 'Read, compare or edit Markdown files in Feishu/Lark cloud storage. Use for hosted Markdown resources, not local Markdown or a Docx page body.'
 zh_description: "飞书 Markdown：查看、创建、上传、编辑和比较 Markdown 文件。"
-version: "1.1.9"
+version: "1.1.10"
 author: larksuite
 source: "github:larksuite/cli"
 source_url: "https://github.com/larksuite/cli/tree/7beffb086d7fa3c5b843d8affa7c089f49cfc65e/skills/lark-markdown"
 license: MIT
 tags: [feishu, lark, lark-cli, markdown, docs]
 created_at: "2026-05-19"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 3
 complexity: intermediate
 metadata:

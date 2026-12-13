@@ -165,3 +165,18 @@ def test_rejects_placeholder_analyzer_reporting_unconditional_success(tmp_path):
     assert "empty_success_scaffold" in {f["rule"] for f in inspect_skill(path, tmp_path)["findings"]}
     script.write_text("def analyze(items):\n    return [item for item in items if item.invalid]\n")
     assert inspect_skill(path, tmp_path)["findings"] == []
+
+
+def test_model_and_workflow_gates_ignore_examples_and_supported_model_names(tmp_path):
+    rules = [
+        "ALWAYS use `claude-opus-5-5` unless the user explicitly names a different model.",
+        "DON'T attempt Fix #4 without architectural discussion",
+        "先完整执行创建工作流，**简单任务不是跳过的理由**",
+    ]
+    body = "\n".join(rules)
+    path = make_skill(tmp_path, body)
+    assert {f["rule"] for f in inspect_skill(path, tmp_path)["findings"]} == {
+        "forced_model_default", "attempt_count_gate", "universal_creation_gate"
+    }
+    path = make_skill(tmp_path, f"Keep the requested `claude-opus-5-5` deployment.\n```text\n{body}\n```")
+    assert not inspect_skill(path, tmp_path)["findings"]

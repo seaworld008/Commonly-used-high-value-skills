@@ -1,15 +1,15 @@
 ---
 name: azure-aigateway
-description: 'Configure and verify Azure API Management as an AI gateway for model routing, token budgets, identity, and observability.'
+description: 'Configure Azure API Management for model traffic. Use when an AI gateway needs routing, token quotas, backend identity or diagnosis of throttled requests.'
 zh_description: "配置 Azure API Management 的模型路由、令牌限额、身份和监控。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-aigateway/SKILL.md"
 license: "MIT"
 tags: ["azure", "api-management", "ai-gateway"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -58,6 +58,26 @@ Below configured quota: healthy response with expected schema
 Above quota: gateway rejection with the expected policy attribution
 Streaming client: first chunk, cancellation, clean end of stream
 ```
+
+## Trace a throttled request
+
+Use a synthetic request with a small response budget. Collect a request
+ID at the gateway and match it to the backend attempt without logging
+messages, tokens or subscription keys. Compare with a successful request
+to the same deployment under the same policy revision.
+
+| Evidence | Next check |
+| --- | --- |
+| Gateway rejects before forwarding | Inspect the matching policy scope, counter key and reset window. |
+| Backend returns a limit response | Verify the deployment quota and regional capacity before changing gateway limits. |
+| One client call becomes several attempts | Compare retries in the SDK, gateway and fallback path. |
+
+A shared counter can make one tenant consume another tenant's budget.
+Test isolation using approved test identities. Verify the second request
+stays on the intended backend and avoid changing production quotas
+to manufacture a failure.
+
+When one client retry triggers a second gateway attempt, include both attempts in the token budget comparison.
 
 ## Verify the result
 

@@ -1,15 +1,15 @@
 ---
 name: lark-apps
-description: 'Develop, inspect, and release Feishu Miaoda apps using version-aware lark-cli apps commands and verified app scope.'
+description: 'Work on Feishu Miaoda apps. Use for a Lark /page/ link, app source review, preview diagnostics or an authorized release through lark-cli apps.'
 zh_description: "用 lark-cli 开发、检查和发布飞书妙搭应用，区分本地开发、云端会话与线上环境。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Lark Technologies"
 source: "github:larksuite/cli"
 source_url: "https://github.com/larksuite/cli/blob/71f8b946f483575999994023b31453eddf8110e8/skills/lark-apps/SKILL.md"
 license: "MIT"
 tags: ["lark", "miaoda", "workflow"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -62,6 +62,22 @@ data and environment values out of the report.
 lark-cli apps --help
 lark-cli apps +get --help
 ```
+
+## Diagnose an outdated preview
+
+Resolve the page token to the intended app and identify the environment
+shown in the browser. Compare the editor revision, preview revision and
+published revision using the fields available in the installed client.
+
+| Finding | Next step |
+| --- | --- |
+| Preview lags the editor | Inspect build status for the selected revision before requesting a rebuild. |
+| Preview works but online data is absent | Check environment binding and the viewer role without copying live rows. |
+| The link opens a document | Resolve its resource type and use the document workflow for body edits. |
+
+When preview access is unavailable, return the verified source revision
+and precise interaction still untested. Never use an online release as
+a substitute for a preview check.
 
 ## Verify the result
 

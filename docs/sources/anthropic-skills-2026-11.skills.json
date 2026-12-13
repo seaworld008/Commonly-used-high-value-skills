@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/anthropics/skills",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-12-13",
     "note": "无视频输入；离线复核负责人提供的已验真公开树、Git blob 和重建资产记录。本轮未联网；日期指离线复核日。"
   },
   "official_references": [
@@ -45,9 +45,9 @@
         "path": "skills/webapp-testing/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a"
       },
       "kind": "overlay",
@@ -93,17 +93,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a",
             "content_sha256": "68323f5f95a831e2d18be63475ef891d2893567cb9bf886db1703ebc0d1e0ad4",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/webapp-testing/LICENSE.txt",
               "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
               "content_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -195,9 +195,9 @@
         "path": "skills/frontend-design/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f"
       },
       "kind": "overlay",
@@ -223,17 +223,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f",
             "content_sha256": "310038081955669d790660e15aa2154c67d4b67f2cd903656360693269a6be61",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/frontend-design/LICENSE.txt",
               "blob_sha": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
               "content_sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -301,9 +301,9 @@
         "path": "skills/mcp-builder/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "ca45fc496a3436251f191354091d557da31c15b5"
       },
       "kind": "overlay",
@@ -369,17 +369,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "ca45fc496a3436251f191354091d557da31c15b5",
             "content_sha256": "8724d9445a2a25581c58fb3778611b7eb8a40b03d9669befa8ad6ddbab53f962",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/mcp-builder/LICENSE.txt",
               "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
               "content_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -495,9 +495,9 @@
         "path": "skills/web-artifacts-builder/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a"
       },
       "kind": "overlay",
@@ -556,17 +556,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a",
             "content_sha256": "eab9423ef3e9bd4467993a0ed3aefa3cc3a60dc8cc9e5880fc068fed0d16e763",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/web-artifacts-builder/LICENSE.txt",
               "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
               "content_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -1051,9 +1051,9 @@
         "path": "skills/algorithmic-art/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a"
       },
       "kind": "overlay",
@@ -1089,17 +1089,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a",
             "content_sha256": "2a36761a20622bd41f3bc2d53b267e7ffb4ae26cbb0384a49843010a829f4eb4",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/algorithmic-art/LICENSE.txt",
               "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
               "content_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -1179,9 +1179,9 @@
         "path": "skills/theme-factory/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a"
       },
       "kind": "overlay",
@@ -1262,17 +1262,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a",
             "content_sha256": "e8667303340082d0b95d8a6147c247545248608ad23d02aecf972c200eba5833",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/theme-factory/LICENSE.txt",
               "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
               "content_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -1417,9 +1417,9 @@
         "path": "skills/slack-gif-creator/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a"
       },
       "kind": "overlay",
@@ -1470,17 +1470,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a",
             "content_sha256": "1e6a3ad906e5977d5984a604f4dd4602c91ddfe472e7c7ffd528e47331acba18",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/slack-gif-creator/LICENSE.txt",
               "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
               "content_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -1578,9 +1578,9 @@
         "path": "skills/brand-guidelines/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a"
       },
       "kind": "overlay",
@@ -1606,17 +1606,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a",
             "content_sha256": "090b47930d08f4707eaee6e41b4b5a608ad143ceb518c2840c755a578d5249fc",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/brand-guidelines/LICENSE.txt",
               "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
               "content_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -1684,9 +1684,9 @@
         "path": "skills/canvas-design/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a"
       },
       "kind": "overlay",
@@ -1712,17 +1712,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a",
             "content_sha256": "f17fd59757086c660168e4a77f0c8c3aeccfe14fdb49ef7f9dcc371d964dc12d",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/canvas-design/LICENSE.txt",
               "blob_sha": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
               "content_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -3457,9 +3457,9 @@
         "path": "skills/docx/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
       },
       "kind": "overlay",
@@ -3770,17 +3770,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
             "content_sha256": "6f4d5538661ae8f44223cabd95ff87ca5144080843a23fa86d0c0de66229195d",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/docx/LICENSE.txt",
               "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
               "content_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -4234,9 +4234,9 @@
         "path": "skills/pdf/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "2c5958ecac7cee2b583967a2c4981d0f4a75c579"
       },
       "kind": "overlay",
@@ -4302,17 +4302,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "2c5958ecac7cee2b583967a2c4981d0f4a75c579",
             "content_sha256": "7c223a17105d3ce49c130f718460d5b550d06d7fc0c4145b11ccb44852eeb11d",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/pdf/LICENSE.txt",
               "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
               "content_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -4497,9 +4497,9 @@
         "path": "skills/pptx/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
       },
       "kind": "overlay",
@@ -4795,17 +4795,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
             "content_sha256": "0585526f02583008792cbb700cb9ce7cf932b0291fc1b4811ea66bad027b673b",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/pptx/LICENSE.txt",
               "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
               "content_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -5362,9 +5362,9 @@
         "path": "skills/xlsx/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "path_commit": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064"
       },
       "kind": "overlay",
@@ -5635,17 +5635,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+            "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
             "path_commit": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
             "content_sha256": "579d06938b8c64c0c4285e879b21d9838a588b17a873f6e6e57cccd7e952ca5f",
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "skills/xlsx/LICENSE.txt",
               "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
               "content_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
               "spdx": "Apache-2.0",
-              "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+              "resolved_commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
             }
           },
           "notes": "离线复核所供固定提交树与 Git blob；resolved_commit 证明路径存在，负责人随后用官方提交历史补证 path_commit，已与固定观察提交区分。 主分支只监控；本地改编不声称上游发布，不自动替换。"
@@ -6602,7 +6602,7 @@
             "ref": "main",
             "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
             "path_commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
-            "content_sha256": "61b1d2ec24e7e23bb2bd6de4bb10b8ca5d93e79c12bf44f09d162e172e38dd66",
+            "content_sha256": "6b0f52fc4f98c450721f2fbe4cd907322c555abd52f1f4f1c4c9506d57194aab",
             "last_checked_at": "2026-11-23",
             "last_synced_at": "2026-11-23",
             "license_checkpoint": {
@@ -6694,7 +6694,7 @@
         },
         {
           "path": "skills/ai-agent-platform/claude-api/SKILL.md",
-          "sha256": "61b1d2ec24e7e23bb2bd6de4bb10b8ca5d93e79c12bf44f09d162e172e38dd66",
+          "sha256": "6b0f52fc4f98c450721f2fbe4cd907322c555abd52f1f4f1c4c9506d57194aab",
           "owner": "claude-api",
           "mode": "100644"
         },
@@ -7162,7 +7162,7 @@
         },
         {
           "path": "skills/ai-agent-platform/claude-api/shared/model-migration.md",
-          "sha256": "b4fe96362b865a28726ab877c966624d5bfc2f86ff9b34940a34e3f8b6fc034e",
+          "sha256": "ae84fc8bdbbc93ff6cfeaed4b04464ae6b3acaf7afeaa6bee069160662551a5a",
           "owner": "claude-api",
           "mode": "100644"
         },
@@ -7263,6 +7263,15 @@
           "mode": "100644"
         }
       ]
+    }
+  ],
+  "verification_attempts": [
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "anthropics/skills@c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }
   ]
 }

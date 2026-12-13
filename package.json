@@ -1,6 +1,6 @@
 {
   "name": "common-high-value-skills",
-  "version": "8.0.0",
+  "version": "8.1.0",
   "description": "Cross-agent installer for the Commonly Used High-Value Skills repository.",
   "license": "MIT",
   "type": "commonjs",
@@ -11,6 +11,7 @@
   "files": [
     "bin/",
     "skills/",
+    "docs/catalog.json",
     "docs/client-install-guides.md",
     "docs/sources/open-gsd-core-2026-08.bundle.json",
     "docs/sources/open-gsd-pi-2026-08.bundle.json",
@@ -47,10 +48,13 @@
     "docs/maintenance-audit-2026-11-25.md",
     "docs/maintenance-audit-2026-11-29.md",
     "docs/maintenance-audit-2026-12-08.md",
-    "docs/maintenance-audit-2026-12-08-issue-151.md"
+    "docs/maintenance-audit-2026-12-08-issue-151.md",
+    "docs/maintenance-audit-2026-12-13.md",
+    "docs/maintenance-audit-2026-12-13.json",
+    "evals/cross-agent/skill-selection.json"
   ],
   "scripts": {
-    "test": "node --check bin/install-skills.js && node --check bin/shared-skills.js && node bin/install-skills.js --help && node bin/install-skills.js list-bundles && npm pack --dry-run --silent"
+    "test": "node --check bin/install-skills.js && node --check bin/shared-skills.js && node --check bin/search-skills.js && node bin/install-skills.js search \"Azure KQL\" --json && node bin/install-skills.js --help && node bin/install-skills.js list-bundles && npm pack --dry-run --silent"
   },
   "engines": {
     "node": ">=18"

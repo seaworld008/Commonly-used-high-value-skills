@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/ayghri/i-have-adhd",
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-13",
     "note": "External skills registered by scripts/ingest_skill.py."
   },
   "official_references": [
@@ -44,9 +44,9 @@
         "repo": "ayghri/i-have-adhd",
         "path": "skills/i-have-adhd/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-29",
-        "last_synced_at": "2026-11-29",
-        "last_synced_commit": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "658a9d0ff51e087300d864d8fa3569426337f997",
         "sync_mode": "monitor",
         "path_commit": "5a9244e0c9e69d966243a6104d4c69ac736c9396"
       },
@@ -83,7 +83,7 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825",
+            "resolved_commit": "658a9d0ff51e087300d864d8fa3569426337f997",
             "path_commit": "5a9244e0c9e69d966243a6104d4c69ac736c9396",
             "content_sha256": "50a3dd1a244f3abe246a2c6930e5d1edd48c6afc787bb74d49ec18c8ef397480",
             "license_checkpoint": {
@@ -91,11 +91,11 @@
               "blob_sha": "19db5f1b0ca65e277c158bd4c4263139ccfd859c",
               "content_sha256": "8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c",
               "spdx": "MIT",
-              "resolved_commit": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825",
+              "resolved_commit": "658a9d0ff51e087300d864d8fa3569426337f997",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-29",
-            "last_synced_at": "2026-11-29"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -137,11 +137,11 @@
         "repo": "prisma/skills",
         "path": "prisma-client-api/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-29",
-        "last_synced_at": "2026-11-29",
-        "last_synced_commit": "b4bebffd0d0c3499c3d342f69380886a28e28880",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "sync_mode": "monitor",
-        "path_commit": "808913c1dac11dc425631c2454f7fcb2d5ade5ca"
+        "path_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -206,19 +206,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "b4bebffd0d0c3499c3d342f69380886a28e28880",
-            "path_commit": "808913c1dac11dc425631c2454f7fcb2d5ade5ca",
-            "content_sha256": "b373264b65365ab6c3d4a1a1ecb08e20c033c0e649245249e289f50d36c45cfe",
+            "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+            "path_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+            "content_sha256": "3734299f65ebcc86bda9b6a2c5fa1da570d15674e69180f515ce3860eb1063bc",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
               "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
               "spdx": "MIT",
-              "resolved_commit": "b4bebffd0d0c3499c3d342f69380886a28e28880",
+              "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-29",
-            "last_synced_at": "2026-11-29"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -232,7 +232,7 @@
         {
           "path": "skills/developer-engineering/prisma-client-api/SKILL.md",
           "owner": "prisma-client-api",
-          "sha256": "b373264b65365ab6c3d4a1a1ecb08e20c033c0e649245249e289f50d36c45cfe",
+          "sha256": "3734299f65ebcc86bda9b6a2c5fa1da570d15674e69180f515ce3860eb1063bc",
           "mode": "100644"
         },
         {
@@ -297,11 +297,11 @@
         "repo": "prisma/skills",
         "path": "prisma-upgrade-v7/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-29",
-        "last_synced_at": "2026-11-29",
-        "last_synced_commit": "b4bebffd0d0c3499c3d342f69380886a28e28880",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "sync_mode": "monitor",
-        "path_commit": "5011471f09700f1e13af69b6c334c7740869b4fc"
+        "path_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -361,19 +361,19 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "b4bebffd0d0c3499c3d342f69380886a28e28880",
-            "path_commit": "5011471f09700f1e13af69b6c334c7740869b4fc",
-            "content_sha256": "909b20e2a74e4a030fa3278a2b0eaa7b1349da9d2eb6bd641101fe5e3c3ce363",
+            "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+            "path_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+            "content_sha256": "a0b1af07e4bcf784c77c04398da88ed62d631e0c5022b0a9e8b900091b4c23ee",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
               "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
               "spdx": "MIT",
-              "resolved_commit": "b4bebffd0d0c3499c3d342f69380886a28e28880",
+              "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-29",
-            "last_synced_at": "2026-11-29"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -387,7 +387,7 @@
         {
           "path": "skills/developer-engineering/prisma-upgrade-v7/SKILL.md",
           "owner": "prisma-upgrade-v7",
-          "sha256": "909b20e2a74e4a030fa3278a2b0eaa7b1349da9d2eb6bd641101fe5e3c3ce363",
+          "sha256": "a0b1af07e4bcf784c77c04398da88ed62d631e0c5022b0a9e8b900091b4c23ee",
           "mode": "100644"
         },
         {
@@ -448,9 +448,9 @@
         "repo": "getsentry/skills",
         "path": "skills/security-model/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
-        "last_synced_at": "2026-11-17",
-        "last_synced_commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
         "sync_mode": "monitor",
         "path_commit": "2960faf806231e253302a410b9e97e7682aa8b64"
       },
@@ -515,7 +515,7 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+            "resolved_commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
             "path_commit": "2960faf806231e253302a410b9e97e7682aa8b64",
             "content_sha256": "2c674530ed927a2832136721019e7cb9e7e9d3a3aca3be76b5965208ca8a4d6d",
             "license_checkpoint": {
@@ -523,11 +523,11 @@
               "blob_sha": "753a6c03c60a9232405d05170bd3ad3cab49a1ef",
               "content_sha256": "96e78a9ce85795b117c8929887bdb78f88bf23f7b85a31f0872cde4dff7e92cd",
               "spdx": "Apache-2.0",
-              "resolved_commit": "a582c51ee29d0f35e6ac321340796f77d43da733",
+              "resolved_commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
               "api_spdx": "Apache-2.0"
             },
-            "last_checked_at": "2026-11-17",
-            "last_synced_at": "2026-11-17"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         },
         {
@@ -1022,10 +1022,10 @@
         "path": "skills/review-animations/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-23",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-        "path_commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b"
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+        "path_commit": "5eb02f79fddaeb6599f0a7c793048022ea60c636"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1055,17 +1055,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-            "path_commit": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
+            "resolved_commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+            "path_commit": "5eb02f79fddaeb6599f0a7c793048022ea60c636",
             "content_sha256": "2da083d15ade08f3485b998abdab071949288d9ac524632dd751e81d543d85cc",
-            "last_checked_at": "2026-11-23",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
               "content_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
               "spdx": "MIT",
-              "resolved_commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+              "resolved_commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
               "api_spdx": "MIT"
             }
           }
@@ -1104,9 +1104,9 @@
         "path": "skills/agents-sdk/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-29",
-        "last_synced_at": "2026-11-29",
-        "last_synced_commit": "ff191de7d903788eceaf516a514ae7d3b56b924a",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
         "path_commit": "0e09df4cdbd66350c9d4d3b07e888fc58b3d229b"
       },
       "kind": "overlay",
@@ -1232,17 +1232,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "ff191de7d903788eceaf516a514ae7d3b56b924a",
+            "resolved_commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
             "path_commit": "0e09df4cdbd66350c9d4d3b07e888fc58b3d229b",
             "content_sha256": "33befa7f299458edfc35631f58e5418f0d11b74ef1217e77c93b6497d0f32540",
-            "last_checked_at": "2026-11-29",
-            "last_synced_at": "2026-11-29",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
               "content_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
               "spdx": "Apache-2.0",
-              "resolved_commit": "ff191de7d903788eceaf516a514ae7d3b56b924a",
+              "resolved_commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
               "api_spdx": "Apache-2.0"
             }
           }
@@ -1693,11 +1693,12 @@
       "upstream": {
         "repo": "jackwener/opencli",
         "path": "skills/opencli-usage/SKILL.md",
-        "ref": "v2.0.3",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
-        "last_synced_commit": "9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8",
-        "sync_mode": "monitor"
+        "ref": "v2.1.0",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "d836bf7c008268e3dced62210fd3189e207916a8",
+        "sync_mode": "monitor",
+        "path_commit": "d726cd74ab0dae03157b179023d04829196a17e8"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1736,20 +1737,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v2.0.3",
-            "resolved_commit": "9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8",
-            "path_commit": "ca01782cee770586f4dddeb5cc35ab05c4d2bf24",
-            "content_sha256": "11c4351ea1e570de5e88f58002b986a80f0f41b11aa1e5fe9ac3f060f812d7be",
+            "ref": "v2.1.0",
+            "resolved_commit": "d836bf7c008268e3dced62210fd3189e207916a8",
+            "path_commit": "d726cd74ab0dae03157b179023d04829196a17e8",
+            "content_sha256": "ee71c4d8ba97e39eb8dee74156a9568d9b087fd99aa4bbcb95e332b5df2764ce",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "99c20d97d3f195ad184af2a1aa32048f3cc7db1a",
               "content_sha256": "0210b8b66cf00358242cb921ba2be3a46dfe0190159b1b952388a3880ce1ff54",
               "spdx": "Apache-2.0",
-              "resolved_commit": "9bc5f5ca132ec4d4e48d7ee517d4303bf159e8e8",
+              "resolved_commit": "d836bf7c008268e3dced62210fd3189e207916a8",
               "api_spdx": "Apache-2.0"
             },
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         },
         {
@@ -1785,13 +1786,13 @@
         {
           "path": "skills/engineering-workflow-automation/opencli-usage/SKILL.md",
           "owner": "opencli-usage",
-          "sha256": "11c4351ea1e570de5e88f58002b986a80f0f41b11aa1e5fe9ac3f060f812d7be",
+          "sha256": "ee71c4d8ba97e39eb8dee74156a9568d9b087fd99aa4bbcb95e332b5df2764ce",
           "mode": "100644"
         },
         {
           "path": "skills/engineering-workflow-automation/opencli-usage/references/upstream.md",
           "owner": "opencli-usage",
-          "sha256": "18d1945c823d287e5b21e082b1afa0e1b9c1caaeea89ef8ab73951afca2d9a11",
+          "sha256": "1c02247e1a8e415e91a526499ba82398b09472349e37035d57cf577dc35a4560",
           "mode": "100644"
         }
       ]
@@ -1916,6 +1917,48 @@
       "target": "yuwen-cool/actions-speedup@58ff99879eb3644566889831caf056f016bb3888",
       "result": "success",
       "evidence": "Ingested MIT skill at pinned commit, verified complete 9-file artifact set, applied CodeQL security-extended hardening and repository metadata/authorization alignment; static checks and script unit tests pass."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "ayghri/i-have-adhd@658a9d0ff51e087300d864d8fa3569426337f997",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "cloudflare/skills@a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "emilkowalski/skills@8191efe18fc813cc77854c0b7dc10960d18130fa",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "getsentry/skills@c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "jackwener/opencli@d836bf7c008268e3dced62210fd3189e207916a8",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "prisma/skills@4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }
   ]
 }

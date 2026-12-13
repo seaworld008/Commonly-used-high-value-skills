@@ -1,15 +1,15 @@
 ---
 name: finishing-a-development-branch
-description: 'Use when implementation is complete, all tests pass, and you need to decide how to integrate the work'
+description: 'Deliver a finished development branch. Use when preparing a pull request, merging verified changes or deciding how to retain a task-owned workspace.'
 zh_description: "完成开发分支的验证、PR、合并和工作区收尾。"
-version: "1.0.6"
+version: "1.0.7"
 author: "seaworld008"
 source: "github:obra/superpowers"
 source_url: "https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md"
 license: MIT
 tags: ["git", "workflow", "delivery"]
 created_at: "2026-04-13"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 4
 complexity: "intermediate"
 ---
@@ -18,7 +18,7 @@ complexity: "intermediate"
 
 ## Overview
 
-**Core principle:** Verify tests → Detect environment → Present options → Execute choice → Clean up.
+Verify the intended delivery target, honor the existing integration choice and preserve work outside the authorized cleanup scope.
 
 **Announce at start:** "I'm using the finishing-a-development-branch skill to complete this work."
 
@@ -56,10 +56,10 @@ This determines which menu to show and how cleanup works:
 
 ## Step 3: Determine Base Branch
 
-The base branch is whatever this work forked from — usually named in the
-plan, the conversation, or the branch's upstream. If it is not already
-known, ask: "This branch split from <your best guess> - is that correct?"
-Confirm before merging: merging into the wrong base is expensive to undo.
+Prefer the requested target and existing PR base. Compare the merge base
+and range against the intended change. A tracking branch for a feature
+may point to its remote copy. Use repository policy and remote metadata
+to resolve the base, and ask only if plausible targets still conflict.
 
 ## Step 4: Resolve Delivery
 
@@ -182,11 +182,12 @@ Step 2, from before that directory change.
 **Prove cleanup ownership:** check this task's creation record, exact target path,
 and matching branch, then apply the authorized delivery cleanup. Directory names
 such as `.worktrees/` or `worktrees/` are discovery hints only. If ownership cannot
-be established, preserve the worktree and report it. Once established:
+be established, preserve the worktree and report it. Before removal, inspect tracked, untracked and ignored content. Git may remove ignored files without warning. Preserve local data such as environment files unless its removal is authorized. Run from outside the worktree.
 
 ```bash
+git -C "$WORKTREE_PATH" status --porcelain=v1 --untracked-files=all --ignored
+# Only after reviewing every remaining path and confirming cleanup scope
 git worktree remove "$WORKTREE_PATH"
-git worktree prune  # Self-healing: clean up any stale registrations
 ```
 
 **If removal is refused** (`contains modified or untracked files`): the

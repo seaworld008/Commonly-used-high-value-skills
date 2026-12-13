@@ -79,3 +79,24 @@ def test_upgrade_planner_does_not_fabricate_latest_versions(tmp_path):
 def test_license_classifier_does_not_turn_substrings_or_other_licenses_into_mit(license_name):
     result = load_helper('license_checker').LicenseChecker()._resolve_license_info(license_name)
     assert result is None or result.spdx_id != 'MIT'
+
+
+@pytest.mark.parametrize("combine", [False, True])
+def test_graph_renderer_propagates_failures_with_crlf(tmp_path, monkeypatch, combine):
+    import os
+    if os.name == "nt":
+        pytest.skip("POSIX dot fixture")
+    renderer = ROOT / "skills/ai-workflow/writing-skills/render-graphs.js"
+    dot = tmp_path / "dot"
+    dot.write_text('#!/bin/sh\nif [ "$1" = "-V" ]; then exit 0; fi\nexit 1\n')
+    dot.chmod(0o700)
+    monkeypatch.setenv("PATH", str(tmp_path) + os.pathsep + os.environ["PATH"])
+    (tmp_path / "SKILL.md").write_bytes(b"```dot\r\ndigraph example { a -> b }\r\n```\r\n")
+    args = ["node", str(renderer), str(tmp_path)]
+    if combine:
+        args.append("--combine")
+    result = subprocess.run(args, capture_output=True, text=True)
+    assert result.returncode != 0
+    assert "Found 1 diagram" in result.stdout
+    assert "Failed" in result.stderr
+    assert not list(tmp_path.rglob("*.svg"))

@@ -1,15 +1,15 @@
 ---
 name: azure-enterprise-infra-planner
-description: 'Plan enterprise Azure infrastructure with landing zones, network topology, identity, governance, and disaster recovery.'
+description: 'Design Azure landing zones. Use when planning subscriptions, network topology, identity boundaries, governance or regional disaster recovery across teams.'
 zh_description: "规划 Azure 企业基础设施，包括登陆区、网络拓扑、身份、治理与灾备。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-enterprise-infra-planner/SKILL.md"
 license: "MIT"
 tags: ["azure", "landing-zone", "architecture"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -61,6 +61,26 @@ Workload: spoke VNet, workload identity, private endpoints
 Dependency: DNS zone links before activating private service access
 Acceptance: verify name resolution and equivalent access from pilot spokes
 ```
+
+## Walk one dependency across a regional failure
+
+Trace a request from the ingress service through its private DNS lookup,
+workload identity, data store and audit sink. For each hop name the owning
+team, primary region, failure domain and fallback. Include the management
+path operators need during an outage.
+
+| Design choice | Evidence to request or derive |
+| --- | --- |
+| Shared hub | Show which workloads fail together if routing or name resolution fails. |
+| Independent regions | Identify replication direction and the authority for promoting a writer. |
+| Central policy | Check that recovery resource types and regions are permitted. |
+| Shared identity | Confirm how recovery operators regain access if the primary route is unavailable. |
+
+Compare measured recovery time with the target and replication lag with
+the tolerable data loss. Where timings are estimates, state the assumptions
+and propose a tabletop exercise before claiming a tested recovery design.
+
+Validate that a shared management dependency cannot prevent the recovery team from activating the standby region.
 
 ## Verify the result
 

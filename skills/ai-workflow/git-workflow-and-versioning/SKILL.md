@@ -2,14 +2,14 @@
 name: git-workflow-and-versioning
 description: 'Manage branches, commits, conflicts, semantic versions, and changelogs when preparing Git changes or releases.'
 zh_description: "管理 Git 分支、提交、冲突、版本和变更记录。"
-version: "1.0.4"
+version: "1.0.5"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/git-workflow-and-versioning/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "engineering", "git-workflow-and-versioning", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 5
 complexity: advanced
 upstream_slug: git-workflow-and-versioning
@@ -161,9 +161,10 @@ refactor/<short-description>  → refactor/auth-module
 For parallel AI agent work, use git worktrees to run multiple branches simultaneously:
 
 ```bash
-# Create a worktree for a feature branch
-git worktree add ../project-feature-a feature/task-creation
-git worktree add ../project-feature-b feature/user-settings
+# Adapt paths to the host's worktree policy. Start new branches from a verified base.
+git worktree add -b feature/task-creation ../project-feature-a HEAD
+git worktree add -b feature/user-settings ../project-feature-b HEAD
+# For a branch that already exists, omit -b and pass the branch after the path.
 
 # Each worktree is a separate directory with its own branch
 # Agents can work in parallel without interfering
@@ -179,7 +180,7 @@ git worktree remove ../project-feature-a
 Benefits:
 - Multiple agents can work on different features simultaneously
 - No branch switching needed (each directory has its own branch)
-- If one experiment fails, delete the worktree — nothing is lost
+- Before cleanup, check ownership and inspect tracked, untracked and ignored files. Preserve material that exists only in the worktree.
 - Changes are isolated until explicitly merged
 
 ## The Save Point Pattern
