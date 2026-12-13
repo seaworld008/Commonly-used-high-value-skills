@@ -1,7 +1,7 @@
 {
   "video": {
     "url": "https://github.com/seaworld008/Commonly-used-high-value-skills",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-13",
     "note": "Auto-generated provenance mapping for all local skills."
   },
   "official_references": [
@@ -1935,8 +1935,8 @@
         "repo": "local-repo/in-house",
         "path": "skills/ai-workflow/deep-research",
         "ref": "main",
-        "last_checked_at": "2026-11-18",
-        "last_synced_at": "2026-11-18",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
         "last_synced_commit": null,
         "sync_mode": "local-only"
       },
@@ -1990,9 +1990,9 @@
             "ref": "main",
             "resolved_commit": null,
             "path_commit": null,
-            "content_sha256": "a30abbf8d8ffb5fe96f90d6f3baedd1d969960771a55b1b417e9645f0c01f089",
-            "last_checked_at": "2026-11-18",
-            "last_synced_at": "2026-11-18"
+            "content_sha256": "36be23ab48453a85081a0e67539dd41e4e692f66079958ca1913867a5d067ce3",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -2006,7 +2006,7 @@
         {
           "path": "skills/ai-workflow/deep-research/SKILL.md",
           "owner": "deep-research",
-          "sha256": "a30abbf8d8ffb5fe96f90d6f3baedd1d969960771a55b1b417e9645f0c01f089",
+          "sha256": "36be23ab48453a85081a0e67539dd41e4e692f66079958ca1913867a5d067ce3",
           "mode": "100644"
         },
         {
@@ -3935,7 +3935,7 @@
           }
         ],
         "dependency_lock": {
-          "hermes-agent": "038fe976779c1e56e14a0d33633562045d2831b5d87010ea75c1dc1e5f374d6c",
+          "hermes-agent": "6db172c0b98ca6f913e1f0dfc4206364db9e9860bf2c469cb153ab7acaa152db",
           "graphify": "88c8a64c041fe840304f69c4b3ee54fe52075623ce8a48187b8142f5dbdea86e",
           "open-gsd/gsd-core": "b7ed2186d397b270a52db5e9816a9fd88a240466b356b1f4a28823f93cb8fd9d",
           "open-gsd/gsd-pi": "16165f4b80211b9e3aa3801e68e04de2f5599ab9a0c247307b1712aa5a9b5df5"
@@ -4835,8 +4835,8 @@
         "repo": "local-repo/in-house",
         "path": "skills/product-design/ios-design",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
         "last_synced_commit": null,
         "sync_mode": "local-only"
       },
@@ -4852,6 +4852,11 @@
               "source": "skills/product-design/ios-design/SKILL.md",
               "target": "skills/product-design/ios-design/SKILL.md",
               "type": "file"
+            },
+            {
+              "source": "skills/product-design/ios-design/references/edit-session.md",
+              "target": "skills/product-design/ios-design/references/edit-session.md",
+              "type": "file"
             }
           ],
           "tracking": {
@@ -4859,9 +4864,9 @@
             "ref": "main",
             "resolved_commit": null,
             "path_commit": null,
-            "content_sha256": "2bc01b413a0a7d3d9fbee7ef4817e01957e283df5deb2f7baefc3f2ac24a134e",
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "content_sha256": "d0e23b54d24cc5e803a9176bc6aa332fe1ebf1f794ff9158de5fd430448658c3",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -4870,7 +4875,13 @@
         {
           "path": "skills/product-design/ios-design/SKILL.md",
           "owner": "ios-design",
-          "sha256": "2bc01b413a0a7d3d9fbee7ef4817e01957e283df5deb2f7baefc3f2ac24a134e",
+          "sha256": "d0e23b54d24cc5e803a9176bc6aa332fe1ebf1f794ff9158de5fd430448658c3",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/product-design/ios-design/references/edit-session.md",
+          "owner": "ios-design",
+          "sha256": "1d3f54da1ffebc90e85357694a7abeaf99556f27169f096eefdfb319d8fcd71f",
           "mode": "100644"
         }
       ]
@@ -6337,8 +6348,8 @@
         "repo": "local-repo/in-house",
         "path": "skills/engineering-workflow-automation/playwright-pro",
         "ref": "main",
-        "last_checked_at": "2026-11-18",
-        "last_synced_at": "2026-11-18",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
         "last_synced_commit": null,
         "sync_mode": "local-only"
       },
@@ -6362,9 +6373,9 @@
             "ref": "main",
             "resolved_commit": null,
             "path_commit": null,
-            "content_sha256": "1fc71edafc75c9de61aebfec445cb9dff050ad20db0c275d3f69950452142bd9",
-            "last_checked_at": "2026-11-18",
-            "last_synced_at": "2026-11-18"
+            "content_sha256": "5c2d8812fc387b5c93f8fd5da5260fd552746310ed0dd3e3d174287f54b7a236",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -6372,7 +6383,7 @@
         {
           "path": "skills/engineering-workflow-automation/playwright-pro/SKILL.md",
           "owner": "playwright-pro",
-          "sha256": "1fc71edafc75c9de61aebfec445cb9dff050ad20db0c275d3f69950452142bd9",
+          "sha256": "5c2d8812fc387b5c93f8fd5da5260fd552746310ed0dd3e3d174287f54b7a236",
           "mode": "100644"
         }
       ]
@@ -10609,8 +10620,8 @@
         "repo": "local-repo/in-house",
         "path": "skills/product-design/ui-taste",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
         "last_synced_commit": null,
         "sync_mode": "local-only"
       },
@@ -10626,6 +10637,11 @@
               "source": "skills/product-design/ui-taste/SKILL.md",
               "target": "skills/product-design/ui-taste/SKILL.md",
               "type": "file"
+            },
+            {
+              "source": "skills/product-design/ui-taste/references/comparison.md",
+              "target": "skills/product-design/ui-taste/references/comparison.md",
+              "type": "file"
             }
           ],
           "tracking": {
@@ -10633,9 +10649,9 @@
             "ref": "main",
             "resolved_commit": null,
             "path_commit": null,
-            "content_sha256": "1c175d16416534d59671961a39f391c9d9750be49affaca30e4000dbf6adf497",
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "content_sha256": "46098bb0856031d34e54b590afe82dcf6f33ebd96c65728aaa291d5f79ce14d1",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -10644,7 +10660,13 @@
         {
           "path": "skills/product-design/ui-taste/SKILL.md",
           "owner": "ui-taste",
-          "sha256": "1c175d16416534d59671961a39f391c9d9750be49affaca30e4000dbf6adf497",
+          "sha256": "46098bb0856031d34e54b590afe82dcf6f33ebd96c65728aaa291d5f79ce14d1",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/product-design/ui-taste/references/comparison.md",
+          "owner": "ui-taste",
+          "sha256": "f980a5916bd2c0f20a3e152b6ade402af0e3a2fc60a5501b3fcb13505176a341",
           "mode": "100644"
         }
       ]
@@ -10711,8 +10733,8 @@
         "repo": "local-repo/in-house",
         "path": "skills/product-design/ux-researcher-designer",
         "ref": "main",
-        "last_checked_at": "2026-11-18",
-        "last_synced_at": "2026-11-18",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
         "last_synced_commit": null,
         "sync_mode": "local-only"
       },
@@ -10761,9 +10783,9 @@
             "ref": "main",
             "resolved_commit": null,
             "path_commit": null,
-            "content_sha256": "aee3d3d068d42dc799fe155988fada6541a7164e2dda42fc98e4dd3c40115706",
-            "last_checked_at": "2026-11-18",
-            "last_synced_at": "2026-11-18"
+            "content_sha256": "79199dfc10f94d1384a1f0ab6c18d6df1f030e8eed0df912bfe04661ade84e05",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -10771,7 +10793,7 @@
         {
           "path": "skills/product-design/ux-researcher-designer/SKILL.md",
           "owner": "ux-researcher-designer",
-          "sha256": "aee3d3d068d42dc799fe155988fada6541a7164e2dda42fc98e4dd3c40115706",
+          "sha256": "79199dfc10f94d1384a1f0ab6c18d6df1f030e8eed0df912bfe04661ade84e05",
           "mode": "100644"
         },
         {
@@ -10817,8 +10839,8 @@
         "repo": "local-repo/in-house",
         "path": "skills/developer-engineering/vercel-composition-patterns",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
-        "last_synced_at": "2026-12-08",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
         "last_synced_commit": null,
         "sync_mode": "local-only"
       },
@@ -10834,6 +10856,11 @@
               "source": "skills/developer-engineering/vercel-composition-patterns/SKILL.md",
               "target": "skills/developer-engineering/vercel-composition-patterns/SKILL.md",
               "type": "file"
+            },
+            {
+              "source": "skills/developer-engineering/vercel-composition-patterns/references/picker-contract.md",
+              "target": "skills/developer-engineering/vercel-composition-patterns/references/picker-contract.md",
+              "type": "file"
             }
           ],
           "tracking": {
@@ -10841,9 +10868,9 @@
             "ref": "main",
             "resolved_commit": null,
             "path_commit": null,
-            "content_sha256": "a6617be3ac28a7e1d65fc353fa52361d1017b9ca6346ff5f8e78ff8d02fd99e3",
-            "last_checked_at": "2026-12-08",
-            "last_synced_at": "2026-12-08"
+            "content_sha256": "88832967c25e30b3cf096799bbd3ebd44c3e926a7f0e4683bd8bff62b4eff283",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13"
           }
         }
       ],
@@ -10852,7 +10879,13 @@
         {
           "path": "skills/developer-engineering/vercel-composition-patterns/SKILL.md",
           "owner": "vercel-composition-patterns",
-          "sha256": "a6617be3ac28a7e1d65fc353fa52361d1017b9ca6346ff5f8e78ff8d02fd99e3",
+          "sha256": "88832967c25e30b3cf096799bbd3ebd44c3e926a7f0e4683bd8bff62b4eff283",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/developer-engineering/vercel-composition-patterns/references/picker-contract.md",
+          "owner": "vercel-composition-patterns",
+          "sha256": "76c61c742bb6d65d10d4da95c6428e9b7333fb24877d21b97f0be0bebcfb4693",
           "mode": "100644"
         }
       ]
@@ -11452,6 +11485,13 @@
     },
     {
       "date": "2026-12-08",
+      "method": "local-scan",
+      "target": "skills/*/*/SKILL.md",
+      "result": "success",
+      "evidence": "Merged provenance for 95 local skills"
+    },
+    {
+      "date": "2026-12-13",
       "method": "local-scan",
       "target": "skills/*/*/SKILL.md",
       "result": "success",

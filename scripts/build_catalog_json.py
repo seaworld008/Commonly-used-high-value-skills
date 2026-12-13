@@ -5,32 +5,18 @@ from __future__ import annotations
 import argparse
 from datetime import date
 import json
-import re
 from collections import defaultdict
 from pathlib import Path
 
 from generate_repo_banner import generate_banner_from_catalog
 
+try:
+    from skill_metadata import parse_frontmatter, parse_tags
+except ModuleNotFoundError:
+    from scripts.skill_metadata import parse_frontmatter, parse_tags
+
+
 REPO_ROOT = Path(__file__).resolve().parents[1]
-
-
-def parse_frontmatter(text: str) -> dict:
-    m = re.match(r"^---\s*\n(.*?)\n---", text, re.DOTALL)
-    if not m:
-        return {}
-    fm = {}
-    for line in m.group(1).splitlines():
-        if ":" in line and not line.startswith((" ", "\t")):
-            key, _, val = line.partition(":")
-            key = key.strip()
-            val = val.strip().strip('"').strip("'")
-            fm[key] = val
-    return fm
-
-
-def parse_tags(val: str) -> list[str]:
-    val = val.strip("[]")
-    return [t.strip().strip('"').strip("'") for t in val.split(",") if t.strip()]
 
 
 def resolve_generated_at(output_path: Path) -> str:
@@ -71,6 +57,8 @@ def main() -> None:
             "name": skill_name,
             "category": category,
             "description": fm.get("description", ""),
+            "zh_description": fm.get("zh_description", ""),
+            "explicit_invocation": fm.get("disable-model-invocation") is True,
             "version": fm.get("version", "1.0.0"),
             "author": fm.get("author", ""),
             "source": fm.get("source", "in-house"),
@@ -78,8 +66,8 @@ def main() -> None:
             "tags": parse_tags(fm.get("tags", "")),
             "quality": int(fm.get("quality", "3")),
             "complexity": fm.get("complexity", "intermediate"),
-            "created_at": fm.get("created_at", ""),
-            "updated_at": fm.get("updated_at", ""),
+            "created_at": str(fm.get("created_at", "")),
+            "updated_at": str(fm.get("updated_at", "")),
             "line_count": line_count,
             "path": f"skills/{category}/{skill_md.parent.name}/SKILL.md",
         })

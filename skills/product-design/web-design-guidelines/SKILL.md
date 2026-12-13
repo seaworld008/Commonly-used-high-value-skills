@@ -1,15 +1,15 @@
 ---
 name: web-design-guidelines
-description: 'Audit web interfaces for interaction quality, accessibility, forms, responsive states, and concrete file-level findings.'
+description: 'Audit a web page against UI guidelines. Use for a file-level review of form behavior, keyboard navigation, focus, responsive layout and error recovery.'
 zh_description: "审查网页交互、无障碍、表单和响应式状态，输出带文件位置的修复项。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Vercel"
 source: "github:vercel-labs/web-interface-guidelines"
 source_url: "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md"
 license: "MIT"
 tags: ["web", "accessibility", "ux-review"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -58,6 +58,24 @@ Location: src/forms/Invite.tsx:42
 Finding: the icon-only submit control has no accessible name.
 Verify: tab to the control and inspect its name in the accessibility tree.
 ```
+
+## Trace one failed submission
+
+Start on a narrow viewport with the keyboard as the only input.
+Submit an incomplete form, correct the first invalid field and retry.
+Map each observation to the component or event handler responsible.
+
+| Step | Evidence to collect |
+| --- | --- |
+| Submit | Check whether the pending state prevents duplicate requests and preserves entered values. |
+| Error arrives | Verify the message is associated with the field and the user can reach it. |
+| Retry | Confirm the pending state clears and the corrected value reaches the request. |
+| Success | Check focus placement and the next available action. |
+
+A useful finding includes route, state, reproduction, impact and source
+location. Mark a suspected focus issue as unverified when reviewing code
+alone. For a screenshot-only critique, limit conclusions to visible
+layout and contrast and identify the interaction evidence still needed.
 
 ## Verify the result
 

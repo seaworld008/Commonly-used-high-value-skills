@@ -1,15 +1,15 @@
 ---
 name: azure-ai
-description: 'Integrate or diagnose Azure AI services including Search, Speech, Document Intelligence, Translator, and Vision.'
+description: 'Integrate Azure AI services. Use when Search indexing or retrieval, Speech recognition, Vision, Translator or Document Intelligence fails at the service endpoint.'
 zh_description: "对接或排查 Azure AI Search、Speech、文档智能、翻译及视觉服务。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-ai/SKILL.md"
 license: "MIT"
 tags: ["azure", "ai", "sdk"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -61,6 +61,23 @@ Operation: analyze a one-page synthetic document
 Record: HTTP status, request ID, final job state, reported page count
 Compare: same fixture with an authorized staging identity
 ```
+
+## Isolate an empty search result
+
+Create an authorized fixture with a unique synthetic phrase, a known
+document key and one filterable field. Keep the client, index, region
+and identity fixed while isolating each stage.
+
+| Probe | What to inspect next |
+| --- | --- |
+| Lookup by key misses | Index selection, ingestion result and visibility delay. |
+| Lookup works but the phrase misses | Searchable fields, language analysis and query syntax. |
+| Text works but vector search misses | Embedding model, dimensions, vector field and index population. |
+| Results vanish only with a filter | Field type, filter value and security trimming for the test identity. |
+
+Keep access restrictions intact. Compare authorized controls using the
+same principal and report the first failing operation, including an
+empty successful response separately from a failed request.
 
 ## Verify the result
 

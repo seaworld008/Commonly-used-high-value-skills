@@ -1,15 +1,15 @@
 ---
 name: lark-workflow-meeting-summary
-description: '会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。'
+description: 'Compile a Feishu/Lark meeting digest. Use for a date range, weekly recap or action items across multiple meeting records and minutes.'
 zh_description: "用于汇总指定时间范围内的飞书会议纪要，并生成结构化会议报告或周报。"
-version: "1.0.9"
+version: "1.0.10"
 author: larksuite
 source: "github:larksuite/cli"
 source_url: "https://github.com/larksuite/cli/tree/7beffb086d7fa3c5b843d8affa7c089f49cfc65e/skills/lark-workflow-meeting-summary"
 license: MIT
 tags: [feishu, lark, lark-cli, meetings, summary]
 created_at: "2026-05-19"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 4
 complexity: intermediate
 metadata:

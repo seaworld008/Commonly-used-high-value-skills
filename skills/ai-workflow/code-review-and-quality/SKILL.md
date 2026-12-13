@@ -1,15 +1,15 @@
 ---
 name: code-review-and-quality
-description: 'Review a diff, pull request, or pasted code for correctness, regressions, security, maintainability, and missing tests.'
-zh_description: "审查代码正确性、可维护性、安全性和验证证据。"
-version: "1.0.8"
+description: 'Review a local diff or pasted code. Use for evidence of regressions, incorrect behavior, maintainability issues and missing test cases.'
+zh_description: "审查本地差异或代码片段，指出可复现的缺陷、影响范围和缺失测试。"
+version: "1.0.9"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/code-review-and-quality/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "code-review-and-quality", "engineering", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 5
 complexity: advanced
 upstream_slug: code-review-and-quality
@@ -19,21 +19,26 @@ upstream_slug: code-review-and-quality
 
 ## Overview
 
-Multi-dimensional code review with quality gates. Every change gets reviewed before merge — no exceptions. Review covers five axes: correctness, readability, architecture, security, and performance.
-
-**The approval standard:** Approve a change when it definitely improves overall code health, even if it isn't perfect. Perfect code doesn't exist — the goal is continuous improvement. Don't block a change because it isn't exactly how you would have written it. If it improves the codebase and follows the project's conventions, approve it.
+Inspect the requested diff or snippet. Start with the changed contract,
+the caller that relies on it and the test that would distinguish a regression.
+Report concrete impact, location and reproduction. Keep subjective style
+preferences separate from defects.
 
 ## When to Use
 
-- Before merging any PR or change
-- After completing a feature implementation
-- When another agent or model produced code you need to evaluate
-- When refactoring existing code
-- After any bug fix (review both the fix and the regression test)
+- Review a local patch or pasted snippet against its intended behavior.
+- Compare a proposed fix with the original failing case and its controls.
+- For a hosted PR with threads, CI and revision history, include those
+  sources when available. Use `pr-review-expert` for the hosted review workflow.
+
+Keep review-only requests read-only. A recommendation to approve does
+not grant permission to submit a review, change files or merge. Prefer
+bounded, non-interactive checks and distinguish tool failure from a clean
+result. Reuse matching test results for the same revision and environment.
 
 ## The Five-Axis Review
 
-Every review evaluates code across these dimensions:
+Prioritize the dimensions affected by the patch. Follow required review criteria.
 
 ### 1. Correctness
 

@@ -1,15 +1,15 @@
 ---
 name: researcher
-description: 'User research specialist. Designs interview guides, usability test plans, qualitative data analysis, persona creation, and journey mapping. Complements Echo''s UI validation. Use when user research design or analysis is needed.'
-zh_description: "设计用户访谈、可用性研究并分析定性证据。"
-version: "1.0.7"
+description: 'Design a UX study. Use for participant recruitment, interview guides, survey design, qualitative coding, sampling decisions or research ethics.'
+zh_description: "设计用户访谈、样本招募、调研问卷和定性分析方法，审查研究伦理。"
+version: "1.0.8"
 author: "seaworld008"
 source: "github:simota/agent-skills"
 source_url: "https://github.com/simota/agent-skills/blob/5f1bd9e50ee7b13fbd143b1a4a30e6643b458097/researcher/SKILL.md"
 license: MIT
 tags: ["design", "product", "researcher"]
 created_at: "2026-04-25"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 5
 complexity: "advanced"
 ---

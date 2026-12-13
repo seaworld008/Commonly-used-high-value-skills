@@ -1,15 +1,15 @@
 ---
 name: azure-kusto
-description: 'Build scoped KQL investigations in Azure Data Explorer for schema discovery, telemetry, aggregation, and joins.'
+description: 'Write Kusto Query Language (KQL) for Azure Data Explorer. Use for telemetry investigations, time windows, joins, aggregations or unexpected query cardinality.'
 zh_description: "在 Azure Data Explorer 中编写可验证的 KQL，分析遥测、聚合和关联数据。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-kusto/SKILL.md"
 license: "MIT"
 tags: ["azure", "kql", "telemetry"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -60,6 +60,27 @@ Requests
 | summarize Errors = countif(StatusCode >= 500), Total = count() by bin(Timestamp, 5m)
 | order by Timestamp asc
 ```
+
+## Check whether a join inflated the incident count
+
+Use a small literal dataset before running a wide telemetry query.
+This example intentionally has two owner events for one request.
+
+```kusto
+let Requests = datatable(id:string, elapsed:long) ["a", 120, "b", 80];
+let Owners = datatable(id:string, team:string) ["a", "red", "a", "blue"];
+Requests
+| join kind=leftouter (Owners) on id
+| summarize rows=count(), total=sum(elapsed) by id
+```
+
+The joined rows for `a` sum to 240 although the request took 120.
+The unmatched request `b` still contributes 80. Decide whether the
+question counts requests, assignments or ownership at event time.
+If one owner per request is intended, establish a deterministic choice
+from timestamps and an explicit tie breaker before joining. Confirm
+the resulting request count and duration total against the unjoined
+population. Apply tenant and time filters on both sides for live data.
 
 ## Verify the result
 

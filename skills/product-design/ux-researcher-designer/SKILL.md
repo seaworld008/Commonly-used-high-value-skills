@@ -1,14 +1,14 @@
 ---
 name: ux-researcher-designer
-description: 'Plan and synthesize UX research, personas, journey maps, and usability studies when validating product needs or design decisions.'
-zh_description: "通过用户画像、旅程图和可用性研究验证设计。"
-version: "1.0.2"
+description: 'Turn existing UX evidence into design artifacts. Use for persona generation, journey mapping, usability task scripts and prioritized design recommendations.'
+zh_description: "将已有用户研究资料整理为用户画像、旅程图、可用性任务和设计改进建议。"
+version: "1.0.3"
 author: "seaworld008"
 source: "in-house"
 source_url: ""
 tags: ["design", "designer", "product", "researcher"]
 created_at: "2026-03-04"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 5
 complexity: "intermediate"
 ---
@@ -32,6 +32,15 @@ Generate user personas from research data, create journey maps, plan usability t
 - [Knowledge Base](#knowledge-base)
 
 ---
+
+## Start from the evidence
+
+For a persona or journey map, identify the supplied observations,
+the decisions they can support and the intended design audience.
+Keep participant identifiers private. Mark hypotheses separately
+from observed patterns. If the user needs a recruitment strategy
+or interview protocol before collecting data, start with the
+`researcher` methods when available.
 
 ## Trigger Terms
 

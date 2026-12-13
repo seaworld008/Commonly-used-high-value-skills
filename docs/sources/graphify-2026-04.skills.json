@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.47",
-    "checked_at": "2026-11-29",
+    "checked_at": "2026-12-13",
     "note": "Official Graphify Codex skill artifact-set mirror. Python package and non-Codex client snapshots are intentionally excluded."
   },
   "official_references": [
@@ -33,12 +33,12 @@
       "upstream": {
         "repo": "Graphify-Labs/graphify",
         "path": "graphify/skill-codex.md",
-        "ref": "v0.9.123",
-        "last_checked_at": "2026-11-29",
-        "last_synced_at": "2026-11-29",
-        "last_synced_commit": "5d962d2da8a9d8f50d632aaa8686d63dcf2450ff",
+        "ref": "v0.9.129",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a",
         "sync_mode": "monitor",
-        "path_commit": "d4a5b323ef8501518b82c58a05fe21b35ce24992"
+        "path_commit": "0dc219b07165570b3408debaaf199354ed11e02f"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -67,18 +67,18 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v0.9.123",
-            "resolved_commit": "5d962d2da8a9d8f50d632aaa8686d63dcf2450ff",
-            "path_commit": "d4a5b323ef8501518b82c58a05fe21b35ce24992",
+            "ref": "v0.9.129",
+            "resolved_commit": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a",
+            "path_commit": "0dc219b07165570b3408debaaf199354ed11e02f",
             "content_sha256": "88c8a64c041fe840304f69c4b3ee54fe52075623ce8a48187b8142f5dbdea86e",
-            "last_checked_at": "2026-11-29",
-            "last_synced_at": "2026-11-29",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
               "content_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
               "spdx": "Apache-2.0",
-              "resolved_commit": "5d962d2da8a9d8f50d632aaa8686d63dcf2450ff",
+              "resolved_commit": "10e7522ede1b4ddd1421bdc6c710988dfe9bc35a",
               "api_spdx": "NOASSERTION"
             }
           }
@@ -269,6 +269,13 @@
       "date": "2026-11-29",
       "method": "commit-aware-manual-monitor-review",
       "target": "Graphify-Labs/graphify@5d962d2da8a9d8f50d632aaa8686d63dcf2450ff",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "Graphify-Labs/graphify@10e7522ede1b4ddd1421bdc6c710988dfe9bc35a",
       "result": "success",
       "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }

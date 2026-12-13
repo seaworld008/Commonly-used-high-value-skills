@@ -33,6 +33,16 @@ A high-value skills repository for AI developers and agent workflow builders wor
 <a id="quick-start"></a>
 ## Quick Start
 
+### Find a skill for a task
+
+```bash
+npx github:seaworld008/Commonly-used-high-value-skills search "Dynamic Type"
+npx github:seaworld008/Commonly-used-high-value-skills search "Azure KQL" --json
+npx github:seaworld008/Commonly-used-high-value-skills install --skill ios-design,azure-kusto --dry-run
+```
+
+`search` matches all terms against names, tags and English or Chinese descriptions in the release catalog. Narrow results with `--category`. Search leaves skills and client settings untouched. See the [task selection guide and audit](./docs/maintenance-audit-2026-12-13.md).
+
 ### Install once, connect the clients
 
 The repository distributes `skills/` as the canonical source. The local installer writes to `~/.agents/skills`. Codex reads that directory directly. Claude Code, Cursor, Antigravity, and OpenClaw use per-skill directory links as needed. Edits in the shared directory are visible through every link.
@@ -58,7 +68,6 @@ To update, point the same command at the GitHub release tag you want. Shared-mod
 See the [client installation guide](./docs/client-install-guides.md) for paths, migration rules, and verification. See the [nlpm-audit usage guide](./docs/nlpm-audit-usage.md) for that skill's workflow.
 
 <a id="categories"></a>
-/a>
 ## Quick Category Jump Table
 
 | Category | Description | Jump | Directory |
@@ -171,7 +180,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`api-design-reviewer`](./skills/developer-engineering/api-design-reviewer/): Use when reviewing API designs for consistency, usability, versioning, error semantics, security, backward compatibility, and developer experience before implementation or release.
 - [`api-test-suite-builder`](./skills/developer-engineering/api-test-suite-builder/): Generate API tests from routes and contracts for authentication, validation, pagination, errors, uploads, and limits in Node.js or Python projects.
 - [`aws-solution-architect`](./skills/developer-engineering/aws-solution-architect/): Design or review AWS architecture and infrastructure as code for serverless systems, migrations, scaling, reliability, and cost constraints.
-- [`azure-kusto`](./skills/developer-engineering/azure-kusto/): Build scoped KQL investigations in Azure Data Explorer for schema discovery, telemetry, aggregation, and joins.
+- [`azure-kusto`](./skills/developer-engineering/azure-kusto/): Write Kusto Query Language (KQL) for Azure Data Explorer. Use for telemetry investigations, time windows, joins, aggregations or unexpected query cardinality.
 - [`builder`](./skills/developer-engineering/builder/): Use when implementing production business logic: type-safe domain models, validated boundaries, resilient API integrations, and CQRS or event sourcing in TypeScript, Go, Python, or Rust.
 - [`cli-demo-generator`](./skills/developer-engineering/cli-demo-generator/): Create terminal recordings and animated CLI demo GIFs from command workflows or VHS tape files.
 - [`codebase-inspection`](./skills/developer-engineering/codebase-inspection/): Use when a user needs reproducible repository sizing, language composition, file counts, or code-versus-comment ratios with pygount; record exclusions and verify measurement scope before interpreting results.
@@ -190,7 +199,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`improve-codebase-architecture`](./skills/developer-engineering/improve-codebase-architecture/): Use when reviewing module boundaries, interface depth, and high-leverage architectural refactors backed by concrete codebase evidence.
 - [`kubernetes-specialist`](./skills/developer-engineering/kubernetes-specialist/): Use when managing Kubernetes clusters, debugging Pods and workloads, designing Helm charts, reviewing manifests, or improving deployment, scaling, and observability practices.
 - [`mcp-builder`](./skills/developer-engineering/mcp-builder/): Use when building Model Context Protocol (MCP) servers in Python or TypeScript to expose external APIs or services as well-scoped tools.
-- [`migrate-to-shoehorn`](./skills/developer-engineering/migrate-to-shoehorn/): Migrate TypeScript test fixtures from broad casts to Shoehorn's checked partial values or explicit invalid inputs.
+- [`migrate-to-shoehorn`](./skills/developer-engineering/migrate-to-shoehorn/): Migrate TypeScript test fixtures to Shoehorn. Use when broad casts hide missing fields or tests need intentionally malformed inputs.
 - [`migration-architect`](./skills/developer-engineering/migration-architect/): Purpose: Zero-downtime migration planning, compatibility validation, and rollback strategy generation.
 - [`modern-web-guidance`](./skills/developer-engineering/modern-web-guidance/): Mandatory first step for all HTML/CSS and client-side JavaScript implementation or updates, including web patterns in frameworks: search Google Chrome Modern Web Guidance before coding.
 - [`monorepo-navigator`](./skills/developer-engineering/monorepo-navigator/): Inspect or improve Turborepo, Nx, pnpm, or Lerna monorepos: package boundaries, dependency graphs, selective tests, caching, and migrations.
@@ -199,9 +208,9 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`performance-profiler`](./skills/developer-engineering/performance-profiler/): Profile Node.js, Python, or Go CPU, memory, I/O, and query bottlenecks; use flamegraphs and representative load tests to verify improvements.
 - [`pr-review-expert`](./skills/developer-engineering/pr-review-expert/): Review GitHub PRs or GitLab MRs for correctness, security, compatibility, and affected test coverage, with actionable evidence tied to the diff.
 - [`prisma-client-api`](./skills/developer-engineering/prisma-client-api/): Use when writing or reviewing Prisma Client queries, relation writes, transaction boundaries, filters, pagination, or raw SQL in a Prisma project.
-- [`prisma-database-setup`](./skills/developer-engineering/prisma-database-setup/): Handle the Prisma database setup compatibility request and route ORM configuration or connection repair to version-matched docs.
-- [`prisma-driver-adapter-implementation`](./skills/developer-engineering/prisma-driver-adapter-implementation/): Implement or repair Prisma SQL driver adapters with correct query mapping, connection ownership, transaction lifecycle, and error handling.
-- [`prisma-postgres-setup`](./skills/developer-engineering/prisma-postgres-setup/): Provision or reuse Prisma Postgres and verify the application connection without changing the selected ORM or driver.
+- [`prisma-database-setup`](./skills/developer-engineering/prisma-database-setup/): Repair Prisma ORM connections for an existing database. Use when explicitly invoking this compatibility entry for schema, client generation or environment wiring.
+- [`prisma-driver-adapter-implementation`](./skills/developer-engineering/prisma-driver-adapter-implementation/): Implement a Prisma SQL driver adapter. Use when translating parameters or results, repairing connection ownership or testing transaction behavior.
+- [`prisma-postgres-setup`](./skills/developer-engineering/prisma-postgres-setup/): Connect an app to Prisma Postgres. Use when selecting, reusing or provisioning a Prisma-hosted PostgreSQL database with the current driver or ORM.
 - [`prisma-upgrade-v7`](./skills/developer-engineering/prisma-upgrade-v7/): Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating generated-client imports, driver adapters, module format, or configuration.
 - [`promptfoo-evaluation`](./skills/developer-engineering/promptfoo-evaluation/): Configure and run Promptfoo evaluations, assertions, rubrics, and datasets when testing LLM prompts or comparing model behavior.
 - [`python-performance`](./skills/developer-engineering/python-performance/): Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging slow Python code, optimizing bottlenecks, or improving application performance.
@@ -210,17 +219,17 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`repomix-safe-mixer`](./skills/developer-engineering/repomix-safe-mixer/): Scan for hardcoded credentials, report redacted findings, and block repomix packaging when risks are found. Use when packaging code for distribution, creating reference packages, or checking credentials before sharing a codebase.
 - [`rust-engineer`](./skills/developer-engineering/rust-engineer/): Implement and review Rust code: ownership, typed errors, trait contracts, async cancellation, unsafe/FFI invariants, API compatibility, and measured performance.
 - [`schema`](./skills/developer-engineering/schema/): Use when designing or reviewing database schemas: data models, zero-downtime migrations, index strategy, multi-tenant isolation, and pgvector or temporal tables.
-- [`setup-ts-deep-modules`](./skills/developer-engineering/setup-ts-deep-modules/): Enforce TypeScript module boundaries with public entry points and dependency-cruiser checks.
+- [`setup-ts-deep-modules`](./skills/developer-engineering/setup-ts-deep-modules/): Enforce TypeScript module boundaries. Use when explicitly asked to configure dependency-cruiser rules for public exports and forbidden deep imports.
 - [`shadcn`](./skills/developer-engineering/shadcn/): Use when adding, updating, debugging, or composing shadcn/ui components, registries, themes, or presets in a project that uses shadcn.
 - [`skill-tester`](./skills/developer-engineering/skill-tester/): Validate skill structure, bundled scripts and expected outputs against the target repository and agent host requirements.
 - [`supabase`](./skills/developer-engineering/supabase/): Build or troubleshoot Supabase Database, Auth, Storage, Realtime, Edge Functions, and client/SSR integrations; use current platform documentation.
 - [`supabase-postgres-best-practices`](./skills/developer-engineering/supabase-postgres-best-practices/): Use when writing or reviewing Postgres schemas, queries, indexes, RLS policies, connection settings, or migrations with Supabase guidance; applicable to Postgres on any hosting platform.
-- [`systematic-debugging`](./skills/developer-engineering/systematic-debugging/): Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes.
+- [`systematic-debugging`](./skills/developer-engineering/systematic-debugging/): Trace a bug to its root cause. Use when several explanations fit a reproducible failure, fixes keep missing the symptom or state crosses component boundaries.
 - [`tailwind-design-system`](./skills/developer-engineering/tailwind-design-system/): Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns.
 - [`tech-debt-tracker`](./skills/developer-engineering/tech-debt-tracker/): Identify technical debt, rank remediation by impact and effort, and track progress using code and maintenance evidence.
 - [`terraform-engineer`](./skills/developer-engineering/terraform-engineer/): Use when designing Terraform IaC, reviewing modules, managing state, planning provider upgrades, or improving repeatable infrastructure deployment workflows.
 - [`typescript-best-practices`](./skills/developer-engineering/typescript-best-practices/): Use when writing or reviewing TypeScript for type safety, advanced types, API boundaries, strict-mode migrations, and common anti-pattern avoidance.
-- [`vercel-composition-patterns`](./skills/developer-engineering/vercel-composition-patterns/): Refactor React component APIs with composition, scoped providers, and explicit variants when prop combinations become hard to maintain.
+- [`vercel-composition-patterns`](./skills/developer-engineering/vercel-composition-patterns/): Refactor React component APIs. Use when boolean props produce invalid combinations or several children need shared state, slots or a scoped provider.
 - [`vercel-react-best-practices`](./skills/developer-engineering/vercel-react-best-practices/): Use when optimizing React and Next.js rendering, data fetching, bundle size, and runtime performance using Vercel engineering rules.
 - [`vercel-react-view-transitions`](./skills/developer-engineering/vercel-react-view-transitions/): Implement React ViewTransition animations, navigation transitions, transition types, and CSS pseudo-elements using the target React version's API.
 - [`web-artifacts-builder`](./skills/developer-engineering/web-artifacts-builder/): Build complex interactive HTML artifacts with React, Tailwind, and shadcn/ui when multiple components, routing, or state are needed.
@@ -234,21 +243,21 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`andrej-karpathy-skills`](./skills/ai-workflow/andrej-karpathy-skills/): Karpathy-inspired coding discipline for AI agents: think before coding, keep changes simple, edit surgically, and define verifiable success criteria before implementation.
 - [`api-and-interface-design`](./skills/ai-workflow/api-and-interface-design/): Design REST/GraphQL APIs, module interfaces, and type contracts when creating endpoints or changing public boundaries.
 - [`brainstorming`](./skills/ai-workflow/brainstorming/): Use before creative product or engineering work when the user wants to design a feature, component, workflow, behavior change, or other solution whose goals, constraints, and tradeoffs need exploration before implementation.
-- [`browser-testing-with-devtools`](./skills/ai-workflow/browser-testing-with-devtools/): Inspect browser DOM, network, console, screenshots, and performance with Chrome DevTools MCP when validating or debugging web behavior.
+- [`browser-testing-with-devtools`](./skills/ai-workflow/browser-testing-with-devtools/): Debug a live page with Chrome DevTools MCP. Use for DOM and CSS inspection, console errors, network requests, accessibility snapshots or performance traces.
 - [`ci-cd-and-automation`](./skills/ai-workflow/ci-cd-and-automation/): Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.
-- [`code-review-and-quality`](./skills/ai-workflow/code-review-and-quality/): Review a diff, pull request, or pasted code for correctness, regressions, security, maintainability, and missing tests.
+- [`code-review-and-quality`](./skills/ai-workflow/code-review-and-quality/): Review a local diff or pasted code. Use for evidence of regressions, incorrect behavior, maintainability issues and missing test cases.
 - [`code-simplification`](./skills/ai-workflow/code-simplification/): Refactor working code for clarity and maintainability while preserving behavior; use when complexity or duplication obstructs changes.
 - [`context-engineering`](./skills/ai-workflow/context-engineering/): Diagnose missing or overloaded agent context and configure project instructions when setup or context quality is the task.
-- [`debugging-and-error-recovery`](./skills/ai-workflow/debugging-and-error-recovery/): Diagnose failing tests, broken builds, and unexpected runtime behavior through reproduction, evidence, root-cause analysis, and focused recovery.
+- [`debugging-and-error-recovery`](./skills/ai-workflow/debugging-and-error-recovery/): Recover from a broken build, failed test run or interrupted command. Use for immediate triage, evidence capture, retry decisions and safe recovery.
 - [`deep-research`](./skills/ai-workflow/deep-research/): Produce source-backed research reports, literature reviews, or technical and market briefs when evidence tracking and a defined report format matter.
 - [`deprecation-and-migration`](./skills/ai-workflow/deprecation-and-migration/): Plan deprecation and migration of systems, APIs, and production schemas, including expand-contract changes with compatibility and rollback requirements.
-- [`diagnosing-bugs`](./skills/ai-workflow/diagnosing-bugs/): Diagnose hard bugs and performance regressions with a tight reproduction, falsifiable hypotheses, and measured verification.
+- [`diagnosing-bugs`](./skills/ai-workflow/diagnosing-bugs/): Diagnose intermittent bugs. Use when a failure is hard to reproduce or a performance regression needs measured trials, controls and a discriminating probe.
 - [`dispatching-parallel-agents`](./skills/ai-workflow/dispatching-parallel-agents/): Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies.
 - [`documentation-and-adrs`](./skills/ai-workflow/documentation-and-adrs/): Records decisions and documentation. Use when making architectural decisions, changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.
 - [`doubt-driven-development`](./skills/ai-workflow/doubt-driven-development/): Review high-risk or uncertain engineering decisions adversarially when independent verification can expose costly assumptions before implementation.
 - [`executing-plans`](./skills/ai-workflow/executing-plans/): Use when executing an existing implementation plan, tracking dependencies, adapting outdated steps, and verifying acceptance checks.
 - [`find-skills`](./skills/ai-workflow/find-skills/): Use when users do not know which skill fits a task, need to search installed skills or public skill catalogs, compare candidates, or decide whether to install one.
-- [`finishing-a-development-branch`](./skills/ai-workflow/finishing-a-development-branch/): Use when implementation is complete, all tests pass, and you need to decide how to integrate the work.
+- [`finishing-a-development-branch`](./skills/ai-workflow/finishing-a-development-branch/): Deliver a finished development branch. Use when preparing a pull request, merging verified changes or deciding how to retain a task-owned workspace.
 - [`frontend-ui-engineering`](./skills/ai-workflow/frontend-ui-engineering/): Build accessible, responsive interfaces and components with production UI states, project conventions, and browser validation.
 - [`git-workflow-and-versioning`](./skills/ai-workflow/git-workflow-and-versioning/): Manage branches, commits, conflicts, semantic versions, and changelogs when preparing Git changes or releases.
 - [`idea-refine`](./skills/ai-workflow/idea-refine/): Explore alternatives and stress-test assumptions when refining a vague idea into a concrete concept or evaluating an early plan.
@@ -262,7 +271,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`prompt-optimizer`](./skills/ai-workflow/prompt-optimizer/): Refine prompts or ambiguous requirements into testable specifications when the user asks to improve wording, scope, constraints, or acceptance criteria.
 - [`rally`](./skills/ai-workflow/rally/): Use when independent tasks should run in parallel across 3-5 agent sessions or engines, with worktree isolation, dependency wiring, conflict resolution, and fan-in validation.
 - [`receiving-code-review`](./skills/ai-workflow/receiving-code-review/): Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation.
-- [`requesting-code-review`](./skills/ai-workflow/requesting-code-review/): Use when completing tasks, implementing major features, or before merging to verify work meets requirements.
+- [`requesting-code-review`](./skills/ai-workflow/requesting-code-review/): Prepare a review request. Use when handing a change to a reviewer who needs an exact diff, acceptance criteria, test evidence and focused questions.
 - [`security-and-hardening`](./skills/ai-workflow/security-and-hardening/): Harden authentication, input handling, storage, and integrations when implementing security controls or remediating concrete vulnerabilities.
 - [`sherpa`](./skills/ai-workflow/sherpa/): Use when a complex epic must be broken into small atomic steps with progress tracking, scope-drift checks, blocker risks, and suggested commit points.
 - [`shipping-and-launch`](./skills/ai-workflow/shipping-and-launch/): Prepares production launches. Use when preparing to deploy to production. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.
@@ -270,24 +279,24 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`skill-reviewer`](./skills/ai-workflow/skill-reviewer/): Review and improve agent skills for clear triggers, actionable instructions, progressive disclosure, reliable resources, and evidence-backed validation.
 - [`source-driven-development`](./skills/ai-workflow/source-driven-development/): Verify implementation against official documentation when the task requests source-backed changes or depends on unfamiliar or changing framework APIs.
 - [`spec-driven-development`](./skills/ai-workflow/spec-driven-development/): Specify new features or substantial behavior changes when goals, boundaries, and acceptance criteria need agreement before implementation.
-- [`subagent-driven-development`](./skills/ai-workflow/subagent-driven-development/): Use when executing implementation plans with independent tasks in the current session.
+- [`subagent-driven-development`](./skills/ai-workflow/subagent-driven-development/): Coordinate implementation and reviews across authorized subagents. Use when an existing plan has independent tasks with clear ownership and shared acceptance criteria.
 - [`test-driven-development`](./skills/ai-workflow/test-driven-development/): Develop testable logic or fix behavioral bugs with focused regression tests and a red-green-refactor loop where it provides useful evidence.
 - [`using-agent-skills`](./skills/ai-workflow/using-agent-skills/): Find the most relevant engineering skill when task routing is unclear; load only the guidance needed for the current work.
-- [`using-git-worktrees`](./skills/ai-workflow/using-git-worktrees/): Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback.
-- [`using-superpowers`](./skills/ai-workflow/using-superpowers/): Use when selecting relevant Superpowers workflow skills for a user-requested workflow or concrete development task that needs structured process guidance.
-- [`verification-before-completion`](./skills/ai-workflow/verification-before-completion/): Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always.
+- [`using-git-worktrees`](./skills/ai-workflow/using-git-worktrees/): Create or reuse a Git worktree. Use when parallel changes or review need an isolated checkout, or when the user requests worktree setup.
+- [`using-superpowers`](./skills/ai-workflow/using-superpowers/): Select a Superpowers workflow. Use when explicitly requested or when choosing among its planning, implementation, review and verification methods.
+- [`verification-before-completion`](./skills/ai-workflow/verification-before-completion/): Verify a completion claim. Use when reporting a fix, passing checks or delivery and deciding which evidence still applies to the current revision and environment.
 - [`writing-plans`](./skills/ai-workflow/writing-plans/): Use when the user requests an implementation plan or multi-step work needs documented task boundaries, dependencies, and acceptance checks.
-- [`writing-skills`](./skills/ai-workflow/writing-skills/): Use when creating new skills, editing existing skills, or verifying skills work before deployment.
+- [`writing-skills`](./skills/ai-workflow/writing-skills/): Test and refine skill instructions. Use when a SKILL.md causes missed triggers, unnecessary pauses or inconsistent behavior and needs controlled evaluation.
 
 <a id="cat-ai-agent-platform"></a>
 ### 3. AI Platform and Agent Development (ai-agent-platform, 16)
 
 - [`agent-hub`](./skills/ai-agent-platform/agent-hub/): Compare independent solutions with agent-hub when parallel competition is requested; isolate Git worktrees, evaluate variants, and integrate the selected result.
 - [`arena`](./skills/ai-agent-platform/arena/): Specialist orchestrating codex exec / Antigravity CLI through dual paradigms — COMPETE (multi-variant comparison, select best) and COLLABORATE (decompose tasks across engines, integrate). Supports Solo/Team/Quick execution modes.
-- [`azure-ai`](./skills/ai-agent-platform/azure-ai/): Integrate or diagnose Azure AI services including Search, Speech, Document Intelligence, Translator, and Vision.
-- [`azure-aigateway`](./skills/ai-agent-platform/azure-aigateway/): Configure and verify Azure API Management as an AI gateway for model routing, token budgets, identity, and observability.
+- [`azure-ai`](./skills/ai-agent-platform/azure-ai/): Integrate Azure AI services. Use when Search indexing or retrieval, Speech recognition, Vision, Translator or Document Intelligence fails at the service endpoint.
+- [`azure-aigateway`](./skills/ai-agent-platform/azure-aigateway/): Configure Azure API Management for model traffic. Use when an AI gateway needs routing, token quotas, backend identity or diagnosis of throttled requests.
 - [`chatgpt-apps`](./skills/ai-agent-platform/chatgpt-apps/): Build or debug ChatGPT Apps SDK projects with MCP tools and widget UIs, using current official guidance for resources, bridges, metadata, and CSP.
-- [`claude-api`](./skills/ai-agent-platform/claude-api/): Use when building, migrating, auditing, or debugging applications with the Anthropic Claude API, official Anthropic SDKs, Tool Runner, Prompt Caching, or Managed Agents (not OpenAI, Gemini, or non-Anthropic providers).
+- [`claude-api`](./skills/ai-agent-platform/claude-api/): Build, migrate or debug a Claude API integration. Use for Anthropic SDK calls, tools, prompt caching or Managed Agents, including the Claude adapter in a multi-provider app.
 - [`develop-web-game`](./skills/ai-agent-platform/develop-web-game/): Build or iterate on HTML/JS web games with Playwright input bursts, gameplay screenshots, state inspection, and console checks.
 - [`figma`](./skills/ai-agent-platform/figma/): Read Figma design nodes, variables, visual references and assets; locate URL targets and diagnose MCP access using the current host tool contract.
 - [`figma-implement-design`](./skills/ai-agent-platform/figma-implement-design/): Implement a specific Figma frame in an existing project, reuse its components and tokens, and verify responsive states, keyboard access and measured visual differences.
@@ -312,23 +321,23 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`jupyter-notebook`](./skills/engineering-workflow-automation/jupyter-notebook/): Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean starting notebook.
 - [`latch`](./skills/engineering-workflow-automation/latch/): Proposing, configuring, debugging, and maintaining Claude Code hooks (PreToolUse/PostToolUse/Stop and other lifecycle events). Use for workflow automation or quality gates via hooks.
 - [`opencli-usage`](./skills/engineering-workflow-automation/opencli-usage/): Use OpenCLI to discover and invoke website adapters, inspect command inputs, and read structured results from public or authorized Chrome sessions.
-- [`playwright`](./skills/engineering-workflow-automation/playwright/): Use when the task requires automating a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script.
-- [`playwright-pro`](./skills/engineering-workflow-automation/playwright-pro/): Production-grade Playwright testing skill for E2E suites, flaky test diagnosis, browser automation, migration from Cypress/Selenium, CI integration, visual checks, and regression validation.
-- [`setup-pre-commit`](./skills/engineering-workflow-automation/setup-pre-commit/): Set up or revise Husky and lint-staged pre-commit checks in JavaScript and TypeScript repositories.
+- [`playwright`](./skills/engineering-workflow-automation/playwright/): Automate a browser with Playwright CLI or MCP. Use for interactive navigation, form filling, snapshots, downloads and UI troubleshooting. For a reusable test suite use playwright-pro.
+- [`playwright-pro`](./skills/engineering-workflow-automation/playwright-pro/): Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, visual regression, CI sharding or migration from Cypress and Selenium.
+- [`setup-pre-commit`](./skills/engineering-workflow-automation/setup-pre-commit/): Configure Husky and lint-staged. Use when adding fast pre-commit checks to JavaScript or TypeScript projects or debugging partially staged commits.
 - [`web-scraper`](./skills/engineering-workflow-automation/web-scraper/): Use when users need webpage scraping, structured data extraction, crawling strategy, pagination, selector design, or repeatable web data collection workflows.
 - [`yeet`](./skills/engineering-workflow-automation/yeet/): Use only when explicitly asked to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (gh).
 
 <a id="cat-devops-sre"></a>
 ### 5. DevOps / SRE (devops-sre, 20)
 
-- [`azure-cloud-migrate`](./skills/devops-sre/azure-cloud-migrate/): Assess and plan migration from another cloud or on-premises to Azure, including mapping, cutover, and rollback.
+- [`azure-cloud-migrate`](./skills/devops-sre/azure-cloud-migrate/): Plan migration to Azure. Use when moving an on-premises or other cloud workload and assessing dependencies, data transfer, cutover or rollback.
 - [`azure-diagnostics`](./skills/devops-sre/azure-diagnostics/): Investigate AKS, VM, App Service, Functions and messaging incidents using scoped evidence.
-- [`azure-enterprise-infra-planner`](./skills/devops-sre/azure-enterprise-infra-planner/): Plan enterprise Azure infrastructure with landing zones, network topology, identity, governance, and disaster recovery.
+- [`azure-enterprise-infra-planner`](./skills/devops-sre/azure-enterprise-infra-planner/): Design Azure landing zones. Use when planning subscriptions, network topology, identity boundaries, governance or regional disaster recovery across teams.
 - [`azure-kubernetes`](./skills/devops-sre/azure-kubernetes/): Plan and configure Azure Kubernetes Service clusters, including SKU, networking, identity, deployment readiness, and operational constraints.
-- [`azure-messaging`](./skills/devops-sre/azure-messaging/): Diagnose Azure Event Hubs and Service Bus SDK connectivity, authentication, processing, and reliability.
-- [`azure-prepare`](./skills/devops-sre/azure-prepare/): Prepare an Azure Developer CLI project with azure.yaml, infrastructure, environment wiring, and a deployment plan.
-- [`azure-storage`](./skills/devops-sre/azure-storage/): Choose, access, and troubleshoot Azure Blob, Files, Queue, Table, and Data Lake Storage.
-- [`azure-validate`](./skills/devops-sre/azure-validate/): Validate Azure deployment readiness across project configuration, infrastructure plans, RBAC, and dependencies.
+- [`azure-messaging`](./skills/devops-sre/azure-messaging/): Diagnose Azure Service Bus or Event Hubs consumers. Use when messages repeat, partitions lag, locks expire, checkpoints stall or SDK connections fail.
+- [`azure-prepare`](./skills/devops-sre/azure-prepare/): Prepare an Azure Developer CLI (azd) project. Use when creating azure.yaml, mapping service folders or wiring infrastructure outputs.
+- [`azure-storage`](./skills/devops-sre/azure-storage/): Troubleshoot Azure Storage access. Use for Blob, Files, Queue, Table or Data Lake operations, endpoint selection, permissions and transfer failures.
+- [`azure-validate`](./skills/devops-sre/azure-validate/): Validate an Azure deployment before execution. Use for azd preflight, Bicep what-if, Terraform plan review, identity checks and environment readiness.
 - [`beacon`](./skills/devops-sre/beacon/): Use when defining SLOs and error budgets, burn-rate alerts, OpenTelemetry tracing, dashboards, capacity plans, or production-readiness reviews for a service.
 - [`cc-devops-skills`](./skills/devops-sre/cc-devops-skills/): SRE, DevOps, Kubernetes, CI/CD, PromQL, Terraform, Docker, and incident operations playbook for building reliable delivery and operations workflows.
 - [`cloudflare-troubleshooting`](./skills/devops-sre/cloudflare-troubleshooting/): Diagnose Cloudflare DNS, TLS, redirects, and configuration issues using live API settings and request evidence.
@@ -376,7 +385,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`marketing-demand-acquisition`](./skills/growth-operations-xiaohongshu/marketing-demand-acquisition/): Multi-channel demand generation, paid media optimization, SEO strategy, and partnership programs for Series A+ startups.
 - [`marketing-strategy-pmm`](./skills/growth-operations-xiaohongshu/marketing-strategy-pmm/): Product marketing skill for positioning, GTM strategy, competitive intelligence, and product launches. Covers April Dunford positioning, ICP definition, competitive battlecards, launch playbooks, and international market entry.
 - [`pulse`](./skills/growth-operations-xiaohongshu/pulse/): Use when defining product metrics and tracking: north-star metric trees, event schemas, funnels, retention cohorts, dashboard specs, and consent-aware analytics setup.
-- [`reddit-automation`](./skills/growth-operations-xiaohongshu/reddit-automation/): Find relevant Reddit discussions and draft useful, affiliation-disclosed replies for human review.
+- [`reddit-automation`](./skills/growth-operations-xiaohongshu/reddit-automation/): Draft Reddit replies for human review. Use when researching relevant community threads, checking posting rules or preparing transparent responses with affiliation disclosed.
 - [`social-media-analyzer`](./skills/growth-operations-xiaohongshu/social-media-analyzer/): Analyze social campaign engagement, ROI, audience behavior, and platform comparisons from supplied or retrieved performance data.
 - [`tweetclaw-source-research`](./skills/growth-operations-xiaohongshu/tweetclaw-source-research/): Use TweetClaw through OpenClaw to collect X/Twitter source context before drafting, monitoring, or campaign analysis.
 - [`twitter-reader`](./skills/growth-operations-xiaohongshu/twitter-reader/): Read Twitter/X posts and threads from supplied URLs, including author, text, timestamp, and available media, using the documented retrieval tools.
@@ -404,30 +413,30 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 
 - [`arxiv`](./skills/knowledge-and-pm-integrations/arxiv/): Use when searching arXiv for papers by keyword, author, category, or ID, or fetching abstracts and PDFs through the free arXiv export API.
 - [`grove`](./skills/knowledge-and-pm-integrations/grove/): Use when designing or auditing repository layout: directory structure, docs and test organization, structural anti-patterns, monorepo health, and incremental migrations.
-- [`lark-approval`](./skills/knowledge-and-pm-integrations/lark-approval/): Lark Approval: query and act on pending or completed approval tasks and instances, search approval definitions, and start native approval instances.
-- [`lark-apps`](./skills/knowledge-and-pm-integrations/lark-apps/): Develop, inspect, and release Feishu Miaoda apps using version-aware lark-cli apps commands and verified app scope.
+- [`lark-approval`](./skills/knowledge-and-pm-integrations/lark-approval/): Handle Feishu/Lark approvals. Use for pending approval requests, instance status, available definitions or authorized native submissions. Ordinary to-dos belong in Lark Tasks.
+- [`lark-apps`](./skills/knowledge-and-pm-integrations/lark-apps/): Work on Feishu Miaoda apps. Use for a Lark /page/ link, app source review, preview diagnostics or an authorized release through lark-cli apps.
 - [`lark-attendance`](./skills/knowledge-and-pm-integrations/lark-attendance/): Use when querying Lark attendance records, checking missing clock-ins, and preparing traceable explanations for attendance exceptions.
-- [`lark-base`](./skills/knowledge-and-pm-integrations/lark-base/): Work with Lark Base tables, fields, records, views, formulas, dashboards, BaseApp pages, and role permissions, including /base/ and /app/ links.
-- [`lark-calendar`](./skills/knowledge-and-pm-integrations/lark-calendar/): Lark Calendar: view and search events, create or update meetings, manage attendees, check free/busy slots, and book meeting rooms.
-- [`lark-contact`](./skills/knowledge-and-pm-integrations/lark-contact/): Lark Contacts: resolve names or emails to open_id, look up a person's profile, department, and status, and search visible bots and agents.
-- [`lark-doc`](./skills/knowledge-and-pm-integrations/lark-doc/): Read, create, and edit Lark Docx and Wiki documents, including inline images, attachments, and mind notes; handles /docx/ and /wiki/ links.
-- [`lark-drive`](./skills/knowledge-and-pm-integrations/lark-drive/): Manage Lark Drive files, folders, metadata, permissions, and versions, plus Word, Markdown, Excel, CSV, and PPTX import and export.
+- [`lark-base`](./skills/knowledge-and-pm-integrations/lark-base/): Manage Feishu/Lark Base records, field types, views, permissions and dashboards. Use for relational tables or BaseApp pages under /base/ and /app/.
+- [`lark-calendar`](./skills/knowledge-and-pm-integrations/lark-calendar/): Schedule Feishu/Lark calendar events. Use for availability, room booking, invitations or changes to upcoming events. Past call recordings belong in Meetings.
+- [`lark-contact`](./skills/knowledge-and-pm-integrations/lark-contact/): Resolve Feishu/Lark contacts. Use for a directory lookup by name, email or open_id, department details, or finding a visible bot before a separate messaging task.
+- [`lark-doc`](./skills/knowledge-and-pm-integrations/lark-doc/): Read, create or edit Feishu/Lark Docx content, including a Wiki page body. Use for /docx/ links, document blocks, media and mind notes. For Wiki hierarchy or membership use lark-wiki.
+- [`lark-drive`](./skills/knowledge-and-pm-integrations/lark-drive/): Find and manage Feishu/Lark Drive files and folders. Use for metadata, sharing, permissions, versions, moves and file import or export.
 - [`lark-event`](./skills/knowledge-and-pm-integrations/lark-event/): Consume Lark/Feishu events as NDJSON with lark-cli for EventKeys exposed by event list, including messaging, approvals, tasks, meetings, and supported Drive notices; use for event subscriptions, not historical queries.
-- [`lark-im`](./skills/knowledge-and-pm-integrations/lark-im/): Lark Messenger: send and reply to messages, search chat history, manage group chats and members, transfer files, send urgent alerts, and handle interactive cards.
-- [`lark-mail`](./skills/knowledge-and-pm-integrations/lark-mail/): Lark Mail: draft, read, search, reply to, and forward email, and manage folders, labels, mail contacts, and inbox rules.
-- [`lark-markdown`](./skills/knowledge-and-pm-integrations/lark-markdown/): Read, create, upload, partially edit, and compare Markdown files stored in Lark Drive.
+- [`lark-im`](./skills/knowledge-and-pm-integrations/lark-im/): Use Feishu/Lark chat for message history, replies, group members, attachments, reactions and interactive cards. Send messages only within the authorized scope.
+- [`lark-mail`](./skills/knowledge-and-pm-integrations/lark-mail/): Manage Feishu/Lark email. Use for searching a mailbox, reading threads, drafting replies, organizing folders or sending an authorized email.
+- [`lark-markdown`](./skills/knowledge-and-pm-integrations/lark-markdown/): Read, compare or edit Markdown files in Feishu/Lark cloud storage. Use for hosted Markdown resources, not local Markdown or a Docx page body.
 - [`lark-meeting`](./skills/knowledge-and-pm-integrations/lark-meeting/): Use Lark CLI to locate meetings, manage Minutes and AI notes, inspect transcripts, and run authorized live-meeting interactions.
-- [`lark-okr`](./skills/knowledge-and-pm-integrations/lark-okr/): Lark OKR: view and edit cycles, objectives, key results, alignments, metrics, and progress updates.
-- [`lark-openapi-explorer`](./skills/knowledge-and-pm-integrations/lark-openapi-explorer/): Find and call native Lark OpenAPI endpoints from the official docs when no existing lark-* skill or lark-cli command covers the request.
+- [`lark-okr`](./skills/knowledge-and-pm-integrations/lark-okr/): Manage Feishu/Lark OKRs. Use for objectives, key results, alignment, periods, progress updates and metric tracking.
+- [`lark-openapi-explorer`](./skills/knowledge-and-pm-integrations/lark-openapi-explorer/): Find a Feishu/Lark OpenAPI operation. Use when the installed CLI and dedicated Lark skills lack the requested endpoint or parameters.
 - [`lark-shared`](./skills/knowledge-and-pm-integrations/lark-shared/): Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identity, business-domain permissions (--domain, including all/docs/drive), missing scopes, revoking authorization, or handling _notice JSON.
-- [`lark-sheets`](./skills/knowledge-and-pm-integrations/lark-sheets/): Create, read, and edit Lark spreadsheets: cells, formulas, worksheets, charts, pivot tables, and financial models.
+- [`lark-sheets`](./skills/knowledge-and-pm-integrations/lark-sheets/): Edit Feishu/Lark spreadsheets. Use for cells, ranges, formulas, worksheets, pivots and charts in online Sheets. Route relational Base records to lark-base.
 - [`lark-skill-maker`](./skills/knowledge-and-pm-integrations/lark-skill-maker/): Use when creating reusable skills around verified Lark CLI or OpenAPI operations, including scoped permissions and multi-step workflow contracts.
-- [`lark-slides`](./skills/knowledge-and-pm-integrations/lark-slides/): Create, read, and edit Lark Slides presentations and pages, including /slides/ links and tokens.
-- [`lark-task`](./skills/knowledge-and-pm-integrations/lark-task/): Lark Tasks: create to-dos, update status, split subtasks, organize task lists, assign collaborators, attach files, and manage task agents.
+- [`lark-slides`](./skills/knowledge-and-pm-integrations/lark-slides/): Create or edit a Feishu/Lark slide deck. Use for /slides/ links, slide tokens, page content and presentation layout. File conversion belongs in Drive.
+- [`lark-task`](./skills/knowledge-and-pm-integrations/lark-task/): Manage Feishu/Lark Tasks. Use for assignments, due dates, task lists, subtasks, completion status, attachments or task agents. Approval decisions belong in Approvals.
 - [`lark-whiteboard`](./skills/knowledge-and-pm-integrations/lark-whiteboard/): Use when querying, exporting, or editing Lark whiteboards, including preview images, raw node structures, and structured canvas updates.
-- [`lark-wiki`](./skills/knowledge-and-pm-integrations/lark-wiki/): Manage Lark wiki spaces, members, and document nodes, and query or reorganize the node hierarchy.
-- [`lark-workflow-meeting-summary`](./skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary/): Summarize Lark meeting minutes over a date range into a structured report or weekly meeting digest.
-- [`lark-workflow-standup-report`](./skills/knowledge-and-pm-integrations/lark-workflow-standup-report/): Build an agenda and open-task summary for a given date from Lark Calendar and Lark Tasks.
+- [`lark-wiki`](./skills/knowledge-and-pm-integrations/lark-wiki/): Manage Feishu/Lark Wiki spaces, members and node hierarchy. Use for moving or listing /wiki/ nodes and resolving their document tokens. For body edits use lark-doc.
+- [`lark-workflow-meeting-summary`](./skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary/): Compile a Feishu/Lark meeting digest. Use for a date range, weekly recap or action items across multiple meeting records and minutes.
+- [`lark-workflow-standup-report`](./skills/knowledge-and-pm-integrations/lark-workflow-standup-report/): Prepare a Feishu/Lark standup report. Use when the user wants a combined agenda and unfinished task summary for a day or week.
 - [`linear`](./skills/knowledge-and-pm-integrations/linear/): Use when creating, querying, or updating Linear issues, projects, teams, and workflow states through the Linear GraphQL API with a personal API key.
 - [`llm-wiki`](./skills/knowledge-and-pm-integrations/llm-wiki/): Use when building, querying, ingesting sources into, or auditing an interlinked Markdown knowledge base with immutable raw sources and traceable synthesis.
 - [`lore`](./skills/knowledge-and-pm-integrations/lore/): Curating cross-agent knowledge and institutional memory: extracts patterns from agent journals into METAPATTERNS.md, detects knowledge decay, propagates best practices. Use for memory curation.
@@ -459,31 +468,31 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`ab-test-design`](./skills/product-design/ab-test-design/): Use when designing an A/B or split test, defining hypothesis, primary metric, guardrails, randomization unit, MDE, sample size and duration via scripts/sample_size.py, and implementing flicker-free feature-flag rollout.
 - [`agile-product-owner`](./skills/product-design/agile-product-owner/): Manage product backlogs and sprints: user stories, acceptance criteria, epic breakdown, prioritization, estimates, and delivery tracking.
 - [`canvas-design`](./skills/product-design/canvas-design/): Create original static visual designs such as posters, artwork, and compositions as PNG or PDF artifacts.
-- [`design-mobile-apps`](./skills/product-design/design-mobile-apps/): Design or revise mobile app screens with Sleek and translate approved designs into React Native or HTML.
-- [`ios-design`](./skills/product-design/ios-design/): Design and review iPhone interfaces for native navigation, safe areas, Dynamic Type, VoiceOver, and input behavior.
+- [`design-mobile-apps`](./skills/product-design/design-mobile-apps/): Design mobile screens with Sleek. Use when creating or revising a Sleek project or converting an approved screen into React Native or HTML.
+- [`ios-design`](./skills/product-design/ios-design/): Design native iOS flows. Use when a SwiftUI or UIKit screen needs navigation, keyboard handling, safe areas, Dynamic Type or VoiceOver review.
 - [`landing-page-generator`](./skills/product-design/landing-page-generator/): Build React/Next.js landing pages with Tailwind, focused copy, accessible sections, calls to action, metadata, and performance validation.
 - [`product-manager-toolkit`](./skills/product-design/product-manager-toolkit/): Prioritize features, synthesize customer research, and write PRDs or go-to-market plans using practical product management frameworks.
 - [`product-strategist`](./skills/product-design/product-strategist/): Strategic product leadership toolkit for Head of Product including OKR cascade generation, market analysis, vision setting, and team scaling. Use for strategic planning, goal alignment, competitive analysis, and organizational design.
-- [`researcher`](./skills/product-design/researcher/): User research specialist. Designs interview guides, usability test plans, qualitative data analysis, persona creation, and journey mapping. Complements Echo's UI validation. Use when user research design or analysis is needed.
+- [`researcher`](./skills/product-design/researcher/): Design a UX study. Use for participant recruitment, interview guides, survey design, qualitative coding, sampling decisions or research ethics.
 - [`review-animations`](./skills/product-design/review-animations/): Reviews UI animation and motion code against easing, sub-300ms duration, GPU-property, interruptibility, transform-origin, and reduced-motion standards. Use when reviewing CSS transitions, keyframes, or Motion/React animation diffs.
 - [`saas-scaffolder`](./skills/product-design/saas-scaffolder/): Build a SaaS application or vertical slice from a validated brief, covering authentication, tenancy, persistence, billing, deployment, and acceptance checks.
 - [`trace`](./skills/product-design/trace/): Use when analyzing session replays or event logs for user behavior patterns, frustration signals such as rage or dead clicks, journey breakdowns, and UX anomalies.
 - [`ui-design-system`](./skills/product-design/ui-design-system/): Create or maintain UI design tokens, component documentation, responsive rules, and designer-to-developer handoff artifacts.
-- [`ui-taste`](./skills/product-design/ui-taste/): Critique and refine UI hierarchy, visual consistency, and interaction states with focused visual evidence.
+- [`ui-taste`](./skills/product-design/ui-taste/): Review an existing screen for visual hierarchy. Use when a screenshot or prototype feels cluttered, inconsistent or hard to scan, or when a key action is hard to find.
 - [`ui-ux-pro-max`](./skills/product-design/ui-ux-pro-max/): Front-end UI/UX design intelligence for creating, reviewing, and hardening polished product interfaces across web, mobile, dashboards, SaaS, ecommerce, and content-heavy apps.
-- [`ux-researcher-designer`](./skills/product-design/ux-researcher-designer/): Plan and synthesize UX research, personas, journey maps, and usability studies when validating product needs or design decisions.
+- [`ux-researcher-designer`](./skills/product-design/ux-researcher-designer/): Turn existing UX evidence into design artifacts. Use for persona generation, journey mapping, usability task scripts and prioritized design recommendations.
 - [`voice`](./skills/product-design/voice/): Use when designing feedback surveys (NPS, CSAT, CES) or analyzing reviews and feedback for sentiment, themes, trends, and prioritized product insights.
-- [`web-design-guidelines`](./skills/product-design/web-design-guidelines/): Audit web interfaces for interaction quality, accessibility, forms, responsive states, and concrete file-level findings.
+- [`web-design-guidelines`](./skills/product-design/web-design-guidelines/): Audit a web page against UI guidelines. Use for a file-level review of form behavior, keyboard navigation, focus, responsive layout and error recovery.
 
 <a id="cat-security-reliability"></a>
 ### 12. Security and Reliability (security-and-reliability, 24)
 
-- [`azure-compliance`](./skills/security-and-reliability/azure-compliance/): Assess Azure configuration and policy posture, including scoped inventory and Key Vault expiration review.
+- [`azure-compliance`](./skills/security-and-reliability/azure-compliance/): Assess Azure governance. Use when reviewing Azure Policy assignments, exemptions, scoped compliance evidence or Key Vault expiration risk.
 - [`breach`](./skills/security-and-reliability/breach/): Use when planning authorized red-team or threat-model work: STRIDE or ATT&CK models, attack scenarios, AI and LLM red teaming, purple-team exercises, and control validation.
 - [`cloak`](./skills/security-and-reliability/cloak/): Use when asked to identify personal data, map privacy data flows, evaluate consent, or conduct a DPIA or privacy-by-design review.
 - [`codeql-security-scanner`](./skills/security-and-reliability/codeql-security-scanner/): Use when running CodeQL semantic code scanning: build databases, run security or custom query suites, and produce SARIF for GitHub code scanning.
 - [`comply`](./skills/security-and-reliability/comply/): Map regulatory controls, assess audit evidence and draft policies for SOC 2, PCI DSS, HIPAA or ISO 27001 reviews.
-- [`entra-app-registration`](./skills/security-and-reliability/entra-app-registration/): Configure Microsoft Entra app registrations, OAuth flows, redirect URIs, consent, and least-privilege API access.
+- [`entra-app-registration`](./skills/security-and-reliability/entra-app-registration/): Set up Microsoft Entra app registrations. Use when sign-in, redirect URIs, audience, consent or delegated versus application permissions need diagnosis.
 - [`firebase-security-rules-auditor`](./skills/security-and-reliability/firebase-security-rules-auditor/): Use when auditing changed Firestore or Cloud Storage rules for authorization, tenant isolation, field validation, privilege escalation, and emulator coverage.
 - [`gha-security-review`](./skills/security-and-reliability/gha-security-review/): Audit GitHub Actions workflows for unsafe triggers, expression injection, credential exposure, and supply-chain attack paths.
 - [`grype-syft-sbom-scanner`](./skills/security-and-reliability/grype-syft-sbom-scanner/): Use when generating an SBOM with Syft and scanning images, filesystems, packages, archives, or existing SBOMs for known vulnerabilities with Grype.
@@ -508,8 +517,8 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 
 - [`clay`](./skills/multimodal-media/clay/): AI 3D model generation agent. Generates text-to-3D and image-to-3D code (Python/JS/OpenSCAD) using Meshy, Tripo, Hunyuan3D, Rodin, Sloyd, and Stability APIs. Handles game pipeline integration, LOD, retopology, UV, and QC validation.
 - [`gpt-image2`](./skills/multimodal-media/gpt-image2/): Generate or edit images with gpt-image-2 when explicitly requested, using the documented credential flow, reference images, and output settings.
-- [`hyperframes-animation`](./skills/multimodal-media/hyperframes-animation/): Implement and verify deterministic motion, timing, and transitions in existing HyperFrames compositions.
-- [`hyperframes-creative`](./skills/multimodal-media/hyperframes-creative/): Plan and produce an original HyperFrames video from a brief, with a storyboard, shot assets, captions, and render review.
+- [`hyperframes-animation`](./skills/multimodal-media/hyperframes-animation/): Animate an existing HyperFrames composition. Use when adjusting keyframes, easing, scene transitions, frame timing or synchronization with audio.
+- [`hyperframes-creative`](./skills/multimodal-media/hyperframes-creative/): Plan a HyperFrames video from a brief. Use for concept development, storyboard, shot selection, captions and review of the complete rendered sequence.
 - [`imagegen`](./skills/multimodal-media/imagegen/): Generate or edit images with OpenAI image tools or the bundled API CLI, including inpainting, background changes, transparent assets, and variants.
 - [`live-panel`](./skills/multimodal-media/live-panel/): Use when rendering animated system architecture diagrams or interactive status panels into self-contained HTML and MP4 media outputs.
 - [`remotion-video`](./skills/multimodal-media/remotion-video/): Use when creating or repairing a Remotion React video, composition, or render whose frame timing and exported media must be validated.
@@ -523,12 +532,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 <a id="cat-deployment-platforms"></a>
 ### 14. Deployment Platforms (deployment-platforms, 10)
 
-- [`azure-deploy`](./skills/deployment-platforms/azure-deploy/): Deploy an already-prepared Azure application using its verified azd, Bicep, or Terraform workflow.
+- [`azure-deploy`](./skills/deployment-platforms/azure-deploy/): Deploy a prepared Azure project. Use when shipping a validated artifact or applying an authorized azd, Bicep or Terraform plan to a known environment.
 - [`cloudflare-agents-sdk`](./skills/deployment-platforms/cloudflare-agents-sdk/): Use when building, debugging, or reviewing Cloudflare Agents SDK applications (`agents` / `AIChatAgent` / `@cloudflare/ai-chat`) with Durable Object SQLite state, `@callable` RPC, workflows, MCP integration, and Wrangler setup.
 - [`cloudflare-deploy`](./skills/deployment-platforms/cloudflare-deploy/): Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.
 - [`netlify-deploy`](./skills/deployment-platforms/netlify-deploy/): Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.
 - [`pipe`](./skills/deployment-platforms/pipe/): Designing GitHub Actions workflows in depth: trigger strategy, security hardening, performance optimization, PR automation, and Reusable Workflow design.
-- [`python-appservice-deploy`](./skills/deployment-platforms/python-appservice-deploy/): Deploy Python application code to Azure App Service with the correct build, dependencies, startup, and smoke checks.
+- [`python-appservice-deploy`](./skills/deployment-platforms/python-appservice-deploy/): Ship Python code to Linux Azure App Service. Use for Flask, Django or FastAPI builds, startup commands, deployment slots and post-deploy smoke tests.
 - [`render-deploy`](./skills/deployment-platforms/render-deploy/): Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud platform.
 - [`scaffold`](./skills/deployment-platforms/scaffold/): Use when provisioning infrastructure or dev environments: Terraform or OpenTofu modules, Docker Compose setups, multi-cloud layouts, secret management, and IaC cost gates.
 - [`shard`](./skills/deployment-platforms/shard/): Designing multi-tenant architectures with tenant isolation strategies, RLS, routing, and scale design for SaaS. Use when designing multi-tenant SaaS systems or tenant isolation.
@@ -551,7 +560,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`grill-me`](./skills/task-understanding-decomposition/grill-me/): Stress-test a plan, design, or decision when the user explicitly asks to be grilled, challenged, or interviewed about assumptions, trade-offs, and unresolved requirements.
 - [`lens`](./skills/task-understanding-decomposition/lens/): Use when you need to understand unfamiliar code: confirm whether a feature exists, trace execution or data flow from an entry point, and map module boundaries.
 - [`reflect-learn`](./skills/task-understanding-decomposition/reflect-learn/): Review user corrections or session outcomes to propose durable workflow improvements. Persist memory or edit agent guidance only when requested.
-- [`research`](./skills/task-understanding-decomposition/research/): Research a bounded question using primary sources and produce a cited, actionable Markdown note.
+- [`research`](./skills/task-understanding-decomposition/research/): Answer a bounded research question. Use for a short technical decision note with primary sources, version checks and a clearly stated conclusion.
 - [`ripple`](./skills/task-understanding-decomposition/ripple/): Use before a risky change to estimate its blast radius: dependency chains, breaking changes, pattern consistency, a weighted risk score, and a go or no-go call.
 - [`scout`](./skills/task-understanding-decomposition/scout/): Use when investigating a bug report: reproduce it, test hypotheses one variable at a time, trace the root cause, and assess impact before any fix is written.
 
@@ -617,13 +626,13 @@ node bin/install-skills.js install
 If your local Codex skills directory shows warnings such as `invalid SKILL.md`, `missing YAML frontmatter`, or `metadata` type errors, run:
 
 ```bash
-python3 scripts/normalize_codex_skills.py ~/.codex/skills
+python3 scripts/normalize_codex_skills.py ~/.agents/skills
 ```
 
 Windows PowerShell example:
 
 ```powershell
-python scripts/normalize_codex_skills.py "$env:USERPROFILE\.codex\skills"
+python scripts/normalize_codex_skills.py "$env:USERPROFILE\.agents\skills"
 ```
 
 For freshness checks, prefer an offline snapshot plus local comparison instead of probing every skill over the network, which can trigger rate limits:

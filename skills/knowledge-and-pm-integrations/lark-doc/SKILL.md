@@ -1,15 +1,15 @@
 ---
 name: lark-doc
-description: '用于读取、创建和编辑飞书 Docx/Wiki，处理正文图片、附件与思维笔记。用户提供 /docx/、/wiki/ URL/token（含 doubao.com）时使用；/page/ 是妙搭应用。内嵌资源按读取参考分流；独立评论走 lark-drive，随正文读取评论用 docs +fetch。表格和 Base 数据操作转对应技能。'
-zh_description: "用于读取、编辑和生成飞书云文档内容。"
-version: "1.0.19"
+description: 'Read, create or edit Feishu/Lark Docx content, including a Wiki page body. Use for /docx/ links, document blocks, media and mind notes. For Wiki hierarchy or membership use lark-wiki.'
+zh_description: "读取或编辑飞书云文档和 Wiki 正文，处理文档块、图片、附件与思维笔记。"
+version: "1.0.20"
 author: larksuite
 source: "github:larksuite/cli"
 source_url: "https://github.com/larksuite/cli/tree/7beffb086d7fa3c5b843d8affa7c089f49cfc65e/skills/lark-doc"
 license: MIT
 tags: [feishu, lark, lark-cli, docs, documents]
 created_at: "2026-05-19"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 3
 complexity: intermediate
 metadata:
@@ -32,8 +32,9 @@ metadata:
 ### 文档内容
 
 - **读取 / 摘要 — [`+fetch`](references/lark-doc-fetch.md)**：先读参考再获取文档。
-- **从零创作 — [`创建工作流`](references/lark-doc-create-workflow.md)**：先完整执行创建工作流，**简单任务不是跳过的理由**；
-- **导入 / 空文档 — [`+create`](references/lark-doc-create.md)**：仅创建空文档或原样导入用户提供的完整内容时，跳过创建工作流。
+- **新建和导入** 用 [`+create`](references/lark-doc-create.md) 选择 XML、Markdown 或空文档。需求和内容已明确时，直接按相应格式准备，检查目标和权限后再执行已授权的写入。
+- **复杂文档策划** 需要组织多节内容、排版或图文关系时，按需参考[创作指南](references/lark-doc-create-workflow.md)。
+
 - **编辑 / block 直达链接 — [`+update`](references/lark-doc-update.md)**：语义改写、润色、重组、补写或排版均按 update 参考完成。
 
 ### 辅助能力

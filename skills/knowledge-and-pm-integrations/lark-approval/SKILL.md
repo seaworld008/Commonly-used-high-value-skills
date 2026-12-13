@@ -1,15 +1,15 @@
 ---
 name: lark-approval
-description: '飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办不是飞书任务；非审批类待办走 lark-task。不负责创建审批定义；三方审批定义不走原生提单。'
-zh_description: "用于查询、处理和发起飞书原生审批，区分审批待办与普通飞书任务。"
-version: "1.0.11"
+description: 'Handle Feishu/Lark approvals. Use for pending approval requests, instance status, available definitions or authorized native submissions. Ordinary to-dos belong in Lark Tasks.'
+zh_description: "查询和处理飞书审批待办、查找审批定义或发起原生审批实例。"
+version: "1.0.12"
 author: larksuite
 source: "github:larksuite/cli"
 source_url: "https://github.com/larksuite/cli/tree/7beffb086d7fa3c5b843d8affa7c089f49cfc65e/skills/lark-approval"
 license: MIT
 tags: [feishu, lark, lark-cli, approval, workflow]
 created_at: "2026-05-19"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 3
 complexity: intermediate
 metadata:

@@ -74,10 +74,12 @@ Usage:
   high-value-skills install [options]
   high-value-skills list-targets
   high-value-skills list-skills [options]
+  high-value-skills search <terms> [--category <names>] [--json]
   high-value-skills list-bundles
   high-value-skills audit-conflicts [--roots <paths>] [--json]
 
 Examples:
+  high-value-skills search "Azure KQL"
   high-value-skills install
   high-value-skills install --shared --target codex,claude --dry-run
   high-value-skills install --target agents-project
@@ -100,7 +102,7 @@ Options:
   --prune-retired        Remove installer-owned unchanged retired skills; archive all others.
   --portfolio-policy <p> Override the retirement policy path.
   --roots <paths>        Roots for audit-conflicts (comma-separated).
-  --json                 Emit machine-readable conflict audit output.
+  --json                 Emit machine-readable search or conflict audit output.
   --dry-run              Calculate and print the exact plan without writing or invoking installers.
   --help, -h             Show this help.
 
@@ -1162,7 +1164,12 @@ function auditConflicts(args) {
 }
 
 function main() {
-  const args = parseArgs(process.argv.slice(2));
+  const argv = process.argv.slice(2);
+  if (argv[0] === "search" && !argv.includes("--help") && !argv.includes("-h")) {
+    require("./search-skills").printMatches(argv.slice(1));
+    return 0;
+  }
+  const args = parseArgs(argv);
   if (args.command === "help") {
     printHelp();
     return 0;

@@ -1,15 +1,15 @@
 ---
 name: azure-cloud-migrate
-description: 'Assess and plan migration from another cloud or on-premises to Azure, including mapping, cutover, and rollback.'
+description: 'Plan migration to Azure. Use when moving an on-premises or other cloud workload and assessing dependencies, data transfer, cutover or rollback.'
 zh_description: "规划从其他云或本地迁移至 Azure 的评估、服务映射、切换和回退。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-cloud-migrate/SKILL.md"
 license: "MIT"
 tags: ["azure", "migration", "architecture"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -59,6 +59,27 @@ Decision owner: service lead
 Rollback trigger: health or latency threshold exceeded
 Reconciliation: source/target row count and a sampled business total
 ```
+
+## Rehearse a stateful cutover
+
+For a queue-backed service, draw the write path from producer to database
+and identify which side may acknowledge writes at each stage. Measure
+replication lag with a synthetic sequence number and check duplicate
+handling when consumers reconnect.
+
+| Phase | Evidence for proceeding |
+| --- | --- |
+| Initial copy | Partition counts and sampled checksums agree at a known watermark. |
+| Catch-up | The remaining delta fits the allowed interruption window at the measured replay rate. |
+| Switch | A test write is readable on the destination and processed exactly as intended. |
+| Backout | The source can account for writes accepted since the switch. |
+
+After the first destination-only write, reverting DNS may lose data.
+Specify who reconciles the delta and how the team verifies the final
+watermark. A migration assessment can document this rehearsal without
+moving customer data or switching traffic.
+
+Record the last safe rollback point on the timeline and the business owner who can accept a longer interruption.
 
 ## Verify the result
 

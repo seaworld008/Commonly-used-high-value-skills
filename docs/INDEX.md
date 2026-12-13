@@ -6,7 +6,9 @@ Welcome to the documentation directory for the Commonly Used High-Value Skills r
 
 - [**Tags Index**](./TAGS-INDEX.md) - A comprehensive index of all skills categorized by tags, including quality ratings (Leaderboard).
 - [**Catalog JSON**](./catalog.json) - A machine-readable API directory of all skills in the repository.
-- [**Repo Health Report**](./sources/reports/repo-health.md) - Unified maintenance snapshot covering source coverage, license audit, dead links, and refresh backlog.
+- [Generate a local health report](../scripts/generate_repo_health_report.py)
+- [Skill selection and audit](./maintenance-audit-2026-12-13.md) · [Per-skill decisions](./maintenance-audit-2026-12-13.json)
+- [Maintenance and validation](./maintenance-workflow.md) · [Browser compatibility](./browser-foundation-maintenance.md)
 
 ## Other Documentation
 

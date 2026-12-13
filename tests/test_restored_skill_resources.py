@@ -138,3 +138,37 @@ def test_arxiv_helper_parses_atom_response_without_network(monkeypatch, capsys):
     monkeypatch.setattr(module.urllib.request, "urlopen", lambda *a, **k: BytesIO(payload))
     module.search(query="test paper")
     assert "Fixture paper" in capsys.readouterr().out
+
+
+def test_arxiv_preserves_version_and_query_boundaries(monkeypatch, capsys):
+    from io import BytesIO
+    from urllib.parse import parse_qs, urlsplit
+
+    module = module_at(skill_dir("arxiv") / "scripts/search_arxiv.py")
+    payload = b'''<feed xmlns="http://www.w3.org/2005/Atom"><entry>
+    <id>https://arxiv.org/abs/solv-int/9901001v3</id><title>Versioned</title>
+    <published>1999-01-01</published><updated>1999-02-01</updated>
+    <summary>Research</summary></entry></feed>'''
+
+    def fetch(request, **kwargs):
+        query = parse_qs(urlsplit(request.full_url).query)
+        assert query["search_query"] == ["all:C++ & Rust AND cat:cs.AI&start=900"]
+        assert "start" not in query
+        return BytesIO(payload)
+
+    monkeypatch.setattr(module.urllib.request, "urlopen", fetch)
+    module.search(query="C++ & Rust", category="cs.AI&start=900")
+    assert "https://arxiv.org/pdf/solv-int/9901001v3" in capsys.readouterr().out
+
+
+def test_arxiv_rejects_unusable_feeds(monkeypatch):
+    from io import BytesIO
+    from defusedxml.common import DTDForbidden
+
+    module = module_at(skill_dir("arxiv") / "scripts/search_arxiv.py")
+    monkeypatch.setattr(module, "MAX_FEED_BYTES", 64)
+    for payload, error in [(b"x" * 65, ValueError), (b"<html/>", ValueError),
+                           (b"<!DOCTYPE feed><feed/>", DTDForbidden)]:
+        monkeypatch.setattr(module.urllib.request, "urlopen", lambda *a, **k: BytesIO(payload))
+        with pytest.raises(error):
+            module.search(query="fixture")

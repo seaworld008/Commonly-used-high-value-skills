@@ -1,15 +1,15 @@
 ---
 name: ui-taste
-description: 'Critique and refine UI hierarchy, visual consistency, and interaction states with focused visual evidence.'
+description: 'Review an existing screen for visual hierarchy. Use when a screenshot or prototype feels cluttered, inconsistent or hard to scan, or when a key action is hard to find.'
 zh_description: "依据视觉证据改进界面层次、一致性和交互状态。"
-version: "1.0.0"
+version: "1.0.1"
 author: "seaworld008"
 source: "in-house"
 source_url: ""
 license: "MIT"
 tags: ["ui", "design-review", "visual"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -58,6 +58,27 @@ Change: reserve the primary emphasis for Save and separate Delete.
 Verify: keyboard focus, mobile layout, and the failed-save state.
 ```
 
+## Compare competing layouts
+
+For an invoice list, give the viewer one task, such as finding the
+oldest unpaid item and opening its details. Compare two states with
+the same data, viewport, zoom and loaded fonts. Mark the first cue
+for status, the date column and the click target.
+
+| Observed problem | Smallest change worth testing |
+| --- | --- |
+| Colored tags dominate every row | Reserve emphasis for exceptions and keep a readable status label. |
+| Values shift with longer customer names | Align numeric columns and make wrapping predictable. |
+| Row actions disappear without hover | Check keyboard and touch access to the same operation. |
+
+Check the longest row, an overdue item and a paid item after the change.
+Keep a favorable finding if the current layout already works. Distinguish
+a visible defect from a taste preference and avoid claiming a faster
+completion time without a timed task.
+
+For a critique request, return annotated observations. Change source or
+design files only when editing is part of the assignment.
+
 ## Verify the result
 
 - Verify visible states at the intended viewport or device size.
@@ -66,5 +87,6 @@ Verify: keyboard focus, mobile layout, and the failed-save state.
 
 ## References
 
+- [Paired screen comparison](references/comparison.md)
 - [Uizze domain distribution](https://uizze.sh/.well-known/agent-skills/index.json)
 - [WCAG 2.2](https://www.w3.org/TR/WCAG22/)

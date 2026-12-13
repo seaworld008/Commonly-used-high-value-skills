@@ -1,15 +1,15 @@
 ---
 name: playwright-pro
-description: 'Production-grade Playwright testing skill for E2E suites, flaky test diagnosis, browser automation, migration from Cypress/Selenium, CI integration, visual checks, and regression validation.'
-zh_description: "用于高级 Playwright 测试、诊断、稳定性和浏览器自动化。"
-version: "1.0.0"
+description: 'Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, visual regression, CI sharding or migration from Cypress and Selenium.'
+zh_description: "编写和维护 Playwright Test 端到端测试套件，排查不稳定用例、视觉回归、CI 分片和迁移问题。"
+version: "1.0.1"
 author: seaworld008
 source: in-house
 source_url: "https://github.com/alirezarezvani/claude-skills/tree/main/engineering-team/playwright-pro"
 license: MIT
 tags: [playwright, e2e-testing, regression-testing, browser-automation, ci, flaky-tests, visual-regression, qa]
 created_at: "2026-06-03"
-updated_at: "2026-06-03"
+updated_at: "2026-12-13"
 quality: 4
 complexity: advanced
 ---

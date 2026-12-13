@@ -2,14 +2,14 @@
 name: using-agent-skills
 description: 'Find the most relevant engineering skill when task routing is unclear; load only the guidance needed for the current work.'
 zh_description: "用于选择、加载和正确使用 Agent Skills 完成任务。"
-version: "1.0.6"
+version: "1.0.7"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/using-agent-skills/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "engineering", "using-agent-skills", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 4
 complexity: advanced
 upstream_slug: using-agent-skills
@@ -60,17 +60,14 @@ Apply these behaviors when they help the selected engineering task; user intent 
 
 ### 1. Surface Assumptions
 
-Before implementing anything non-trivial, explicitly state your assumptions:
+Resolve routine choices from the project and request. Surface an assumption
+when it changes what the user will receive or how they should verify it.
+An uncertain production target needs clarification before a write. A naming
+choice that follows nearby code normally needs no interruption.
 
-```
-ASSUMPTIONS I'M MAKING:
-1. [assumption about requirements]
-2. [assumption about architecture]
-3. [assumption about scope]
-→ Correct me now or I'll proceed with these.
-```
-
-Don't silently fill in ambiguous requirements. The most common failure mode is making wrong assumptions and running with them unchecked. Surface uncertainty early — it's cheaper than rework.
+For example, when a project has both a public and an internal API, trace the
+requested caller first. If both interfaces remain plausible and changing
+the wrong one would break consumers, ask which contract should change.
 
 ### 2. Manage Confusion Actively
 
@@ -121,7 +118,7 @@ Your job is surgical precision, not unsolicited renovation.
 
 ### 6. Verify, Don't Assume
 
-Every skill includes a verification step. A task is not complete until verification passes. "Seems right" is never sufficient — there must be evidence (passing tests, build output, runtime data).
+Match each conclusion to a current observation. Name any behavior that could not be verified.
 
 Use the target project's required checks and the task's acceptance criteria. Select runtime and integration verification when the changed behavior needs them; reuse valid results for unchanged code and environment. See `references/definition-of-done.md` for a checklist to adapt when the project has no established gate.
 
@@ -167,7 +164,7 @@ One possible sequence for a complete feature is:
 16. shipping-and-launch         → Deploy safely
 ```
 
-Not every task needs every skill. A bug fix might only need: `debugging-and-error-recovery` → `test-driven-development` → `code-review-and-quality`.
+For a failing build, start with the first diagnostic. Add a method only if a concrete gap remains. Avoid loading a sequence of skills to repeat analysis already completed.
 
 ## Quick Reference
 

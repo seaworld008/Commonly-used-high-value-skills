@@ -1,6 +1,6 @@
 # Codex 与 Claude 技能兼容
 
-核验日期：2026-09-07。规范源为 `skills/<category>/<name>/SKILL.md`；两个客户端共用技能正文与随附资料。
+历史客户端核验于 2026-09-07，安装与搜索说明更新于 2026-12-13。规范源为 `skills/<category>/<name>/SKILL.md`；两个客户端共用技能正文与随附资料。
 
 ## 官方依据与实现边界
 
@@ -26,7 +26,9 @@
 
 ## 发现、安装与引用
 
-Codex 当前官方文档推荐项目或用户级 `.agents/skills`，支持符号链接。安装器现有 `codex` 目标保留 `.codex/skills`，避免悄悄改变已有用户安装位置；项目级默认目标为 `.agents/skills`。本机 Codex 0.153.4 的实际发现测试作为兼容证据，不将旧目录声称为所有未来版本的默认。
+v8 默认将用户级技能存放在 `~/.agents/skills`。Codex 从该目录发现技能，其他受支持客户端按需建立链接。`--target agents-project` 用于当前项目。旧目录的迁移与本地修改处理见[安装指南](client-install-guides.md)。
+
+v8.1 的 `search` 查询发行包目录。它能显示显式调用标志，但客户端按自己的机制发现和选择技能。模型升级时，可使用[相邻任务场景](../evals/cross-agent/skill-selection.json)比较实际路由。单独核对误选和漏选，保留原始请求和执行结果。
 
 Claude 使用 `.claude/skills` 或用户级 `~/.claude/skills`，显式调用形式为 `/skill-name`。Codex 使用 `$skill-name`。仅浏览仓库的分类 `skills/` 目录不等于已经注册到客户端技能列表。
 
@@ -50,9 +52,9 @@ python scripts/run_instruction_evals.py \
 
 评测通过进程参数禁用无关全局技能，不改用户配置；真实外部写入替换为本地模拟服务。输出记录工具调用、耗时、token 和逐项断言。自动观察不构成语义验收。汇总器默认保持 unreviewed；只有显式传入位于被测 Agent 可写范围之外的受信任复核文件，且证据摘要一致，才应用任务结论。复核者可为受信任的人或独立于被测运行的 AI，必须准确声明身份和盲评边界。
 
-用户已取消本次 Claude 登录与模型运行：Claude 仅进行静态和布局兼容验证，真实对照为 Codex/Astra 12 场景 × 前后 × 2 次，共 48 个场景运行。暂停场景包含实际后续用户回合，应单独记录回合数。不能把 Claude 的静态兼容检查称为模型实测通过。
+2026-09-07 的历史评测中，Claude 仅进行静态和布局兼容验证，真实对照为 Codex/Astra 12 场景 × 前后 × 2 次，共 48 个场景运行。暂停场景包含实际后续用户回合，应单独记录回合数。不能把 Claude 的静态兼容检查称为模型实测通过。
 
-本轮实测结果见 [Astra 行为对照](sources/reports/astra-behavior-comparison-2026-09-07.md)。维护和评测脚本在源码 checkout 中运行；npm 包用于安装技能，完整工具与报告随源码发布。
+该次实测结果见 [Astra 行为对照](sources/reports/astra-behavior-comparison-2026-09-07.md)。维护和评测脚本在源码 checkout 中运行；npm 包用于安装技能，完整工具与报告随源码发布。
 
 `skills/.npmignore` 排除 Python 字节码和解释器缓存。npm 自身还会省略技能中的 5 个 `.gitignore`（Git 元数据）；完整源码压缩包保留这些文件。脚本、引用与其他技能资源仍按清单验证。
 

@@ -1,15 +1,15 @@
 ---
 name: azure-storage
-description: 'Choose, access, and troubleshoot Azure Blob, Files, Queue, Table, and Data Lake Storage.'
+description: 'Troubleshoot Azure Storage access. Use for Blob, Files, Queue, Table or Data Lake operations, endpoint selection, permissions and transfer failures.'
 zh_description: "选型并排查 Azure Blob、Files、Queue、Table 和 Data Lake 存储。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-storage/SKILL.md"
 license: "MIT"
 tags: ["azure", "storage", "rbac"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -58,6 +58,25 @@ before planning lifecycle rules.
 ```bash
 az storage container list --account-name "<test-account>" --auth-mode login --output table
 ```
+
+## Narrow a storage failure to one layer
+
+Start with an authorized test object whose path and size are known.
+Compare the application identity and network path with a working
+control. Keep signed URLs and access keys out of the report.
+
+| Finding | Next observation |
+| --- | --- |
+| No connection from the workload | Check the resolved host and route from the workload network. |
+| Portal inspection works but the application fails | Compare the actual identities, endpoint and data operation. |
+| Object read succeeds but listing fails | Inspect the scope required for enumeration before expanding access. |
+| Partial transfer succeeds after retries | Compare byte counts and a known content digest at both ends. |
+
+Where hierarchical namespaces are involved, record parent path access
+separately from object access. Use a disposable prefix for any authorized
+write test and account for created objects and versions on cleanup.
+
+For a ranged download, reconstruct the intended byte ranges before comparing the result with the whole-object digest.
 
 ## Verify the result
 

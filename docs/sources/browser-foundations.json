@@ -18,9 +18,9 @@
         "cli/src/commands.rs",
         "cli/src/mcp.rs"
       ],
-      "reviewed_commit": "5e837c34b155d745e8d21b3e16726b53feded2b9",
-      "reviewed_tree_digest": "a35a41a29ae7c59660026dab6287aa2ce405a30c682835124574d7eeef76cdb5",
-      "reviewed_at": "2026-12-08",
+      "reviewed_commit": "8e9f220d597179f9176e1b0c99f569fd2ef40f8e",
+      "reviewed_tree_digest": "3df4304a332e9b1fbc8670779ba9f76a1113064ec160accdc1f42c76410c091e",
+      "reviewed_at": "2026-12-13",
       "package": "agent-browser",
       "reviewed_version": "0.45.0",
       "reviewed_release": "v0.45.0"
@@ -37,12 +37,12 @@
         "plugin.json",
         "mcp.json"
       ],
-      "reviewed_commit": "f5ca95af0bbf0a909f0d5a142c591f598399d58a",
-      "reviewed_tree_digest": "d9d4c4bcb6332557ddbd4b3be9614ac18661b6d8f582a556275f5673348c56b0",
-      "reviewed_at": "2026-12-08",
+      "reviewed_commit": "09ccf1c00bcbe3fa8d4d89fd1313c6cca69bc0e9",
+      "reviewed_tree_digest": "b8cd644b19a02ff5608f5e0e8cd804c89f7e8989b8af17429153a0d8682b20c0",
+      "reviewed_at": "2026-12-13",
       "package": "chrome-devtools-mcp",
-      "reviewed_version": "1.15.0",
-      "reviewed_release": "chrome-devtools-mcp-v1.15.0"
+      "reviewed_version": "1.16.0",
+      "reviewed_release": "chrome-devtools-mcp-v1.16.0"
     },
     {
       "id": "playwright-mcp",
@@ -53,12 +53,12 @@
         "src",
         "config.d.ts"
       ],
-      "reviewed_commit": "24f972d84083d56f87e95e41cf7dfa617b76f8a0",
-      "reviewed_tree_digest": "f1276f4f8120ad1ef22962f2d80cab7a7781feba606343ec7f4ceeb3baee080e",
-      "reviewed_at": "2026-12-08",
+      "reviewed_commit": "0b105c561e9838fb4532d98804ac7da85c4bf345",
+      "reviewed_tree_digest": "76d9a9d1e83dd5a87a8e3c04c166e336e3fd9c3fdee39ca68a77c20bea3e39b1",
+      "reviewed_at": "2026-12-13",
       "package": "@playwright/mcp",
-      "reviewed_version": "0.0.86",
-      "reviewed_release": "v0.0.86"
+      "reviewed_version": "0.0.87",
+      "reviewed_release": "v0.0.87"
     },
     {
       "id": "devtools-skill",
@@ -112,9 +112,9 @@
         "LICENSE",
         "README.md"
       ],
-      "reviewed_commit": "20b5518138a004a68e2ff4d55c746210f0980148",
-      "reviewed_tree_digest": "8156210f897a6c44475ce18f830361fc6a2132fb9b8a5c42f052c8101fe001f3",
-      "reviewed_at": "2026-12-08"
+      "reviewed_commit": "82b84eb46b1566ff67f47a295737f2baa563aa15",
+      "reviewed_tree_digest": "1d225184dd5f500e09046373dcbbf2ee25077f5772eb3ae1453d23729fc37ec7",
+      "reviewed_at": "2026-12-13"
     }
   ],
   "host_managed": [

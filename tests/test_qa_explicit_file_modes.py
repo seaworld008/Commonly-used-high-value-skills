@@ -40,7 +40,10 @@ def qa():
 def tree():
     # Never fall back to a shared system temporary directory.
     with tempfile.TemporaryDirectory(prefix="qa-modes-", dir=os.environ["TMPDIR"]) as root:
-        yield Path(root)
+        # qa.main resolves its output directory. Match the physical root when
+        # comparing injected paths on macOS (/var -> /private/var), while
+        # keeping target files themselves unresolved for symlink races.
+        yield Path(root).resolve(strict=True)
 
 
 CHILD = r'''

@@ -1,15 +1,15 @@
 ---
 name: requesting-code-review
-description: 'Use when completing tasks, implementing major features, or before merging to verify work meets requirements'
-zh_description: "用于在完成任务、实现重要功能或合并前请求代码审查并验证需求满足情况。"
-version: "1.0.8"
+description: 'Prepare a review request. Use when handing a change to a reviewer who needs an exact diff, acceptance criteria, test evidence and focused questions.'
+zh_description: "为审查者准备准确的变更范围、验收条件、测试证据和待核对问题。"
+version: "1.0.9"
 author: "seaworld008"
 source: "github:obra/superpowers"
 source_url: "https://skills.sh/obra/superpowers/requesting-code-review"
 license: MIT
 tags: ["code-review", "workflow", "quality-gate"]
 created_at: "2026-04-13"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 4
 complexity: "intermediate"
 ---
@@ -22,15 +22,14 @@ Use an independent code reviewer when delegation is supported and authorized; ot
 
 ## When to Request Review
 
-**Mandatory:**
-- After each task in subagent-driven development
-- After completing major feature
-- Before merge to main
+Follow any required repository reviews. For optional review, choose a
+boundary where feedback could still change the design or catch a defect.
+A series of dependent edits often benefits from a single integrated review.
 
-**Optional but valuable:**
-- When stuck (fresh perspective)
-- Before refactoring (baseline check)
-- After fixing complex bug
+Include the acceptance criteria, exact snapshot and unresolved questions.
+Reuse an existing review when it covers those same changes. For revisions,
+request a focused follow-up on the changed paths and affected callers.
+Obtain authorization before contacting an external reviewer.
 
 ## How to Request
 
@@ -109,7 +108,7 @@ You: [Fix progress indicators]
 ## Red Flags
 
 **Never:**
-- Skip review because "it's simple"
+- Skip a required review or present self-review as independent approval
 - Ignore Critical issues
 - Proceed with unfixed Important issues
 - Argue with valid technical feedback

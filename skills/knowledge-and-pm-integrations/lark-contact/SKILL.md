@@ -1,15 +1,15 @@
 ---
 name: lark-contact
-description: '飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以及按关键词搜索当前用户可见的机器人 / 智能体(agent)。当用户提到一个名字要下一步发消息 / 排日程,或拿到 open_id 想查具体信息时使用。不负责部门树遍历、按部门列员工、组织架构图,这类需求走原生 OpenAPI。'
+description: 'Resolve Feishu/Lark contacts. Use for a directory lookup by name, email or open_id, department details, or finding a visible bot before a separate messaging task.'
 zh_description: "用于按姓名或邮箱解析飞书 open_id，并反查成员姓名、部门、邮箱和个人状态。"
-version: "1.0.8"
+version: "1.0.9"
 author: larksuite
 source: "github:larksuite/cli"
 source_url: "https://github.com/larksuite/cli/tree/7beffb086d7fa3c5b843d8affa7c089f49cfc65e/skills/lark-contact"
 license: MIT
 tags: [feishu, lark, lark-cli, contacts, identity]
 created_at: "2026-05-19"
-updated_at: "2026-11-25"
+updated_at: "2026-12-13"
 quality: 3
 complexity: intermediate
 metadata:

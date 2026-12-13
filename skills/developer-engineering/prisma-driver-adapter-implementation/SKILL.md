@@ -1,15 +1,15 @@
 ---
 name: prisma-driver-adapter-implementation
-description: 'Implement or repair Prisma SQL driver adapters with correct query mapping, connection ownership, transaction lifecycle, and error handling.'
+description: 'Implement a Prisma SQL driver adapter. Use when translating parameters or results, repairing connection ownership or testing transaction behavior.'
 zh_description: "实现或修复 Prisma SQL 驱动适配器，验证映射、连接所有权、事务和错误处理。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Prisma"
 source: "github:prisma/skills"
 source_url: "https://github.com/prisma/skills/blob/8bc720f16102b3acce16e789c027f19b26492e87/prisma-driver-adapter-implementation/SKILL.md"
 license: "MIT"
 tags: ["prisma", "driver-adapter", "transactions"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -64,6 +64,24 @@ Transaction invariant:
   follow the target version's SQL terminal sequence
   release A exactly once on success, rollback, or setup failure
 ```
+
+## Exercise the adapter at its boundaries
+
+Give the driver double an identity for each connection. Log the order
+of calls and parameter types without exposing real values. Compare
+behavior with a disposable database where the supported driver is
+available.
+
+| Case | Required observation |
+| --- | --- |
+| Two concurrent transactions | Each transaction keeps its own handle until completion. |
+| Failure after the first write | Rollback removes that write and the adapter releases the handle once. |
+| Commit fails after a disconnect | Surface the unresolved outcome without replaying writes. |
+| Null, empty string and zero | Each value survives a round trip with the expected type. |
+
+Repeat disposal with an externally owned pool and confirm the caller
+can still use it. Include a test for the project's exact numeric precision
+requirements before coercing large integer or decimal values.
 
 ## Verify the result
 

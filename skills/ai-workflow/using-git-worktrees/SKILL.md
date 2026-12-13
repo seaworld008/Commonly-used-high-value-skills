@@ -1,15 +1,15 @@
 ---
 name: using-git-worktrees
-description: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback
+description: 'Create or reuse a Git worktree. Use when parallel changes or review need an isolated checkout, or when the user requests worktree setup.'
 zh_description: "用于使用 Git worktree 隔离并行开发和审查工作。"
-version: "1.0.5"
+version: "1.0.6"
 author: "seaworld008"
 source: "github:obra/superpowers"
 source_url: "https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md"
 license: MIT
 tags: ["git", "worktree", "workflow"]
 created_at: "2026-04-13"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 4
 complexity: "intermediate"
 ---
@@ -49,23 +49,23 @@ Report with branch state:
 
 **If `GIT_DIR == GIT_COMMON` (or in a submodule):** You are in a normal repo checkout.
 
-Has the user already indicated their worktree preference in your instructions? If not, ask for consent before creating a worktree:
+Check whether isolation is necessary for the requested work. Follow the
+host and repository rules for location, registration and ownership.
+If a clean checkout already meets the task's needs, reuse it. Respect
+a request to stay in place. When the required isolation conflicts with
+that request, explain the specific conflict before writing.
 
-> "Would you like me to set up an isolated worktree? It protects your current branch from changes."
-
-Honor any existing declared preference without asking. If the user declines consent, work in place and skip to Step 2.
+Capture the starting commit and the branch or detached state so later
+review can distinguish work created here from pre-existing changes.
 
 ## Step 1: Create Isolated Workspace
 
-**You have two mechanisms. Try them in this order.**
+### 1a. Host-managed worktrees
 
-### 1a. Native Worktree Tools (preferred)
-
-The user has asked for an isolated workspace (Step 0 consent). Do you already have a way to create a worktree? It might be a tool with a name like `EnterWorktree`, `WorktreeCreate`, a `/worktree` command, or a `--worktree` flag. If you do, use it and skip to Step 2.
-
-Native tools handle directory placement, branch creation, and cleanup automatically. Using `git worktree add` when you have a native tool creates phantom state your harness can't see or manage.
-
-Only proceed to Step 1b if you have no native worktree tool available.
+Use the mechanism required by the host. Check the returned path, branch
+and base commit. If the host expects registration of a Git-created
+checkout, complete registration before using it. A checkout managed by
+another task should remain under its owner's control.
 
 ### 1b. Git Worktree Fallback
 
@@ -119,12 +119,13 @@ For implementation or testing, run the relevant project baseline in the isolated
 
 ```bash
 # Use project-appropriate command
-npm test / cargo test / pytest / go test ./...
+# Example for a Node project with a test script
+npm test
 ```
 
-**If tests fail:** Report failures, ask whether to proceed or investigate.
+**If tests fail:** Capture the baseline and investigate relevant failures. Continue independent work and report blockers that affect acceptance.
 
-**If tests pass:** Report ready.
+**If tests pass:** Continue the authorized task. Report readiness when workspace setup itself is the deliverable.
 
 ### Report
 

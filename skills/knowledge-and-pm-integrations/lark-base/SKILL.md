@@ -1,15 +1,15 @@
 ---
 name: lark-base
-description: '操作飞书 Base 多维表格、字段、记录、视图、公式、仪表盘、BaseApp 页面和角色权限。处理 /base/、/app/ 链接；导入导出转 lark-drive，认证转 lark-shared。'
-zh_description: "用于操作飞书 Base 数据表、记录、字段和自动化数据流程。"
-version: "1.2.19"
+description: 'Manage Feishu/Lark Base records, field types, views, permissions and dashboards. Use for relational tables or BaseApp pages under /base/ and /app/.'
+zh_description: "管理飞书多维表格记录、字段、视图、仪表盘、BaseApp 页面和角色权限。"
+version: "1.2.20"
 author: larksuite
 source: "github:larksuite/cli"
 source_url: "https://github.com/larksuite/cli/tree/7beffb086d7fa3c5b843d8affa7c089f49cfc65e/skills/lark-base"
 license: MIT
 tags: [feishu, lark, lark-cli, base, database, automation]
 created_at: "2026-05-19"
-updated_at: "2026-10-16"
+updated_at: "2026-12-13"
 quality: 4
 complexity: advanced
 metadata:

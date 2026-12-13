@@ -1,15 +1,15 @@
 ---
 name: setup-ts-deep-modules
-description: Enforce TypeScript module boundaries with public entry points and dependency-cruiser checks.
+description: Enforce TypeScript module boundaries. Use when explicitly asked to configure dependency-cruiser rules for public exports and forbidden deep imports.
 zh_description: "用公共入口和 dependency-cruiser 检查约束 TypeScript 模块边界。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Matt Pocock"
 source: "github:mattpocock/skills"
 source_url: "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/in-progress/setup-ts-deep-modules/SKILL.md"
 license: "MIT"
 tags: ["typescript", "architecture", "dependency-cruiser"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 disable-model-invocation: true
@@ -58,6 +58,25 @@ preserving imports inside `billing`.
 import { invoiceReady } from "@app/billing/events"; // expected pass
 import { postLedger } from "@app/billing/internal/ledger"; // expected violation
 ```
+
+## Test the resolver before trusting a clean graph
+
+Build a tiny fixture that exposes one public path and one internal
+file. First confirm the graph contains the offending edge. An empty
+graph or unresolved alias can make a broken rule appear effective.
+
+| Importer | Target | Expected result |
+| --- | --- | --- |
+| Billing service | Billing internal ledger | Allowed within the module. |
+| Checkout service | Billing public events | Allowed through the declared entry. |
+| Checkout service | Billing internal ledger via alias | Rejected with the intended rule name. |
+| Checkout service | Same ledger via relative path | Rejected by the same boundary. |
+
+Check type-only imports and test directories against the project's
+policy. If a baseline is necessary, record the existing edge set and
+confirm that a new consumer of the same private file still fails.
+
+Also check the public re-export chain for an accidental cycle introduced by the replacement import.
 
 ## Verify the result
 

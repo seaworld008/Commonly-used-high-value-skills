@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/addyosmani/agent-skills",
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-13",
     "note": "Curated full import of addyosmani/agent-skills; refresh with scripts/sync_addyosmani_agent_skills.py."
   },
   "official_references": [
@@ -29,9 +29,9 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/api-and-interface-design/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
         "path_commit": "63128d0d4515cc074f304c3a429343c5afeff978"
       },
@@ -57,17 +57,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
             "path_commit": "63128d0d4515cc074f304c3a429343c5afeff978",
             "content_sha256": "c8071d050a2722a68fdd411f56e76451bed1831f3268f1119124859299b4f11d",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -224,7 +224,7 @@
             "ref": "main",
             "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
             "path_commit": "821b836b734a23a166107c15b591330b210fd2a5",
-            "content_sha256": "8f7dc79a00f392f799209ba3bc84d4a668e0dc5cda7f72391b4a26637230e100",
+            "content_sha256": "fd1078adf23e43e922fb8a46968c40950cc2b1bd1e8991bfe1ad0a6ac3a5b430",
             "last_checked_at": "2026-12-08",
             "last_synced_at": "2026-12-08",
             "license_checkpoint": {
@@ -299,7 +299,7 @@
         {
           "path": "skills/ai-workflow/browser-testing-with-devtools/SKILL.md",
           "owner": "browser-testing-with-devtools",
-          "sha256": "8f7dc79a00f392f799209ba3bc84d4a668e0dc5cda7f72391b4a26637230e100",
+          "sha256": "fd1078adf23e43e922fb8a46968c40950cc2b1bd1e8991bfe1ad0a6ac3a5b430",
           "mode": "100644"
         },
         {
@@ -353,7 +353,7 @@
         {
           "path": "skills/ai-workflow/browser-testing-with-devtools/references/browser-backends.md",
           "owner": "browser-testing-with-devtools",
-          "sha256": "f302596cd901f2d97650a296fa93fab0aafb9f80e1d934d23f6112aa3b32fbc3",
+          "sha256": "9422d66d6ad55c7e3adf6456d73948dbc375be85e27b9ea0fe55f028dd309364",
           "mode": "100644"
         }
       ],
@@ -370,11 +370,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/ci-cd-and-automation/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "f7647ae098acbf3d158626f2dbb8f152dd8232ec"
+        "path_commit": "a05781556f8999e42ad884500053804720b4e568"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -398,17 +398,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "f7647ae098acbf3d158626f2dbb8f152dd8232ec",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "a05781556f8999e42ad884500053804720b4e568",
             "content_sha256": "2c519fca3effdf331f7350c04142b4b9ea9965ecf66310086b0357b4b4d5bb86",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -535,11 +535,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/code-review-and-quality/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "924995886b5de2c452f3c7c59a7ea4642db103e8"
+        "path_commit": "ad500eb8aa0f299825bf7a93a30433270bbfc9c3"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -563,17 +563,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "924995886b5de2c452f3c7c59a7ea4642db103e8",
-            "content_sha256": "74cb949a91fbfe98a59561c0be332ee9c3b5306191a619a529f7f39c2c79ec45",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "ad500eb8aa0f299825bf7a93a30433270bbfc9c3",
+            "content_sha256": "2100cd9b2de9a9a67b8ebe0481f38e412d15c7a51e08dfb9becd9c02cf23316f",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -635,7 +635,7 @@
         {
           "path": "skills/ai-workflow/code-review-and-quality/SKILL.md",
           "owner": "code-review-and-quality",
-          "sha256": "74cb949a91fbfe98a59561c0be332ee9c3b5306191a619a529f7f39c2c79ec45",
+          "sha256": "2100cd9b2de9a9a67b8ebe0481f38e412d15c7a51e08dfb9becd9c02cf23316f",
           "mode": "100644"
         },
         {
@@ -700,9 +700,9 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/code-simplification/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
         "path_commit": "f1f6fbf3981076da73455bf3b754f5864208a93d"
       },
@@ -728,17 +728,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
             "path_commit": "f1f6fbf3981076da73455bf3b754f5864208a93d",
             "content_sha256": "98d27d0ddb8c519c3ea38d7ead897b050f6c9a53dda1b114aaf03a11cb1282f9",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -865,11 +865,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/context-engineering/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "583df9afd8abd0e9cbe9f25c0927ed74c0c72028"
+        "path_commit": "ad500eb8aa0f299825bf7a93a30433270bbfc9c3"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -893,17 +893,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "583df9afd8abd0e9cbe9f25c0927ed74c0c72028",
-            "content_sha256": "56e95d867f3d6bbd898c3635f48e02379713854a9c5db45e93f16a277b0a6ccb",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "ad500eb8aa0f299825bf7a93a30433270bbfc9c3",
+            "content_sha256": "dc7487483fbf958800f9ef38ee26140d94516ffce3e31ae560bbd22f0b44e1f0",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -965,7 +965,7 @@
         {
           "path": "skills/ai-workflow/context-engineering/SKILL.md",
           "owner": "context-engineering",
-          "sha256": "56e95d867f3d6bbd898c3635f48e02379713854a9c5db45e93f16a277b0a6ccb",
+          "sha256": "dc7487483fbf958800f9ef38ee26140d94516ffce3e31ae560bbd22f0b44e1f0",
           "mode": "100644"
         },
         {
@@ -1030,11 +1030,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/debugging-and-error-recovery/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "9097b64fa76d34df1800c7343e9bfb985e208d88"
+        "path_commit": "ad500eb8aa0f299825bf7a93a30433270bbfc9c3"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1058,17 +1058,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "9097b64fa76d34df1800c7343e9bfb985e208d88",
-            "content_sha256": "4a6a6a5b4eb1a9f7b671122972989dd4ad7af8562deddccaf02c00ab96af0328",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "ad500eb8aa0f299825bf7a93a30433270bbfc9c3",
+            "content_sha256": "56ceba80dca1a03acda8d5a5917e132e6d9876c0324f7ac1f480c1c464720895",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -1130,7 +1130,7 @@
         {
           "path": "skills/ai-workflow/debugging-and-error-recovery/SKILL.md",
           "owner": "debugging-and-error-recovery",
-          "sha256": "4a6a6a5b4eb1a9f7b671122972989dd4ad7af8562deddccaf02c00ab96af0328",
+          "sha256": "56ceba80dca1a03acda8d5a5917e132e6d9876c0324f7ac1f480c1c464720895",
           "mode": "100644"
         },
         {
@@ -1195,9 +1195,9 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/deprecation-and-migration/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
         "path_commit": "9f91cc4d66197f29e5e0a2a6c32a2392a2903afa"
       },
@@ -1223,17 +1223,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
             "path_commit": "9f91cc4d66197f29e5e0a2a6c32a2392a2903afa",
             "content_sha256": "eab9283021954a6b1fdcd410b0820b6e6bd121a1708c217db4fdade2bafa5770",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -1360,11 +1360,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/documentation-and-adrs/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "551c59cfddb6428be85364ba7588cf92c4c51448"
+        "path_commit": "3ae8214c13f7891e167305629e86b9d2e8bf2f3f"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1388,17 +1388,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "551c59cfddb6428be85364ba7588cf92c4c51448",
-            "content_sha256": "c7cd84f7479e32dbc9e0a13f24f7c26026bbb4b5d0accdda12bcfa9969c74718",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "3ae8214c13f7891e167305629e86b9d2e8bf2f3f",
+            "content_sha256": "39a8f196cb62759aa790ed34f11fad3ddf9ca56771d558ab2c5bda46e71a86ff",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -1460,7 +1460,7 @@
         {
           "path": "skills/ai-workflow/documentation-and-adrs/SKILL.md",
           "owner": "documentation-and-adrs",
-          "sha256": "c7cd84f7479e32dbc9e0a13f24f7c26026bbb4b5d0accdda12bcfa9969c74718",
+          "sha256": "39a8f196cb62759aa790ed34f11fad3ddf9ca56771d558ab2c5bda46e71a86ff",
           "mode": "100644"
         },
         {
@@ -1525,11 +1525,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/doubt-driven-development/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "c55b84224fa8d7baa3b4480ff7d9272f657df3ab"
+        "path_commit": "7eb0d9e713ef80c005b11822a4501cee2affd348"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1553,17 +1553,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "c55b84224fa8d7baa3b4480ff7d9272f657df3ab",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "7eb0d9e713ef80c005b11822a4501cee2affd348",
             "content_sha256": "23eda8046402be2e7533fa7ec9b529d34a019ecfbc95bad008206b1e8eaced7f",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -1690,11 +1690,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/frontend-ui-engineering/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "dab5364fbf57fbc5ff6c28b0d5b0801a67e8fe26"
+        "path_commit": "df50a6db5341ff9664ddf6b12715fef9ded5ebe0"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1718,17 +1718,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "dab5364fbf57fbc5ff6c28b0d5b0801a67e8fe26",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "df50a6db5341ff9664ddf6b12715fef9ded5ebe0",
             "content_sha256": "21bd37a223835c2bba4c75f093874cd994de72a72718196ecdccc51fd13f60fb",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -1855,11 +1855,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/git-workflow-and-versioning/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "884f64649779cd92804417c0baf564813b111bfc"
+        "path_commit": "39aa3f79f5ea1379befd035a8e9db6172cc0d38d"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1883,17 +1883,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "884f64649779cd92804417c0baf564813b111bfc",
-            "content_sha256": "7391c9dad5d5ddf79c8c2847ec34861aa191e1a4064833e6cc04daf489ee0147",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "39aa3f79f5ea1379befd035a8e9db6172cc0d38d",
+            "content_sha256": "33b1820db61e196e5f93d60a85901b4ad3f81d97eb613b7f35b995712daaafa4",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -1955,7 +1955,7 @@
         {
           "path": "skills/ai-workflow/git-workflow-and-versioning/SKILL.md",
           "owner": "git-workflow-and-versioning",
-          "sha256": "7391c9dad5d5ddf79c8c2847ec34861aa191e1a4064833e6cc04daf489ee0147",
+          "sha256": "33b1820db61e196e5f93d60a85901b4ad3f81d97eb613b7f35b995712daaafa4",
           "mode": "100644"
         },
         {
@@ -2020,9 +2020,9 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/idea-refine/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
         "path_commit": "24596abf8689b895737c5681a642682c66f58058"
       },
@@ -2068,17 +2068,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
             "path_commit": "24596abf8689b895737c5681a642682c66f58058",
             "content_sha256": "d070c6af3081ddd0d4984b2b17b292b6a50b843979af257fb473562f93cc3615",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -2229,11 +2229,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/incremental-implementation/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "cda4542ade0f3c532494b9a48837eb01d39925f1"
+        "path_commit": "50f1dbc5cb83ff9e702b4edff4d970442d1343fa"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -2257,17 +2257,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "cda4542ade0f3c532494b9a48837eb01d39925f1",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "50f1dbc5cb83ff9e702b4edff4d970442d1343fa",
             "content_sha256": "ba304e883d2e97b2d61838c8526919c72fe7495e79ee82fd788a8d508f878267",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -2394,9 +2394,9 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/interview-me/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
         "path_commit": "1d32b886c25d189b6dd6a455e76728bcaefb96b0"
       },
@@ -2422,17 +2422,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
             "path_commit": "1d32b886c25d189b6dd6a455e76728bcaefb96b0",
             "content_sha256": "f8490cf33fc3011c021203d519c8471f523b231803ddb9c50edddf08812c0d85",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -2559,11 +2559,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/observability-and-instrumentation/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "fe6f08112b3b4bc180c53807d00c3623a7b505e1"
+        "path_commit": "50f1dbc5cb83ff9e702b4edff4d970442d1343fa"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -2587,17 +2587,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "fe6f08112b3b4bc180c53807d00c3623a7b505e1",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "50f1dbc5cb83ff9e702b4edff4d970442d1343fa",
             "content_sha256": "eaae6b537c45d47469c70fcf8d27e91619a7a5e4f3defc868f8a9859a87e7c21",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -2724,11 +2724,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/performance-optimization/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "ee3e8504246bd2ee1be3f3670555e48c9c62212a"
+        "path_commit": "1a05fdc3e0504a6b17b63b26bdfecbe2e49f44d6"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -2757,17 +2757,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "ee3e8504246bd2ee1be3f3670555e48c9c62212a",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "1a05fdc3e0504a6b17b63b26bdfecbe2e49f44d6",
             "content_sha256": "a28dd941bc1925583997dc8daf25522df9d04a61cdec5d7824932bfbbcca76f2",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -2900,11 +2900,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/planning-and-task-breakdown/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "3be977869a2cc4a2619a7d18895e1cc9123db399"
+        "path_commit": "df50a6db5341ff9664ddf6b12715fef9ded5ebe0"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -2928,17 +2928,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "3be977869a2cc4a2619a7d18895e1cc9123db399",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "df50a6db5341ff9664ddf6b12715fef9ded5ebe0",
             "content_sha256": "420a9bdcb563b3bcd9d1a7fe00cb977692fb12805cc358fabca866160231d12e",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -3065,11 +3065,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/security-and-hardening/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "58433ebf697f6a72b1d73e071b45504e78c8d934"
+        "path_commit": "df50a6db5341ff9664ddf6b12715fef9ded5ebe0"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -3098,17 +3098,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "58433ebf697f6a72b1d73e071b45504e78c8d934",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "df50a6db5341ff9664ddf6b12715fef9ded5ebe0",
             "content_sha256": "9a248295fb92221fe5e5c7a12ba699c5314c4e0deb77d19d215010a78b610f72",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -3252,11 +3252,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/shipping-and-launch/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "dde32ac9be1b74bcc65bf489429e9f0a40c053bc"
+        "path_commit": "ca35f51edd1b5fecbc5aa40b3240797c3b5bbbec"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -3280,17 +3280,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "dde32ac9be1b74bcc65bf489429e9f0a40c053bc",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "ca35f51edd1b5fecbc5aa40b3240797c3b5bbbec",
             "content_sha256": "4b982e30ad1821ae1b18109a91640618c2d4965e64e81a19cb07c5dd532b04ab",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -3417,11 +3417,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/source-driven-development/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "76cbb8a28a47e022c262a81d3340e4e1e079ae54"
+        "path_commit": "821b836b734a23a166107c15b591330b210fd2a5"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -3445,17 +3445,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "76cbb8a28a47e022c262a81d3340e4e1e079ae54",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "821b836b734a23a166107c15b591330b210fd2a5",
             "content_sha256": "cf2f455c2e0f45fcfcc774d277d9a2a8f41ea6fbce323b59a0f4124a9358ce16",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -3582,9 +3582,9 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/spec-driven-development/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
         "path_commit": "b8bea427a250508295fdf5884e3375ecc24870a5"
       },
@@ -3610,17 +3610,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
             "path_commit": "b8bea427a250508295fdf5884e3375ecc24870a5",
             "content_sha256": "40b2d1e6fc65e872ee17b743a060e7eb9dbae300e8d5a6e73da7d9be2939679c",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -3747,11 +3747,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/test-driven-development/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "53bd30db8c02ca952364a124ca89e31651cfd9d0"
+        "path_commit": "df50a6db5341ff9664ddf6b12715fef9ded5ebe0"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -3775,17 +3775,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "53bd30db8c02ca952364a124ca89e31651cfd9d0",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "df50a6db5341ff9664ddf6b12715fef9ded5ebe0",
             "content_sha256": "56adaf1935fff24adad0aa92248b117fc5c8d84cf69b35a782c193e51ca63269",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -3912,11 +3912,11 @@
         "repo": "addyosmani/agent-skills",
         "path": "skills/using-agent-skills/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-23",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "sync_mode": "monitor",
-        "path_commit": "535f1611b407f27b6a0402802a2673f4e5be01d9"
+        "path_commit": "eca51a2635b445a304144427949aeb367877437a"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -3940,17 +3940,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-            "path_commit": "535f1611b407f27b6a0402802a2673f4e5be01d9",
-            "content_sha256": "157a4ca5a181bb48252b3768e22f28ec7c9df975d18c01e6153065fa6280fe4e",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-23",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+            "path_commit": "eca51a2635b445a304144427949aeb367877437a",
+            "content_sha256": "19610b5481c4bde6ee806bc7242690a30ed792df801cc06498d6e148c904fed7",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -4227,7 +4227,7 @@
         {
           "path": "skills/ai-workflow/using-agent-skills/SKILL.md",
           "owner": "using-agent-skills",
-          "sha256": "157a4ca5a181bb48252b3768e22f28ec7c9df975d18c01e6153065fa6280fe4e",
+          "sha256": "19610b5481c4bde6ee806bc7242690a30ed792df801cc06498d6e148c904fed7",
           "mode": "100644"
         },
         {
@@ -4551,9 +4551,9 @@
         "path": "skills/accessibility-engineering/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-25",
-        "last_synced_at": "2026-11-25",
-        "last_synced_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+        "last_checked_at": "2026-12-13",
+        "last_synced_at": "2026-12-13",
+        "last_synced_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
         "path_commit": "9133aae7af4937900079ba9efb3efbdb418970ab"
       },
       "kind": "overlay",
@@ -4589,17 +4589,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+            "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
             "path_commit": "9133aae7af4937900079ba9efb3efbdb418970ab",
             "content_sha256": "2c1cfd3268c562b366f58461ef82c64fbc5228ec11d141e8bb46e43bbbb6eff7",
-            "last_checked_at": "2026-11-25",
-            "last_synced_at": "2026-11-25",
+            "last_checked_at": "2026-12-13",
+            "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
               "content_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
               "spdx": "MIT",
-              "resolved_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+              "resolved_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
               "api_spdx": "MIT"
             }
           }
@@ -4724,6 +4724,13 @@
       "target": "addyosmani/agent-skills@57d90c8b288b6d87787e6451f24af6e095ef4488",
       "result": "success",
       "evidence": "Reviewed browser-testing-with-devtools SKILL.md against the unchanged MIT license and preserved the local browser backend guidance."
+    },
+    {
+      "date": "2026-12-13",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "addyosmani/agent-skills@57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }
   ]
 }

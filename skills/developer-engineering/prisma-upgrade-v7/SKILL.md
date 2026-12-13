@@ -2,14 +2,14 @@
 name: prisma-upgrade-v7
 description: 'Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating generated-client imports, driver adapters, module format, or configuration.'
 zh_description: "用于 Prisma ORM 6 到 7 的 SQL 项目迁移、驱动适配器、客户端导入与配置升级。"
-version: "1.0.3"
+version: "1.0.4"
 author: Prisma
 source: "github:prisma/skills"
 source_url: "https://github.com/prisma/skills/blob/82b88dd82801e958706f8265c29c910e6f0ebfa4/prisma-upgrade-v7/SKILL.md"
 license: MIT
 tags: ["prisma", "database", "typescript", "transactions", "migration"]
 created_at: "2026-09-22"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 4
 complexity: advanced
 ---
@@ -258,8 +258,8 @@ npx prisma migrate dev  # if needed
 ## Resources
 
 - [Official v7 Upgrade Guide](https://www.prisma.io/docs/guides/upgrade-prisma-orm/v7)
-- [Driver Adapters Documentation](https://www.prisma.io/docs/orm/core-concepts/supported-databases/database-drivers)
-- [Prisma Config Reference](https://www.prisma.io/docs/orm/reference/prisma-config-reference)
+- [Driver Adapters Documentation](https://www.prisma.io/docs/orm/v7/core-concepts/supported-databases/database-drivers)
+- [Prisma Config Reference](https://www.prisma.io/docs/orm/v7/reference/prisma-config-reference)
 
 ## How to Use
 

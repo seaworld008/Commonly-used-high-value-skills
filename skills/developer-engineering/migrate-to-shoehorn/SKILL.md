@@ -1,15 +1,15 @@
 ---
 name: migrate-to-shoehorn
-description: 'Migrate TypeScript test fixtures from broad casts to Shoehorn''s checked partial values or explicit invalid inputs.'
+description: Migrate TypeScript test fixtures to Shoehorn. Use when broad casts hide missing fields or tests need intentionally malformed inputs.
 zh_description: "将 TypeScript 测试夹具从宽泛断言迁移到 Shoehorn 的受检部分值或显式无效输入。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Matt Pocock"
 source: "github:mattpocock/skills"
 source_url: "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/migrate-to-shoehorn/SKILL.md"
 license: "MIT"
 tags: ["typescript", "tests", "shoehorn"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -60,6 +60,23 @@ import { fromPartial } from "@total-typescript/shoehorn";
 // The test handler reads only body.id.
 await handler(fromPartial({ body: { id: "order-42" } }));
 ```
+
+## Preserve what the test proves
+
+Suppose a formatter reads a customer's name and a pricing rule later
+starts reading the account tier. A partial fixture containing only the
+name can still compile while the rule silently takes its fallback branch.
+Inspect property reads along the exercised path before replacing a cast.
+
+| Test intent | Better fixture |
+| --- | --- |
+| Formats the display name | Supply only the name and vary whitespace or casing. |
+| Calculates a tier discount | Use complete priced inputs for two tiers and compare totals. |
+| Rejects a missing tier | Supply a deliberately invalid object at the validation boundary and assert the exact error. |
+
+Temporarily change a decisive fixture field in a local run. If the test
+still passes, check the assertion or branch selection. Keep the malformed
+fixture local to its negative test so normal callers retain type checking.
 
 ## Verify the result
 

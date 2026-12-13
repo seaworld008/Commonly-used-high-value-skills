@@ -1,15 +1,15 @@
 ---
 name: debugging-and-error-recovery
-description: 'Diagnose failing tests, broken builds, and unexpected runtime behavior through reproduction, evidence, root-cause analysis, and focused recovery.'
-zh_description: "复现故障、定位根因并验证修复与恢复结果。"
-version: "1.0.4"
+description: 'Recover from a broken build, failed test run or interrupted command. Use for immediate triage, evidence capture, retry decisions and safe recovery.'
+zh_description: "排查构建、测试或命令失败，保留首个错误，判断能否安全重试并验证恢复结果。"
+version: "1.0.5"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/debugging-and-error-recovery/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "debugging-and-error-recovery", "engineering", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 5
 complexity: advanced
 upstream_slug: debugging-and-error-recovery
@@ -19,35 +19,31 @@ upstream_slug: debugging-and-error-recovery
 
 ## Overview
 
-Systematic debugging with structured triage. When something breaks, stop adding features, preserve evidence, and follow a structured process to find and fix the root cause. Guessing wastes time. The triage checklist works for test failures, build errors, runtime bugs, and production incidents.
+Triage a failed build, test run or runtime operation. Preserve the first
+diagnostic and separate the failing step from anything that depends on it.
+Keep unrelated authorized work moving while a dependency is unavailable.
 
 ## When to Use
 
-- Tests fail after a code change
-- The build breaks
-- Runtime behavior doesn't match expectations
-- A bug report arrives
-- An error appears in logs or console
-- Something worked before and stopped working
+- A build or test fails after a change and you need a recovery path.
+- A command produced partial output or left local state uncertain.
+- A previously working operation fails only in the current environment.
 
-## The Stop-the-Line Rule
+## Capture the failure
 
-When anything unexpected happens:
+Record the revision, working directory, runtime, sanitized arguments and
+exit status. Preserve the original status when piping output through a
+filter. A successful formatter may conceal a failed command. Use the
+tool's documented exit codes to distinguish an empty search from a
+failure to read the input.
 
-```
-1. STOP adding features or making changes
-2. PRESERVE evidence (error output, logs, repro steps)
-3. DIAGNOSE using the triage checklist
-4. FIX the root cause
-5. GUARD against recurrence
-6. RESUME only after verification passes
-```
-
-**Don't push past a failing test or broken build to work on the next feature.** Errors compound. A bug in Step 3 that goes unfixed makes Steps 4-6 wrong.
+For a failed write, inspect resulting state before retrying. If multiple
+causes still fit, isolate them with a working control. For a review-only
+request, explain the next experiment without modifying the environment.
 
 ## The Triage Checklist
 
-Work through these steps in order. Do not skip steps.
+Start at the first unanswered question.
 
 ### Step 1: Reproduce
 

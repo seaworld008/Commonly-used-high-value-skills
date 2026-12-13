@@ -2,14 +2,14 @@
 name: executing-plans
 description: 'Use when executing an existing implementation plan, tracking dependencies, adapting outdated steps, and verifying acceptance checks.'
 zh_description: "用于按既定实现计划逐步执行任务，并在关键节点进行审查和完成验证。"
-version: "1.0.7"
+version: "1.0.8"
 author: "seaworld008"
 source: "github:obra/superpowers"
 source_url: "https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md"
 license: MIT
 tags: ["plans", "execution", "workflow"]
 created_at: "2026-04-13"
-updated_at: "2026-09-22"
+updated_at: "2026-12-13"
 quality: 3
 complexity: "intermediate"
 ---
@@ -20,7 +20,7 @@ complexity: "intermediate"
 
 Load plan, review critically, execute all tasks, report when complete.
 
-**Announce at start:** "I'm using the executing-plans skill to implement this plan."
+Check the intended branch, current edits and delivery scope before the first write. Preserve the plan even when its implementation details need revision.
 
 Use subagents only when supported, permitted, and useful for independent tasks. Otherwise execute the plan directly; no extra runtime setup is needed.
 
@@ -31,7 +31,7 @@ Use subagents only when supported, permitted, and useful for independent tasks. 
 2. Read plan file
 3. Review critically - identify any questions or concerns about the plan
 4. Resolve routine concerns from repository evidence; ask about material unresolved decisions
-5. If no concerns: Create todos for the plan items and proceed
+5. Use existing task tracking when useful and proceed with the ready items.
 
 ### Step 2: Execute Tasks
 
@@ -50,7 +50,7 @@ After all tasks complete and verified:
 
 ## When to Stop and Ask for Help
 
-**STOP executing immediately when:**
+Hold only the affected step when one of these conditions applies.
 - Required access or a consequential user decision is unavailable after investigation
 - Plan has critical gaps preventing starting
 - A material scope conflict cannot be resolved from current instructions or evidence
@@ -64,7 +64,7 @@ Investigate test failures and missing local dependencies first; repair routine b
 - Partner updates the plan based on your feedback
 - Fundamental approach needs rethinking
 
-**Don't force through blockers** - stop and ask.
+Keep a blocked item visible with its dependency and last verified state. Continue independent work and resume it when the dependency is available.
 
 ## Remember
 - Review plan critically first

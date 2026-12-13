@@ -6,7 +6,7 @@ This file summarizes the main changes in each release. Full notes for every rele
 
 ## Latest Release
 
-**v8.0.0 Shared installation (2026-12-08)**. One user-level skill store backs the supported clients, and the repository ships only its canonical skill tree. [Release notes](./releases/v8.0.0.md).
+**v8.1.0 Bilingual skill search and portfolio review (2026-12-13)**. Search by task and category. Updated 75 entries and retained all 327 public skill names. [Release notes](./releases/v8.1.0.md) · [Selection guide](./maintenance-audit-2026-12-13.md)
 
 When upgrading from an older version, use `--prune-retired` to clean up retired skills: it deletes only unchanged copies this installer owns and archives everything else.
 
@@ -15,6 +15,8 @@ npx github:seaworld008/Commonly-used-high-value-skills install --target codex --
 ```
 
 ## Recent Releases
+
+- **v8.0.0 Shared installation (2026-12-08)**. One user-level skill store backs the supported clients, and the repository ships only its canonical skill tree. [Release notes](./releases/v8.0.0.md).
 
 - **v7.3.0 Issue #151 skill curation (2026-12-08)**. Adds 30 reviewed skills for a total of **327 canonical skills across 16 categories**. [Release notes](./releases/v7.3.0.md).
 

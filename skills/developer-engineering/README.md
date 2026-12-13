@@ -65,12 +65,12 @@
 | `skill-tester` | 用于对照目标仓库和宿主要求，验证技能目录结构、附带脚本和预期输出。 | [目录](./skill-tester/) | [SKILL.md](./skill-tester/SKILL.md) |
 | `supabase` | 开发和排查 Supabase 数据库、认证、存储及应用集成。 | [目录](./supabase/) | [SKILL.md](./supabase/SKILL.md) |
 | `supabase-postgres-best-practices` | 用于编写或评审 Supabase/Postgres 的查询、Schema、索引、RLS、连接配置与迁移。 | [目录](./supabase-postgres-best-practices/) | [SKILL.md](./supabase-postgres-best-practices/SKILL.md) |
-| `systematic-debugging` | 通过复现、假设检验和证据定位故障根因。 | [目录](./systematic-debugging/) | [SKILL.md](./systematic-debugging/SKILL.md) |
+| `systematic-debugging` | 针对多种可能原因或反复修复失败的缺陷，沿调用链定位根因并验证假设。 | [目录](./systematic-debugging/) | [SKILL.md](./systematic-debugging/SKILL.md) |
 | `tailwind-design-system` | 用于 Tailwind CSS 设计系统、主题 token、组件样式和响应式布局规范。 | [目录](./tailwind-design-system/) | [SKILL.md](./tailwind-design-system/SKILL.md) |
 | `tech-debt-tracker` | 识别和量化技术债，确定修复优先级并跟踪治理进度。 | [目录](./tech-debt-tracker/) | [SKILL.md](./tech-debt-tracker/SKILL.md) |
 | `terraform-engineer` | 用于 Terraform IaC 设计、模块评审、状态管理、Provider 升级和基础设施部署优化。 | [目录](./terraform-engineer/) | [SKILL.md](./terraform-engineer/SKILL.md) |
 | `typescript-best-practices` | 用于 TypeScript 类型安全设计、高级类型、API 边界、strict 迁移和反模式规避。 | [目录](./typescript-best-practices/) | [SKILL.md](./typescript-best-practices/SKILL.md) |
-| `vercel-composition-patterns` | 用 React 组合、局部 Provider 和明确变体改善复杂组件接口。 | [目录](./vercel-composition-patterns/) | [SKILL.md](./vercel-composition-patterns/SKILL.md) |
+| `vercel-composition-patterns` | 通过 React 组件组合、局部 Provider 和明确变体，减少互斥布尔属性。 | [目录](./vercel-composition-patterns/) | [SKILL.md](./vercel-composition-patterns/SKILL.md) |
 | `vercel-react-best-practices` | 用于按 Vercel 工程规则优化 React 与 Next.js 的渲染、数据获取、打包体积和运行时性能。 | [目录](./vercel-react-best-practices/) | [SKILL.md](./vercel-react-best-practices/SKILL.md) |
 | `vercel-react-view-transitions` | 用于在 React/Vercel 项目中实现和优化 View Transitions。 | [目录](./vercel-react-view-transitions/) | [SKILL.md](./vercel-react-view-transitions/SKILL.md) |
 | `web-artifacts-builder` | 用于构建复杂多组件 HTML/React 网页 artifacts，尤其适合需要状态、路由或 shadcn/ui 的场景。 | [目录](./web-artifacts-builder/) | [SKILL.md](./web-artifacts-builder/SKILL.md) |

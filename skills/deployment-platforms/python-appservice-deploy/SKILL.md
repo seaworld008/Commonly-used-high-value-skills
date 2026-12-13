@@ -1,15 +1,15 @@
 ---
 name: python-appservice-deploy
-description: 'Deploy Python application code to Azure App Service with the correct build, dependencies, startup, and smoke checks.'
+description: 'Ship Python code to Linux Azure App Service. Use for Flask, Django or FastAPI builds, startup commands, deployment slots and post-deploy smoke tests.'
 zh_description: "将 Python 应用代码部署到 Azure App Service，并验证构建、启动和健康状态。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
-source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/python-appservice-deploy/SKILL.md"
+source_url: "https://github.com/microsoft/azure-skills/blob/6ba8673946c3571c5b0dcf51fe0422cc26d2ada6/skills/azure-appservice-deploy/SKILL.md"
 license: "MIT"
 tags: ["azure", "app-service", "python"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -60,11 +60,32 @@ test a staging slot.
 az webapp config show --resource-group "<test-rg>" --name "<app>" --slot staging --query linuxFxVersion
 ```
 
+## Separate a failed deployment from a failed startup
+
+Inspect the deployed package layout before changing the startup command.
+A monorepo archive can place the service one directory below the expected
+working directory. Check the runtime version, dependency installation
+log and actual module path inside the selected service.
+
+| Evidence | Next check |
+| --- | --- |
+| Build fails before installing dependencies | Confirm the manifest is in the build context and compatible with the runtime. |
+| Build succeeds and import fails | Reproduce the import from the same working directory in a clean environment. |
+| Process starts but requests fail | Compare the listening configuration, configured route and startup logs. |
+| Staging works and production fails | Compare slot-specific bindings and identities without exposing their values. |
+
+Verify the revision on the target slot. Creating a hosting plan or
+moving production traffic expands the effect of a code-only deployment.
+
 ## Verify the result
 
 - Verify artifact SHA or deployment ID and target slot.
 - Confirm runtime version and startup process, then test healthy and error routes.
 - Keep cloud credentials and connection strings out of package contents and logs.
+
+The upstream guide now covers multiple runtimes under
+[`azure-appservice-deploy`](https://github.com/microsoft/azure-skills/blob/6ba8673946c3571c5b0dcf51fe0422cc26d2ada6/skills/azure-appservice-deploy/SKILL.md).
+This entry keeps the Python code-only contract and its original licensed source.
 
 ## References
 

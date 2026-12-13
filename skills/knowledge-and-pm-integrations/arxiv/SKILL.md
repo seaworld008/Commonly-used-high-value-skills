@@ -2,14 +2,14 @@
 name: arxiv
 description: 'Use when searching arXiv for papers by keyword, author, category, or ID, or fetching abstracts and PDFs through the free arXiv export API.'
 zh_description: "用于按关键词、作者、分类或编号检索 arXiv 论文。"
-version: "1.0.7"
+version: "1.0.8"
 author: Hermes Agent
 source: "github:NousResearch/hermes-agent"
 source_url: "https://github.com/NousResearch/hermes-agent/blob/main/skills/research/arxiv/SKILL.md"
 license: MIT
 tags: [Research, Arxiv, Papers, Academic, Science, API]
 created_at: "2026-04-13"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 4
 complexity: "intermediate"
 platforms: '[linux, macos, windows]'
@@ -21,7 +21,11 @@ metadata:
 
 # arXiv Research
 
-Search and retrieve academic papers from arXiv via their free REST API. No API key, no dependencies — just curl.
+Search and retrieve academic papers from arXiv via their free REST API. Direct requests need no API key. The Python examples and
+[`search_arxiv.py`](scripts/search_arxiv.py) require `defusedxml`. For
+a host without that dependency, use an available paper search tool
+or inspect a small API response directly. The helper limits each feed
+to 8 MiB. Narrow the query or reduce the page size for larger results.
 
 ## Quick Reference
 
@@ -34,7 +38,7 @@ Search and retrieve academic papers from arXiv via their free REST API. No API k
 
 ## Searching Papers
 
-The API returns Atom XML. Parse with `grep`/`sed` or pipe through `python` for clean output.
+The API returns Atom XML. Use an XML parser for titles, authors, namespaces and versioned identifiers.
 
 ### Basic search
 
@@ -46,7 +50,8 @@ curl -s "https://export.arxiv.org/api/query?search_query=all:GRPO+reinforcement+
 
 ```bash
 curl -s "https://export.arxiv.org/api/query?search_query=all:GRPO+reinforcement+learning&max_results=5&sortBy=submittedDate&sortOrder=descending" | python -c "
-import sys, xml.etree.ElementTree as ET
+import sys
+from defusedxml import ElementTree as ET
 ns = {'a': 'http://www.w3.org/2005/Atom'}
 root = ET.parse(sys.stdin).getroot()
 for i, entry in enumerate(root.findall('a:entry', ns)):
@@ -126,7 +131,8 @@ After fetching metadata for a paper, generate a BibTeX entry:
 {% raw %}
 ```bash
 curl -s "https://export.arxiv.org/api/query?id_list=1706.03762" | python -c "
-import sys, xml.etree.ElementTree as ET
+import sys
+from defusedxml import ElementTree as ET
 ns = {'a': 'http://www.w3.org/2005/Atom', 'arxiv': 'http://arxiv.org/schemas/atom'}
 root = ET.parse(sys.stdin).getroot()
 entry = root.find('a:entry', ns)
@@ -136,7 +142,7 @@ authors = ' and '.join(a.find('a:name', ns).text for a in entry.findall('a:autho
 year = entry.find('a:published', ns).text[:4]
 raw_id = entry.find('a:id', ns).text.strip().split('/abs/')[-1]
 cat = entry.find('arxiv:primary_category', ns)
-primary = cat.get('term') if cat is not None else 'cs.LG'
+primary = cat.get('term') if cat is not None else None
 last_name = entry.find('a:author', ns).find('a:name', ns).text.split()[-1]
 print(f'@article{{{last_name}{year}_{raw_id.replace(\".\", \"\")},')
 print(f'  title     = {{{title}}},')
@@ -144,7 +150,7 @@ print(f'  author    = {{{authors}}},')
 print(f'  year      = {{{year}}},')
 print(f'  eprint    = {{{raw_id}}},')
 print(f'  archivePrefix = {{arXiv}},')
-print(f'  primaryClass  = {{{primary}}},')
+if primary: print(f'  primaryClass  = {{{primary}}},')
 print(f'  url       = {{https://arxiv.org/abs/{raw_id}}}')
 print('}')
 "

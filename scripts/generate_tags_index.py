@@ -3,32 +3,16 @@
 from __future__ import annotations
 
 import argparse
-import re
 from collections import defaultdict
 from pathlib import Path
 
+try:
+    from skill_metadata import parse_frontmatter, parse_tags
+except ModuleNotFoundError:
+    from scripts.skill_metadata import parse_frontmatter, parse_tags
+
+
 REPO_ROOT = Path(__file__).resolve().parents[1]
-
-
-def parse_frontmatter(text: str) -> dict:
-    """Extract frontmatter fields from SKILL.md content."""
-    m = re.match(r"^---\s*\n(.*?)\n---", text, re.DOTALL)
-    if not m:
-        return {}
-    fm = {}
-    for line in m.group(1).splitlines():
-        if ":" in line and not line.startswith((" ", "\t")):
-            key, _, val = line.partition(":")
-            key = key.strip()
-            val = val.strip().strip('"').strip("'")
-            fm[key] = val
-    return fm
-
-
-def parse_tags(val: str) -> list[str]:
-    """Parse tags from frontmatter value like '[k8s, devops, container]'."""
-    val = val.strip("[]")
-    return [t.strip().strip('"').strip("'") for t in val.split(",") if t.strip()]
 
 
 def main() -> None:

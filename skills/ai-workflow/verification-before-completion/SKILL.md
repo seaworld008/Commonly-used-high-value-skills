@@ -1,15 +1,15 @@
 ---
 name: verification-before-completion
-description: 'Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always'
+description: 'Verify a completion claim. Use when reporting a fix, passing checks or delivery and deciding which evidence still applies to the current revision and environment.'
 zh_description: "在宣告完成前核对当前代码的验证证据与适用范围。"
-version: "1.0.3"
+version: "1.0.4"
 author: "seaworld008"
 source: "github:obra/superpowers"
 source_url: "https://skills.sh/obra/superpowers/verification-before-completion"
 license: MIT
 tags: ["verification", "workflow", "quality-gate"]
 created_at: "2026-04-13"
-updated_at: "2026-11-17"
+updated_at: "2026-12-13"
 quality: 4
 complexity: "intermediate"
 ---

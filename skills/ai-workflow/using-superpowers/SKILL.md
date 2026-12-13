@@ -1,15 +1,15 @@
 ---
 name: using-superpowers
-description: Use when selecting relevant Superpowers workflow skills for a user-requested workflow or concrete development task that needs structured process guidance.
+description: 'Select a Superpowers workflow. Use when explicitly requested or when choosing among its planning, implementation, review and verification methods.'
 zh_description: "用于使用 Superpowers 工作流提升计划、执行和验证质量。"
-version: "1.0.9"
+version: "1.0.10"
 author: "seaworld008"
 source: "github:obra/superpowers"
 source_url: "https://github.com/obra/superpowers/blob/8ca22dba9a94f28898bbce59f2537ff4d87c747d/skills/using-superpowers/SKILL.md"
 license: MIT
 tags: ["skills", "workflow", "process"]
 created_at: "2026-04-13"
-updated_at: "2026-11-23"
+updated_at: "2026-12-13"
 quality: 4
 complexity: "intermediate"
 ---
@@ -35,7 +35,8 @@ A delegated task should use only the guidance required by its assigned scope.
 ```text
 Bug with uncertain cause -> systematic-debugging
 Clear multi-step implementation -> writing-plans or executing-plans
-Existing implementation with review request -> requesting-code-review
+Inspect a patch -> code-review-and-quality
+Prepare a reviewer handoff -> requesting-code-review
 Known small fix -> implement and run the relevant check
 ```
 
@@ -69,7 +70,8 @@ Distinguish static validation, model behavior evaluation, and runtime acceptance
 Prefer direct task execution over chains of meta-skills.
 Avoid having two skills own the same phase or require each other recursively.
 A suggested follow-up skill is an option, not a mandatory turn boundary.
-Only use subagents when supported and permitted by the host and task instructions.
+Use subagents only when supported and permitted by the host and user.
+Use the actual tool schema. A tool mapping is an example, not a configuration change.
 Give independent workers explicit ownership and verify the integrated result.
 Use sequential execution when delegation adds overhead or conflicts with shared state.
 

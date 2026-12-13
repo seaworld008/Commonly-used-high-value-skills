@@ -1,15 +1,15 @@
 ---
 name: azure-validate
-description: 'Validate Azure deployment readiness across project configuration, infrastructure plans, RBAC, and dependencies.'
+description: 'Validate an Azure deployment before execution. Use for azd preflight, Bicep what-if, Terraform plan review, identity checks and environment readiness.'
 zh_description: "部署前检查 Azure 项目配置、基础设施计划、权限和运行依赖。"
-version: "1.0.0"
+version: "1.0.1"
 author: "Microsoft"
 source: "github:microsoft/azure-skills"
 source_url: "https://github.com/microsoft/azure-skills/blob/2863dac2d3dfe067dfa7cee58fc202dc2044fe16/skills/azure-validate/SKILL.md"
 license: "MIT"
 tags: ["azure", "validation", "deployment"]
 created_at: "2026-12-08"
-updated_at: "2026-12-08"
+updated_at: "2026-12-13"
 quality: 2
 complexity: "intermediate"
 ---
@@ -57,6 +57,26 @@ explicitly record that check as unknown.
 ```bash
 az deployment group what-if --resource-group "<test-rg>" --template-file infra/main.bicep
 ```
+
+## Build a decision from a partial preflight
+
+A staging plan may parse successfully while replacing a database or
+leaving the application identity without access. Keep the intended
+changes and the evidence about their consequences together.
+
+| Check | Example result | Consequence |
+| --- | --- | --- |
+| Build | Package digest matches CI | Reuse for this exact artifact. |
+| Infrastructure diff | Stateful resource marked for replacement | Identify data owner, migration and recovery plan. |
+| Runtime identity | Cannot read the test dependency | Resolve the specific access gap before rollout. |
+| Regional quota | Read access missing | Report unknown capacity and the verification still needed. |
+
+Separate blockers from warnings and explain which step each prevents.
+Changing a parameter file invalidates the corresponding plan even when
+the application commit stays the same. Refresh that evidence before
+using it to justify deployment. Keep an assessment request read-only.
+
+When the plan replaces a stateful resource, record whether a recent restore test exists and which dataset it covered.
 
 ## Verify the result
 
