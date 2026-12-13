@@ -4,6 +4,8 @@
 
 本文件汇总各版本的主要变化。每个版本的完整说明见 [`docs/releases/`](./releases/)，逐条变更见 [CHANGELOG.md](../CHANGELOG.md)，发布包与校验文件见 [GitHub Releases](https://github.com/seaworld008/Commonly-used-high-value-skills/releases)。
 
+GitHub Releases 按发布时间保留最近 5 个已发布版本，包含预发布版。发布后[自动清理](https://github.com/seaworld008/Commonly-used-high-value-skills/actions/workflows/release-retention.yml)更早的 Release 和附件，保留草稿、Git 标签和仓库内的历史说明。
+
 ## 最新版本
 
 **v8.1.0 中英文技能搜索与全仓审查（2026-12-13）**。新增只读搜索，优化 75 个入口，保留全部 327 个技能。[发布说明](./releases/v8.1.0.md) · [选型指南](./maintenance-audit-2026-12-13.md)
