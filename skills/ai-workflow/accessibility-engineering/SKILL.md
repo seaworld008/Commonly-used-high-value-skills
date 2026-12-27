@@ -2,14 +2,14 @@
 name: accessibility-engineering
 description: 'Use when auditing existing UI for WCAG 2.2 AA conformance, running axe-core or pa11y, triaging accessibility findings, or verifying keyboard, focus, contrast, and screen-reader behavior before shipping.'
 zh_description: "对现有界面执行 WCAG 2.2 AA 无障碍审计，结合 axe-core/pa11y 自动检查与键盘、读屏和对比度人工验证并修复违规项。"
-version: "1.0.1"
+version: "1.0.2"
 author: "Addy Osmani"
 source: "https://github.com/addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/tree/main/skills/accessibility-engineering"
 license: MIT
 tags: [accessibility, a11y, wcag, axe-core, pa11y, frontend, auditing]
 created_at: "2026-11-23"
-updated_at: "2026-11-25"
+updated_at: "2026-12-27"
 quality: 4
 complexity: intermediate
 ---
@@ -19,6 +19,12 @@ complexity: intermediate
 ## Overview
 
 Accessibility is not a polish step — it's a legal requirement in many jurisdictions, an engineering quality standard, and a prerequisite for shipping. This skill audits existing interfaces, triages the findings, and remediates verified violations. The goal is WCAG 2.2 AA compliance supported by automated tools and manual testing.
+
+## Audit output
+
+For an automated audit, check each engine's status before reading totals.
+A tool failure or an invalid report is incomplete evidence. Keep the exit
+status and report path even if a different engine found zero issues.
 
 ## When to Use
 

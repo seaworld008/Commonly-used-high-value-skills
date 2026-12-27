@@ -2,14 +2,14 @@
 name: opencli-usage
 description: 'Use OpenCLI to discover and invoke website adapters, inspect command inputs, and read structured results from public or authorized Chrome sessions.'
 zh_description: "使用 OpenCLI 查找网站适配器、核对命令参数，并从公开页面或已授权的 Chrome 会话获取结构化结果。"
-version: "1.0.1"
+version: "1.0.2"
 author: "jackwener"
 source: "github:jackwener/opencli"
 source_url: "https://github.com/jackwener/opencli/blob/v2.0.3/skills/opencli-usage/SKILL.md"
 license: "Apache-2.0"
 tags: ["browser", "automation", "cli", "adapters", "structured-output"]
 created_at: "2026-12-08"
-updated_at: "2026-12-13"
+updated_at: "2026-12-27"
 quality: 3
 complexity: "intermediate"
 ---
@@ -30,7 +30,7 @@ runtime or authoring adapters, see [the upstream guidance](references/upstream.m
 
 ## 1. Verify the runtime
 
-Run `opencli --version` and compare with the reviewed CLI version, **2.1.0**.
+Run `opencli --version` and compare with the reviewed CLI version, **2.2.0**.
 The pinned npm package requires Node.js 20.18.1 or newer. Installing this skill
 only provides documentation. If the CLI is absent and the task authorizes
 acquisition, see the pinned package and Browser Bridge steps in
@@ -39,6 +39,11 @@ acquisition, see the pinned package and Browser Bridge steps in
 Start with discovery and help. A website adapter may run without Chrome or may
 use Browser Bridge and the site's existing login. Confirm its requirements
 before opening the browser. Use `opencli doctor` when the bridge fails to connect.
+
+Version 2.2.0 lists `auth status` and `auth refresh` separately. Checking
+login state does not authorize a refresh. Do not use legacy `plugin`
+subcommands absent from the installed help. Inspect `daemon status`
+before considering a restart that could interrupt other sessions.
 
 ## 2. Discover commands and inspect arguments
 
@@ -90,5 +95,5 @@ Close only the task-owned session when done. If the host or user has selected
 a different browser backend, keep its profile, tab and session controls.
 For a requested write, verify the account, destination and payload before
 executing and verify the resulting state afterward. Keep profile defaults,
-session refresh, plugin installation and adapter overrides within the user's
+session refresh and adapter overrides within the user's
 task scope.

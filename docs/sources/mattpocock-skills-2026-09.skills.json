@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/mattpocock/skills",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-12-27",
     "note": "Reviewed standalone adaptation of grill-me and its grilling dependency."
   },
   "official_references": [
@@ -26,7 +26,7 @@
         "repo": "mattpocock/skills",
         "path": "skills/productivity/grilling/SKILL.md",
         "ref": "v1.3.2",
-        "last_checked_at": "2026-11-17",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-17",
         "last_synced_commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
         "sync_mode": "monitor",
@@ -74,7 +74,7 @@
               "resolved_commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-17",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-17"
           }
         },

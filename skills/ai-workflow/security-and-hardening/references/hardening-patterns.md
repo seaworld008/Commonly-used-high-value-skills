@@ -81,7 +81,12 @@ app.patch('/api/tasks/:id', authenticate, async (req, res) => {
   }
 
   // Proceed with update
-  const updated = await taskService.update(req.params.id, req.body);
+  // Strict schema permits only editable fields and rejects empty patches.
+  const patch = EditableTaskFields.safeParse(req.body);
+  if (!patch.success) return res.status(422).json({ error: { code: 'INVALID_PATCH' } });
+  // Include owner in the write predicate to cover a concurrent transfer.
+  const updated = await taskService.updateOwned(task.id, req.user.id, patch.data);
+  if (!updated) return res.sendStatus(404);
   return res.json(updated);
 });
 ```

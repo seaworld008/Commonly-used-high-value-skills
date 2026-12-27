@@ -16,6 +16,11 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 
+try:
+    from registry_sources import directory_repo
+except ModuleNotFoundError:  # package-style import
+    from scripts.registry_sources import directory_repo
+
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_PR_BODY = "docs/sources/reports/curation-pr.md"
 DEFAULT_POLICY_PATH = "docs/sources/curation-policy.json"
@@ -238,6 +243,8 @@ def get_local_skill_names(skills_dir: Path) -> set[str]:
 
 def parse_repo_from_candidate(candidate: dict) -> str | None:
     source = candidate.get("source", "")
+    if candidate.get("source_key") == "skills_sh" or source.startswith("skills.sh"):
+        return directory_repo(candidate)
     match = re.search(r"\(([^)]+/[^)]+)\)", source)
     if match:
         return match.group(1)
@@ -278,9 +285,6 @@ def score_candidate(candidate: dict) -> tuple[int, list[str]]:
     if repo and repo in TRUSTED_SOURCE_SCORES:
         score += TRUSTED_SOURCE_SCORES[repo]
         reasons.append(f"trusted_source:{repo}")
-    elif source.startswith("skills.sh"):
-        score += 12
-        reasons.append("trusted_registry:skills.sh")
     elif source.startswith("GitHub"):
         score += 8
         reasons.append("trusted_registry:github")
@@ -351,6 +355,9 @@ def rank_discoveries(
             skipped.append({"name": name, "reason": "repo_only_not_skill"})
             continue
 
+        if (item.get("source_key") == "skills_sh" or item.get("source", "").startswith("skills.sh")) and not directory_repo(item):
+            skipped.append({"name": name, "reason": "unverified_registry_coordinates"})
+            continue
         allowed, reason, policy_bonus = evaluate_policy(item, policy)
         if not allowed:
             skipped.append({"name": name, "reason": reason, "source_repo": parse_repo_from_candidate(item)})

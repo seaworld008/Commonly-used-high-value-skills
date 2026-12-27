@@ -29,7 +29,7 @@ const allTasks = await db.tasks.findMany();
 const tasks = await db.tasks.findMany({
   take: 20,
   skip: (page - 1) * 20,
-  orderBy: { createdAt: 'desc' },
+  orderBy: [{ createdAt: 'desc' }, { id: 'desc' }], // stable tie-breaker
 });
 ```
 
@@ -231,8 +231,9 @@ app.use('/static', express.static('public', {
   immutable: true,        // Never revalidate (use content hashing in filenames)
 }));
 
-// Cache-Control for API responses
-res.set('Cache-Control', 'public, max-age=300'); // 5 minutes
+// A profile response must never enter a shared cache.
+res.set('Cache-Control', 'private, no-store');
+// Reserve public caching for explicitly shared, viewer-independent data.
 ```
 
 **Key design decides correctness.** Every input that changes the response belongs in the key: tenant, locale, permissions, feature flags. A key that omits the viewer is how one user's data gets served to another, and that ships as a performance win.

@@ -2,14 +2,14 @@
 name: setup-pre-commit
 description: Configure Husky and lint-staged. Use when adding fast pre-commit checks to JavaScript or TypeScript projects or debugging partially staged commits.
 zh_description: "为 JavaScript 或 TypeScript 仓库配置 Husky 和 lint-staged 提交前检查。"
-version: "1.0.1"
+version: "1.0.2"
 author: "Matt Pocock"
 source: "github:mattpocock/skills"
 source_url: "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/setup-pre-commit/SKILL.md"
 license: "MIT"
 tags: ["git-hooks", "husky", "lint-staged"]
 created_at: "2026-12-08"
-updated_at: "2026-12-13"
+updated_at: "2026-12-27"
 quality: 2
 complexity: "intermediate"
 ---
@@ -76,7 +76,9 @@ project's supported test path.
 Compare staged and unstaged diffs again after success and failure.
 Check existing hook path configuration before proposing changes.
 Avoid replacing a user's hooks or staging unrelated work as part of
-an installation test.
+an installation test. Never finish setup by staging the entire checkout.
+Check `git diff --cached --name-only` against the intended paths, then
+inspect the staged hunks. Leave pre-existing index entries untouched.
 
 ## Verify the result
 
@@ -86,6 +88,7 @@ an installation test.
 
 ## References
 
+- The [upstream removal](https://github.com/mattpocock/skills/blob/688f28b1fffc493a91d0d92f4a41ec1a8a853194/.changeset/remove-setup-pre-commit.md) explains why blanket staging was unsafe. This local adaptation retains the isolated verification procedure.
 - [Reviewed upstream](https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/misc/setup-pre-commit/SKILL.md) and [distribution license](LICENSE.upstream.txt).
 - [Husky documentation](https://typicode.github.io/husky/)
 - [lint-staged documentation](https://github.com/lint-staged/lint-staged)

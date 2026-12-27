@@ -2,14 +2,14 @@
 name: frontend-ui-engineering
 description: 'Build accessible, responsive interfaces and components with production UI states, project conventions, and browser validation.'
 zh_description: "实现可访问、响应式的前端界面和交互状态。"
-version: "1.0.6"
+version: "1.0.7"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "engineering", "frontend-ui-engineering", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-27"
 quality: 5
 complexity: advanced
 upstream_slug: frontend-ui-engineering
@@ -330,8 +330,10 @@ function useToggleTask() {
       return { previous };
     },
     onError: (_err, _taskId, context) => {
-      queryClient.setQueryData(['tasks'], context?.previous);
+      if (context?.previous !== undefined) queryClient.setQueryData(['tasks'], context.previous);
     },
+    // Reconcile both rollback and success against the authoritative list.
+    onSettled: () => queryClient.invalidateQueries({ queryKey: ['tasks'] }),
   });
 }
 ```

@@ -1185,7 +1185,7 @@
 | [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
 | [python-performance](skills/developer-engineering/python-performance) | developer-engineering | ★★★★☆ | Profile and optimize Python code using cProfile, memory profilers, and performan |
 | [actions-speedup](skills/engineering-workflow-automation/actions-speedup) | engineering-workflow-automation | ★★★★☆ | Use when diagnosing slow GitHub Actions CI, long PR check waits, or high runner  |
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Review existing CSS, WAAPI or Motion interactions for interrupted transitions, f |
 | [golang-performance](skills/developer-engineering/golang-performance) | developer-engineering | ★★★☆☆ | Use when optimizing Go hot paths, reducing heap allocations and GC pressure, or  |
 | [diagnosing-bugs](skills/ai-workflow/diagnosing-bugs) | ai-workflow | ★★☆☆☆ | Diagnose intermittent bugs. Use when a failure is hard to reproduce or a perform |
 
@@ -1198,7 +1198,7 @@
 | [accessibility-engineering](skills/ai-workflow/accessibility-engineering) | ai-workflow | ★★★★☆ | Use when auditing existing UI for WCAG 2.2 AA conformance, running axe-core or p |
 | [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
 | [shadcn](skills/developer-engineering/shadcn) | developer-engineering | ★★★★☆ | Use when adding, updating, debugging, or composing shadcn/ui components, registr |
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Review existing CSS, WAAPI or Motion interactions for interrupted transitions, f |
 | [ui-ux-pro-max](skills/product-design/ui-ux-pro-max) | product-design | ★★★★☆ | Front-end UI/UX design intelligence for creating, reviewing, and hardening polis |
 | [ios-design](skills/product-design/ios-design) | product-design | ★★☆☆☆ | Design native iOS flows. Use when a SwiftUI or UIKit screen needs navigation, ke |
 | [web-design-guidelines](skills/product-design/web-design-guidelines) | product-design | ★★☆☆☆ | Audit a web page against UI guidelines. Use for a file-level review of form beha |
@@ -1381,7 +1381,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [vercel-react-view-transitions](skills/developer-engineering/vercel-react-view-transitions) | developer-engineering | ★★★★☆ | Implement React ViewTransition animations, navigation transitions, transition ty |
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Review existing CSS, WAAPI or Motion interactions for interrupted transitions, f |
 | [live-panel](skills/multimodal-media/live-panel) | multimodal-media | ★★★☆☆ | Use when rendering animated system architecture diagrams or interactive status p |
 | [remotion-video](skills/multimodal-media/remotion-video) | multimodal-media | ★★★☆☆ | Use when creating or repairing a Remotion React video, composition, or render wh |
 
@@ -1662,7 +1662,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Review existing CSS, WAAPI or Motion interactions for interrupted transitions, f |
 | [grill-me](skills/task-understanding-decomposition/grill-me) | task-understanding-decomposition | ★★★☆☆ | Stress-test a plan, design, or decision when the user explicitly asks to be gril |
 | [ui-taste](skills/product-design/ui-taste) | product-design | ★★☆☆☆ | Review an existing screen for visual hierarchy. Use when a screenshot or prototy |
 
@@ -2008,7 +2008,7 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Review existing CSS, WAAPI or Motion interactions for interrupted transitions, f |
 
 ## debugging
 
@@ -2250,7 +2250,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Review existing CSS, WAAPI or Motion interactions for interrupted transitions, f |
 | [hyperframes-animation](skills/multimodal-media/hyperframes-animation) | multimodal-media | ★★☆☆☆ | Animate an existing HyperFrames composition. Use when adjusting keyframes, easin |
 
 ## nextjs
@@ -5629,7 +5629,7 @@
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Reviews UI animation and motion code against easing, sub-300ms duration, GPU-pro |
+| [review-animations](skills/product-design/review-animations) | product-design | ★★★★☆ | Review existing CSS, WAAPI or Motion interactions for interrupted transitions, f |
 
 ## user-modeling
 

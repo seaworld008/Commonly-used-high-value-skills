@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/ayghri/i-have-adhd",
-    "checked_at": "2026-12-13",
+    "checked_at": "2026-12-27",
     "note": "External skills registered by scripts/ingest_skill.py."
   },
   "official_references": [
@@ -44,7 +44,7 @@
         "repo": "ayghri/i-have-adhd",
         "path": "skills/i-have-adhd/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-12-13",
         "last_synced_commit": "658a9d0ff51e087300d864d8fa3569426337f997",
         "sync_mode": "monitor",
@@ -94,7 +94,7 @@
               "resolved_commit": "658a9d0ff51e087300d864d8fa3569426337f997",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-13",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-12-13"
           }
         }
@@ -137,9 +137,9 @@
         "repo": "prisma/skills",
         "path": "prisma-client-api/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
         "sync_mode": "monitor",
         "path_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366"
       },
@@ -206,7 +206,7 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+            "resolved_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
             "path_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
             "content_sha256": "3734299f65ebcc86bda9b6a2c5fa1da570d15674e69180f515ce3860eb1063bc",
             "license_checkpoint": {
@@ -214,11 +214,11 @@
               "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
               "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
               "spdx": "MIT",
-              "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+              "resolved_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13"
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27"
           }
         }
       ],
@@ -297,9 +297,9 @@
         "repo": "prisma/skills",
         "path": "prisma-upgrade-v7/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
         "sync_mode": "monitor",
         "path_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366"
       },
@@ -361,7 +361,7 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+            "resolved_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
             "path_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
             "content_sha256": "a0b1af07e4bcf784c77c04398da88ed62d631e0c5022b0a9e8b900091b4c23ee",
             "license_checkpoint": {
@@ -369,11 +369,11 @@
               "blob_sha": "cff9f2c6d509cccd360cc36634e193b7355dc322",
               "content_sha256": "03b4d243884e832289d7306e3bcc725ce5095834cc91e0be2b46f178eaafd973",
               "spdx": "MIT",
-              "resolved_commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+              "resolved_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13"
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27"
           }
         }
       ],
@@ -448,9 +448,9 @@
         "repo": "getsentry/skills",
         "path": "skills/security-model/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
         "sync_mode": "monitor",
         "path_commit": "2960faf806231e253302a410b9e97e7682aa8b64"
       },
@@ -515,7 +515,7 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+            "resolved_commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
             "path_commit": "2960faf806231e253302a410b9e97e7682aa8b64",
             "content_sha256": "2c674530ed927a2832136721019e7cb9e7e9d3a3aca3be76b5965208ca8a4d6d",
             "license_checkpoint": {
@@ -523,11 +523,11 @@
               "blob_sha": "753a6c03c60a9232405d05170bd3ad3cab49a1ef",
               "content_sha256": "96e78a9ce85795b117c8929887bdb78f88bf23f7b85a31f0872cde4dff7e92cd",
               "spdx": "Apache-2.0",
-              "resolved_commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+              "resolved_commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
               "api_spdx": "Apache-2.0"
             },
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13"
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27"
           }
         },
         {
@@ -693,7 +693,7 @@
         "repo": "shadcn-ui/ui",
         "path": "skills/shadcn/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-29",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-29",
         "last_synced_commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
         "sync_mode": "monitor",
@@ -836,7 +836,7 @@
               "resolved_commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-29",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-29"
           }
         },
@@ -1015,34 +1015,34 @@
       "normalized_slug": "review-animations",
       "status": "verified_in_repo",
       "repo_skill": "skills/product-design/review-animations/SKILL.md",
-      "source": "https://github.com/emilkowalski/skills/tree/main/skills/review-animations",
-      "notes": "2026-11-23: Curated from emilkowalski/skills (MIT). Removed Claude-specific disable-model-invocation and Initial Response stall, normalized bilingual frontmatter and triggers, and retained STANDARDS.md with clean links.",
+      "source": "https://github.com/emilkowalski/skills/tree/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/improve-animations",
+      "notes": "2026-11-23: Curated from emilkowalski/skills (MIT). Removed Claude-specific disable-model-invocation and Initial Response stall, normalized bilingual frontmatter and triggers, and retained STANDARDS.md with clean links. 2026-12-27: Upstream consolidated review into improve-animations. Track REVIEW.md and RULES.md, preserving local filenames and scoped interruption and trace checks.",
       "upstream": {
         "repo": "emilkowalski/skills",
-        "path": "skills/review-animations/SKILL.md",
+        "path": "skills/improve-animations/REVIEW.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
-        "path_commit": "5eb02f79fddaeb6599f0a7c793048022ea60c636"
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+        "path_commit": "2438e23603a7dd34d4e5740f905abcbe23145fd4"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
       "origins": [
         {
           "repo": "emilkowalski/skills",
-          "path": "skills/review-animations/SKILL.md",
+          "path": "skills/improve-animations/REVIEW.md",
           "license": "MIT",
           "sync_mode": "monitor",
           "artifacts": [
             {
-              "source": "skills/review-animations/SKILL.md",
+              "source": "skills/improve-animations/REVIEW.md",
               "target": "skills/product-design/review-animations/SKILL.md",
               "type": "file"
             },
             {
-              "source": "skills/review-animations/STANDARDS.md",
+              "source": "skills/improve-animations/RULES.md",
               "target": "skills/product-design/review-animations/STANDARDS.md",
               "type": "file"
             },
@@ -1055,17 +1055,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
-            "path_commit": "5eb02f79fddaeb6599f0a7c793048022ea60c636",
-            "content_sha256": "2da083d15ade08f3485b998abdab071949288d9ac524632dd751e81d543d85cc",
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13",
+            "resolved_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+            "path_commit": "2438e23603a7dd34d4e5740f905abcbe23145fd4",
+            "content_sha256": "39da1edb327a10c7787995e23be552f502a95d3c78e0ab0cc54f5800e37e2838",
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
               "content_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
               "spdx": "MIT",
-              "resolved_commit": "8191efe18fc813cc77854c0b7dc10960d18130fa",
+              "resolved_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
               "api_spdx": "MIT"
             }
           }
@@ -1080,13 +1080,13 @@
         },
         {
           "path": "skills/product-design/review-animations/SKILL.md",
-          "sha256": "2da083d15ade08f3485b998abdab071949288d9ac524632dd751e81d543d85cc",
+          "sha256": "39da1edb327a10c7787995e23be552f502a95d3c78e0ab0cc54f5800e37e2838",
           "owner": "review-animations",
           "mode": "100644"
         },
         {
           "path": "skills/product-design/review-animations/STANDARDS.md",
-          "sha256": "1a6468e8209e705755772806069044318568a1de62409165ebcd64342072c7b1",
+          "sha256": "8baf5f841c951a2808789d6d7057b478b78bd24e3bbd5c40cfacac72c7939c79",
           "owner": "review-animations",
           "mode": "100644"
         }
@@ -1104,10 +1104,10 @@
         "path": "skills/agents-sdk/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
-        "path_commit": "0e09df4cdbd66350c9d4d3b07e888fc58b3d229b"
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+        "path_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1232,17 +1232,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
-            "path_commit": "0e09df4cdbd66350c9d4d3b07e888fc58b3d229b",
-            "content_sha256": "33befa7f299458edfc35631f58e5418f0d11b74ef1217e77c93b6497d0f32540",
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13",
+            "resolved_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+            "path_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+            "content_sha256": "5393402af3b1d280eea6927078a746c28627de53a2e22c69e3dbd923e18a911d",
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
               "content_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
               "spdx": "Apache-2.0",
-              "resolved_commit": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+              "resolved_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
               "api_spdx": "Apache-2.0"
             }
           }
@@ -1257,7 +1257,7 @@
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/SKILL.md",
-          "sha256": "33befa7f299458edfc35631f58e5418f0d11b74ef1217e77c93b6497d0f32540",
+          "sha256": "5393402af3b1d280eea6927078a746c28627de53a2e22c69e3dbd923e18a911d",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
@@ -1269,13 +1269,13 @@
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/callable.md",
-          "sha256": "42e1c0496022b0cacd3647510d2ca3afc87159d825f7072089ccbaf2307c641a",
+          "sha256": "422e6587c8fd458942a1c0bc310cebca63195b7acfd4b8525e47d8815c027e2c",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/client-sdk.md",
-          "sha256": "efda15f0562b05832cc7017da1d3398764c1d4f125ea03f68df149e074c107e6",
+          "sha256": "fa5720b4a332e5d3c2c2d0cacfa28a767978537bc4d7d4c52ca91c0e30d28ad2",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
@@ -1287,25 +1287,25 @@
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/configuration.md",
-          "sha256": "4da1deb6c0f6e143b9bea5e048fa5de3b418f6b723912ad5c2b3434195f9991c",
+          "sha256": "a915d1737d1cf2d069d002cd1ad99b02ce51de3c5eb417d1ec8e16e636c998bf",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/durable-execution.md",
-          "sha256": "782a3e886707b363e53bf9e93b2c62b24d95500aade0fd65f13029bd46dee604",
+          "sha256": "ca48b1fdaa3f09267012bf4e62a9f5e6b2f8bb2dcd5240e5b406b9abe1e1aca4",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/email.md",
-          "sha256": "71eadd3631a7763dec0ce0b3d06316d1a70663e4cd1e16f8f8f5527d785d149d",
+          "sha256": "46949c59a96ba0ca072674d2bbcac067686c3b55a5ae073c1e61f5f5606d34f8",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/human-in-the-loop.md",
-          "sha256": "275aec5f411c94134c7841bb9f31f1c5a07a759ec9dda14df8d3ed4b96acee1a",
+          "sha256": "61c5d197067f5238ce06d2912b385cb979e53dee6f8963babf09e4ec42b1f390",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
@@ -1317,25 +1317,25 @@
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/observability.md",
-          "sha256": "34e33ba3343320254b80c729e3c87f9eb3efa0be554875b18571cbb7d3530695",
+          "sha256": "505bfe84e1afe7ec6132073eb1caf82770e8453d4a7dd57c1af0cf7c0e728f49",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/queue-retries.md",
-          "sha256": "966e7cbe309f46c7ed39f8a6e8fcd9beea0eeedc248a9005073a1266c188cf4d",
+          "sha256": "7df070c6e9521a32e599353d1aea3783702f2eec1648584145e899d33d5a73e3",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/routing.md",
-          "sha256": "a6d82c736eac8815c87b1d2203eec23e2d252f3de10d5c574c9d6e2a69c729d3",
+          "sha256": "87f1ca19cd4849996ce0bb050893b12ed963454c48ebfcc8cfd8eaee8f2b6b97",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/server-driven-messages.md",
-          "sha256": "fb12b6e818ee46a9a9ef8a78492d5d01d93ac6da01fa1da5e551bd44d91ce671",
+          "sha256": "a4d980f3a233f9e30f85def9960c81a6d44c2554662183d51b38ccae48ce3c01",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
@@ -1347,13 +1347,13 @@
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/state-scheduling.md",
-          "sha256": "76fca096c36f01b8c5420391de71bd22838bf0914adda303d384fecb99c79684",
+          "sha256": "2419a0d2263c97cde29b370f0ffd7e44bda4101d20747a42497630fd5fd8a62f",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/streaming-chat.md",
-          "sha256": "210ae4fafe0b4b553b98717c0df020a35d1ad2b9742e2083e406564200902174",
+          "sha256": "eba6e6e0e35e1e4f2ecdc119211dd59be1bfb41da38c01a3246cc58668e73d01",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
@@ -1365,19 +1365,19 @@
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/voice.md",
-          "sha256": "ef23a2e20cdce96f606008f29d2d77145e04b0c73491505e5d971ec130bbe05f",
+          "sha256": "8beef66cdc18a9117bcfd22cf42c7af3cb606e6639826b565c4c6a9a04f68f02",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/webhooks-push.md",
-          "sha256": "0ec967c03a5701d04505b1d1e47d056dcaf30c8326299a014b3e3e84ed4ed22f",
+          "sha256": "be803fac894dc3112ccd6bc667314a6e3860afe2034d6b0276f7fba4eacf4fe1",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         },
         {
           "path": "skills/deployment-platforms/cloudflare-agents-sdk/references/workflows.md",
-          "sha256": "0cdf5b5fd935f0986c8c1b61306e8294bfe9b710ca856428cfb45296ab181aec",
+          "sha256": "e073a081f0494d583f1ea380f6e75389131e198e2b11c44f623d9d50011687f2",
           "owner": "cloudflare-agents-sdk",
           "mode": "100644"
         }
@@ -1395,7 +1395,7 @@
         "path": "skills/ab-test-design/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-23",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-23",
         "last_synced_commit": "5e0534c97f29b82a5e2077000eb1cb8732f03296",
         "path_commit": "e0a46359dcd497e73f1f8a6e953b2e56fb59bef2"
@@ -1431,7 +1431,7 @@
             "resolved_commit": "5e0534c97f29b82a5e2077000eb1cb8732f03296",
             "path_commit": "e0a46359dcd497e73f1f8a6e953b2e56fb59bef2",
             "content_sha256": "d3fc525b5333378836fca2e3571101cc5efcad2f1eeddfec4e018e510510c343",
-            "last_checked_at": "2026-11-23",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-23",
             "license_checkpoint": {
               "path": "LICENSE",
@@ -1476,7 +1476,7 @@
         "repo": "yuwen-cool/actions-speedup",
         "path": "SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-29",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-29",
         "last_synced_commit": "58ff99879eb3644566889831caf056f016bb3888",
         "sync_mode": "monitor",
@@ -1613,7 +1613,7 @@
             "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
             "path_commit": "58ff99879eb3644566889831caf056f016bb3888",
             "content_sha256": "915741cba78ee73d70b982dc4c74a05245a9306f6e89f71154a7914aaebfb448",
-            "last_checked_at": "2026-11-29",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
@@ -1693,12 +1693,12 @@
       "upstream": {
         "repo": "jackwener/opencli",
         "path": "skills/opencli-usage/SKILL.md",
-        "ref": "v2.1.0",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "d836bf7c008268e3dced62210fd3189e207916a8",
+        "ref": "v2.2.0",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "b5f7624f6fe6b77e13ea64216cb700a00c59b48d",
         "sync_mode": "monitor",
-        "path_commit": "d726cd74ab0dae03157b179023d04829196a17e8"
+        "path_commit": "20fc328770716e4c79490e363462551104193649"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -1737,20 +1737,20 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v2.1.0",
-            "resolved_commit": "d836bf7c008268e3dced62210fd3189e207916a8",
-            "path_commit": "d726cd74ab0dae03157b179023d04829196a17e8",
-            "content_sha256": "ee71c4d8ba97e39eb8dee74156a9568d9b087fd99aa4bbcb95e332b5df2764ce",
+            "ref": "v2.2.0",
+            "resolved_commit": "b5f7624f6fe6b77e13ea64216cb700a00c59b48d",
+            "path_commit": "20fc328770716e4c79490e363462551104193649",
+            "content_sha256": "827fc9e8c9756735d28378eb6d58db65cb336955de81f9e71780c07289122e6e",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "99c20d97d3f195ad184af2a1aa32048f3cc7db1a",
               "content_sha256": "0210b8b66cf00358242cb921ba2be3a46dfe0190159b1b952388a3880ce1ff54",
               "spdx": "Apache-2.0",
-              "resolved_commit": "d836bf7c008268e3dced62210fd3189e207916a8",
+              "resolved_commit": "b5f7624f6fe6b77e13ea64216cb700a00c59b48d",
               "api_spdx": "Apache-2.0"
             },
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13"
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27"
           }
         },
         {
@@ -1786,13 +1786,13 @@
         {
           "path": "skills/engineering-workflow-automation/opencli-usage/SKILL.md",
           "owner": "opencli-usage",
-          "sha256": "ee71c4d8ba97e39eb8dee74156a9568d9b087fd99aa4bbcb95e332b5df2764ce",
+          "sha256": "827fc9e8c9756735d28378eb6d58db65cb336955de81f9e71780c07289122e6e",
           "mode": "100644"
         },
         {
           "path": "skills/engineering-workflow-automation/opencli-usage/references/upstream.md",
           "owner": "opencli-usage",
-          "sha256": "1c02247e1a8e415e91a526499ba82398b09472349e37035d57cf577dc35a4560",
+          "sha256": "4446defeee087e69aca7eb51e42d5334a566b9451759caeba9828cd40a86bd14",
           "mode": "100644"
         }
       ]
@@ -1957,6 +1957,41 @@
       "date": "2026-12-13",
       "method": "commit-aware-manual-monitor-review",
       "target": "prisma/skills@4d24bca610f6abe794a3f973c906d1fa0526a366",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "cloudflare/skills@632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "emilkowalski/skills@3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "getsentry/skills@6bc9c0e69772c3511c424a063e78f396566927dd",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "jackwener/opencli@b5f7624f6fe6b77e13ea64216cb700a00c59b48d",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "prisma/skills@2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
       "result": "success",
       "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }

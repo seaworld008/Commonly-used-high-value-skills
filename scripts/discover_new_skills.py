@@ -27,6 +27,11 @@ try:
 except ModuleNotFoundError:  # pragma: no cover - package-style unit import
     from scripts.provenance_v2 import atomic_write_json
 
+try:
+    from registry_sources import directory_repo
+except ModuleNotFoundError:  # package-style import
+    from scripts.registry_sources import directory_repo
+
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
 WATCHED_REPOS = [
@@ -400,15 +405,41 @@ def discover_from_watched_repos(token: str | None, source_health: dict[str, dict
         if not isinstance(info, dict):
             continue
 
-        search_url = f"https://api.github.com/search/code?q=filename:SKILL.md+repo:{repo}"
-        results = github_api_get(search_url, token, source_health)
-        if not isinstance(results, dict):
+        # Pin the commit before enumerating its tree. The importer resolves
+        # /commits/{ref}, so a tree object ID cannot be used in blob links.
+        branch = info.get("default_branch")
+        if not isinstance(branch, str) or not branch:
+            record_error(source_health, SOURCE_GITHUB, status_code=None,
+                         message=f"missing default branch for {repo}")
             continue
-
-        items = results.get("items", [])
+        base = f"https://api.github.com/repos/{repo}"
+        commit = github_api_get(
+            f"{base}/commits/{urllib.parse.quote(branch, safe='')}", token, source_health
+        )
+        if not isinstance(commit, dict):
+            continue
+        commit_sha = commit.get("sha")
+        if not isinstance(commit_sha, str) or not re.fullmatch(r"[0-9a-f]{40}", commit_sha):
+            record_error(source_health, SOURCE_GITHUB, status_code=None,
+                         message=f"invalid default branch commit for {repo}")
+            continue
+        tree = github_api_get(
+            f"{base}/git/trees/{commit_sha}?recursive=1", token, source_health
+        )
+        if not isinstance(tree, dict):
+            continue
+        if tree.get("truncated") or not isinstance(tree.get("tree"), list):
+            record_error(source_health, SOURCE_GITHUB, status_code=None,
+                         message=f"incomplete Git tree for {repo}")
+            continue
+        items = [
+            item for item in tree["tree"]
+            if item.get("type") == "blob" and item.get("mode") in {"100644", "100755"}
+            and item.get("path", "").endswith("/SKILL.md")
+        ]
         record_results(source_health, SOURCE_GITHUB, len(items))
         for item in items:
-            path = item.get("path", "")
+            path = item["path"]
             parts = Path(path).parts
             if len(parts) >= 2 and parts[-1] == "SKILL.md":
                 discoveries.append(
@@ -416,7 +447,7 @@ def discover_from_watched_repos(token: str | None, source_health: dict[str, dict
                         source_key=SOURCE_GITHUB,
                         name=parts[-2],
                         source=f"GitHub ({repo})",
-                        url=f"https://github.com/{repo}/blob/main/{path}",
+                        url=f"https://github.com/{repo}/blob/{commit_sha}/{urllib.parse.quote(path)}",
                         repo_stars=info.get("stargazers_count", 0),
                         description=info.get("description", ""),
                     )
@@ -524,7 +555,7 @@ def discover_from_skills_sh(keywords: list[str], source_health: dict[str, dict])
                 make_discovery(
                     source_key=SOURCE_SKILLS_SH,
                     name=match.group(2).strip(),
-                    source="skills.sh (scraped)",
+                    source=f"skills.sh ({skill_id.rpartition('/')[0]})",
                     url=f"https://skills.sh/{skill_id}",
                     repo_stars=installs,
                     description=f"Installs: {match.group(3)}",
@@ -623,6 +654,9 @@ def dedupe_discoveries(
             or not isinstance(url, str)
             or not url.startswith("https://")
         ):
+            continue
+        # Reject ambiguous registry coordinates before reserving a name.
+        if source_key == SOURCE_SKILLS_SH and not directory_repo(item):
             continue
         name_key = name.casefold()
         if name_key in local_keys or name_key in seen_names:

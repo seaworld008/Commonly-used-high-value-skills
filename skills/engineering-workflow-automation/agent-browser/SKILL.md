@@ -2,14 +2,14 @@
 name: agent-browser
 description: 'Automate authorized web workflows with the agent-browser CLI: task sessions, accessibility snapshots, element references, forms, extraction and browser verification. Load guidance matching the installed CLI version.'
 zh_description: "使用 agent-browser 的任务会话、可访问性快照和元素引用完成网页自动化，并按已安装版本加载操作指引。"
-version: "1.0.4"
+version: "1.0.5"
 author: "vercel-labs/agent-browser; local curators"
 source: "github:vercel-labs/agent-browser"
-source_url: "https://github.com/vercel-labs/agent-browser/tree/f0a98351ec920bd826b22c98dacf8414f04b9832/skill-data/core"
+source_url: "https://github.com/vercel-labs/agent-browser/tree/d0f06133e8e30f699c6ac7d435e4dd04c899beea/skill-data/core"
 license: "Apache-2.0"
 tags: ["browser", "cdp", "automation"]
 created_at: "2026-10-12"
-updated_at: "2026-11-29"
+updated_at: "2026-12-27"
 quality: 4
 complexity: "advanced"
 ---
@@ -25,7 +25,7 @@ their tools and reference identifiers are different from this CLI's commands.
 
 ## Version and capability discovery
 
-The offline reference set is reviewed against **agent-browser 0.45.0**
+The offline reference set is reviewed against **agent-browser 0.45.1**
 (Node >=22 for its npm distribution). Its version is independent of this skill's
 local patch version. Before a browser operation, check the installed CLI:
 
@@ -47,10 +47,23 @@ Use `--full` only when all references/templates are needed. If a standalone
 binary reports missing skill data, check its packaged `skill-data` or
 `AGENT_BROWSER_SKILLS_DIR`; the discovery stub alone is not that data.
 The bundled [upstream core](references/upstream-core.md) and
-[command reference](references/commands.md) are offline 0.45.0 references,
+[command reference](references/commands.md) are offline 0.45.1 references,
 not evidence that an older executable supports every command.
 Loading this skill does not install a CLI or browser. Reuse installation
 authorization if the actual task requires acquiring a compatible runner.
+
+## Verify state after an action
+
+For a changing page, try `agent-browser --session task-example --observe --json click @e1`
+using a ref from the current snapshot. Read the command status separately from
+`data.observation`. A full snapshot, delta or unchanged result describes the
+capture. A skipped or failed capture calls for a fresh check, never a blind
+second submission. Confirm the business outcome, especially after a timeout.
+
+On CDP a back/forward cache restore may keep valid refs. A replaced node
+can still go stale. Reacquire a snapshot before acting on an ambiguous ref.
+Safari, iOS and Ladybird can also expose refs on WebDriver Classic. Discover
+the available driver and version before assuming parity with Chromium.
 
 ## Task sessions
 

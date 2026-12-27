@@ -110,3 +110,16 @@ python scripts/sync_all_upstream_skills.py
 - [Playwright MCP 0.0.87](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87) 的默认工具清单有 25 项。核对了扩展会话、显式共享、网络能力和快照版本。合成页的搜索返回父节点和按钮，点击父节点后界面状态未变，按角色及名称选择按钮后快照由 r1 更新为 r2。MCP 初始化返回的引擎标识与 npm 包版本分开记录。
 - agent-browser 0.45.0 保持稳定版。默认分支中的观察参数、差异快照和后端变化继续监控。Google Modern Web Guidance 分发版为 1.0.4，作者库更新了表单评分控件、非矩形样式与评测工具。本地未复制指南语料。
 - 重新运行在线检查，7 项均与审阅基线一致。实测使用本地合成数据，未替换个人浏览器配置或宿主插件。
+
+## 本次审阅（2026-12-27）
+
+| 稳定版本 | 本机验证与适配 |
+| --- | --- |
+| [agent-browser 0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1) | 对照 npm 与 Git 树逐文件校验核心资料，保留本地会话模板。用专属会话、交互快照和 `--observe --json` 点击按钮，检查返回的观察数据并再次读取按钮。 |
+| [Chrome DevTools MCP 1.17.0](https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0) | 默认清单 38 项。实测 `take_snapshot` 拒绝旧 `selector`，使用数字 `pageId` 获取 UID、点击并核验状态。自定义轨道与整窗录制只核对了参数，未录屏。 |
+| [Playwright MCP 0.0.88](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88) | 默认清单 25 项。在隔离上下文中按按钮 ref 点击，确认快照 r1 → r2。区分客户端输出子目录与共享追踪路径，未模拟崩溃。 |
+| [Modern Web Guidance 1.0.5](https://github.com/GoogleChrome/modern-web-guidance/releases/tag/v1.0.5) | 试跑分类、搜索和检索，验证 `rating`、`element-shape`。审查作者库的表单、样式及示例变化，未分发指南正文。 |
+
+四个运行时均在临时目录验证。网页使用本机回环地址与合成数据，
+未连接用户的登录会话。浏览器基础检查覆盖 7 个目标，复查均为 `current`。
+宿主内置工具仍以实际提供的接口为准，本次没有更新客户端应用。

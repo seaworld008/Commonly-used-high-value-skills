@@ -2,14 +2,14 @@
 name: test-driven-development
 description: Develop testable logic or fix behavioral bugs with focused regression tests and a red-green-refactor loop where it provides useful evidence.
 zh_description: "通过聚焦的回归测试验证业务逻辑和缺陷修复。"
-version: "1.0.5"
+version: "1.0.6"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/test-driven-development/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "engineering", "test-driven-development", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-27"
 quality: 5
 complexity: advanced
 upstream_slug: test-driven-development
@@ -125,7 +125,7 @@ Bug report arrives
   Test PASSES (proving the fix works)
        │
        ▼
-  Run full test suite (no regressions)
+  Run the regression checks required at this stage by the repository
 ```
 
 **Example:**
@@ -403,7 +403,7 @@ For JavaScript/TypeScript testing patterns illustrating these principles — Jes
 After completing any implementation:
 
 - [ ] Every new behavior has a corresponding test
-- [ ] The full suite passes, run with the repository's own test command (`npm test`, `./gradlew test`, `pytest`, `go test ./...`, ...)
+- [ ] Use the repository’s documented commands. Run the full suite when due and identify any checks deferred to CI with their status.
 - [ ] Bug fixes include a reproduction test that failed before the fix
 - [ ] Test names describe the behavior being verified
 - [ ] No tests were skipped or disabled

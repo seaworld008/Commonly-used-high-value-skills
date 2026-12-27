@@ -2,14 +2,14 @@
 name: api-and-interface-design
 description: 'Design REST/GraphQL APIs, module interfaces, and type contracts when creating endpoints or changing public boundaries.'
 zh_description: "设计稳定的 API、模块接口和类型契约。"
-version: "1.0.6"
+version: "1.0.7"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/api-and-interface-design/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "api-and-interface-design", "engineering", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-27"
 quality: 5
 complexity: advanced
 upstream_slug: api-and-interface-design
@@ -198,7 +198,15 @@ try {
   if (isUniqueViolation(e)) return replayOrReject(key);
   throw e;
 }
-const result = await chargeCard(amount);
+let result;
+try {
+  result = await chargeCard(amount, { idempotencyKey: key });
+} catch (error) {
+  if (!isDefinitiveDecline(error)) throw error; // reconcile unknown outcomes first
+  const response = declineResponse(error);
+  await db.update({ key, state: 'failed', response });
+  return response;
+}
 await db.update({ key, state: 'succeeded', response: result });
 ```
 

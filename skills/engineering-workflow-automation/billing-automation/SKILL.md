@@ -2,14 +2,14 @@
 name: billing-automation
 description: 'Build automated billing systems for recurring payments, invoicing, subscription lifecycle, and dunning management. Use when implementing subscription billing, automating invoicing, or managing recurring payment systems.'
 zh_description: "用于构建订阅计费、自动开票、续费生命周期和催收管理流程。"
-version: "1.0.2"
+version: "1.0.3"
 author: "seaworld008"
 source: "github:wshobson/agents"
 source_url: "https://github.com/wshobson/agents/blob/156b7a5e7a8b93642628a339ee4039c925b34c7f/plugins/payment-processing/skills/billing-automation/SKILL.md"
 license: MIT
 tags: ["automation", "billing", "workflow"]
 created_at: "2026-05-28"
-updated_at: "2026-11-17"
+updated_at: "2026-12-27"
 quality: 3
 complexity: "intermediate"
 ---
@@ -17,6 +17,12 @@ complexity: "intermediate"
 # Billing Automation
 
 Master automated billing systems including recurring billing, invoice generation, dunning management, proration, and tax calculation.
+
+For calendar subscriptions, retain the original billing day across short
+months. Test January 31 → February 28 → March 31, leap years, canceled
+trials and delayed renewals. Apply a recovered invoice exactly once.
+Use the provider’s contract for timezone, rounding and proration.
+The examples use simulated services and must not charge a live account.
 
 ## When to Use This Skill
 

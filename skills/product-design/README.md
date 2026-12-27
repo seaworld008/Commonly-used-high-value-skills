@@ -26,7 +26,7 @@
 | `product-manager-toolkit` | 开展需求优先级排序、用户研究和产品需求文档编写。 | [目录](./product-manager-toolkit/) | [SKILL.md](./product-manager-toolkit/SKILL.md) |
 | `product-strategist` | 制定产品愿景、目标、市场分析和团队发展策略。 | [目录](./product-strategist/) | [SKILL.md](./product-strategist/SKILL.md) |
 | `researcher` | 设计用户访谈、样本招募、调研问卷和定性分析方法，审查研究伦理。 | [目录](./researcher/) | [SKILL.md](./researcher/SKILL.md) |
-| `review-animations` | 按高精度交互动效标准审查 CSS 过渡、关键帧与 Motion 动画代码（缓动曲线、300ms 时长上限、GPU 属性、可中断性与无障碍降级）。 | [目录](./review-animations/) | [SKILL.md](./review-animations/SKILL.md) |
+| `review-animations` | 审查或修复已有界面动效，定位掉帧、反向跳变、重复点击失效和减少动态效果设置未生效的问题。 | [目录](./review-animations/) | [SKILL.md](./review-animations/SKILL.md) |
 | `saas-scaffolder` | 用于依据已验证产品需求搭建可演进的 SaaS 垂直切片，并覆盖鉴权、租户、计费、监控和验收。 | [目录](./saas-scaffolder/) | [SKILL.md](./saas-scaffolder/SKILL.md) |
 | `trace` | 分析会话回放或行为日志时使用：行为模式、挫败信号、用户旅程和体验异常。 | [目录](./trace/) | [SKILL.md](./trace/SKILL.md) |
 | `ui-design-system` | 创建和维护设计变量、组件规范及开发交接资料。 | [目录](./ui-design-system/) | [SKILL.md](./ui-design-system/SKILL.md) |

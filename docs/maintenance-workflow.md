@@ -113,3 +113,15 @@ python scripts/generate_changelog.py --preserve-history --archive-tag v2.2.0 --s
 ```
 
 删除公开的技能名称或路径属于破坏性变更，发布时提高主版本，并列出可用替代入口。
+
+### 候选来源复核
+
+观察列表通过 GitHub 默认分支的递归树查找普通文件。截断树会记录错误，
+不要把不完整的列表当成全量结果。skills.sh 候选在按名称去重前核对
+`owner/repo/skill` 与来源、名称的一致性。没有对应仓库坐标的目录条目
+不进入自动筛选，仍可单独核验发布者的官方网站和授权。
+
+同名仓库、外观相似的账号和虚高的安装数仍可能通过格式检查。
+参照 [JFrog 的目录滥用分析](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)，
+对照维护者的官方仓库、固定提交、完整许可及脚本行为核实候选。
+安装计数只作热度线索，不能替代人工审阅。

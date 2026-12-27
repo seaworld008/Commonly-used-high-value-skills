@@ -172,3 +172,61 @@ def test_arxiv_rejects_unusable_feeds(monkeypatch):
         monkeypatch.setattr(module.urllib.request, "urlopen", lambda *a, **k: BytesIO(payload))
         with pytest.raises(error):
             module.search(query="fixture")
+
+
+def test_arxiv_metadata_matches_requested_versions_and_detects_partial_results(monkeypatch, capsys):
+    from io import BytesIO
+    from urllib.parse import parse_qs, urlsplit
+
+    module = module_at(skill_dir("arxiv") / "scripts/search_arxiv.py")
+    payload = b'''<feed xmlns="http://www.w3.org/2005/Atom"><entry>
+    <id>http://arxiv.org/abs/solv-int/9901001v3</id><title>Fixture
+    paper</title><published>1999-01-01T00:00:00Z</published>
+    <author><name>First Author</name></author></entry></feed>'''
+
+    def fetch(request, **kwargs):
+        params = parse_qs(urlsplit(request.full_url).query)
+        assert params["max_results"] == ["2"]
+        assert params["id_list"] == ["solv-int/9901001,solv-int/9901001v2"]
+        return BytesIO(payload)
+
+    monkeypatch.setattr(module.urllib.request, "urlopen", fetch)
+    with pytest.raises(ValueError, match="^Missing arXiv IDs: solv-int/9901001v2$"):
+        module.search(ids="solv-int/9901001, solv-int/9901001v2", metadata=True)
+    assert json.loads(capsys.readouterr().out) == {
+        "id": "solv-int/9901001v3", "title": "Fixture paper",
+        "first_author": "First Author", "published": "1999-01-01",
+    }
+
+
+def test_arxiv_metadata_rejects_error_entries(monkeypatch):
+    from io import BytesIO
+
+    module = module_at(skill_dir("arxiv") / "scripts/search_arxiv.py")
+    payload = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Error</title></entry></feed>'
+    monkeypatch.setattr(module.urllib.request, "urlopen", lambda *a, **kw: BytesIO(payload))
+    with pytest.raises(ValueError, match="incomplete"):
+        module.search(query="test", metadata=True)
+
+
+@pytest.mark.skipif(sys.platform == "win32", reason="POSIX shell script")
+def test_a11y_preserves_quoted_temporary_paths(tmp_path):
+    import os
+
+    work = tmp_path / "reviewer's reports"
+    work.mkdir()
+    stub = tmp_path / "npx"
+    stub.write_text("""#!/bin/sh
+case "$2" in
+  @axe-core/*) printf '[{"violations":[]}]' > "$5/axe-report.json" ;;
+  pa11y@*) printf '[]' ;;
+  *) exit 1 ;;
+esac
+""")
+    stub.chmod(0o755)
+    script = skill_dir("accessibility-engineering") / "scripts/audit-a11y.sh"
+    env = dict(os.environ, TMPDIR=str(work), PATH=str(tmp_path) + os.pathsep + os.environ["PATH"])
+    args = ["bash", str(script), "url", "https://example.invalid"]
+    result = subprocess.run(args + ["--json"], env=env, text=True, capture_output=True, check=True)
+    assert [tool["status"] for tool in json.loads(result.stdout)["tools"]] == ["completed"] * 2
+    assert "Accessibility Audit Results" in subprocess.check_output(args, env=env, text=True)
