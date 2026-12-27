@@ -231,14 +231,16 @@ def test_ambiguous_registry_results_cannot_shadow_catalog_entries():
 def test_watched_repo_resolves_default_branch_and_rejects_partial_trees(monkeypatch):
     module = load_module()
     monkeypatch.setattr(module, "WATCHED_REPOS", ["org/repo"])
-    tree = {"sha": "a" * 40, "tree": [
+    tree = {"sha": "b" * 40, "tree": [
         {"type": "blob", "mode": "100644", "path": "a b/build/SKILL.md"},
         {"type": "blob", "mode": "120000", "path": "redirect/SKILL.md"},
     ]}
     def get(url, *_):
         if url.endswith("/org/repo"):
             return {"default_branch": "release/one"}
-        assert url.endswith("/git/trees/release%2Fone?recursive=1")
+        if url.endswith("/commits/release%2Fone"):
+            return {"sha": "a" * 40}
+        assert url.endswith("/git/trees/" + "a" * 40 + "?recursive=1")
         return tree
     monkeypatch.setattr(module, "github_api_get", get)
     health = module.new_source_health()

@@ -405,18 +405,30 @@ def discover_from_watched_repos(token: str | None, source_health: dict[str, dict
         if not isinstance(info, dict):
             continue
 
-        # Code search is rate limited and returns only one page. Walk the
-        # actual default branch and bind the result to the returned tree SHA.
-        branch = urllib.parse.quote(info["default_branch"], safe="")
+        # Pin the commit before enumerating its tree. The importer resolves
+        # /commits/{ref}, so a tree object ID cannot be used in blob links.
+        branch = info.get("default_branch")
+        if not isinstance(branch, str) or not branch:
+            record_error(source_health, SOURCE_GITHUB, status_code=None,
+                         message=f"missing default branch for {repo}")
+            continue
+        base = f"https://api.github.com/repos/{repo}"
+        commit = github_api_get(
+            f"{base}/commits/{urllib.parse.quote(branch, safe='')}", token, source_health
+        )
+        if not isinstance(commit, dict):
+            continue
+        commit_sha = commit.get("sha")
+        if not isinstance(commit_sha, str) or not re.fullmatch(r"[0-9a-f]{40}", commit_sha):
+            record_error(source_health, SOURCE_GITHUB, status_code=None,
+                         message=f"invalid default branch commit for {repo}")
+            continue
         tree = github_api_get(
-            f"https://api.github.com/repos/{repo}/git/trees/{branch}?recursive=1",
-            token, source_health,
+            f"{base}/git/trees/{commit_sha}?recursive=1", token, source_health
         )
         if not isinstance(tree, dict):
             continue
-        if tree.get("truncated") or not isinstance(tree.get("tree"), list) or not re.fullmatch(
-            r"[0-9a-f]{40}", str(tree.get("sha", ""))
-        ):
+        if tree.get("truncated") or not isinstance(tree.get("tree"), list):
             record_error(source_health, SOURCE_GITHUB, status_code=None,
                          message=f"incomplete Git tree for {repo}")
             continue
@@ -435,7 +447,7 @@ def discover_from_watched_repos(token: str | None, source_health: dict[str, dict
                         source_key=SOURCE_GITHUB,
                         name=parts[-2],
                         source=f"GitHub ({repo})",
-                        url=f"https://github.com/{repo}/blob/{tree['sha']}/{urllib.parse.quote(path)}",
+                        url=f"https://github.com/{repo}/blob/{commit_sha}/{urllib.parse.quote(path)}",
                         repo_stars=info.get("stargazers_count", 0),
                         description=info.get("description", ""),
                     )
