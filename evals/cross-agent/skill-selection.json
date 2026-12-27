@@ -23,5 +23,10 @@
   {"query":"飞书多维表格","prompt":"列出飞书多维表格的记录字段和视图。","expected":"lark-base","avoid":"lark-sheets"},
   {"query":"飞书电子表格","prompt":"在飞书电子表格中查找引用了空单元格的公式。","expected":"lark-sheets","avoid":"lark-base"},
   {"query":"Lark Wiki","prompt":"List the child nodes and permissions of this Lark Wiki space.","expected":"lark-wiki","avoid":"lark-doc"},
-  {"query":"Lark Docx","prompt":"Edit the body of this Lark Wiki page without moving the node.","expected":"lark-doc","avoid":"lark-wiki"}
+  {"query":"Lark Docx","prompt":"Edit the body of this Lark Wiki page without moving the node.","expected":"lark-doc","avoid":"lark-wiki"},
+  {"query":"Azure 账单","prompt":"同样七天，Azure 账单为什么多了 52 元？按用量和有效单价拆开。","expected":"azure-cost","avoid":"azure-kusto"},
+  {"query":"Swift 并发","prompt":"Swift 并发下第二次搜索先完成，如何防止结果被旧请求覆盖？","expected":"write-swift","avoid":"ios-design"},
+  {"query":"Durable Objects alarms","prompt":"Review the pending alarm queue for our Cloudflare Durable Objects seat reservations.","expected":"durable-objects","avoid":"cloudflare-agents-sdk"},
+  {"query":"Firestore 游标","prompt":"Firestore 游标分页时同一时间戳的记录丢了，如何复现？","expected":"firebase-firestore","avoid":"firebase-security-rules-auditor"},
+  {"query":"动效 掉帧","prompt":"打开抽屉后立刻反向滑动会跳变，帮我定位动效掉帧问题。","expected":"review-animations","avoid":"hyperframes-animation"}
 ]

@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-06-08",
-  "total_skills": 327,
+  "total_skills": 331,
   "total_categories": 16,
   "categories": [
     {
       "name": "developer-engineering",
-      "count": 58
+      "count": 60
     },
     {
       "name": "ai-workflow",
@@ -22,7 +22,7 @@
     },
     {
       "name": "devops-sre",
-      "count": 20
+      "count": 21
     },
     {
       "name": "product-design",
@@ -53,12 +53,12 @@
       "count": 13
     },
     {
-      "name": "operations-general",
+      "name": "deployment-platforms",
       "count": 11
     },
     {
-      "name": "deployment-platforms",
-      "count": 10
+      "name": "operations-general",
+      "count": 11
     },
     {
       "name": "openclaw-memory-and-safety",
@@ -1657,6 +1657,29 @@
       "path": "skills/deployment-platforms/cloudflare-deploy/SKILL.md"
     },
     {
+      "name": "durable-objects",
+      "category": "deployment-platforms",
+      "description": "Use when designing or debugging Cloudflare Durable Objects for stateful Workers, per-key coordination, SQLite storage, alarms and WebSocket recovery.",
+      "zh_description": "为 Cloudflare Durable Objects 设计状态分区、幂等写入、定时唤醒和连接恢复。",
+      "explicit_invocation": false,
+      "version": "1.0.0",
+      "author": "Cloudflare and local curators",
+      "source": "github:cloudflare/skills",
+      "source_url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects/SKILL.md",
+      "tags": [
+        "cloudflare",
+        "workers",
+        "coordination",
+        "alarms"
+      ],
+      "quality": 4,
+      "complexity": "intermediate",
+      "created_at": "2026-12-27",
+      "updated_at": "2026-12-27",
+      "line_count": 132,
+      "path": "skills/deployment-platforms/durable-objects/SKILL.md"
+    },
+    {
       "name": "netlify-deploy",
       "category": "deployment-platforms",
       "description": "Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.",
@@ -2077,6 +2100,29 @@
       "updated_at": "2026-11-17",
       "line_count": 166,
       "path": "skills/developer-engineering/docker-expert/SKILL.md"
+    },
+    {
+      "name": "firebase-firestore",
+      "category": "developer-engineering",
+      "description": "Use when modeling Firebase Cloud Firestore documents or diagnosing missing query results, cursor pagination, compound indexes and transaction retries.",
+      "zh_description": "设计 Firestore 文档与查询，排查游标分页遗漏、复合索引、事务重试和模拟器差异。",
+      "explicit_invocation": false,
+      "version": "1.0.0",
+      "author": "Google LLC and local curators",
+      "source": "github:firebase/agent-skills",
+      "source_url": "https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-firestore/SKILL.md",
+      "tags": [
+        "firebase",
+        "firestore",
+        "pagination",
+        "transactions"
+      ],
+      "quality": 4,
+      "complexity": "intermediate",
+      "created_at": "2026-12-27",
+      "updated_at": "2026-12-27",
+      "line_count": 124,
+      "path": "skills/developer-engineering/firebase-firestore/SKILL.md"
     },
     {
       "name": "frontend-design",
@@ -3111,6 +3157,29 @@
       "path": "skills/developer-engineering/webapp-testing/SKILL.md"
     },
     {
+      "name": "write-swift",
+      "category": "developer-engineering",
+      "description": "Write or migrate Swift code. Use when diagnosing Swift 6 concurrency errors, actor reentrancy, Sendable boundaries, stale async results and ownership issues.",
+      "zh_description": "编写和迁移 Swift 代码，排查 Swift 并发、Actor 隔离、旧请求覆盖与对象生命周期问题。",
+      "explicit_invocation": false,
+      "version": "1.0.0",
+      "author": "Emil Kowalski and local curators",
+      "source": "github:emilkowalski/skills",
+      "source_url": "https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/write-swift/SKILL.md",
+      "tags": [
+        "swift",
+        "concurrency",
+        "sendable",
+        "actor"
+      ],
+      "quality": 4,
+      "complexity": "intermediate",
+      "created_at": "2026-12-27",
+      "updated_at": "2026-12-27",
+      "line_count": 125,
+      "path": "skills/developer-engineering/write-swift/SKILL.md"
+    },
+    {
       "name": "azure-cloud-migrate",
       "category": "devops-sre",
       "description": "Plan migration to Azure. Use when moving an on-premises or other cloud workload and assessing dependencies, data transfer, cutover or rollback.",
@@ -3131,6 +3200,29 @@
       "updated_at": "2026-12-13",
       "line_count": 93,
       "path": "skills/devops-sre/azure-cloud-migrate/SKILL.md"
+    },
+    {
+      "name": "azure-cost",
+      "category": "devops-sre",
+      "description": "Analyze historical Azure spend. Use when comparing bills or explaining cost changes by resource, meter, quantity and effective rate.",
+      "zh_description": "分析 Azure 账单变化，按资源、计量项、用量和单价核对成本差额。",
+      "explicit_invocation": false,
+      "version": "1.0.0",
+      "author": "Microsoft and local curators",
+      "source": "github:microsoft/azure-skills",
+      "source_url": "https://github.com/microsoft/azure-skills/blob/c41c3addb1be8594bdc092ec192dfbafcfa67994/.github/plugins/azure-cost/skills/cost-analysis/SKILL.md",
+      "tags": [
+        "azure",
+        "cost",
+        "billing",
+        "finops"
+      ],
+      "quality": 4,
+      "complexity": "intermediate",
+      "created_at": "2026-12-27",
+      "updated_at": "2026-12-27",
+      "line_count": 125,
+      "path": "skills/devops-sre/azure-cost/SKILL.md"
     },
     {
       "name": "azure-diagnostics",

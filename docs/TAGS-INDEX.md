@@ -1,6 +1,6 @@
 # Tags Index
 
-> Auto-generated from 1255 skill-tag mappings across 572 tags.
+> Auto-generated from 1271 skill-tag mappings across 582 tags.
 > Last updated: see git log.
 
 ## Quick Navigation
@@ -17,9 +17,9 @@
 - [`design`](#design) (16)
 - [`finance`](#finance) (16)
 - [`automation`](#automation) (15)
+- [`azure`](#azure) (15)
 - [`growth`](#growth) (15)
 - [`planning`](#planning) (15)
-- [`azure`](#azure) (14)
 - [`marketing`](#marketing) (13)
 - [`sre`](#sre) (13)
 - [`devops`](#devops) (12)
@@ -47,6 +47,7 @@
 - [`best`](#best) (4)
 - [`builder`](#builder) (4)
 - [`ci`](#ci) (4)
+- [`cloudflare`](#cloudflare) (4)
 - [`cve`](#cve) (4)
 - [`deploy`](#deploy) (4)
 - [`docs`](#docs) (4)
@@ -61,12 +62,12 @@
 - [`skill`](#skill) (4)
 - [`skills`](#skills) (4)
 - [`tools`](#tools) (4)
+- [`transactions`](#transactions) (4)
 - [`video`](#video) (4)
 - [`vulnerability-scanning`](#vulnerability-scanning) (4)
 - [`web`](#web) (4)
 - [`appsec`](#appsec) (3)
 - [`browser`](#browser) (3)
-- [`cloudflare`](#cloudflare) (3)
 - [`creator`](#creator) (3)
 - [`design-review`](#design-review) (3)
 - [`generator`](#generator) (3)
@@ -85,7 +86,6 @@
 - [`social-media`](#social-media) (3)
 - [`supply-chain`](#supply-chain) (3)
 - [`system`](#system) (3)
-- [`transactions`](#transactions) (3)
 - [`twitter`](#twitter) (3)
 - [`validation`](#validation) (3)
 - [`vercel`](#vercel) (3)
@@ -97,6 +97,7 @@
 - [`application-security`](#application-security) (2)
 - [`auditor`](#auditor) (2)
 - [`authorization`](#authorization) (2)
+- [`billing`](#billing) (2)
 - [`checker`](#checker) (2)
 - [`code-scanning`](#code-scanning) (2)
 - [`codebase`](#codebase) (2)
@@ -113,6 +114,8 @@
 - [`evaluation`](#evaluation) (2)
 - [`figma`](#figma) (2)
 - [`financial`](#financial) (2)
+- [`firebase`](#firebase) (2)
+- [`firestore`](#firestore) (2)
 - [`gateway`](#gateway) (2)
 - [`git`](#git) (2)
 - [`graphify`](#graphify) (2)
@@ -162,6 +165,7 @@
 - [`ab-testing`](#ab-testing) (1)
 - [`academic`](#academic) (1)
 - [`acquisition`](#acquisition) (1)
+- [`actor`](#actor) (1)
 - [`adapters`](#adapters) (1)
 - [`address`](#address) (1)
 - [`adhd`](#adhd) (1)
@@ -173,6 +177,7 @@
 - [`ai-gateway`](#ai-gateway) (1)
 - [`ai-workflow`](#ai-workflow) (1)
 - [`aks`](#aks) (1)
+- [`alarms`](#alarms) (1)
 - [`algorithmic`](#algorithmic) (1)
 - [`android`](#android) (1)
 - [`anthropic`](#anthropic) (1)
@@ -197,7 +202,6 @@
 - [`base`](#base) (1)
 - [`beacon`](#beacon) (1)
 - [`benchmark`](#benchmark) (1)
-- [`billing`](#billing) (1)
 - [`brainstorming`](#brainstorming) (1)
 - [`brand`](#brand) (1)
 - [`breach`](#breach) (1)
@@ -238,11 +242,14 @@
 - [`comply`](#comply) (1)
 - [`composition`](#composition) (1)
 - [`comps`](#comps) (1)
+- [`concurrency`](#concurrency) (1)
 - [`connectivity`](#connectivity) (1)
 - [`contacts`](#contacts) (1)
 - [`content`](#content) (1)
 - [`context-engineering`](#context-engineering) (1)
 - [`contributor`](#contributor) (1)
+- [`coordination`](#coordination) (1)
+- [`cost`](#cost) (1)
 - [`crest`](#crest) (1)
 - [`custom-queries`](#custom-queries) (1)
 - [`data`](#data) (1)
@@ -293,8 +300,7 @@
 - [`files`](#files) (1)
 - [`filing`](#filing) (1)
 - [`find`](#find) (1)
-- [`firebase`](#firebase) (1)
-- [`firestore`](#firestore) (1)
+- [`finops`](#finops) (1)
 - [`fix`](#fix) (1)
 - [`fixer`](#fixer) (1)
 - [`flaky-tests`](#flaky-tests) (1)
@@ -409,6 +415,7 @@
 - [`ownership`](#ownership) (1)
 - [`pa11y`](#pa11y) (1)
 - [`page`](#page) (1)
+- [`pagination`](#pagination) (1)
 - [`papers`](#papers) (1)
 - [`parallel`](#parallel) (1)
 - [`patch-management`](#patch-management) (1)
@@ -486,6 +493,7 @@
 - [`security-review`](#security-review) (1)
 - [`security-rules`](#security-rules) (1)
 - [`semgrep`](#semgrep) (1)
+- [`sendable`](#sendable) (1)
 - [`senior`](#senior) (1)
 - [`sentry`](#sentry) (1)
 - [`service-bus`](#service-bus) (1)
@@ -524,6 +532,7 @@
 - [`subagent`](#subagent) (1)
 - [`suite`](#suite) (1)
 - [`summary`](#summary) (1)
+- [`swift`](#swift) (1)
 - [`swiftui`](#swiftui) (1)
 - [`syft`](#syft) (1)
 - [`systematic`](#systematic) (1)
@@ -571,6 +580,7 @@
 - [`websocket`](#websocket) (1)
 - [`websockets`](#websockets) (1)
 - [`whiteboard`](#whiteboard) (1)
+- [`workers`](#workers) (1)
 - [`workflows`](#workflows) (1)
 - [`worktree`](#worktree) (1)
 - [`writer`](#writer) (1)
@@ -998,6 +1008,28 @@
 | [opencli-usage](skills/engineering-workflow-automation/opencli-usage) | engineering-workflow-automation | ★★★☆☆ | Use OpenCLI to discover and invoke website adapters, inspect command inputs, and |
 | [yeet](skills/engineering-workflow-automation/yeet) | engineering-workflow-automation | ★★★☆☆ | Use only when explicitly asked to stage, commit, push, and open a GitHub pull re |
 
+## azure
+
+**15 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-cost](skills/devops-sre/azure-cost) | devops-sre | ★★★★☆ | Analyze historical Azure spend. Use when comparing bills or explaining cost chan |
+| [azure-kubernetes](skills/devops-sre/azure-kubernetes) | devops-sre | ★★★★☆ | Plan and configure Azure Kubernetes Service clusters, including SKU, networking, |
+| [azure-diagnostics](skills/devops-sre/azure-diagnostics) | devops-sre | ★★★☆☆ | Investigate AKS, VM, App Service, Functions and messaging incidents using scoped |
+| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate Azure AI services. Use when Search indexing or retrieval, Speech recog |
+| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure Azure API Management for model traffic. Use when an AI gateway needs r |
+| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy a prepared Azure project. Use when shipping a validated artifact or apply |
+| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Ship Python code to Linux Azure App Service. Use for Flask, Django or FastAPI bu |
+| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Write Kusto Query Language (KQL) for Azure Data Explorer. Use for telemetry inve |
+| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Plan migration to Azure. Use when moving an on-premises or other cloud workload  |
+| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Design Azure landing zones. Use when planning subscriptions, network topology, i |
+| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Service Bus or Event Hubs consumers. Use when messages repeat, pa |
+| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI (azd) project. Use when creating azure.yaml, mapp |
+| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Troubleshoot Azure Storage access. Use for Blob, Files, Queue, Table or Data Lak |
+| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate an Azure deployment before execution. Use for azd preflight, Bicep what |
+| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure governance. Use when reviewing Azure Policy assignments, exemptions |
+
 ## growth
 
 **15 skills**
@@ -1041,27 +1073,6 @@
 | [brainstorming](skills/ai-workflow/brainstorming) | ai-workflow | ★★★☆☆ | Use before creative product or engineering work when the user wants to design a  |
 | [subagent-driven-development](skills/ai-workflow/subagent-driven-development) | ai-workflow | ★★★☆☆ | Coordinate implementation and reviews across authorized subagents. Use when an e |
 | [grill-me](skills/task-understanding-decomposition/grill-me) | task-understanding-decomposition | ★★★☆☆ | Stress-test a plan, design, or decision when the user explicitly asks to be gril |
-
-## azure
-
-**14 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [azure-kubernetes](skills/devops-sre/azure-kubernetes) | devops-sre | ★★★★☆ | Plan and configure Azure Kubernetes Service clusters, including SKU, networking, |
-| [azure-diagnostics](skills/devops-sre/azure-diagnostics) | devops-sre | ★★★☆☆ | Investigate AKS, VM, App Service, Functions and messaging incidents using scoped |
-| [azure-ai](skills/ai-agent-platform/azure-ai) | ai-agent-platform | ★★☆☆☆ | Integrate Azure AI services. Use when Search indexing or retrieval, Speech recog |
-| [azure-aigateway](skills/ai-agent-platform/azure-aigateway) | ai-agent-platform | ★★☆☆☆ | Configure Azure API Management for model traffic. Use when an AI gateway needs r |
-| [azure-deploy](skills/deployment-platforms/azure-deploy) | deployment-platforms | ★★☆☆☆ | Deploy a prepared Azure project. Use when shipping a validated artifact or apply |
-| [python-appservice-deploy](skills/deployment-platforms/python-appservice-deploy) | deployment-platforms | ★★☆☆☆ | Ship Python code to Linux Azure App Service. Use for Flask, Django or FastAPI bu |
-| [azure-kusto](skills/developer-engineering/azure-kusto) | developer-engineering | ★★☆☆☆ | Write Kusto Query Language (KQL) for Azure Data Explorer. Use for telemetry inve |
-| [azure-cloud-migrate](skills/devops-sre/azure-cloud-migrate) | devops-sre | ★★☆☆☆ | Plan migration to Azure. Use when moving an on-premises or other cloud workload  |
-| [azure-enterprise-infra-planner](skills/devops-sre/azure-enterprise-infra-planner) | devops-sre | ★★☆☆☆ | Design Azure landing zones. Use when planning subscriptions, network topology, i |
-| [azure-messaging](skills/devops-sre/azure-messaging) | devops-sre | ★★☆☆☆ | Diagnose Azure Service Bus or Event Hubs consumers. Use when messages repeat, pa |
-| [azure-prepare](skills/devops-sre/azure-prepare) | devops-sre | ★★☆☆☆ | Prepare an Azure Developer CLI (azd) project. Use when creating azure.yaml, mapp |
-| [azure-storage](skills/devops-sre/azure-storage) | devops-sre | ★★☆☆☆ | Troubleshoot Azure Storage access. Use for Blob, Files, Queue, Table or Data Lak |
-| [azure-validate](skills/devops-sre/azure-validate) | devops-sre | ★★☆☆☆ | Validate an Azure deployment before execution. Use for azd preflight, Bicep what |
-| [azure-compliance](skills/security-and-reliability/azure-compliance) | security-and-reliability | ★★☆☆☆ | Assess Azure governance. Use when reviewing Azure Policy assignments, exemptions |
 
 ## marketing
 
@@ -1429,6 +1440,17 @@
 | [playwright-pro](skills/engineering-workflow-automation/playwright-pro) | engineering-workflow-automation | ★★★★☆ | Build and maintain Playwright Test E2E suites. Use for flaky test diagnosis, vis |
 | [semgrep-appsec-scanner](skills/security-and-reliability/semgrep-appsec-scanner) | security-and-reliability | ★★★★☆ | Use when running Semgrep SAST on source code: registry or custom rules, secrets  |
 
+## cloudflare
+
+**4 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [cloudflare-deploy](skills/deployment-platforms/cloudflare-deploy) | deployment-platforms | ★★★★★ | Deploy applications and infrastructure to Cloudflare using Workers, Pages, and r |
+| [cloudflare-troubleshooting](skills/devops-sre/cloudflare-troubleshooting) | devops-sre | ★★★★★ | Diagnose Cloudflare DNS, TLS, redirects, and configuration issues using live API |
+| [cloudflare-agents-sdk](skills/deployment-platforms/cloudflare-agents-sdk) | deployment-platforms | ★★★★☆ | Use when building, debugging, or reviewing Cloudflare Agents SDK applications (` |
+| [durable-objects](skills/deployment-platforms/durable-objects) | deployment-platforms | ★★★★☆ | Use when designing or debugging Cloudflare Durable Objects for stateful Workers, |
+
 ## cve
 
 **4 skills**
@@ -1583,6 +1605,17 @@
 | [markdown-tools](skills/office-white-collar/markdown-tools) | office-white-collar | ★★★★☆ | Convert PDF, DOCX, PPTX, and other documents to Markdown, preserving tables, ima |
 | [mermaid-tools](skills/office-white-collar/mermaid-tools) | office-white-collar | ★★★★☆ | Extract Mermaid diagrams from Markdown and render PNG images with the bundled to |
 
+## transactions
+
+**4 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [firebase-firestore](skills/developer-engineering/firebase-firestore) | developer-engineering | ★★★★☆ | Use when modeling Firebase Cloud Firestore documents or diagnosing missing query |
+| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
+| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
+| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement a Prisma SQL driver adapter. Use when translating parameters or result |
+
 ## video
 
 **4 skills**
@@ -1635,16 +1668,6 @@
 | [modern-web-guidance](skills/developer-engineering/modern-web-guidance) | developer-engineering | ★★★★☆ | Mandatory first step for all HTML/CSS and client-side JavaScript implementation  |
 | [agent-browser](skills/engineering-workflow-automation/agent-browser) | engineering-workflow-automation | ★★★★☆ | Automate authorized web workflows with the agent-browser CLI: task sessions, acc |
 | [opencli-usage](skills/engineering-workflow-automation/opencli-usage) | engineering-workflow-automation | ★★★☆☆ | Use OpenCLI to discover and invoke website adapters, inspect command inputs, and |
-
-## cloudflare
-
-**3 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [cloudflare-deploy](skills/deployment-platforms/cloudflare-deploy) | deployment-platforms | ★★★★★ | Deploy applications and infrastructure to Cloudflare using Workers, Pages, and r |
-| [cloudflare-troubleshooting](skills/devops-sre/cloudflare-troubleshooting) | devops-sre | ★★★★★ | Diagnose Cloudflare DNS, TLS, redirects, and configuration issues using live API |
-| [cloudflare-agents-sdk](skills/deployment-platforms/cloudflare-agents-sdk) | deployment-platforms | ★★★★☆ | Use when building, debugging, or reviewing Cloudflare Agents SDK applications (` |
 
 ## creator
 
@@ -1826,16 +1849,6 @@
 | [ui-design-system](skills/product-design/ui-design-system) | product-design | ★★★★★ | Create or maintain UI design tokens, component documentation, responsive rules,  |
 | [tailwind-design-system](skills/developer-engineering/tailwind-design-system) | developer-engineering | ★★★★☆ | Build scalable design systems with Tailwind CSS v4, design tokens, component lib |
 
-## transactions
-
-**3 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [prisma-client-api](skills/developer-engineering/prisma-client-api) | developer-engineering | ★★★★☆ | Use when writing or reviewing Prisma Client queries, relation writes, transactio |
-| [prisma-upgrade-v7](skills/developer-engineering/prisma-upgrade-v7) | developer-engineering | ★★★★☆ | Use when migrating an existing Prisma ORM SQL project from v6 to v7, updating ge |
-| [prisma-driver-adapter-implementation](skills/developer-engineering/prisma-driver-adapter-implementation) | developer-engineering | ★★☆☆☆ | Implement a Prisma SQL driver adapter. Use when translating parameters or result |
-
 ## twitter
 
 **3 skills**
@@ -1937,6 +1950,15 @@
 |-------|----------|---------|-------------|
 | [firebase-security-rules-auditor](skills/security-and-reliability/firebase-security-rules-auditor) | security-and-reliability | ★★★★☆ | Use when auditing changed Firestore or Cloud Storage rules for authorization, te |
 | [security-model](skills/security-and-reliability/security-model) | security-and-reliability | ★★★★☆ | Use when defining, reviewing, or maintaining SECURITY_MODEL.md policy that secur |
+
+## billing
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-cost](skills/devops-sre/azure-cost) | devops-sre | ★★★★☆ | Analyze historical Azure spend. Use when comparing bills or explaining cost chan |
+| [billing-automation](skills/engineering-workflow-automation/billing-automation) | engineering-workflow-automation | ★★★☆☆ | Build automated billing systems for recurring payments, invoicing, subscription  |
 
 ## checker
 
@@ -2081,6 +2103,24 @@
 |-------|----------|---------|-------------|
 | [financial-analyst](skills/finance-investing/financial-analyst) | finance-investing | ★★★★☆ | Performs financial ratio analysis, DCF valuation, budget variance analysis, and  |
 | [financial-data-collector](skills/finance-investing/financial-data-collector) | finance-investing | ★★★★☆ | Use when collecting financial data for a US public company, assembling DCF input |
+
+## firebase
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [firebase-firestore](skills/developer-engineering/firebase-firestore) | developer-engineering | ★★★★☆ | Use when modeling Firebase Cloud Firestore documents or diagnosing missing query |
+| [firebase-security-rules-auditor](skills/security-and-reliability/firebase-security-rules-auditor) | security-and-reliability | ★★★★☆ | Use when auditing changed Firestore or Cloud Storage rules for authorization, te |
+
+## firestore
+
+**2 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [firebase-firestore](skills/developer-engineering/firebase-firestore) | developer-engineering | ★★★★☆ | Use when modeling Firebase Cloud Firestore documents or diagnosing missing query |
+| [firebase-security-rules-auditor](skills/security-and-reliability/firebase-security-rules-auditor) | security-and-reliability | ★★★★☆ | Use when auditing changed Firestore or Cloud Storage rules for authorization, te |
 
 ## gateway
 
@@ -2519,6 +2559,14 @@
 |-------|----------|---------|-------------|
 | [marketing-demand-acquisition](skills/growth-operations-xiaohongshu/marketing-demand-acquisition) | growth-operations-xiaohongshu | ★★★★★ | Multi-channel demand generation, paid media optimization, SEO strategy, and part |
 
+## actor
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [write-swift](skills/developer-engineering/write-swift) | developer-engineering | ★★★★☆ | Write or migrate Swift code. Use when diagnosing Swift 6 concurrency errors, act |
+
 ## adapters
 
 **1 skills**
@@ -2606,6 +2654,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [azure-diagnostics](skills/devops-sre/azure-diagnostics) | devops-sre | ★★★☆☆ | Investigate AKS, VM, App Service, Functions and messaging incidents using scoped |
+
+## alarms
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [durable-objects](skills/deployment-platforms/durable-objects) | deployment-platforms | ★★★★☆ | Use when designing or debugging Cloudflare Durable Objects for stateful Workers, |
 
 ## algorithmic
 
@@ -2798,14 +2854,6 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [golang-benchmark](skills/developer-engineering/golang-benchmark) | developer-engineering | ★★★☆☆ | Run reproducible Go benchmarks, profiling, benchstat and CI regression analysis. |
-
-## billing
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [billing-automation](skills/engineering-workflow-automation/billing-automation) | engineering-workflow-automation | ★★★☆☆ | Build automated billing systems for recurring payments, invoicing, subscription  |
 
 ## brainstorming
 
@@ -3127,6 +3175,14 @@
 |-------|----------|---------|-------------|
 | [comps-valuation-analyst](skills/finance-investing/comps-valuation-analyst) | finance-investing | ★★★★☆ | Use when valuing a public company with peer multiples, building comparable-compa |
 
+## concurrency
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [write-swift](skills/developer-engineering/write-swift) | developer-engineering | ★★★★☆ | Write or migrate Swift code. Use when diagnosing Swift 6 concurrency errors, act |
+
 ## connectivity
 
 **1 skills**
@@ -3166,6 +3222,22 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [github-contributor](skills/developer-engineering/github-contributor) | developer-engineering | ★★★★★ | Find suitable open-source contribution opportunities and prepare focused GitHub  |
+
+## coordination
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [durable-objects](skills/deployment-platforms/durable-objects) | deployment-platforms | ★★★★☆ | Use when designing or debugging Cloudflare Durable Objects for stateful Workers, |
+
+## cost
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [azure-cost](skills/devops-sre/azure-cost) | devops-sre | ★★★★☆ | Analyze historical Azure spend. Use when comparing bills or explaining cost chan |
 
 ## crest
 
@@ -3567,21 +3639,13 @@
 |-------|----------|---------|-------------|
 | [find-skills](skills/ai-workflow/find-skills) | ai-workflow | ★★★★☆ | Use when users do not know which skill fits a task, need to search installed ski |
 
-## firebase
+## finops
 
 **1 skills**
 
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
-| [firebase-security-rules-auditor](skills/security-and-reliability/firebase-security-rules-auditor) | security-and-reliability | ★★★★☆ | Use when auditing changed Firestore or Cloud Storage rules for authorization, te |
-
-## firestore
-
-**1 skills**
-
-| Skill | Category | Quality | Description |
-|-------|----------|---------|-------------|
-| [firebase-security-rules-auditor](skills/security-and-reliability/firebase-security-rules-auditor) | security-and-reliability | ★★★★☆ | Use when auditing changed Firestore or Cloud Storage rules for authorization, te |
+| [azure-cost](skills/devops-sre/azure-cost) | devops-sre | ★★★★☆ | Analyze historical Azure spend. Use when comparing bills or explaining cost chan |
 
 ## fix
 
@@ -4495,6 +4559,14 @@
 |-------|----------|---------|-------------|
 | [landing-page-generator](skills/product-design/landing-page-generator) | product-design | ★★★★☆ | Build React/Next.js landing pages with Tailwind, focused copy, accessible sectio |
 
+## pagination
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [firebase-firestore](skills/developer-engineering/firebase-firestore) | developer-engineering | ★★★★☆ | Use when modeling Firebase Cloud Firestore documents or diagnosing missing query |
+
 ## papers
 
 **1 skills**
@@ -5111,6 +5183,14 @@
 |-------|----------|---------|-------------|
 | [semgrep-appsec-scanner](skills/security-and-reliability/semgrep-appsec-scanner) | security-and-reliability | ★★★★☆ | Use when running Semgrep SAST on source code: registry or custom rules, secrets  |
 
+## sendable
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [write-swift](skills/developer-engineering/write-swift) | developer-engineering | ★★★★☆ | Write or migrate Swift code. Use when diagnosing Swift 6 concurrency errors, act |
+
 ## senior
 
 **1 skills**
@@ -5414,6 +5494,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [lark-workflow-meeting-summary](skills/knowledge-and-pm-integrations/lark-workflow-meeting-summary) | knowledge-and-pm-integrations | ★★★★☆ | Compile a Feishu/Lark meeting digest. Use for a date range, weekly recap or acti |
+
+## swift
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [write-swift](skills/developer-engineering/write-swift) | developer-engineering | ★★★★☆ | Write or migrate Swift code. Use when diagnosing Swift 6 concurrency errors, act |
 
 ## swiftui
 
@@ -5790,6 +5878,14 @@
 | Skill | Category | Quality | Description |
 |-------|----------|---------|-------------|
 | [lark-whiteboard](skills/knowledge-and-pm-integrations/lark-whiteboard) | knowledge-and-pm-integrations | ★★★☆☆ | Use when querying, exporting, or editing Lark whiteboards, including preview ima |
+
+## workers
+
+**1 skills**
+
+| Skill | Category | Quality | Description |
+|-------|----------|---------|-------------|
+| [durable-objects](skills/deployment-platforms/durable-objects) | deployment-platforms | ★★★★☆ | Use when designing or debugging Cloudflare Durable Objects for stateful Workers, |
 
 ## workflows
 

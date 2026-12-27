@@ -5,10 +5,10 @@
 [![简体中文](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1677ff)](./README.md)
 [![English](https://img.shields.io/badge/README-English-111111)](./README.en.md)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Compatible-00b894)](./docs/client-install-guides.md#openclaw)
-[![Skills](https://img.shields.io/badge/Skills-327-7c3aed)](./skills/)
+[![Skills](https://img.shields.io/badge/Skills-331-7c3aed)](./skills/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-面向全球 AI 开发者与 Agent 工作流构建者的高价值 Skills 仓库：按真实工作场景整理可直接复用的技能（`SKILL.md` + 脚本 + 参考资料），覆盖开发工程、DevOps、产品设计、运营、办公自动化、金融投资、AI 平台与安全治理。同一份源码适配 `Codex`、`Claude Code`、`Cursor`、`Antigravity`、`Hermes Agent` 和 `OpenClaw`，每个技能都有来源追踪、许可证审计和自动化质量校验。当前共 **16 个分类 / 327 个技能**。
+面向全球 AI 开发者与 Agent 工作流构建者的高价值 Skills 仓库：按真实工作场景整理可直接复用的技能（`SKILL.md` + 脚本 + 参考资料），覆盖开发工程、DevOps、产品设计、运营、办公自动化、金融投资、AI 平台与安全治理。同一份源码适配 `Codex`、`Claude Code`、`Cursor`、`Antigravity`、`Hermes Agent` 和 `OpenClaw`，每个技能都有来源追踪、许可证审计和自动化质量校验。当前共 **16 个分类 / 331 个技能**。
 
 [快速开始](#quick-start) · [分类导航](#categories) · [指令与兼容设计](#instruction-design) · [技能总览](#skill-overview) · [参与共建](#contributing) · [版本动态](docs/RELEASES.md)
 
@@ -35,13 +35,15 @@
 
 ### 按任务选技能
 
+v8.2.0 新增四个入口。用 `write-swift` 排查并发问题，用 `azure-cost` 核对账单差额，用 `durable-objects` 处理并发预订，用 `firebase-firestore` 排查分页遗漏。
+
 ```bash
 npx github:seaworld008/Commonly-used-high-value-skills search 动态字体
 npx github:seaworld008/Commonly-used-high-value-skills search "Azure KQL" --json
 npx github:seaworld008/Commonly-used-high-value-skills install --skill ios-design,azure-kusto --dry-run
 ```
 
-`search` 在发行包目录里匹配名称、标签和中英文描述。可用空格分隔关键词，用 `--category` 缩小范围。搜索不会安装技能或改动客户端。查看[常见任务选型与本轮审查](./docs/maintenance-audit-2026-12-13.md)。
+`search` 在发行包目录里匹配名称、标签和中英文描述。可用空格分隔关键词，用 `--category` 缩小范围。搜索不会安装技能或改动客户端。查看[常见任务选型与本轮审查](./docs/maintenance-audit-2026-12-27.md)。
 
 ### 默认只安装一份
 
@@ -171,10 +173,10 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 ```
 
 <a id="skill-overview"></a>
-## 技能总览（按分类，16 类 / 327 技能）
+## 技能总览（按分类，16 类 / 331 技能）
 
 <a id="cat-developer-engineering"></a>
-### 1. 开发工程（developer-engineering，58）
+### 1. 开发工程（developer-engineering，60）
 
 - [`agent-designer`](./skills/developer-engineering/agent-designer/)：设计智能体的职责、工具、记忆、协作架构和评测方法。
 - [`api-design-reviewer`](./skills/developer-engineering/api-design-reviewer/)：用于评审 API 设计的一致性、可用性、版本策略、错误语义、安全性和开发者体验。
@@ -188,6 +190,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`database-designer`](./skills/developer-engineering/database-designer/)：设计和优化数据库结构、查询及迁移方案。
 - [`dependency-auditor`](./skills/developer-engineering/dependency-auditor/)：梳理依赖清单，核实漏洞与许可证证据，规划可验证的升级。
 - [`docker-expert`](./skills/developer-engineering/docker-expert/)：用于 Docker 容器化最佳实践、多阶段构建优化与 Docker Compose 编排。
+- [`firebase-firestore`](./skills/developer-engineering/firebase-firestore/)：设计 Firestore 文档与查询，排查游标分页遗漏、复合索引、事务重试和模拟器差异。
 - [`frontend-design`](./skills/developer-engineering/frontend-design/)：按产品目标与品牌约束设计和实现网页、组件及应用界面，兼顾视觉表达、响应式和交互验收。
 - [`gateway`](./skills/developer-engineering/gateway/)：设计或评审 REST/GraphQL 接口时使用：OpenAPI 规范、版本与弃用策略、破坏性变更检测和接口安全。
 - [`github-contributor`](./skills/developer-engineering/github-contributor/)：寻找开源贡献机会并准备可审查的 GitHub PR。
@@ -234,6 +237,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`vercel-react-view-transitions`](./skills/developer-engineering/vercel-react-view-transitions/)：用于在 React/Vercel 项目中实现和优化 View Transitions。
 - [`web-artifacts-builder`](./skills/developer-engineering/web-artifacts-builder/)：用于构建复杂多组件 HTML/React 网页 artifacts，尤其适合需要状态、路由或 shadcn/ui 的场景。
 - [`webapp-testing`](./skills/developer-engineering/webapp-testing/)：用于使用 Playwright 测试本地 Web 应用、验证前端行为、截图和查看浏览器日志。
+- [`write-swift`](./skills/developer-engineering/write-swift/)：编写和迁移 Swift 代码，排查 Swift 并发、Actor 隔离、旧请求覆盖与对象生命周期问题。
 
 <a id="cat-ai-workflow"></a>
 ### 2. AI 工作流（ai-workflow，49）
@@ -328,9 +332,10 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`yeet`](./skills/engineering-workflow-automation/yeet/)：按用户要求暂存、提交、推送改动并创建 GitHub PR。
 
 <a id="cat-devops-sre"></a>
-### 5. DevOps / SRE（devops-sre，20）
+### 5. DevOps / SRE（devops-sre，21）
 
 - [`azure-cloud-migrate`](./skills/devops-sre/azure-cloud-migrate/)：规划从其他云或本地迁移至 Azure 的评估、服务映射、切换和回退。
+- [`azure-cost`](./skills/devops-sre/azure-cost/)：分析 Azure 账单变化，按资源、计量项、用量和单价核对成本差额。
 - [`azure-diagnostics`](./skills/devops-sre/azure-diagnostics/)：使用授权范围内的指标、日志和脚本定位 Azure AKS、虚拟机及应用故障。
 - [`azure-enterprise-infra-planner`](./skills/devops-sre/azure-enterprise-infra-planner/)：规划 Azure 企业基础设施，包括登陆区、网络拓扑、身份、治理与灾备。
 - [`azure-kubernetes`](./skills/devops-sre/azure-kubernetes/)：用于规划和配置 Azure Kubernetes Service 集群，包括 SKU、网络、身份、部署就绪度和运维约束。
@@ -530,11 +535,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`transcribe`](./skills/multimodal-media/transcribe/)：用于将音频或视频中的语音转写为文本，并可结合说话人分离和已知说话人提示。
 
 <a id="cat-deployment-platforms"></a>
-### 14. 部署平台（deployment-platforms，10）
+### 14. 部署平台（deployment-platforms，11）
 
 - [`azure-deploy`](./skills/deployment-platforms/azure-deploy/)：使用已验证的 azd、Bicep 或 Terraform 工作流部署已准备好的 Azure 应用。
 - [`cloudflare-agents-sdk`](./skills/deployment-platforms/cloudflare-agents-sdk/)：使用 Cloudflare Agents SDK（`agents`、`AIChatAgent`）在 Workers 与 Durable Objects 上构建、调试及部署有状态 AI Agent、RPC、工作流与 MCP 服务。
 - [`cloudflare-deploy`](./skills/deployment-platforms/cloudflare-deploy/)：用于将应用部署到 Cloudflare 并处理相关发布流程。
+- [`durable-objects`](./skills/deployment-platforms/durable-objects/)：为 Cloudflare Durable Objects 设计状态分区、幂等写入、定时唤醒和连接恢复。
 - [`netlify-deploy`](./skills/deployment-platforms/netlify-deploy/)：用于将网站或应用部署到 Netlify 并获取预览或生产链接。
 - [`pipe`](./skills/deployment-platforms/pipe/)：持续集成工作流、触发策略、安全加固和复用设计。
 - [`python-appservice-deploy`](./skills/deployment-platforms/python-appservice-deploy/)：将 Python 应用代码部署到 Azure App Service，并验证构建、启动和健康状态。

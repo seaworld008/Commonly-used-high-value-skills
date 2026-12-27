@@ -1,6 +1,6 @@
 {
   "name": "common-high-value-skills",
-  "version": "8.1.0",
+  "version": "8.2.0",
   "description": "Cross-agent installer for the Commonly Used High-Value Skills repository.",
   "license": "MIT",
   "type": "commonjs",
@@ -51,6 +51,9 @@
     "docs/maintenance-audit-2026-12-08-issue-151.md",
     "docs/maintenance-audit-2026-12-13.md",
     "docs/maintenance-audit-2026-12-13.json",
+    "docs/maintenance-audit-2026-12-27.md",
+    "docs/maintenance-audit-2026-12-27.json",
+    "docs/sources/december-picks-2026-12.skills.json",
     "evals/cross-agent/skill-selection.json"
   ],
   "scripts": {

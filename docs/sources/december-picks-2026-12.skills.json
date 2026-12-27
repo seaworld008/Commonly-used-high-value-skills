@@ -1,0 +1,406 @@
+{
+  "schema_version": 2,
+  "video": {
+    "url": "https://github.com/seaworld008/Commonly-used-high-value-skills/issues/151",
+    "checked_at": "2026-12-27",
+    "note": "December directory review. Independently adapted at pinned commits with complete upstream licenses."
+  },
+  "official_references": [
+    {
+      "name": "azure-cost reviewed source",
+      "url": "https://github.com/microsoft/azure-skills/blob/c41c3addb1be8594bdc092ec192dfbafcfa67994/.github/plugins/azure-cost/skills/cost-analysis/SKILL.md",
+      "purpose": "Immutable source for the scoped local adaptation."
+    },
+    {
+      "name": "write-swift reviewed source",
+      "url": "https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/write-swift/SKILL.md",
+      "purpose": "Immutable source for the scoped local adaptation."
+    },
+    {
+      "name": "durable-objects reviewed source",
+      "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects/SKILL.md",
+      "purpose": "Immutable source for the scoped local adaptation."
+    },
+    {
+      "name": "firebase-firestore reviewed source",
+      "url": "https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-firestore/SKILL.md",
+      "purpose": "Immutable source for the scoped local adaptation."
+    }
+  ],
+  "skills": [
+    {
+      "video_name": "azure-cost",
+      "normalized_slug": "azure-cost",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/devops-sre/azure-cost/SKILL.md",
+      "source": "https://github.com/microsoft/azure-skills/blob/c41c3addb1be8594bdc092ec192dfbafcfa67994/.github/plugins/azure-cost/skills/cost-analysis/SKILL.md",
+      "notes": "Reworked the trigger and workflow around a concrete failure case and verification. No executable install or deployment instructions were imported.",
+      "upstream": {
+        "repo": "microsoft/azure-skills",
+        "path": ".github/plugins/azure-cost/skills/cost-analysis/SKILL.md",
+        "ref": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+        "path_commit": "e484244aad82d80bd640d44b2bea92b03bddf559",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "microsoft/azure-skills",
+          "path": ".github/plugins/azure-cost/skills/cost-analysis/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": ".github/plugins/azure-cost/skills/cost-analysis/SKILL.md",
+              "target": "skills/devops-sre/azure-cost/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+                "blob_sha": "91541abbb4c1c578a82a448798ddc03f6fe86a40",
+                "content_sha256": "800136a20b458fc322b03149237944465b1dfb1175f7f4dae2cdfec77ef4fab2",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Reworked the trigger and workflow around a concrete failure case and verification. No executable install or deployment instructions were imported."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/devops-sre/azure-cost/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+                "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+                "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "fixed_ref",
+            "ref": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+            "resolved_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+            "path_commit": "e484244aad82d80bd640d44b2bea92b03bddf559",
+            "content_sha256": "cd7c27255d0e9cfa1cadceb1cdbad6caaafb72c6144e8b3620e49c9b71e39259",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "356b112bcc4f07e03b6e57569eedf9d79978d2d5",
+              "content_sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+              "spdx": "MIT",
+              "resolved_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/devops-sre/azure-cost/SKILL.md",
+          "owner": "azure-cost",
+          "sha256": "cd7c27255d0e9cfa1cadceb1cdbad6caaafb72c6144e8b3620e49c9b71e39259",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/devops-sre/azure-cost/LICENSE.upstream.txt",
+          "owner": "azure-cost",
+          "sha256": "8a5d8efb70942e65032f930c761d097feeb41a7517ebd04c9d2e4ec3764071c5",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "write-swift",
+      "normalized_slug": "write-swift",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/developer-engineering/write-swift/SKILL.md",
+      "source": "https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/write-swift/SKILL.md",
+      "notes": "Reworked the trigger and workflow around a concrete failure case and verification. No executable install or deployment instructions were imported.",
+      "upstream": {
+        "repo": "emilkowalski/skills",
+        "path": "skills/write-swift/SKILL.md",
+        "ref": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+        "path_commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "emilkowalski/skills",
+          "path": "skills/write-swift/SKILL.md",
+          "license": "MIT",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/write-swift/SKILL.md",
+              "target": "skills/developer-engineering/write-swift/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+                "blob_sha": "4f44a8bf3c3662a7a6a4e55e9e697fad15331241",
+                "content_sha256": "92a6b1b66e42e1e9b7c5816d79e48c8fc5636ba25663b5917b0c1abf167f50bf",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Reworked the trigger and workflow around a concrete failure case and verification. No executable install or deployment instructions were imported."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/developer-engineering/write-swift/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+                "blob_sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+                "content_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "fixed_ref",
+            "ref": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+            "resolved_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+            "path_commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+            "content_sha256": "42cc7a8e091afe7c64473dd65646a92c4570f69564d1cd56de0da27fc9fd8894",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
+              "content_sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+              "spdx": "MIT",
+              "resolved_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+              "api_spdx": "MIT"
+            },
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/developer-engineering/write-swift/SKILL.md",
+          "owner": "write-swift",
+          "sha256": "42cc7a8e091afe7c64473dd65646a92c4570f69564d1cd56de0da27fc9fd8894",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/developer-engineering/write-swift/LICENSE.upstream.txt",
+          "owner": "write-swift",
+          "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "durable-objects",
+      "normalized_slug": "durable-objects",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/deployment-platforms/durable-objects/SKILL.md",
+      "source": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects/SKILL.md",
+      "notes": "Reworked the trigger and workflow around a concrete failure case and verification. No executable install or deployment instructions were imported.",
+      "upstream": {
+        "repo": "cloudflare/skills",
+        "path": "skills/durable-objects/SKILL.md",
+        "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+        "path_commit": "03d0d6fcc4688bcb7ab8bb1197184bea2801bc5d",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "cloudflare/skills",
+          "path": "skills/durable-objects/SKILL.md",
+          "license": "Apache-2.0",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/durable-objects/SKILL.md",
+              "target": "skills/deployment-platforms/durable-objects/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+                "blob_sha": "80fb75785e42c023cd3cdcbf5b9a9ac6909ecc25",
+                "content_sha256": "ef690603d7d998a25ba9748c79f399bb75d943fe1955ba258167116c101ef98c",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Reworked the trigger and workflow around a concrete failure case and verification. No executable install or deployment instructions were imported."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/deployment-platforms/durable-objects/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+                "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+                "content_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "fixed_ref",
+            "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+            "resolved_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+            "path_commit": "03d0d6fcc4688bcb7ab8bb1197184bea2801bc5d",
+            "content_sha256": "1436428c0afb7add64942d46f0eb4213cbfc5b8c27eb450bf5d92f27efecfb56",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+              "content_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+              "spdx": "Apache-2.0",
+              "resolved_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+              "api_spdx": "Apache-2.0"
+            },
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/deployment-platforms/durable-objects/SKILL.md",
+          "owner": "durable-objects",
+          "sha256": "1436428c0afb7add64942d46f0eb4213cbfc5b8c27eb450bf5d92f27efecfb56",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/deployment-platforms/durable-objects/LICENSE.upstream.txt",
+          "owner": "durable-objects",
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "video_name": "firebase-firestore",
+      "normalized_slug": "firebase-firestore",
+      "status": "verified_in_repo",
+      "repo_skill": "skills/developer-engineering/firebase-firestore/SKILL.md",
+      "source": "https://github.com/firebase/agent-skills/blob/0cda37b501bfe644b95e821bbf872de4f6efe820/skills/firebase-firestore/SKILL.md",
+      "notes": "Reworked the trigger and workflow around a concrete failure case and verification. No executable install or deployment instructions were imported.",
+      "upstream": {
+        "repo": "firebase/agent-skills",
+        "path": "skills/firebase-firestore/SKILL.md",
+        "ref": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+        "path_commit": "e0a4327f44989e95be6c401ab1bf4cc02f9cf6e8",
+        "sync_mode": "monitor"
+      },
+      "kind": "overlay",
+      "sync_mode": "monitor",
+      "origins": [
+        {
+          "repo": "firebase/agent-skills",
+          "path": "skills/firebase-firestore/SKILL.md",
+          "license": "Apache-2.0",
+          "sync_mode": "monitor",
+          "artifacts": [
+            {
+              "source": "skills/firebase-firestore/SKILL.md",
+              "target": "skills/developer-engineering/firebase-firestore/SKILL.md",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+                "blob_sha": "60d9890657370174f04e81d074f511d04538a743",
+                "content_sha256": "2ecba94c2ac719bd4f4a28ff0b48274ccc52f5f57b81100f03ce23c07a909715",
+                "mode": "100644",
+                "relation": "licensed_local_adaptation",
+                "modifications": "Reworked the trigger and workflow around a concrete failure case and verification. No executable install or deployment instructions were imported."
+              }
+            },
+            {
+              "source": "LICENSE",
+              "target": "skills/developer-engineering/firebase-firestore/LICENSE.upstream.txt",
+              "type": "file",
+              "evidence": {
+                "resolved_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+                "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+                "content_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+                "mode": "100644",
+                "relation": "upstream_identical"
+              }
+            }
+          ],
+          "tracking": {
+            "channel": "fixed_ref",
+            "ref": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+            "resolved_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+            "path_commit": "e0a4327f44989e95be6c401ab1bf4cc02f9cf6e8",
+            "content_sha256": "a95a7868ac09111394e14dbcd002d0d45b37ee5c4f378fd6a12b881ae46b60dd",
+            "license_checkpoint": {
+              "path": "LICENSE",
+              "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+              "content_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+              "spdx": "Apache-2.0",
+              "resolved_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+              "api_spdx": "Apache-2.0"
+            },
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27"
+          }
+        }
+      ],
+      "managed_files": [
+        {
+          "path": "skills/developer-engineering/firebase-firestore/SKILL.md",
+          "owner": "firebase-firestore",
+          "sha256": "a95a7868ac09111394e14dbcd002d0d45b37ee5c4f378fd6a12b881ae46b60dd",
+          "mode": "100644"
+        },
+        {
+          "path": "skills/developer-engineering/firebase-firestore/LICENSE.upstream.txt",
+          "owner": "firebase-firestore",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "mode": "100644"
+        }
+      ]
+    }
+  ],
+  "verification_attempts": [
+    {
+      "date": "2026-12-27",
+      "method": "github-tree-and-blob-review",
+      "target": "microsoft/azure-skills@c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "result": "success",
+      "evidence": "Reviewed .github/plugins/azure-cost/skills/cost-analysis/SKILL.md and checked license content and Git object identity."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "github-tree-and-blob-review",
+      "target": "emilkowalski/skills@3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "result": "success",
+      "evidence": "Reviewed skills/write-swift/SKILL.md and checked license content and Git object identity."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "github-tree-and-blob-review",
+      "target": "cloudflare/skills@632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "result": "success",
+      "evidence": "Reviewed skills/durable-objects/SKILL.md and checked license content and Git object identity."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "github-tree-and-blob-review",
+      "target": "firebase/agent-skills@0cda37b501bfe644b95e821bbf872de4f6efe820",
+      "result": "success",
+      "evidence": "Reviewed skills/firebase-firestore/SKILL.md and checked license content and Git object identity."
+    }
+  ]
+}
