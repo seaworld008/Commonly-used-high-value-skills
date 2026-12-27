@@ -1,0 +1,2604 @@
+{
+  "date": "2026-12-27",
+  "baseline": "7fa68b67d82e9ae4fb3fcef22f9a70fa043a11f4",
+  "maintenance_head": "67e65d883c14e428e2cce223d970c2fdcebd3127",
+  "scope": "Static checks of canonical entries. Upstream observations do not imply adoption. See the paired Markdown report for runtime checks.",
+  "categories": 16,
+  "entries": {
+    "retained": 304,
+    "updated": 23,
+    "added": 4
+  },
+  "upstream_first_pass": {
+    "none": 60,
+    "monitor_review": 140,
+    "expected_skipped": 26,
+    "unavailable": 3,
+    "artifact_changed": 1
+  },
+  "source_decisions": {
+    "checked_equal": 59,
+    "reviewed_monitor": 108,
+    "stable_overlay": 1,
+    "local_or_composite": 97,
+    "policy_skip": 26,
+    "new_pinned_source": 4,
+    "review_pending": 33,
+    "preserved_fixed_ref": 2,
+    "stable_mirror": 1
+  },
+  "discovery": {
+    "generated_at": "2026-12-27T07:49:46Z",
+    "raw_discovered": 4104,
+    "unique_discovered": 3110,
+    "errors": []
+  },
+  "skills": [
+    {
+      "name": "ab-test-design",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "5e0534c97f29b82a5e2077000eb1cb8732f03296",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "accessibility-engineering",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "actions-speedup",
+      "category": "engineering-workflow-automation",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "58ff99879eb3644566889831caf056f016bb3888",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "agent-browser",
+      "category": "engineering-workflow-automation",
+      "static_score": 92,
+      "entry": "updated",
+      "observed_commit": "f0a98351ec920bd826b22c98dacf8414f04b9832",
+      "rechecked_commit": "d0f06133e8e30f699c6ac7d435e4dd04c899beea",
+      "source_decision": "stable_overlay"
+    },
+    {
+      "name": "agent-designer",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "agent-hub",
+      "category": "ai-agent-platform",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "agent-workflow-designer",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "agile-product-owner",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "algorithmic-art",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "answer-me-with-html",
+      "category": "office-white-collar",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "5d5b86ddbeea500b7fec6b3e80ad273ad875b005",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "api-and-interface-design",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "api-design-reviewer",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "api-test-suite-builder",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "app-store-optimization",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "arena",
+      "category": "ai-agent-platform",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "arxiv",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "updated",
+      "observed_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "aws-solution-architect",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "azure-ai",
+      "category": "ai-agent-platform",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-aigateway",
+      "category": "ai-agent-platform",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-cloud-migrate",
+      "category": "devops-sre",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-compliance",
+      "category": "security-and-reliability",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-cost",
+      "category": "devops-sre",
+      "static_score": 95,
+      "entry": "added",
+      "commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "new_pinned_source"
+    },
+    {
+      "name": "azure-deploy",
+      "category": "deployment-platforms",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-diagnostics",
+      "category": "devops-sre",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "7847020998043c6231929b364c35393b7cdab270",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "azure-enterprise-infra-planner",
+      "category": "devops-sre",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-kubernetes",
+      "category": "devops-sre",
+      "static_score": 88,
+      "entry": "retained",
+      "observed_commit": "0d4ddd407ee765b60b432b58b725ee0a7094e19e",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-kusto",
+      "category": "developer-engineering",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-messaging",
+      "category": "devops-sre",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-prepare",
+      "category": "devops-sre",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-storage",
+      "category": "devops-sre",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "azure-validate",
+      "category": "devops-sre",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "beacon",
+      "category": "devops-sre",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 9,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "billing-automation",
+      "category": "engineering-workflow-automation",
+      "static_score": 100,
+      "entry": "updated",
+      "observed_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "brainstorming",
+      "category": "ai-workflow",
+      "static_score": 89,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "brand-guidelines",
+      "category": "operations-general",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "breach",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 4,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "browser-testing-with-devtools",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "builder",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 8,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "campaign-analytics",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "canvas-design",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "cast",
+      "category": "openclaw-memory-and-safety",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 6,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "cc-devops-skills",
+      "category": "devops-sre",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "276af751e659315aaf56d3ad13d7c26f4e72e28a",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "chatgpt-apps",
+      "category": "ai-agent-platform",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "ci-cd-and-automation",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "claude-api",
+      "category": "ai-agent-platform",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "changed_upstream_paths": 89,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "clay",
+      "category": "multimodal-media",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "cli-demo-generator",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "cloak",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 4,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "cloudflare-agents-sdk",
+      "category": "deployment-platforms",
+      "static_score": 100,
+      "entry": "updated",
+      "observed_commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "cloudflare-deploy",
+      "category": "deployment-platforms",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "cloudflare-troubleshooting",
+      "category": "devops-sre",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "code-review-and-quality",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "code-simplification",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "codebase-inspection",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "codebase-onboarding",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "codeql-security-scanner",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "compete",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 15,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "competitors-analysis",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "comply",
+      "category": "security-and-reliability",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "comps-valuation-analyst",
+      "category": "finance-investing",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "content-creator",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "context-engineering",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "crest",
+      "category": "operations-general",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "database-designer",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "dawn",
+      "category": "operations-general",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "debugging-and-error-recovery",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "deep-research",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "dependency-auditor",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "deprecation-and-migration",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "design-mobile-apps",
+      "category": "product-design",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "develop-web-game",
+      "category": "ai-agent-platform",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "diagnosing-bugs",
+      "category": "ai-workflow",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "docker-expert",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "docs-cleaner",
+      "category": "operations-general",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "documentation-and-adrs",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "docx",
+      "category": "office-white-collar",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "doubt-driven-development",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "durable-objects",
+      "category": "deployment-platforms",
+      "static_score": 95,
+      "entry": "added",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "source_decision": "new_pinned_source"
+    },
+    {
+      "name": "earnings-call-analyzer",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "entra-app-registration",
+      "category": "security-and-reliability",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "env-secrets-manager",
+      "category": "devops-sre",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "event-driven-tracker",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "executing-plans",
+      "category": "ai-workflow",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "fact-checker",
+      "category": "operations-general",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "factor-backtester",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "figma",
+      "category": "ai-agent-platform",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "figma-implement-design",
+      "category": "ai-agent-platform",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "financial-analyst",
+      "category": "finance-investing",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "financial-data-collector",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "find-skills",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "firebase-firestore",
+      "category": "developer-engineering",
+      "static_score": 95,
+      "entry": "added",
+      "commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+      "source_decision": "new_pinned_source"
+    },
+    {
+      "name": "firebase-security-rules-auditor",
+      "category": "security-and-reliability",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "frontend-design",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "gateway",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 15,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "gear",
+      "category": "devops-sre",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "initial_failure": "declared upstream artifact source is missing: gear/reference/monorepo-guide.md, gear/reference/troubleshooting.md",
+      "rechecked_commit": "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730",
+      "source_decision": "preserved_fixed_ref"
+    },
+    {
+      "name": "gh-address-comments",
+      "category": "engineering-workflow-automation",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "gh-fix-ci",
+      "category": "engineering-workflow-automation",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "gha-security-review",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "git-workflow-and-versioning",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "github-contributor",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "github-ops",
+      "category": "devops-sre",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "golang-benchmark",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "golang-observability",
+      "category": "devops-sre",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "golang-performance",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "gpt-image2",
+      "category": "multimodal-media",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "graphify",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "64c17f0f08cccbb0ac08a538d5879ddf136c4352",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "graphql-expert",
+      "category": "developer-engineering",
+      "static_score": 89,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "grill-me",
+      "category": "task-understanding-decomposition",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "grove",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 14,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "growth",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 11,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "grype-syft-sbom-scanner",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "guardian",
+      "category": "engineering-workflow-automation",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 3,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "guizang-ppt-skill",
+      "category": "office-white-collar",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "harvest",
+      "category": "engineering-workflow-automation",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "hearth",
+      "category": "operations-general",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "helm",
+      "category": "finance-investing",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "hermes-agent",
+      "category": "ai-agent-platform",
+      "static_score": 84,
+      "entry": "updated",
+      "observed_commit": "4f19896848cf7d09d934ec99c12f1c2e6c7de6ec",
+      "rechecked_commit": "4f19896848cf7d09d934ec99c12f1c2e6c7de6ec",
+      "source_decision": "stable_mirror"
+    },
+    {
+      "name": "hermes-open-gsd-workflow",
+      "category": "ai-agent-platform",
+      "static_score": 95,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "honcho",
+      "category": "openclaw-memory-and-safety",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "hyperframes-animation",
+      "category": "multimodal-media",
+      "static_score": 87,
+      "entry": "updated",
+      "observed_commit": "d37b3e291ab9106dddae2f10a08c6039fd4ab981",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "hyperframes-creative",
+      "category": "multimodal-media",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "d37b3e291ab9106dddae2f10a08c6039fd4ab981",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "i-have-adhd",
+      "category": "operations-general",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "i18n-expert",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "idea-refine",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "imagegen",
+      "category": "multimodal-media",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "incident-commander",
+      "category": "devops-sre",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "incremental-implementation",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "information-security-manager-iso27001",
+      "category": "security-and-reliability",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "input-guard",
+      "category": "openclaw-memory-and-safety",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "interview-me",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "interview-system-designer",
+      "category": "operations-general",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "investment-memo-writer",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "ios-design",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "jupyter-notebook",
+      "category": "engineering-workflow-automation",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "kubernetes-specialist",
+      "category": "developer-engineering",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "landing-page-generator",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "lark-approval",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-apps",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-attendance",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-base",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-calendar",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-contact",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-doc",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 88,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-drive",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-event",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-im",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 92,
+      "entry": "updated",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-mail",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-markdown",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-meeting",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-okr",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-openapi-explorer",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-shared",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 88,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-sheets",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-skill-maker",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-slides",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-task",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-whiteboard",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 88,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-wiki",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-workflow-meeting-summary",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lark-workflow-standup-report",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "latch",
+      "category": "engineering-workflow-automation",
+      "static_score": 96,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "ledger",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 8,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "lens",
+      "category": "task-understanding-decomposition",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 6,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "levy",
+      "category": "finance-investing",
+      "static_score": 88,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "linear",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "link-checker",
+      "category": "security-and-reliability",
+      "static_score": 84,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "linkedin",
+      "category": "operations-general",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "ef2306c683f07924b37c73d6e499eb8fecd0a0de",
+      "changed_upstream_paths": 1,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "linkedin-growth",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "ef2306c683f07924b37c73d6e499eb8fecd0a0de",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "live-panel",
+      "category": "multimodal-media",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "llm-wiki",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "lore",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 96,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "macro-regime-monitor",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "markdown-tools",
+      "category": "office-white-collar",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "marketing-demand-acquisition",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "marketing-strategy-pmm",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "mcp-builder",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "mcporter",
+      "category": "ai-agent-platform",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "meeting-minutes-taker",
+      "category": "office-white-collar",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "mermaid-tools",
+      "category": "office-white-collar",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "migrate-to-shoehorn",
+      "category": "developer-engineering",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "migration-architect",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "modern-web-guidance",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "updated",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "monorepo-navigator",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "morph",
+      "category": "office-white-collar",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "native-mcp",
+      "category": "ai-agent-platform",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "neon-postgres",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "5f2ade383126f871c904c69c166b07026709302a",
+      "changed_upstream_paths": 6,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "netlify-deploy",
+      "category": "deployment-platforms",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "nextjs-app-router",
+      "category": "developer-engineering",
+      "static_score": 88,
+      "entry": "retained",
+      "observed_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "nexus",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 16,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "nlpm-audit",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "ce78cc06772c9f05ba38763edbbc48304a307066",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "notion-knowledge-capture",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "notion-meeting-intelligence",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "notion-research-documentation",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "notion-spec-to-implementation",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "observability-and-instrumentation",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "observability-designer",
+      "category": "devops-sre",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "obsidian",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "omen",
+      "category": "openclaw-memory-and-safety",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 4,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "openai-docs",
+      "category": "ai-agent-platform",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "opencli-usage",
+      "category": "engineering-workflow-automation",
+      "static_score": 84,
+      "entry": "updated",
+      "observed_commit": "b5f7624f6fe6b77e13ea64216cb700a00c59b48d",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "options-strategy-evaluator",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "oracle",
+      "category": "ai-agent-platform",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 11,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "osv-scanner",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "pdf",
+      "category": "office-white-collar",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "performance-optimization",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "performance-profiler",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "pipe",
+      "category": "deployment-platforms",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "planning-and-task-breakdown",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "playwright",
+      "category": "engineering-workflow-automation",
+      "static_score": 100,
+      "entry": "updated",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "playwright-pro",
+      "category": "engineering-workflow-automation",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "portfolio-risk-manager",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "pptx",
+      "category": "office-white-collar",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "pr-review-expert",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "prism",
+      "category": "office-white-collar",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "prisma-client-api",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "prisma-database-setup",
+      "category": "developer-engineering",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "prisma-driver-adapter-implementation",
+      "category": "developer-engineering",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "prisma-postgres-setup",
+      "category": "developer-engineering",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "prisma-upgrade-v7",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "product-manager-toolkit",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "product-strategist",
+      "category": "product-design",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "prompt-optimizer",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "promptfoo-evaluation",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "pulse",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 10,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "python-appservice-deploy",
+      "category": "deployment-platforms",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "c41c3addb1be8594bdc092ec192dfbafcfa67994",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "python-performance",
+      "category": "developer-engineering",
+      "static_score": 88,
+      "entry": "retained",
+      "observed_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "qa-expert",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "rag-architect",
+      "category": "openclaw-memory-and-safety",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "rally",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 8,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "react-native-engineering",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "receiving-code-review",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "reddit-automation",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "reflect-learn",
+      "category": "task-understanding-decomposition",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "release-manager",
+      "category": "devops-sre",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "remotion-video",
+      "category": "multimodal-media",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "render-deploy",
+      "category": "deployment-platforms",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "repomix-safe-mixer",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "requesting-code-review",
+      "category": "ai-workflow",
+      "static_score": 95,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "research",
+      "category": "task-understanding-decomposition",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "researcher",
+      "category": "product-design",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "review-animations",
+      "category": "product-design",
+      "static_score": 87,
+      "entry": "updated",
+      "observed_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "initial_failure": "declared upstream artifact source is missing: skills/review-animations/SKILL.md, skills/review-animations/STANDARDS.md",
+      "rechecked_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "ripple",
+      "category": "task-understanding-decomposition",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 5,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "runbook-generator",
+      "category": "openclaw-memory-and-safety",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "rust-engineer",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "saas-metrics-coach",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "saas-scaffolder",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "scaffold",
+      "category": "deployment-platforms",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 8,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "schema",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 10,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "scout",
+      "category": "task-understanding-decomposition",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 7,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "screenshot",
+      "category": "multimodal-media",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "sec-filing-reviewer",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "security-and-hardening",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "security-audit",
+      "category": "security-and-reliability",
+      "static_score": 91,
+      "entry": "retained",
+      "observed_commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+      "changed_upstream_paths": 19,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "security-best-practices",
+      "category": "security-and-reliability",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "security-model",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "security-ownership-map",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "security-pen-testing",
+      "category": "security-and-reliability",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "security-review",
+      "category": "security-and-reliability",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "security-threat-model",
+      "category": "security-and-reliability",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "semgrep-appsec-scanner",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "senior-architect",
+      "category": "devops-sre",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "sentry",
+      "category": "security-and-reliability",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "setup-pre-commit",
+      "category": "engineering-workflow-automation",
+      "static_score": 87,
+      "entry": "updated",
+      "observed_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "initial_failure": "declared upstream artifact source is missing: skills/misc/setup-pre-commit/SKILL.md",
+      "rechecked_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "source_decision": "preserved_fixed_ref"
+    },
+    {
+      "name": "setup-ts-deep-modules",
+      "category": "developer-engineering",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "shadcn",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "7d685c2bd1f478c9227ccf762c5724d98d15bbcd",
+      "changed_upstream_paths": 6,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "shard",
+      "category": "deployment-platforms",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "sherpa",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 4,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "shipping-and-launch",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "sigil",
+      "category": "ai-agent-platform",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 7,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "sketch",
+      "category": "multimodal-media",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "skill-creator",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "skill-reviewer",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "skill-security-auditor",
+      "category": "security-and-reliability",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "skill-tester",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "slack-gif-creator",
+      "category": "operations-general",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "social-media-analyzer",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "sora",
+      "category": "multimodal-media",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "source-driven-development",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "spec-driven-development",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "speech",
+      "category": "multimodal-media",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "stage",
+      "category": "office-white-collar",
+      "static_score": 100,
+      "entry": "updated",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "stock-screener-builder",
+      "category": "finance-investing",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "subagent-driven-development",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "supabase",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "category": "developer-engineering",
+      "static_score": 88,
+      "entry": "retained",
+      "observed_commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "systematic-debugging",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "tailwind-design-system",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "tech-debt-tracker",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "terraform-engineer",
+      "category": "developer-engineering",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "test-driven-development",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "updated",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "theme-factory",
+      "category": "operations-general",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "tome",
+      "category": "knowledge-and-pm-integrations",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 11,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "tone",
+      "category": "multimodal-media",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "trace",
+      "category": "product-design",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 6,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "transcribe",
+      "category": "multimodal-media",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "transcript-fixer",
+      "category": "office-white-collar",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "triage",
+      "category": "devops-sre",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 4,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "trivy-vulnerability-scanner",
+      "category": "security-and-reliability",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "tweetclaw-source-research",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "twitter-reader",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "typescript-best-practices",
+      "category": "developer-engineering",
+      "static_score": 89,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "ui-design-system",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "ui-taste",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "category": "product-design",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "using-agent-skills",
+      "category": "ai-workflow",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "using-git-worktrees",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "using-superpowers",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "ux-researcher-designer",
+      "category": "product-design",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "vercel-composition-patterns",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "vercel-deploy",
+      "category": "deployment-platforms",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "vercel-react-best-practices",
+      "category": "developer-engineering",
+      "static_score": 95,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "vercel-react-view-transitions",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "verification-before-completion",
+      "category": "ai-workflow",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "voice",
+      "category": "product-design",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "e91d5bcb31bd364b26707fb42db4120fd1601d6f",
+      "changed_upstream_paths": 4,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "vuls-linux-cve-scanner",
+      "category": "security-and-reliability",
+      "static_score": 92,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "warden",
+      "category": "openclaw-memory-and-safety",
+      "static_score": 100,
+      "entry": "retained",
+      "source_decision": "policy_skip"
+    },
+    {
+      "name": "web-artifacts-builder",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "web-design-guidelines",
+      "category": "product-design",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "web-scraper",
+      "category": "engineering-workflow-automation",
+      "static_score": 89,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "webapp-testing",
+      "category": "developer-engineering",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "write-swift",
+      "category": "developer-engineering",
+      "static_score": 95,
+      "entry": "added",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "source_decision": "new_pinned_source"
+    },
+    {
+      "name": "writing-plans",
+      "category": "ai-workflow",
+      "static_score": 95,
+      "entry": "retained",
+      "source_decision": "local_or_composite"
+    },
+    {
+      "name": "writing-skills",
+      "category": "ai-workflow",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "source_decision": "checked_equal"
+    },
+    {
+      "name": "x-twitter-scraper",
+      "category": "growth-operations-xiaohongshu",
+      "static_score": 92,
+      "entry": "retained",
+      "observed_commit": "c906398fd8d0560070eb62c0d0fc79ac94ad4450",
+      "changed_upstream_paths": 8,
+      "source_decision": "review_pending"
+    },
+    {
+      "name": "xlsx",
+      "category": "office-white-collar",
+      "static_score": 100,
+      "entry": "retained",
+      "observed_commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "source_decision": "reviewed_monitor"
+    },
+    {
+      "name": "yeet",
+      "category": "engineering-workflow-automation",
+      "static_score": 87,
+      "entry": "retained",
+      "observed_commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "source_decision": "checked_equal"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "tag": "v8.2.0",
+  "package_version": "8.2.0",
+  "title": "v8.2.0 · 四项新技能与浏览器兼容性更新",
+  "prerelease": false,
+  "generate_notes": false,
+  "changelog_range": "v8.1.0..v8.2.0",
+  "canonical_skills": 331,
+  "highlights": [
+    "新增 Swift 并发、Azure 成本分析、Cloudflare Durable Objects 与 Firestore",
+    "升级浏览器工具、Hermes 和 OpenCLI，更新 23 个已有入口",
+    "改进候选来源核验，保留所有公开名称和共享安装方式"
+  ],
+  "release_gates": [
+    "完整仓库校验、来源与许可检查、安装包测试",
+    "合并提交上验证 CodeQL、开放告警、下载附件和校验和"
+  ],
+  "validation_boundaries": {
+    "runtime": "本机示例和合成页面未覆盖生产云环境、真实账户及跨模型行为。33 条差异继续监控，26 条按策略跳过。"
+  },
+  "compatibility_notes": [
+    "保留全部原有技能名称和路径。现有安装不会自动更新。",
+    "Chrome DevTools MCP 1.17.0 默认快照参数不含 selector。"
+  ],
+  "publication_status": "ready"
+}

@@ -4,7 +4,7 @@
 
 面向发布、CI/CD、可观测性、故障响应和环境治理的技能集合。
 
-当前分类共 **20** 个技能。
+当前分类共 **21** 个技能。
 
 ## 推荐先看
 
@@ -18,6 +18,7 @@
 | 技能 | 简介 | 目录 | 详情 |
 |------|------|------|------|
 | `azure-cloud-migrate` | 规划从其他云或本地迁移至 Azure 的评估、服务映射、切换和回退。 | [目录](./azure-cloud-migrate/) | [SKILL.md](./azure-cloud-migrate/SKILL.md) |
+| `azure-cost` | 分析 Azure 账单变化，按资源、计量项、用量和单价核对成本差额。 | [目录](./azure-cost/) | [SKILL.md](./azure-cost/SKILL.md) |
 | `azure-diagnostics` | 使用授权范围内的指标、日志和脚本定位 Azure AKS、虚拟机及应用故障。 | [目录](./azure-diagnostics/) | [SKILL.md](./azure-diagnostics/SKILL.md) |
 | `azure-enterprise-infra-planner` | 规划 Azure 企业基础设施，包括登陆区、网络拓扑、身份、治理与灾备。 | [目录](./azure-enterprise-infra-planner/) | [SKILL.md](./azure-enterprise-infra-planner/SKILL.md) |
 | `azure-kubernetes` | 用于规划和配置 Azure Kubernetes Service 集群，包括 SKU、网络、身份、部署就绪度和运维约束。 | [目录](./azure-kubernetes/) | [SKILL.md](./azure-kubernetes/SKILL.md) |

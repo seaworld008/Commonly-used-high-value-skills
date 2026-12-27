@@ -5,10 +5,10 @@
 [![简体中文](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1677ff)](./README.md)
 [![English](https://img.shields.io/badge/README-English-111111)](./README.en.md)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Compatible-00b894)](./docs/client-install-guides.md#openclaw)
-[![Skills](https://img.shields.io/badge/Skills-327-7c3aed)](./skills/)
+[![Skills](https://img.shields.io/badge/Skills-331-7c3aed)](./skills/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-A high-value skills repository for AI developers and agent workflow builders worldwide: ready-to-use skills (`SKILL.md` plus scripts and references) organized by real work scenarios across developer engineering, DevOps, product design, operations, office automation, finance, AI platforms, and security. One source tree works with `Codex`, `Claude Code`, `Cursor`, `Antigravity`, `Hermes Agent`, and `OpenClaw`, and every skill has provenance tracking, a license audit, and automated quality checks. This repository currently contains **16 categories / 327 skills**.
+A high-value skills repository for AI developers and agent workflow builders worldwide: ready-to-use skills (`SKILL.md` plus scripts and references) organized by real work scenarios across developer engineering, DevOps, product design, operations, office automation, finance, AI platforms, and security. One source tree works with `Codex`, `Claude Code`, `Cursor`, `Antigravity`, `Hermes Agent`, and `OpenClaw`, and every skill has provenance tracking, a license audit, and automated quality checks. This repository currently contains **16 categories / 331 skills**.
 
 [Quick Start](#quick-start) · [Categories](#categories) · [Instruction Design](#instruction-design) · [Skill Overview](#skill-overview) · [Contributing](#contributing) · [Releases](docs/RELEASES.en.md)
 
@@ -35,13 +35,15 @@ A high-value skills repository for AI developers and agent workflow builders wor
 
 ### Find a skill for a task
 
+New in v8.2.0 · Use `write-swift` for concurrency diagnostics, `azure-cost` to reconcile a bill, `durable-objects` for per-key coordination and `firebase-firestore` for missing query results.
+
 ```bash
 npx github:seaworld008/Commonly-used-high-value-skills search "Dynamic Type"
 npx github:seaworld008/Commonly-used-high-value-skills search "Azure KQL" --json
 npx github:seaworld008/Commonly-used-high-value-skills install --skill ios-design,azure-kusto --dry-run
 ```
 
-`search` matches all terms against names, tags and English or Chinese descriptions in the release catalog. Narrow results with `--category`. Search leaves skills and client settings untouched. See the [task selection guide and audit](./docs/maintenance-audit-2026-12-13.md).
+`search` matches all terms against names, tags and English or Chinese descriptions in the release catalog. Narrow results with `--category`. Search leaves skills and client settings untouched. See the [latest selection guide and audit](./docs/maintenance-audit-2026-12-27.md).
 
 ### Install once, connect the clients
 
@@ -171,10 +173,10 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 ```
 
 <a id="skill-overview"></a>
-## Skill Overview (by category, 16 categories / 327 skills)
+## Skill Overview (by category, 16 categories / 331 skills)
 
 <a id="cat-developer-engineering"></a>
-### 1. Developer Engineering (developer-engineering, 58)
+### 1. Developer Engineering (developer-engineering, 60)
 
 - [`agent-designer`](./skills/developer-engineering/agent-designer/): Design AI agent responsibilities, tools, memory, orchestration, and evaluation when defining an agent architecture or system contract.
 - [`api-design-reviewer`](./skills/developer-engineering/api-design-reviewer/): Use when reviewing API designs for consistency, usability, versioning, error semantics, security, backward compatibility, and developer experience before implementation or release.
@@ -188,6 +190,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`database-designer`](./skills/developer-engineering/database-designer/): Design, review, or migrate database schemas using workload requirements, data integrity, query plans, and operational constraints.
 - [`dependency-auditor`](./skills/developer-engineering/dependency-auditor/): Audit dependency inventories, verify vulnerability and license evidence, and plan tested upgrades for an existing project.
 - [`docker-expert`](./skills/developer-engineering/docker-expert/): Use when containerizing an application with Docker, optimizing multi-stage builds and image size, designing Docker Compose services, troubleshooting container networking or volumes, or adding secure image build and CI/CD practices.
+- [`firebase-firestore`](./skills/developer-engineering/firebase-firestore/): Use when modeling Firebase Cloud Firestore documents or diagnosing missing query results, cursor pagination, compound indexes and transaction retries.
 - [`frontend-design`](./skills/developer-engineering/frontend-design/): Design and implement web pages, components, and application interfaces with a product-specific visual direction, responsive layouts, and usable interaction states.
 - [`gateway`](./skills/developer-engineering/gateway/): Use when designing or reviewing REST or GraphQL APIs: OpenAPI specs, versioning and deprecation, breaking-change detection, RFC 9457 error bodies, and API security.
 - [`github-contributor`](./skills/developer-engineering/github-contributor/): Find suitable open-source contribution opportunities and prepare focused GitHub pull requests with project-specific validation and review context.
@@ -234,6 +237,7 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`vercel-react-view-transitions`](./skills/developer-engineering/vercel-react-view-transitions/): Implement React ViewTransition animations, navigation transitions, transition types, and CSS pseudo-elements using the target React version's API.
 - [`web-artifacts-builder`](./skills/developer-engineering/web-artifacts-builder/): Build complex interactive HTML artifacts with React, Tailwind, and shadcn/ui when multiple components, routing, or state are needed.
 - [`webapp-testing`](./skills/developer-engineering/webapp-testing/): Use when testing local web applications with Playwright, verifying frontend behavior, debugging UI issues, capturing screenshots, inspecting browser logs, or validating user flows.
+- [`write-swift`](./skills/developer-engineering/write-swift/): Write or migrate Swift code. Use when diagnosing Swift 6 concurrency errors, actor reentrancy, Sendable boundaries, stale async results and ownership issues.
 
 <a id="cat-ai-workflow"></a>
 ### 2. AI Workflow (ai-workflow, 49)
@@ -328,9 +332,10 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`yeet`](./skills/engineering-workflow-automation/yeet/): Use only when explicitly asked to stage, commit, push, and open a GitHub pull request in one flow using the GitHub CLI (gh).
 
 <a id="cat-devops-sre"></a>
-### 5. DevOps / SRE (devops-sre, 20)
+### 5. DevOps / SRE (devops-sre, 21)
 
 - [`azure-cloud-migrate`](./skills/devops-sre/azure-cloud-migrate/): Plan migration to Azure. Use when moving an on-premises or other cloud workload and assessing dependencies, data transfer, cutover or rollback.
+- [`azure-cost`](./skills/devops-sre/azure-cost/): Analyze historical Azure spend. Use when comparing bills or explaining cost changes by resource, meter, quantity and effective rate.
 - [`azure-diagnostics`](./skills/devops-sre/azure-diagnostics/): Investigate AKS, VM, App Service, Functions and messaging incidents using scoped evidence.
 - [`azure-enterprise-infra-planner`](./skills/devops-sre/azure-enterprise-infra-planner/): Design Azure landing zones. Use when planning subscriptions, network topology, identity boundaries, governance or regional disaster recovery across teams.
 - [`azure-kubernetes`](./skills/devops-sre/azure-kubernetes/): Plan and configure Azure Kubernetes Service clusters, including SKU, networking, identity, deployment readiness, and operational constraints.
@@ -530,11 +535,12 @@ rg -n -g SKILL.md "prompt|security|pdf|deploy" skills
 - [`transcribe`](./skills/multimodal-media/transcribe/): Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings.
 
 <a id="cat-deployment-platforms"></a>
-### 14. Deployment Platforms (deployment-platforms, 10)
+### 14. Deployment Platforms (deployment-platforms, 11)
 
 - [`azure-deploy`](./skills/deployment-platforms/azure-deploy/): Deploy a prepared Azure project. Use when shipping a validated artifact or applying an authorized azd, Bicep or Terraform plan to a known environment.
 - [`cloudflare-agents-sdk`](./skills/deployment-platforms/cloudflare-agents-sdk/): Use when building, debugging, or reviewing Cloudflare Agents SDK applications (`agents` / `AIChatAgent` / `@cloudflare/ai-chat`) with Durable Object SQLite state, `@callable` RPC, workflows, MCP integration, and Wrangler setup.
 - [`cloudflare-deploy`](./skills/deployment-platforms/cloudflare-deploy/): Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare.
+- [`durable-objects`](./skills/deployment-platforms/durable-objects/): Use when designing or debugging Cloudflare Durable Objects for stateful Workers, per-key coordination, SQLite storage, alarms and WebSocket recovery.
 - [`netlify-deploy`](./skills/deployment-platforms/netlify-deploy/): Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including preview and production deploys.
 - [`pipe`](./skills/deployment-platforms/pipe/): Designing GitHub Actions workflows in depth: trigger strategy, security hardening, performance optimization, PR automation, and Reusable Workflow design.
 - [`python-appservice-deploy`](./skills/deployment-platforms/python-appservice-deploy/): Ship Python code to Linux Azure App Service. Use for Flask, Django or FastAPI builds, startup commands, deployment slots and post-deploy smoke tests.
