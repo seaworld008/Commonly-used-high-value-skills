@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/cloudflare/security-audit-skill",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-12-27",
     "note": "Cloudflare security audit skill imported with companion methodology files under MIT."
   },
   "official_references": [
@@ -34,7 +34,7 @@
         "repo": "cloudflare/security-audit-skill",
         "path": "skills/security-audit/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-17",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-17",
         "last_synced_commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
         "sync_mode": "monitor",
@@ -160,7 +160,7 @@
             "resolved_commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
             "path_commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
             "content_sha256": "1707668bfffb93448b4b1dd6ab6f2e1547408e3657e978c7714d8a468ce9c601",
-            "last_checked_at": "2026-11-17",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-17",
             "license_checkpoint": {
               "path": "LICENSE",

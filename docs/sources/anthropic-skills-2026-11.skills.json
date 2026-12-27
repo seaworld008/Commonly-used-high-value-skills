@@ -6117,7 +6117,7 @@
         "path": "skills/claude-api/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-23",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-23",
         "last_synced_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
         "path_commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44"
@@ -6603,7 +6603,7 @@
             "resolved_commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
             "path_commit": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
             "content_sha256": "6b0f52fc4f98c450721f2fbe4cd907322c555abd52f1f4f1c4c9506d57194aab",
-            "last_checked_at": "2026-11-23",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-23",
             "license_checkpoint": {
               "path": "skills/claude-api/LICENSE.txt",

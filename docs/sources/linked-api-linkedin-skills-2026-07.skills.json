@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/Linked-API/linkedin-skills",
-    "checked_at": "2026-12-13",
+    "checked_at": "2026-12-27",
     "note": "Curated from Linked-API/linkedin-skills with exact-path upstream tracking enabled."
   },
   "official_references": [
@@ -39,7 +39,7 @@
         "repo": "Linked-API/linkedin-skills",
         "path": "linkedin/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-29",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-29",
         "last_synced_commit": "ada92eb958faaad9ca0f1436b0453341a597e647",
         "sync_mode": "monitor",
@@ -65,7 +65,7 @@
             "resolved_commit": "ada92eb958faaad9ca0f1436b0453341a597e647",
             "path_commit": "ada92eb958faaad9ca0f1436b0453341a597e647",
             "content_sha256": "7a4f3281ab9627055c3a0ac6fa98fbafd8e3e04155c3920d6749e1a70ba71a9b",
-            "last_checked_at": "2026-11-29",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
@@ -137,7 +137,7 @@
         "repo": "Linked-API/linkedin-skills",
         "path": "linkedin-growth/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-12-13",
         "last_synced_commit": "ef2306c683f07924b37c73d6e499eb8fecd0a0de",
         "sync_mode": "monitor",
@@ -333,7 +333,7 @@
             "resolved_commit": "ef2306c683f07924b37c73d6e499eb8fecd0a0de",
             "path_commit": "f80e7c3df48e0eb12aaea2a8ca571d7ad233d919",
             "content_sha256": "1fa1e95866c94cd0e25712cd5e0657e29715e14cd83587754b419bf7b992a37a",
-            "last_checked_at": "2026-12-13",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-12-13",
             "license_checkpoint": {
               "path": "LICENSE",

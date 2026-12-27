@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/seaworld008/Commonly-used-high-value-skills",
-    "checked_at": "2026-11-17",
+    "checked_at": "2026-12-27",
     "note": "Immutable curated v3.3.0 source overlays"
   },
   "official_references": [
@@ -391,7 +391,7 @@
         "repo": "QingYunA/answer-me-with-html",
         "path": "skills/answer-me-with-html/SKILL.md",
         "ref": "5d5b86ddbeea500b7fec6b3e80ad273ad875b005",
-        "last_checked_at": "2026-11-17",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-17",
         "last_synced_commit": "5d5b86ddbeea500b7fec6b3e80ad273ad875b005",
         "sync_mode": "monitor",
@@ -446,7 +446,7 @@
               "resolved_commit": "5d5b86ddbeea500b7fec6b3e80ad273ad875b005",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-17",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-17"
           }
         }
@@ -496,7 +496,7 @@
         "repo": "microsoft/azure-skills",
         "path": "skills/azure-diagnostics/SKILL.md",
         "ref": "7847020998043c6231929b364c35393b7cdab270",
-        "last_checked_at": "2026-11-29",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-29",
         "last_synced_commit": "7847020998043c6231929b364c35393b7cdab270",
         "sync_mode": "monitor",
@@ -801,7 +801,7 @@
               "resolved_commit": "7847020998043c6231929b364c35393b7cdab270",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-29",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-29"
           }
         }
@@ -1151,7 +1151,7 @@
         "repo": "samber/cc-skills-golang",
         "path": "skills/golang-benchmark/SKILL.md",
         "ref": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
-        "last_checked_at": "2026-11-17",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-17",
         "last_synced_commit": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
         "sync_mode": "monitor",
@@ -1231,7 +1231,7 @@
               "resolved_commit": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-17",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-17"
           }
         }
@@ -1311,7 +1311,7 @@
         "repo": "samber/cc-skills-golang",
         "path": "skills/golang-observability/SKILL.md",
         "ref": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
-        "last_checked_at": "2026-11-17",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-17",
         "last_synced_commit": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
         "sync_mode": "monitor",
@@ -1386,7 +1386,7 @@
               "resolved_commit": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-17",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-17"
           }
         }
@@ -1460,7 +1460,7 @@
         "repo": "samber/cc-skills-golang",
         "path": "skills/golang-performance/SKILL.md",
         "ref": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
-        "last_checked_at": "2026-11-17",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-17",
         "last_synced_commit": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
         "sync_mode": "monitor",
@@ -1535,7 +1535,7 @@
               "resolved_commit": "8e899e20ff0cd4dc524af3993e4c62d8ee8c5717",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-17",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-17"
           }
         }
@@ -1609,7 +1609,7 @@
         "repo": "mattpocock/skills",
         "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
         "ref": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
-        "last_checked_at": "2026-11-29",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-29",
         "last_synced_commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
         "sync_mode": "monitor",
@@ -1669,7 +1669,7 @@
               "resolved_commit": "d1478fcb140db0b93c0c8df17bcfd311844749d0",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-29",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-29"
           }
         }

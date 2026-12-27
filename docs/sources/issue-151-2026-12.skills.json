@@ -1100,7 +1100,7 @@
         "repo": "designed-by-ai/skills",
         "path": "skills/design-mobile-apps/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-12-08",
         "last_synced_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
         "path_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
@@ -1155,7 +1155,7 @@
               "resolved_commit": "f47b51b1bccec1eb6394709edd0230db0c32863f",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-12-08"
           }
         }
@@ -2046,7 +2046,7 @@
         "repo": "flowkit-labs/skills",
         "path": "reddit-automation/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-12-08",
         "last_synced_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
         "path_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
@@ -2101,7 +2101,7 @@
               "resolved_commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-12-08"
           }
         }
@@ -2218,7 +2218,7 @@
         "repo": "mattpocock/skills",
         "path": "skills/misc/setup-pre-commit/SKILL.md",
         "ref": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
-        "last_checked_at": "2026-12-13",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-12-13",
         "last_synced_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
         "path_commit": "321658273cb1d20b76026717d027d505790106d4",
@@ -2273,7 +2273,7 @@
               "resolved_commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-13",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-12-13"
           }
         }
@@ -2390,7 +2390,7 @@
         "repo": "vercel-labs/web-interface-guidelines",
         "path": "command.md",
         "ref": "main",
-        "last_checked_at": "2026-12-08",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-12-08",
         "last_synced_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
         "path_commit": "4ecfb9fb8d1d3b7009674869b3aaee2f904042e1",
@@ -2445,7 +2445,7 @@
               "resolved_commit": "434b7f91364665f2f733b310ec54809bf8f37937",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-08",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-12-08"
           }
         }

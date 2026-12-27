@@ -44,7 +44,7 @@
         "repo": "ayghri/i-have-adhd",
         "path": "skills/i-have-adhd/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-12-13",
         "last_synced_commit": "658a9d0ff51e087300d864d8fa3569426337f997",
         "sync_mode": "monitor",
@@ -94,7 +94,7 @@
               "resolved_commit": "658a9d0ff51e087300d864d8fa3569426337f997",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-12-13",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-12-13"
           }
         }
@@ -693,7 +693,7 @@
         "repo": "shadcn-ui/ui",
         "path": "skills/shadcn/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-29",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-29",
         "last_synced_commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
         "sync_mode": "monitor",
@@ -836,7 +836,7 @@
               "resolved_commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
               "api_spdx": "MIT"
             },
-            "last_checked_at": "2026-11-29",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-29"
           }
         },
@@ -1395,7 +1395,7 @@
         "path": "skills/ab-test-design/SKILL.md",
         "ref": "main",
         "sync_mode": "monitor",
-        "last_checked_at": "2026-11-23",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-23",
         "last_synced_commit": "5e0534c97f29b82a5e2077000eb1cb8732f03296",
         "path_commit": "e0a46359dcd497e73f1f8a6e953b2e56fb59bef2"
@@ -1431,7 +1431,7 @@
             "resolved_commit": "5e0534c97f29b82a5e2077000eb1cb8732f03296",
             "path_commit": "e0a46359dcd497e73f1f8a6e953b2e56fb59bef2",
             "content_sha256": "d3fc525b5333378836fca2e3571101cc5efcad2f1eeddfec4e018e510510c343",
-            "last_checked_at": "2026-11-23",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-23",
             "license_checkpoint": {
               "path": "LICENSE",
@@ -1476,7 +1476,7 @@
         "repo": "yuwen-cool/actions-speedup",
         "path": "SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-11-29",
+        "last_checked_at": "2026-12-27",
         "last_synced_at": "2026-11-29",
         "last_synced_commit": "58ff99879eb3644566889831caf056f016bb3888",
         "sync_mode": "monitor",
@@ -1613,7 +1613,7 @@
             "resolved_commit": "58ff99879eb3644566889831caf056f016bb3888",
             "path_commit": "58ff99879eb3644566889831caf056f016bb3888",
             "content_sha256": "915741cba78ee73d70b982dc4c74a05245a9306f6e89f71154a7914aaebfb448",
-            "last_checked_at": "2026-11-29",
+            "last_checked_at": "2026-12-27",
             "last_synced_at": "2026-11-29",
             "license_checkpoint": {
               "path": "LICENSE",
