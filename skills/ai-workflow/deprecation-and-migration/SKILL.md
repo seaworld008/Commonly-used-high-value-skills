@@ -2,14 +2,14 @@
 name: deprecation-and-migration
 description: 'Plan deprecation and migration of systems, APIs, and production schemas, including expand-contract changes with compatibility and rollback requirements.'
 zh_description: "规划旧系统、接口和功能的弃用及迁移。"
-version: "1.0.4"
+version: "1.0.5"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/deprecation-and-migration/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "deprecation-and-migration", "engineering", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-27"
 quality: 5
 complexity: advanced
 upstream_slug: deprecation-and-migration
@@ -195,7 +195,7 @@ the old one            the app                  a later, separate deploy
 2. **Dual-write.** App writes both `name` and `full_name` on every insert/update. Deploy.
 3. **Backfill.** Copy `name → full_name` for existing rows, in batches, so you don't lock the table.
 4. **Switch reads.** Point the app at `full_name`, keep writing both. Deploy and bake.
-5. **Contract.** Stop writing `name`, then — in a *separate, later* deploy — drop the column.
+5. **Contract.** Check whether `name` is required. Relax its constraint or supply a compatible default before stopping writes. Drain old readers and writers and verify rollback compatibility. Drop the column in a later deployment after the recovery window closes.
 
 Each step is independently deployable and reversible: if step 4 misbehaves, roll the code back and `full_name` is still being populated. Treat each phase as a thin vertical slice — see the `incremental-implementation` skill.
 

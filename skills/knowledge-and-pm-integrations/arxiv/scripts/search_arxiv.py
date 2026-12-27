@@ -8,8 +8,11 @@ Usage:
     python search_arxiv.py --author "Yann LeCun" --max 5
     python search_arxiv.py --category cs.AI --sort date --max 10
     python search_arxiv.py --id 2402.03300
-    python search_arxiv.py --id 2402.03300,2401.12345
+    python search_arxiv.py --id 2402.03300,2401.12345 --metadata
 """
+import argparse
+import json
+import re
 import sys
 import urllib.request
 import urllib.parse
@@ -19,11 +22,14 @@ MAX_FEED_BYTES = 8 * 1024 * 1024
 
 NS = {'a': 'http://www.w3.org/2005/Atom'}
 
-def search(query=None, author=None, category=None, ids=None, max_results=5, sort="relevance"):
+def search(query=None, author=None, category=None, ids=None, max_results=None, sort="relevance", metadata=False):
     params = {}
 
-    if ids:
-        params['id_list'] = ids
+    requested = [value.strip() for value in ids.split(',')] if ids is not None else []
+    if requested:
+        if not all(requested):
+            raise ValueError("Empty arXiv ID")
+        params['id_list'] = ','.join(requested)
     else:
         parts = []
         if query:
@@ -37,6 +43,10 @@ def search(query=None, author=None, category=None, ids=None, max_results=5, sort
             sys.exit(1)
         params['search_query'] = ' AND '.join(parts)
 
+    if max_results is None:
+        max_results = len(requested) or 5
+    if max_results < 1:
+        raise ValueError("--max must be positive")
     params['max_results'] = str(max_results)
 
     sort_map = {"relevance": "relevance", "date": "submittedDate", "updated": "lastUpdatedDate"}
@@ -55,6 +65,26 @@ def search(query=None, author=None, category=None, ids=None, max_results=5, sort
     if root.tag != f"{{{NS['a']}}}feed":
         raise ValueError("Expected an arXiv Atom feed")
     entries = root.findall('a:entry', NS)
+
+    if metadata:
+        found = set()
+        for entry in entries:
+            url = urllib.parse.urlsplit(entry.findtext("a:id", "", NS).strip())
+            paper = url.path.removeprefix("/abs/")
+            title = " ".join(entry.findtext("a:title", "", NS).split())
+            author = entry.findtext("a:author/a:name", "", NS).strip()
+            date = entry.findtext("a:published", "", NS)[:10]
+            if (url.hostname != "arxiv.org" or not url.path.startswith("/abs/")
+                    or not re.fullmatch(r"(?:[0-9]{4}\.[0-9]{4,5}|[A-Za-z.-]+/[0-9]{7})(?:v[0-9]+)?", paper)
+                    or not title or not author or not date):
+                raise ValueError("Invalid or incomplete arXiv metadata entry")
+            found.update((paper, re.sub(r"v[0-9]+$", "", paper)))
+            print(json.dumps({"id": paper, "title": title, "first_author": author,
+                              "published": date}, ensure_ascii=False))
+        missing = [value for value in requested if value not in found]
+        if missing:
+            raise ValueError("Missing arXiv IDs: " + ", ".join(missing))
+        return
 
     if not entries:
         print("No results found.")
@@ -84,35 +114,20 @@ def search(query=None, author=None, category=None, ids=None, max_results=5, sort
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    if not args or args[0] in {"-h", "--help"}:
-        print(__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("words", nargs="*")
+    parser.add_argument("--max", type=int, dest="max_results")
+    parser.add_argument("--sort", choices=["relevance", "date", "updated"], default="relevance")
+    parser.add_argument("--author")
+    parser.add_argument("--category")
+    parser.add_argument("--id", dest="ids")
+    parser.add_argument("--metadata", action="store_true", help="Emit one JSON object per paper")
+    if len(sys.argv) == 1:
+        parser.print_help()
         sys.exit(0)
-
-    query = None
-    author = None
-    category = None
-    ids = None
-    max_results = 5
-    sort = "relevance"
-
-    i = 0
-    positional = []
-    while i < len(args):
-        if args[i] == "--max" and i + 1 < len(args):
-            max_results = int(args[i + 1]); i += 2
-        elif args[i] == "--sort" and i + 1 < len(args):
-            sort = args[i + 1]; i += 2
-        elif args[i] == "--author" and i + 1 < len(args):
-            author = args[i + 1]; i += 2
-        elif args[i] == "--category" and i + 1 < len(args):
-            category = args[i + 1]; i += 2
-        elif args[i] == "--id" and i + 1 < len(args):
-            ids = args[i + 1]; i += 2
-        else:
-            positional.append(args[i]); i += 1
-
-    if positional:
-        query = " ".join(positional)
-
-    search(query=query, author=author, category=category, ids=ids, max_results=max_results, sort=sort)
+    args = vars(parser.parse_intermixed_args())
+    args["query"] = " ".join(args.pop("words"))
+    try:
+        search(**args)
+    except ValueError as exc:
+        parser.error(str(exc))

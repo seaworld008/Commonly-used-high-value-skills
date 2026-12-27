@@ -2,14 +2,14 @@
 name: spec-driven-development
 description: 'Specify new features or substantial behavior changes when goals, boundaries, and acceptance criteria need agreement before implementation.'
 zh_description: "把需求转成明确的功能边界、契约和验收标准。"
-version: "1.0.7"
+version: "1.0.8"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/spec-driven-development/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "engineering", "spec-driven-development", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-23"
+updated_at: "2026-12-27"
 quality: 5
 complexity: advanced
 upstream_slug: spec-driven-development
@@ -179,7 +179,7 @@ With the validated spec, generate a technical implementation plan:
 >
 > **Handoff:** Reuse the existing plan and tracker at their project- or user-selected locations. If a separate plan is requested and no location is specified, `tasks/plan.md` is an example. `/build` is an optional host command. Check its configured inputs before using it.
 
-The plan should be reviewable: the human should be able to read it and say "yes, that's the right approach" or "no, change X."
+Present the plan and task list together for any required review. Reuse decisions already made and continue authorized work while open questions are independent.
 
 ### Phase 3: Tasks
 

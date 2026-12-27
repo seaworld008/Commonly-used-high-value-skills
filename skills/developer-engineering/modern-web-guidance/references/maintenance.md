@@ -6,14 +6,14 @@ and proactive pre-execution network approval in approval-gated environments.
 Existing session authorization is reused; the current user and host govern
 execution. These are retained skill rules, not changes to global host settings.
 
-Reviewed distribution commit: `583b65a74d801452949eee62242c1e432b804b1e`.
+Reviewed distribution commit: `f86bda736bdb4cf7391e097b74adb0c2c8b700d0`.
 The original upstream entry is `skills/modern-web-guidance/SKILL.md`.
 
 ## Sources to check together
 
 - Distribution: https://github.com/GoogleChrome/modern-web-guidance
 - Authoring and CLI source: https://github.com/GoogleChrome/modern-web-guidance-src
-- npm package: `modern-web-guidance`, reviewed at 1.0.4 (Node >=22).
+- npm package: `modern-web-guidance`, reviewed at 1.0.5 (Node >=22).
 
 The distribution repository's skill includes a generated `--skill-version` marker.
 That flag is documented as internal. Do not blindly freeze that marker in local
@@ -23,6 +23,15 @@ The repository's browser-foundation policy monitors both repositories, guide and
 feature directories, CLI source, package version, release tag and license files.
 It runs before bulk maintenance and within the existing weekly workflow. A
 missing source or new release requires attention, not an automatic "current" result.
+
+## Examples verified with 1.0.5
+
+Search for `keyboard star rating` and inspect the returned `rating` entry.
+For an editable rating, test keyboard changes and the submitted value.
+For a read-only review score, avoid creating interactive controls.
+Search `clip shape` and distinguish `element-shape` from `complex-shapes`.
+Check the pointer hit area, focus outline and clipped content at high zoom.
+Retrieve only IDs present in the installed index.
 
 ## Review a change
 

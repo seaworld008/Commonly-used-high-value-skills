@@ -2,14 +2,14 @@
 name: arxiv
 description: 'Use when searching arXiv for papers by keyword, author, category, or ID, or fetching abstracts and PDFs through the free arXiv export API.'
 zh_description: "用于按关键词、作者、分类或编号检索 arXiv 论文。"
-version: "1.0.8"
+version: "1.0.9"
 author: Hermes Agent
 source: "github:NousResearch/hermes-agent"
 source_url: "https://github.com/NousResearch/hermes-agent/blob/main/skills/research/arxiv/SKILL.md"
 license: MIT
 tags: [Research, Arxiv, Papers, Academic, Science, API]
 created_at: "2026-04-13"
-updated_at: "2026-12-13"
+updated_at: "2026-12-27"
 quality: 4
 complexity: "intermediate"
 platforms: '[linux, macos, windows]'
@@ -46,29 +46,19 @@ The API returns Atom XML. Use an XML parser for titles, authors, namespaces and 
 curl -s "https://export.arxiv.org/api/query?search_query=all:GRPO+reinforcement+learning&max_results=5"
 ```
 
-### Clean output (parse XML to readable format)
+### Exact metadata
+
+Use the bundled parser for compact JSON Lines instead of maintaining a
+second XML parser. It limits response size and rejects DTDs.
 
 ```bash
-curl -s "https://export.arxiv.org/api/query?search_query=all:GRPO+reinforcement+learning&max_results=5&sortBy=submittedDate&sortOrder=descending" | python -c "
-import sys
-from defusedxml import ElementTree as ET
-ns = {'a': 'http://www.w3.org/2005/Atom'}
-root = ET.parse(sys.stdin).getroot()
-for i, entry in enumerate(root.findall('a:entry', ns)):
-    title = entry.find('a:title', ns).text.strip().replace('\n', ' ')
-    arxiv_id = entry.find('a:id', ns).text.strip().split('/abs/')[-1]
-    published = entry.find('a:published', ns).text[:10]
-    authors = ', '.join(a.find('a:name', ns).text for a in entry.findall('a:author', ns))
-    summary = entry.find('a:summary', ns).text.strip()[:200]
-    cats = ', '.join(c.get('term') for c in entry.findall('a:category', ns))
-    print(f'{i+1}. [{arxiv_id}] {title}')
-    print(f'   Authors: {authors}')
-    print(f'   Published: {published} | Categories: {cats}')
-    print(f'   Abstract: {summary}...')
-    print(f'   PDF: https://arxiv.org/pdf/{arxiv_id}')
-    print()
-"
+python scripts/search_arxiv.py --id 2402.03300,2401.12345 --metadata
 ```
+
+Match records by `id`, independent of response order. Each row contains the
+versioned ID, title, first author and publication date. Missing requested IDs
+or malformed entries give a nonzero exit even if some rows were printed.
+Omit `--metadata` for the readable abstract and author list.
 
 ## Search Query Syntax
 
@@ -272,7 +262,7 @@ curl -s "https://api.semanticscholar.org/graph/v1/author/search?query=Yann+LeCun
 
 ## Notes
 
-- arXiv returns Atom XML — use the helper script or parsing snippet for clean output
+- arXiv returns Atom XML — use the bundled parser for clean output
 - Semantic Scholar returns JSON — pipe through `python -m json.tool` for readability
 - arXiv IDs: old format (`hep-th/0601001`) vs new (`2402.03300`)
 - PDF: `https://arxiv.org/pdf/{id}` — Abstract: `https://arxiv.org/abs/{id}`
@@ -283,7 +273,9 @@ curl -s "https://api.semanticscholar.org/graph/v1/author/search?query=Yann+LeCun
 
 - `arxiv.org/abs/1706.03762` always resolves to the **latest** version
 - `arxiv.org/abs/1706.03762v1` points to a **specific** immutable version
-- When generating citations, preserve the version suffix you actually read to prevent citation drift (a later version may substantially change content). The bundled search script displays the versioned ID but strips it from links, and splitting on the first `v` also damages legacy IDs such as `solv-int`. Reconstruct abstract/PDF links from the complete Atom `full_id`, including its suffix; only strip a final `v[0-9]+$` when a base ID is actually needed. Do not cite the helper's unversioned links as a fixed read version.
+- Cite the version actually read. The helper keeps the complete identifier in
+  both links, including the version suffix and any archive prefix such as
+  `solv-int/`. Strip only a trailing `v[0-9]+$` for base-ID comparisons.
 - The API `<id>` field returns the versioned URL (e.g., `http://arxiv.org/abs/1706.03762v7`)
 
 ## Withdrawn Papers

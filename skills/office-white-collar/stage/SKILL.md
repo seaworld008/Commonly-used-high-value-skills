@@ -2,14 +2,14 @@
 name: stage
 description: 'Use when creating or improving a talk or slide deck: Markdown slides (Marp, reveal.js, Slidev), narrative arc, speaker notes, code slides, and timing for the format.'
 zh_description: "制作或优化演讲与幻灯片时使用：Markdown 幻灯片、叙事结构、讲稿和时长适配。"
-version: "1.0.5"
+version: "1.0.6"
 author: "seaworld008"
 source: "github:simota/agent-skills"
 source_url: "https://github.com/simota/agent-skills/blob/f425adcb2111ca8c0be88b325888ff61b64dec49/stage/SKILL.md"
 license: MIT
 tags: ["office", "stage"]
 created_at: "2026-08-24"
-updated_at: "2026-11-17"
+updated_at: "2026-12-27"
 quality: 5
 complexity: "advanced"
 ---
@@ -89,7 +89,7 @@ Agent role boundaries -> `_common/BOUNDARIES.md`
 
 ### Ask First When Not Already Authorized
 
-- Presentation exceeds `40` slides.
+- The planned deck exceeds 40 slides without a specified length or time budget. Honor an explicit slide count and verify pacing against it.
 - Target framework is ambiguous (Marp vs reveal.js vs Slidev).
 - Audience level is unclear (beginner vs expert).
 

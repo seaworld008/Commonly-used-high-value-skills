@@ -2,14 +2,14 @@
 name: hyperframes-animation
 description: 'Animate an existing HyperFrames composition. Use when adjusting keyframes, easing, scene transitions, frame timing or synchronization with audio.'
 zh_description: "为 HyperFrames 合成制作并验证可逐帧重现的动画、节奏和转场。"
-version: "1.0.1"
+version: "1.0.2"
 author: "HeyGen"
 source: "github:heygen-com/hyperframes"
 source_url: "https://github.com/heygen-com/hyperframes/blob/06dfdbda34a8132b4062b17ec05f5689b6abd5b4/skills/hyperframes/references/motion.md"
 license: "Apache-2.0"
 tags: ["hyperframes", "motion", "video"]
 created_at: "2026-12-08"
-updated_at: "2026-12-13"
+updated_at: "2026-12-27"
 quality: 2
 complexity: "intermediate"
 ---
@@ -84,6 +84,11 @@ For a crossfade, specify both opacity curves and check the midpoint against the 
 For connected writing systems such as Arabic, animate a whole word
 or line so glyphs remain joined. Compare the settled frame with the
 original typeset text and verify reading order with the final font.
+
+Compare frames immediately before, at and after the cut in the delivered
+color space. For HDR footage, verify that blur survived encoding. Preserve
+HDR when required and use a cut or transform if a filter is unsupported.
+Do not silently change the requested color space to retain an effect.
 
 ## Verify the result
 

@@ -29,7 +29,7 @@ def test_canonical_files_ignore_bytecode_but_not_unmanaged_source(tmp_path):
 
 
 MAPPING_PATH = REPO_ROOT / "docs/sources/larksuite-cli-2026-05.skills.json"
-REVIEWED_COMMIT = "ed1250820a5838b150a94488a8ecde50a0bdf009"
+REVIEWED_COMMIT = "c1a2a8afdbabd612be2294feb862a0f8277203f4"
 NOVEMBER_17_REVIEWED_COMMIT = "3d82c85419ad7560ad017db7a3972a596b5fbeb1"
 SEPTEMBER_30_REVIEWED_COMMIT = "7beffb086d7fa3c5b843d8affa7c089f49cfc65e"
 SEPTEMBER_14_REVIEWED_COMMIT = "39aaf9fca0e08825b51f6d8c6c617bf781db761b"
@@ -70,7 +70,7 @@ EXPECTED_PATH_COMMITS = {'lark-approval': '0d5334a0cdfdf18b0313ba051befb2848493e
  'lark-doc': '0a061e4c811dbb208b2aa0f8dba826fef1a05d6b',
  'lark-drive': 'a3e6b9ef362e689a0af0a8aeedf4d4381012a0ef',
  'lark-event': 'ecfe7f3f5af7bf844af858e52c21386eb68fee46',
- 'lark-im': '341ee384fd668a963a68382cb48f73b8143879be',
+ 'lark-im': '7f640c3ba298099fe0234e110da1b8eab00b5d79',
  'lark-mail': 'd1ae4727324533f30b12c866f47f25a03f21f56d',
  'lark-markdown': 'd1ae4727324533f30b12c866f47f25a03f21f56d',
  'lark-okr': '3d82c85419ad7560ad017db7a3972a596b5fbeb1',
@@ -308,6 +308,6 @@ def test_lark_latest_review_has_explicit_evidence():
     mapping = json.loads(MAPPING_PATH.read_text(encoding="utf-8"))
     latest = mapping["verification_attempts"][-1]
     assert latest["target"] == f"larksuite/cli@{REVIEWED_COMMIT}"
-    assert latest["date"] == "2026-12-13"
+    assert latest["date"] == "2026-12-27"
     assert latest["result"] == "success"
     assert "Explicit reviewer checkpoint" in latest["evidence"]

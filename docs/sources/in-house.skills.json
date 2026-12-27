@@ -3935,7 +3935,7 @@
           }
         ],
         "dependency_lock": {
-          "hermes-agent": "6db172c0b98ca6f913e1f0dfc4206364db9e9860bf2c469cb153ab7acaa152db",
+          "hermes-agent": "28e6620a773991c475e6d21030a50bd6208eac9e15be1e13a7bf5711de96a28d",
           "graphify": "88c8a64c041fe840304f69c4b3ee54fe52075623ce8a48187b8142f5dbdea86e",
           "open-gsd/gsd-core": "b7ed2186d397b270a52db5e9816a9fd88a240466b356b1f4a28823f93cb8fd9d",
           "open-gsd/gsd-pi": "16165f4b80211b9e3aa3801e68e04de2f5599ab9a0c247307b1712aa5a9b5df5"
@@ -5867,7 +5867,7 @@
             "ref": "main",
             "resolved_commit": null,
             "path_commit": null,
-            "content_sha256": "a53d3ec3887eb9cba8d620366d2d23d53ac0fb68b6c41f09c13e0fae19b38f53",
+            "content_sha256": "3ef5a82e8ae095decbc6b52dbdb7aa913b05f278c7b90a131a1f1d8f11bd795f",
             "last_checked_at": "2026-12-08",
             "last_synced_at": "2026-12-08"
           }
@@ -5884,13 +5884,13 @@
         {
           "path": "skills/developer-engineering/modern-web-guidance/SKILL.md",
           "owner": "modern-web-guidance",
-          "sha256": "a53d3ec3887eb9cba8d620366d2d23d53ac0fb68b6c41f09c13e0fae19b38f53",
+          "sha256": "3ef5a82e8ae095decbc6b52dbdb7aa913b05f278c7b90a131a1f1d8f11bd795f",
           "mode": "100644"
         },
         {
           "path": "skills/developer-engineering/modern-web-guidance/references/maintenance.md",
           "owner": "modern-web-guidance",
-          "sha256": "1c7a7dab6a3538a55cc5242517a65ba4057844b65f743fb23d3535f674492dce",
+          "sha256": "9e7c340d4759099858278d788d79859d8c560743bc2f3ebb1fca776211a73831",
           "mode": "100644"
         }
       ]

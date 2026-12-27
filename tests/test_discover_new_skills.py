@@ -212,3 +212,40 @@ class DiscoverNewSkillsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_ambiguous_registry_results_cannot_shadow_catalog_entries():
+    module = load_module()
+    item = dict(name="tools", source="skills.sh (vendor/repo)", source_key="skills_sh",
+                url="https://skills.sh/vendor/repo/tools", repo_stars=100)
+    invalid = [
+        dict(item, url="https://skills.sh/example.org/tools"),
+        dict(item, source="skills.sh (other/repo)"),
+        dict(item, url=item["url"] + "?redirect=foo"),
+        dict(item, url=item["url"].replace("/tools", "/another-skill")),
+        dict(item, source="skills.sh (vendor/..)", url="https://skills.sh/vendor/../tools"),
+    ]
+    assert module.dedupe_discoveries(invalid + [item], set()) == [item]
+
+
+def test_watched_repo_resolves_default_branch_and_rejects_partial_trees(monkeypatch):
+    module = load_module()
+    monkeypatch.setattr(module, "WATCHED_REPOS", ["org/repo"])
+    tree = {"sha": "a" * 40, "tree": [
+        {"type": "blob", "mode": "100644", "path": "a b/build/SKILL.md"},
+        {"type": "blob", "mode": "120000", "path": "redirect/SKILL.md"},
+    ]}
+    def get(url, *_):
+        if url.endswith("/org/repo"):
+            return {"default_branch": "release/one"}
+        assert url.endswith("/git/trees/release%2Fone?recursive=1")
+        return tree
+    monkeypatch.setattr(module, "github_api_get", get)
+    health = module.new_source_health()
+    rows = module.discover_from_watched_repos(None, health)
+    assert [row["url"] for row in rows] == [
+        "https://github.com/org/repo/blob/" + "a" * 40 + "/a%20b/build/SKILL.md"
+    ]
+    tree["truncated"] = True
+    assert module.discover_from_watched_repos(None, health) == []
+    assert health["github"]["errors"]

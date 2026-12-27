@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/firebase/agent-skills",
-    "checked_at": "2026-12-13",
+    "checked_at": "2026-12-27",
     "note": "Firebase official Agent Skills repository review. Imported firebase-security-rules-auditor as an expanded curated skill under Apache-2.0."
   },
   "official_references": [
@@ -34,9 +34,9 @@
         "repo": "firebase/agent-skills",
         "path": "skills/firebase-security-rules-auditor/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "2b37ae267308d9d608b61ee04de775442c6e6560",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
         "sync_mode": "monitor",
         "path_commit": "e0a4327f44989e95be6c401ab1bf4cc02f9cf6e8"
       },
@@ -62,17 +62,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "2b37ae267308d9d608b61ee04de775442c6e6560",
+            "resolved_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
             "path_commit": "e0a4327f44989e95be6c401ab1bf4cc02f9cf6e8",
             "content_sha256": "8ff290fdee0b6c0854fd41a369c2c5407041785ff5ed069f93171c435d9d38d3",
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13",
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
               "content_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
               "spdx": "Apache-2.0",
-              "resolved_commit": "2b37ae267308d9d608b61ee04de775442c6e6560",
+              "resolved_commit": "0cda37b501bfe644b95e821bbf872de4f6efe820",
               "api_spdx": "Apache-2.0"
             }
           }
@@ -169,6 +169,13 @@
       "date": "2026-12-13",
       "method": "commit-aware-manual-monitor-review",
       "target": "firebase/agent-skills@2b37ae267308d9d608b61ee04de775442c6e6560",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "firebase/agent-skills@0cda37b501bfe644b95e821bbf872de4f6efe820",
       "result": "success",
       "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "video": {
     "url": "https://github.com/NousResearch/hermes-agent",
-    "checked_at": "2026-12-13",
+    "checked_at": "2026-12-27",
     "note": "Curated subset from Hermes Agent focused on persistent knowledge workflows and self-improving agent infrastructure."
   },
   "official_references": [
@@ -29,9 +29,9 @@
         "repo": "NousResearch/hermes-agent",
         "path": "optional-skills/research/llm-wiki/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
         "sync_mode": "monitor",
         "path_commit": "8853f14616781729aa443b05cb7efcb6a7bca12c"
       },
@@ -62,17 +62,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+            "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
             "path_commit": "8853f14616781729aa443b05cb7efcb6a7bca12c",
             "content_sha256": "ded9242ba05dd2d7187b02b7412c0eb433cec8f91b3abf57bb1603f32ccd407f",
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13",
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "6dd14de3f2831fa3022aaa0ac8012d103cf18fd4",
               "content_sha256": "15557f5853f3906298ffc1da1b977def39b65bd7f7c63d6cc3d5161ea5c505e3",
               "spdx": "MIT",
-              "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+              "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
               "api_spdx": "NOASSERTION"
             }
           }
@@ -137,12 +137,12 @@
       "upstream": {
         "repo": "NousResearch/hermes-agent",
         "path": "skills/autonomous-ai-agents/hermes-agent/SKILL.md",
-        "ref": "v1.0.3",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "0d1146454c1f98757ec420f14ab480c29dc8367e",
+        "ref": "v1.1.1",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "4f19896848cf7d09d934ec99c12f1c2e6c7de6ec",
         "sync_mode": "replace",
-        "path_commit": "c9f73ccddf2937a0e9393563b415dca5b15af4ab"
+        "path_commit": "1b495bf2709e49f26e05f0221a4747e3d25b1a11"
       },
       "kind": "mirror",
       "sync_mode": "replace",
@@ -176,18 +176,18 @@
           ],
           "tracking": {
             "channel": "latest_release",
-            "ref": "v1.0.3",
-            "resolved_commit": "0d1146454c1f98757ec420f14ab480c29dc8367e",
-            "path_commit": "c9f73ccddf2937a0e9393563b415dca5b15af4ab",
-            "content_sha256": "6db172c0b98ca6f913e1f0dfc4206364db9e9860bf2c469cb153ab7acaa152db",
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13",
+            "ref": "v1.1.1",
+            "resolved_commit": "4f19896848cf7d09d934ec99c12f1c2e6c7de6ec",
+            "path_commit": "1b495bf2709e49f26e05f0221a4747e3d25b1a11",
+            "content_sha256": "28e6620a773991c475e6d21030a50bd6208eac9e15be1e13a7bf5711de96a28d",
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "6dd14de3f2831fa3022aaa0ac8012d103cf18fd4",
               "content_sha256": "15557f5853f3906298ffc1da1b977def39b65bd7f7c63d6cc3d5161ea5c505e3",
               "spdx": "MIT",
-              "resolved_commit": "0d1146454c1f98757ec420f14ab480c29dc8367e",
+              "resolved_commit": "4f19896848cf7d09d934ec99c12f1c2e6c7de6ec",
               "api_spdx": "NOASSERTION"
             }
           }
@@ -202,7 +202,7 @@
         },
         {
           "path": "skills/ai-agent-platform/hermes-agent/SKILL.md",
-          "sha256": "6db172c0b98ca6f913e1f0dfc4206364db9e9860bf2c469cb153ab7acaa152db",
+          "sha256": "28e6620a773991c475e6d21030a50bd6208eac9e15be1e13a7bf5711de96a28d",
           "owner": "hermes-agent",
           "mode": "100644"
         },
@@ -493,9 +493,9 @@
         "repo": "NousResearch/hermes-agent",
         "path": "skills/software-development/codebase-inspection/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
         "sync_mode": "monitor",
         "path_commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0"
       },
@@ -521,17 +521,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+            "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
             "path_commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0",
             "content_sha256": "2053610e49a261d38a5da019432c60703d51ad140bd68366fa2f5a437ac98996",
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13",
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "6dd14de3f2831fa3022aaa0ac8012d103cf18fd4",
               "content_sha256": "15557f5853f3906298ffc1da1b977def39b65bd7f7c63d6cc3d5161ea5c505e3",
               "spdx": "MIT",
-              "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+              "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
               "api_spdx": "NOASSERTION"
             }
           }
@@ -563,11 +563,11 @@
         "repo": "NousResearch/hermes-agent",
         "path": "skills/research/arxiv/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
         "sync_mode": "monitor",
-        "path_commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0"
+        "path_commit": "1f672146991c9cc934c9b45017e265ccc734924f"
       },
       "kind": "overlay",
       "sync_mode": "monitor",
@@ -596,17 +596,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
-            "path_commit": "c49fa88b80753071e7b7bb83e2882232e43e87c0",
-            "content_sha256": "1c5563d67bc016abbdead66b9416f84a8eab558b5a17557a58364c6547f53eed",
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13",
+            "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
+            "path_commit": "1f672146991c9cc934c9b45017e265ccc734924f",
+            "content_sha256": "8c36f4eac19dae9f317e4a61bcc83629a036af2a5873b99eff7420181099e2c1",
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "6dd14de3f2831fa3022aaa0ac8012d103cf18fd4",
               "content_sha256": "15557f5853f3906298ffc1da1b977def39b65bd7f7c63d6cc3d5161ea5c505e3",
               "spdx": "MIT",
-              "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+              "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
               "api_spdx": "NOASSERTION"
             }
           }
@@ -622,13 +622,13 @@
         {
           "path": "skills/knowledge-and-pm-integrations/arxiv/SKILL.md",
           "owner": "arxiv",
-          "sha256": "1c5563d67bc016abbdead66b9416f84a8eab558b5a17557a58364c6547f53eed",
+          "sha256": "8c36f4eac19dae9f317e4a61bcc83629a036af2a5873b99eff7420181099e2c1",
           "mode": "100644"
         },
         {
           "path": "skills/knowledge-and-pm-integrations/arxiv/scripts/search_arxiv.py",
           "owner": "arxiv",
-          "sha256": "8c44532c2e5b8edecf0f00d50fe0850270f27600049475984d53f957a3e75a0a",
+          "sha256": "b2ff7900a5b201ea4c83d2747d04f1d9aa550efc1df3d9955c4020bb337a4f80",
           "mode": "100644"
         }
       ],
@@ -645,9 +645,9 @@
         "repo": "NousResearch/hermes-agent",
         "path": "skills/note-taking/obsidian/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
         "sync_mode": "monitor",
         "path_commit": "1c9433897c7b8a3b2754a84875e8f86d0a42991a"
       },
@@ -673,17 +673,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+            "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
             "path_commit": "1c9433897c7b8a3b2754a84875e8f86d0a42991a",
             "content_sha256": "19be3b4d3821b1fa500253a3547370d16226ed7f9df26f34026426c90e429dfc",
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13",
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "6dd14de3f2831fa3022aaa0ac8012d103cf18fd4",
               "content_sha256": "15557f5853f3906298ffc1da1b977def39b65bd7f7c63d6cc3d5161ea5c505e3",
               "spdx": "MIT",
-              "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+              "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
               "api_spdx": "NOASSERTION"
             }
           }
@@ -715,9 +715,9 @@
         "repo": "NousResearch/hermes-agent",
         "path": "optional-skills/mcp/mcporter/SKILL.md",
         "ref": "main",
-        "last_checked_at": "2026-12-13",
-        "last_synced_at": "2026-12-13",
-        "last_synced_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+        "last_checked_at": "2026-12-27",
+        "last_synced_at": "2026-12-27",
+        "last_synced_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
         "sync_mode": "monitor",
         "path_commit": "b0ef72a8a0a20fb9dd85d1e74b85edabc0c80813"
       },
@@ -743,17 +743,17 @@
           "tracking": {
             "channel": "default_branch",
             "ref": "main",
-            "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+            "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
             "path_commit": "b0ef72a8a0a20fb9dd85d1e74b85edabc0c80813",
             "content_sha256": "526ab6f4cc6fefc0dc6fed6523e54b7a693e0fe872e5ec94f66d396db8354c6f",
-            "last_checked_at": "2026-12-13",
-            "last_synced_at": "2026-12-13",
+            "last_checked_at": "2026-12-27",
+            "last_synced_at": "2026-12-27",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "6dd14de3f2831fa3022aaa0ac8012d103cf18fd4",
               "content_sha256": "15557f5853f3906298ffc1da1b977def39b65bd7f7c63d6cc3d5161ea5c505e3",
               "spdx": "MIT",
-              "resolved_commit": "f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+              "resolved_commit": "11b4f22439cd7b6e06dc81154e174660c6920a98",
               "api_spdx": "NOASSERTION"
             }
           }
@@ -1032,6 +1032,13 @@
       "date": "2026-12-13",
       "method": "commit-aware-manual-monitor-review",
       "target": "NousResearch/hermes-agent@f4affc580d2df8a28cb18286d6f5abf7e00dcec9",
+      "result": "success",
+      "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
+    },
+    {
+      "date": "2026-12-27",
+      "method": "commit-aware-manual-monitor-review",
+      "target": "NousResearch/hermes-agent@11b4f22439cd7b6e06dc81154e174660c6920a98",
       "result": "success",
       "evidence": "Explicit reviewer checkpoint recorded after curating durable method, compatibility, security, CI, and validation changes."
     }

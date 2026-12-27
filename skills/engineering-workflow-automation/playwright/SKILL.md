@@ -2,14 +2,14 @@
 name: playwright
 description: 'Automate a browser with Playwright CLI or MCP. Use for interactive navigation, form filling, snapshots, downloads and UI troubleshooting. For a reusable test suite use playwright-pro.'
 zh_description: "使用 Playwright CLI 或 MCP 操作网页、填写表单、抓取快照、下载和排查界面问题。"
-version: "1.0.5"
+version: "1.0.6"
 author: "OpenAI contributors; local curators"
 source: "https://github.com/openai/skills"
 source_url: "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/playwright/SKILL.md"
 license: "Apache-2.0"
 tags: ["automation", "playwright", "workflow"]
 created_at: "2026-03-04"
-updated_at: "2026-12-13"
+updated_at: "2026-12-27"
 quality: 4
 complexity: "intermediate"
 ---
@@ -23,10 +23,16 @@ Treat this skill as CLI-first automation. Do not pivot to `@playwright/test` unl
 ## Capability Discovery
 
 `@playwright/cli` and `@playwright/mcp` are different packages and interfaces.
-The reviewed [Playwright MCP 0.0.87](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87)
+The reviewed [Playwright MCP 0.0.88](https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88)
 requires Node.js 20 or later. Verify the installed npm package separately
 from the Playwright engine identifier returned by MCP initialization.
 
+- After a tab crash, 0.0.88 keeps the named isolated context. Reacquire
+  the page snapshot and verify the active identity before resuming a write.
+- HTTP and SSE clients get separate subdirectories for generated snapshots,
+  screenshots and logs. Follow the returned artifact path. Traces still
+  share a location and stdio output paths are unchanged. Keep client output
+  roots separate when isolation matters.
 - For an existing extension session, check extension 0.7.0 compatibility.
   With a token and explicit `--session-name`, `--resume-session` needs a
   unique free gray group of that name. Check for a new blank tab on a miss.
@@ -43,7 +49,7 @@ from the Playwright engine identifier returned by MCP initialization.
   and errors via `browser_route_list`, then remove the test route. Avoid
   redirecting authenticated traffic to a different upstream.
 - Downloads preserve collision-safe filenames. On Linux ARM64 the MCP
-  browser installer is `npx @playwright/mcp@0.0.87 install-browser chrome`.
+  browser installer is `npx @playwright/mcp@0.0.88 install-browser chrome`.
   Use only for an authorized install. Native plugins have their own lifecycle.
   Keep refs and session handles within the selected backend.
 

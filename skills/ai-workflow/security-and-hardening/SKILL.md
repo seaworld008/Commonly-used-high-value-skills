@@ -2,14 +2,14 @@
 name: security-and-hardening
 description: 'Harden authentication, input handling, storage, and integrations when implementing security controls or remediating concrete vulnerabilities.'
 zh_description: "加固身份认证、输入处理、数据存储和外部集成。"
-version: "1.0.7"
+version: "1.0.8"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/2686b620fc1fed2e8f60c704839c766b8594c6b6/skills/security-and-hardening/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "engineering", "security-and-hardening", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-27"
 quality: 5
 complexity: advanced
 upstream_slug: security-and-hardening
@@ -144,23 +144,32 @@ const clean = DOMPurify.sanitize(userInput);
 ### Broken Access Control
 
 ```typescript
-// Always check authorization, not just authentication
 app.patch('/api/tasks/:id', authenticate, async (req, res) => {
   const task = await taskService.findById(req.params.id);
   if (!task) return res.status(404).json({ error: { code: "NOT_FOUND", message: "Task not found" } });
 
-  // Check that the authenticated user owns this resource
   if (task.ownerId !== req.user.id) {
     return res.status(403).json({
       error: { code: 'FORBIDDEN', message: 'Not authorized to modify this task' }
     });
   }
 
-  // Proceed with update
-  const updated = await taskService.update(req.params.id, req.body);
+  // Strict schema permits only editable fields and rejects empty patches.
+  const patch = EditableTaskFields.safeParse(req.body);
+  if (!patch.success) return res.status(422).json({ error: { code: 'INVALID_PATCH' } });
+  // Include owner in the write predicate to cover a concurrent transfer.
+  const updated = await taskService.updateOwned(task.id, req.user.id, patch.data);
+  if (!updated) return res.sendStatus(404);
   return res.json(updated);
 });
 ```
+
+Define `EditableTaskFields` from the API contract, for example title,
+description and priority. Reject attempts to supply owner, tenant or ID.
+Test that a transfer between read and update affects zero rows.
+For IP-based limits behind a proxy, verify the actual trusted hops and
+forwarding policy before selecting a client key. Check two independent
+clients through the same proxy and a direct request in an isolated fixture.
 
 ### Security Misconfiguration
 

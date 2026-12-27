@@ -2,14 +2,14 @@
 name: performance-optimization
 description: 'Investigate and improve measured frontend, backend, query, or database bottlenecks; use profiling and workload evidence to protect the gains.'
 zh_description: "基于测量优化前后端与数据库性能，并用 CI 预算和真实用户监测防止回退。"
-version: "1.0.7"
+version: "1.0.8"
 author: addyosmani
 source: "github:addyosmani/agent-skills"
 source_url: "https://github.com/addyosmani/agent-skills/blob/main/skills/performance-optimization/SKILL.md"
 license: MIT
 tags: ["agent", "ai", "engineering", "performance-optimization", "workflow"]
 created_at: "2026-07-27"
-updated_at: "2026-11-17"
+updated_at: "2026-12-27"
 quality: 5
 complexity: advanced
 upstream_slug: performance-optimization
@@ -234,7 +234,8 @@ For detailed performance checklists, optimization commands, and anti-pattern ref
 
 - Optimization without profiling data to justify it
 - N+1 query patterns in data fetching
-- List endpoints without pagination
+- Pagination without a deterministic tie-breaker, or offsets on a rapidly changing list. Test equal timestamps and insertions between pages.
+- Shared responses that vary by viewer. Replay the same URL with two isolated test accounts.
 - Images without dimensions, lazy loading, or responsive sizes
 - Bundle size growing without review
 - No performance monitoring in production

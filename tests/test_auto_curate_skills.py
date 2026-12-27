@@ -28,7 +28,7 @@ class AutoCurateSkillsTests(unittest.TestCase):
                 {
                     "name": "infra-automation",
                     "source": "skills.sh (vercel-labs/agent-skills)",
-                    "url": "https://skills.sh/example/infra-automation",
+                    "url": "https://skills.sh/vercel-labs/agent-skills/infra-automation",
                     "repo_stars": 50,
                     "description": "Production-ready runbooks and CI guidance",
                 },
@@ -42,7 +42,7 @@ class AutoCurateSkillsTests(unittest.TestCase):
                 {
                     "name": "test-driven-development",
                     "source": "skills.sh (obra/superpowers)",
-                    "url": "https://skills.sh/example/test-driven-development",
+                    "url": "https://skills.sh/obra/superpowers/test-driven-development",
                     "repo_stars": 100000,
                     "description": "already in repo",
                 },
@@ -113,14 +113,14 @@ class AutoCurateSkillsTests(unittest.TestCase):
                             {
                                 "name": "platform-best-practices",
                                 "source": "skills.sh (vercel-labs/agent-skills)",
-                                "url": "https://skills.sh/example/platform-best-practices",
+                                "url": "https://skills.sh/vercel-labs/agent-skills/platform-best-practices",
                                 "repo_stars": 1200,
                                 "description": "Operational patterns with examples",
                             },
                             {
                                 "name": "blocked-skill",
                                 "source": "skills.sh (bad/repo)",
-                                "url": "https://skills.sh/example/blocked-skill",
+                                "url": "https://skills.sh/bad/repo/blocked-skill",
                                 "repo_stars": 9999,
                                 "description": "Should be filtered",
                             },
@@ -397,3 +397,17 @@ class AutoCurateSkillsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_registry_popularity_cannot_grant_trust_to_mismatched_source():
+    module = load_module()
+    fake = dict(name="tools", source="skills.sh (obra/superpowers)",
+                url="https://skills.sh/another/project/tools", repo_stars=1000000)
+    assert module.parse_repo_from_candidate(fake) is None
+    ranked, skipped = module.rank_discoveries(
+        {"discoveries": [fake]}, existing_names=set(), limit=3,
+    )
+    assert not ranked
+    assert skipped[0]["reason"] == "unverified_registry_coordinates"
+    honest = dict(fake, source="skills.sh (another/project)")
+    assert not any("trusted" in reason for reason in module.score_candidate(honest)[1])

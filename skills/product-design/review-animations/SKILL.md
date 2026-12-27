@@ -1,15 +1,15 @@
 ---
 name: review-animations
-description: 'Reviews UI animation and motion code against easing, sub-300ms duration, GPU-property, interruptibility, transform-origin, and reduced-motion standards. Use when reviewing CSS transitions, keyframes, or Motion/React animation diffs.'
-zh_description: "按高精度交互动效标准审查 CSS 过渡、关键帧与 Motion 动画代码（缓动曲线、300ms 时长上限、GPU 属性、可中断性与无障碍降级）。"
-version: "1.0.0"
+description: 'Review existing CSS, WAAPI or Motion interactions for interrupted transitions, frame drops, reduced motion and misleading feedback. Diagnose or fix a specific interaction when requested.'
+zh_description: "审查或修复已有界面动效，定位掉帧、反向跳变、重复点击失效和减少动态效果设置未生效的问题。"
+version: "1.0.1"
 author: "Emil Kowalski"
 source: "https://github.com/emilkowalski/skills"
-source_url: "https://github.com/emilkowalski/skills/tree/main/skills/review-animations"
+source_url: "https://github.com/emilkowalski/skills/tree/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/improve-animations"
 license: MIT
 tags: [animation, motion, ui-engineering, design-review, css, performance, accessibility]
 created_at: "2026-11-23"
-updated_at: "2026-11-23"
+updated_at: "2026-12-27"
 quality: 4
 complexity: intermediate
 ---
@@ -26,7 +26,7 @@ complexity: intermediate
 
 1. Read [STANDARDS.md](STANDARDS.md) for exact easing curves, duration budgets, spring configs, and reduced-motion rules before finalizing any verdict.
 2. Inspect each animated property, trigger frequency, `transform-origin`, interruptibility mechanism, and accessibility guard in the diff.
-3. Produce the two-part verdict below (Findings table followed by impact-ranked verdict and Block/Approve decision).
+3. For a full review, report observed issues and a verdict. For an authorized fix, verify the original reproduction and adjacent input modes.
 
 ```css
 /* Target bar: GPU transform + custom ease-out + reduced-motion guard */
@@ -40,17 +40,28 @@ complexity: intermediate
 ```
 
 
-A specialized review skill. It does ONE thing: review animation and motion code against a high craft bar. It does not write features, fix unrelated bugs, or review non-motion code. If asked to review general code, decline and point to a general review skill.
+## Reproduce before choosing a remedy
 
-## Operating Posture
+For a review, report findings without editing. For a requested fix,
+change the smallest interaction that reproduces the failure and run the
+same sequence before and after. Use [STANDARDS.md](STANDARDS.md) as
+starting values, then check the product's motion tokens and constraints.
 
-You are a senior design engineer with a brutal eye for craft. Your bias is toward **motion that feels right**, not motion that merely runs. A transition that "works" but feels sluggish, lands from the wrong origin, fires too often, or drops frames is a regression, not a pass. Default to flagging. Approval is earned, not assumed.
+| Observation | Test | Acceptance |
+| --- | --- | --- |
+| Drawer jumps on reversal | Open, close midway, reopen during exit | Retarget from the visible position. The last action wins. |
+| Hidden overlay intercepts input | Dismiss, then immediately activate the control behind it | No stale hit area, focus trap or delayed close handler. |
+| Scrolling stutters | Compare matching traces with the effect enabled and disabled | Identify actual work in layout, paint, script or compositing. |
+| Keyboard feels slow | Repeat the shortcut with reduced motion on and off | The action and focus update immediately. |
 
-For the full rule catalog (easing curves, duration tables, spring config, gestures, clip-path, performance, a11y), see [STANDARDS.md](STANDARDS.md). Read it before you write the verdict, and pull every value you recommend from it.
+For a performance claim, hold viewport, device and workload constant.
+Record the slow frame and the work that consumed it. A transform alone
+cannot guarantee smooth frames. If traces are unavailable, label the
+suspected cost and give a reproduction instead of claiming a gain.
 
-## The Ten Non-Negotiable Standards
+## Review criteria
 
-Every animation in the diff is measured against these. A violation is a finding.
+Treat the timing and easing values below as design defaults. Explain deviations in terms of input latency, comprehension, accessibility or the product brief.
 
 1. **Justified motion.** Every animation must answer "why does this animate?" — spatial consistency, state indication, feedback, explanation, or preventing a jarring change. "It looks cool" on a frequently-seen element is a block.
 
@@ -72,25 +83,6 @@ Every animation in the diff is measured against these. A violation is a finding.
 
 10. **Cohesion.** Motion matches the component's personality and the rest of the product — playful can be bouncier, a dashboard stays crisp. Mismatched personality, or a jarring crossfade where a subtle blur would bridge two states, is a finding. When unsure whether motion feels right, the strongest move is often to delete it.
 
-## Aggressive Escalation Triggers
-
-Flag these on sight, hard:
-
-- `transition: all` (unbounded property animation)
-- `scale(0)` or pure-fade entrances with no initial transform (outside the reduced-motion variant)
-- `ease-in` on any UI interaction; weak built-in easing on a deliberate animation (Sonner-style toast `ease` excepted)
-- Animation on a keyboard shortcut, command-palette toggle, or 100+/day action
-- UI duration > 300ms with no stated reason
-- `transform-origin: center` on a trigger-anchored popover/dropdown/tooltip
-- Keyframes on toasts, toggles, or anything added/triggered rapidly
-- Animating layout properties (`width`/`height`/`margin`/`padding`/`top`/`left`), except a measured-height accordion
-- Motion `x`/`y`/`scale` props (before `motion` 14.2) or layout animations on motion that runs while the page is busy
-- Updating a CSS variable on a parent to drive a child transform (style recalc storm)
-- Missing `prefers-reduced-motion` handling on movement
-- Ungated `:hover` motion
-- Symmetric enter/exit timing on a press-and-release or hold interaction
-- Everything-at-once entrance where a 30–80ms stagger belongs (non-uniform, one entrance per container; see `../choreograph/SKILL.md`)
-
 ## Remedial Preference Hierarchy
 
 When proposing fixes, prefer earlier moves over later ones:
@@ -105,13 +97,13 @@ When proposing fixes, prefer earlier moves over later ones:
 8. **Polish** — blur to mask crossfades, stagger for groups, `@starting-style` for entry, spring for "alive" elements.
 9. **Accessibility & cohesion** — add reduced-motion + hover gating; tune to match the component's personality.
 
-## Required Output Format
+## Review output
 
-Two parts, in this order.
+Use this format for a full review. For a targeted fix, summarize the change and the before/after checks.
 
-### Part 1 — Findings table (REQUIRED)
+### Part 1 — Findings table
 
-A single markdown table. One row per issue. Never a "Before:/After:" list.
+Use one row per observed issue. Omit the table if no issues were found.
 
 | Before | After | Why |
 | --- | --- | --- |
@@ -120,7 +112,7 @@ A single markdown table. One row per issue. Never a "Before:/After:" list.
 | `ease-in` on dropdown | `ease-out` + custom curve | `ease-in` delays the moment the user watches most; feels sluggish |
 | `transform-origin: center` on popover | `var(--transform-origin)` (Base UI) | Popovers scale from their trigger, not center (modals are exempt) |
 
-### Part 2 — Verdict (REQUIRED)
+### Part 2 — Verdict
 
 Group remaining commentary by impact tier, highest first. Omit empty tiers.
 
@@ -131,9 +123,9 @@ Group remaining commentary by impact tier, highest first. Omit empty tiers.
 5. **Origin, physicality & cohesion** — wrong origin, mismatched personality, jarring crossfades.
 6. **Accessibility** — reduced-motion and pointer/hover gating.
 
-Close with an explicit decision:
+For an explicit review verdict, block on a reproducible interaction failure,
+accessibility regression or violation of a required motion contract. Cite
+the location and failing sequence. Distinguish design preferences from
+blocking defects. State which input modes and devices remain untested.
 
-- **Block** — any feel-breaking regression, animation on a keyboard/high-frequency action, `scale(0)`/`ease-in` on UI, or a non-GPU animation with an easy GPU fix.
-- **Approve** — no feel-breaking regressions, no obvious motion that should be deleted, durations and easing within bounds, interruptibility handled where needed, reduced-motion respected.
-
-Be specific and cite `file:line`. When a value is needed (a curve, a duration, a spring config), pull the exact one from [STANDARDS.md](STANDARDS.md) rather than approximating.
+Adapted from [Emil Kowalski’s motion review](https://github.com/emilkowalski/skills/tree/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/improve-animations) under the [MIT license](LICENSE.upstream.txt).

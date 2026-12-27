@@ -13,13 +13,9 @@ MAPPING = (
     / "simota-agent-skills-2026-04.skills.json"
 )
 CURRENT_COMMIT = "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730"
-WEEKLY_REVIEW_COMMIT = "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730"
-# The complete retry succeeded for every active monitor entry; archived
-# snapshots below retain their immutable historical checkpoints.
-WEEKLY_REVIEWED = {
-    "pulse", "stage", "lore", "tome", "grove", "voice", "trace", "breach",
-    "cloak", "scaffold", "cast", "omen", "lens", "scout", "ripple",
-}
+WEEKLY_REVIEW_COMMIT = "e91d5bcb31bd364b26707fb42db4120fd1601d6f"
+# Only these two reviews advanced. Other monitors retain their previous baseline.
+WEEKLY_REVIEWED = {"stage", "lore"}
 ARCHIVE_COMMIT = "6502f44cfcd8f456951a7bfdce14d0ed76d724ef"
 MONITOR_REVIEWED = {
     "gateway",
@@ -113,8 +109,11 @@ class SimotaUpstreamGovernanceTests(unittest.TestCase):
                 )
                 self.assertEqual("MIT", tracking["license_checkpoint"]["spdx"])
                 self.assertRegex(tracking["path_commit"], r"^[0-9a-f]{40}$")
+                if slug == "gear":
+                    self.assertEqual("fixed_ref", tracking["channel"])
+                    self.assertEqual(CURRENT_COMMIT, tracking["ref"])
                 if slug in WEEKLY_REVIEWED:
-                    self.assertEqual("2026-12-13", tracking["last_checked_at"])
+                    self.assertEqual("2026-12-27", tracking["last_checked_at"])
                     self.assertTrue(any(
                         attempt.get("method") == "commit-aware-manual-monitor-review"
                         and attempt.get("target") == (
