@@ -8,13 +8,35 @@ All notable changes to this repository are documented here.
 <!-- AUTO-CHANGELOG:START -->
 ### 自动更新 / Automated updates
 
-变更范围 / Revision range: `v8.0.0..HEAD`.
+变更范围 / Revision range: `v8.1.0..HEAD`.
+
+#### [2026-12-27]
+
+##### Added
+- `durable-objects` (deployment-platforms) — durable-objects
+- `firebase-firestore` (developer-engineering) — firebase-firestore
+- `write-swift` (developer-engineering) — write-swift
+- `azure-cost` (devops-sre) — azure-cost
+
+##### Changed
+- add Azure cost analysis, Swift concurrency, Durable Objects and Firestore for v8.2.0
+- record successful checks separately from upstream review baselines
+
+##### Fixed
+- bind watched skill URLs to resolved commits instead of tree IDs
+- refresh browser and Hermes contracts, curate 23 workflows and verify discovery sources
+<!-- AUTO-CHANGELOG:END -->
+
+## [8.1.0] - 2026-12-13
+
+### 自动更新 / Automated updates
+
+变更范围 / Revision range: `v8.0.0..v8.1.0`.
 
 #### [2026-12-13]
 
 ##### Changed
 - add bilingual discovery and refine 75 skill workflows
-<!-- AUTO-CHANGELOG:END -->
 
 ## [8.0.0] - 2026-12-08
 
