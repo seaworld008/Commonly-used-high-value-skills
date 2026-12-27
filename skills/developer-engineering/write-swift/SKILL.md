@@ -117,7 +117,7 @@ model with a struct. Mutating a copy must not change the original.
 ## Sources
 
 Consult the [Swift concurrency chapter](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency/)
-and [migration guide](https://www.swift.org/migration/documentation/swift-6-concurrency-migration-guide/)
+and [migration guide](https://www.swift.org/migration/documentation/migrationguide/)
 for the selected toolchain.
 
 Adapted from the [reviewed upstream skill](https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/write-swift/SKILL.md) under the

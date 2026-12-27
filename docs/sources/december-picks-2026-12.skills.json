@@ -171,7 +171,7 @@
             "ref": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
             "resolved_commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
             "path_commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
-            "content_sha256": "510bd6f538e0848938e4e097f27722746acf0e62d587a103812b3882df585f39",
+            "content_sha256": "42cc7a8e091afe7c64473dd65646a92c4570f69564d1cd56de0da27fc9fd8894",
             "license_checkpoint": {
               "path": "LICENSE",
               "blob_sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b",
@@ -189,7 +189,7 @@
         {
           "path": "skills/developer-engineering/write-swift/SKILL.md",
           "owner": "write-swift",
-          "sha256": "510bd6f538e0848938e4e097f27722746acf0e62d587a103812b3882df585f39",
+          "sha256": "42cc7a8e091afe7c64473dd65646a92c4570f69564d1cd56de0da27fc9fd8894",
           "mode": "100644"
         },
         {
